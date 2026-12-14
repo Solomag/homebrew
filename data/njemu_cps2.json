@@ -1,0 +1,26 @@
+{
+  "name": "NJEMU CPS2",
+  "id": "njemu_cps2",
+  "summary": "Capcom Play System 2 (CPS2) arcade emulator.",
+  "author": "Francisco Javier Trujillo Mata (fjtrujy)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "3.0.3",
+      "url": "https://archive.org/download/njemu-cps2/CPS2.zip",
+      "published_at": "2026-10-14",
+      "size": 2351089,
+      "sha256": "4e43424cf297db2747c8b595e4c18a5d265d84f4688c1ba9017180854bf3e754",
+      "eboot_md5": "f70c34e95585449bed8ba7066a3f6f96"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/njemu-cps2/CPS200280_00000.png"
+    ],
+    "icon": "icons/njemu_cps2.png"
+  }
+}

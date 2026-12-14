@@ -1,0 +1,26 @@
+{
+  "name": "Nyan Cat vs Domo-kun",
+  "id": "nyan_cat_vs_domo-kun",
+  "summary": "Shoot-'em-up. Fly Nyan Cat through space, dodge Domo-kun enemies' spitballs and eye lasers, and shoot back with laser eyes.",
+  "author": "McL0v1n-therealone",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0.1",
+      "url": "https://archive.org/download/nyan-cat-vs-domo-kun/NyanCatVsDomo.zip",
+      "published_at": "2026-11-13",
+      "size": 608353,
+      "sha256": "2c64c56f4280d0ad1ea67849f218da5fd476b3ba420ab4ee823c9377b4e43780",
+      "eboot_md5": "67ffd8882a35d281ed22079392a6c40d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nyan-cat-vs-domo-kun/NYAN01286_00000.png"
+    ],
+    "icon": "icons/nyan_cat_vs_domo-kun.png"
+  }
+}

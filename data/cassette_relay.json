@@ -1,0 +1,26 @@
+{
+  "name": "Cassette Relay",
+  "id": "cassette_relay",
+  "summary": "Music player for PSP. Connects to a self-hosted Navidrome server over HTTPS. Plays Opus or MP3.",
+  "author": "stepigor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0.0",
+      "url": "https://archive.org/download/cassette-relay/cassette-relay.zip",
+      "published_at": "2026-11-15",
+      "size": 5725799,
+      "sha256": "38f626eeb779543e4287ee687632be8936631aa16bcdf1347cc767e2830ae9e8",
+      "eboot_md5": "52ae135495c4344258df4671a9902898"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cassette-relay/CSRL00001_00000.png"
+    ],
+    "icon": "icons/cassette_relay.png"
+  }
+}

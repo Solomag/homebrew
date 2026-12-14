@@ -1,0 +1,26 @@
+{
+  "name": "PSP Home Assistant",
+  "id": "psp_home_assistant",
+  "summary": "Control your smart home from a PlayStation Portable.",
+  "author": "marcowindt",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "35d4d49",
+      "url": "https://archive.org/download/psp-home-assistant/PSP-HomeAssistant.zip",
+      "published_at": "2026-01-25",
+      "size": 420558,
+      "sha256": "6ef56463ff8721e004397ad87b7de48d5d33bdbc6e362aff60cb8c3f1393dae7",
+      "eboot_md5": "0adb710d66870be3b7755cd0a2872680"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-home-assistant/HOME01347_00000.png"
+    ],
+    "icon": "icons/psp_home_assistant.png"
+  }
+}

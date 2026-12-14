@@ -1,0 +1,26 @@
+{
+  "name": "PiMPStreamer",
+  "id": "pimpstreamer",
+  "summary": "This homebrew app can stream videos and other kinds of media from PC to PSP.",
+  "author": "DickyDick1969",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/pimpstreamer-100.7z/PIMPSTREAMER100.zip",
+      "published_at": "2007-10-18",
+      "size": 730195,
+      "sha256": "eab89fc4e2c1b68a32c27fcbcd00001b5cbe57b1d5b4699e2b8b66e3a88dec4b",
+      "eboot_md5": "8aed0ff84da272079cd96ddace3292fa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pimpstreamer-100.7z/20220124163829.png"
+    ],
+    "icon": "icons/pimpstreamer.png"
+  }
+}

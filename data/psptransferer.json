@@ -1,0 +1,26 @@
+{
+  "name": "PSPTransferer",
+  "id": "psptransferer",
+  "summary": "Utility that allows users to copy files directly between Memory Sticks on the PSP without the need for a PC. It has a 3.5 MB file size limit and requires all plugins to be disabled to function properly.",
+  "author": "Daniel133",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.1",
+      "url": "https://archive.org/download/PSPTransferer/PSPTransferer.zip",
+      "published_at": "2010-06-07",
+      "size": 2320093,
+      "sha256": "fa351e2c72cf46be108b9cbb297ab2c7a4c961bb5a7fb214331ffafbc22b6e28",
+      "eboot_md5": "a1597677fb22c12fda76be50c166739c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/PSPTransferer/PSPT01295_00000.png"
+    ],
+    "icon": "icons/psptransferer.png"
+  }
+}

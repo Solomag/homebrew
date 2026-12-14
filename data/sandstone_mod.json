@@ -1,0 +1,26 @@
+{
+  "name": "Sandstone Mod",
+  "id": "sandstone_mod",
+  "summary": "Garry's Mod adaptation that includes four maps and a physics gun for manipulating props.",
+  "author": "SandstoneDev",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "657",
+      "url": "https://archive.org/download/SandstoneMod/PSRC_657.zip",
+      "published_at": "2026-09-26",
+      "size": 136359505,
+      "sha256": "d94920edbfcf9ec6c423548e201926151fdbba449a8ab0b3889b64430a7d16b8",
+      "eboot_md5": "ac033fc6a9766472d053923866847878"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/SandstoneMod/PSRC00569_00000.png"
+    ],
+    "icon": "icons/sandstone_mod.png"
+  }
+}

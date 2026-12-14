@@ -1,0 +1,26 @@
+{
+  "name": "Lichess Handheld",
+  "id": "lichess_handheld",
+  "summary": "Lichess Handheld homebrew chess for Nintendo 3DS and PSP, with online play, LAN multiplayer, and offline chess.",
+  "author": "SnifferGuy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0.0",
+      "url": "https://archive.org/download/lichess-handheld/LichessHandheld-1.0.0.zip",
+      "published_at": "2026-11-19",
+      "size": 2430321,
+      "sha256": "bcb177dc5136e560f2404b63f769ca6e9b44d6d4039447ff5d6437d14c0045d8",
+      "eboot_md5": "59e1984f4d0e55a4bd551670cad0ef26"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lichess-handheld/LICH01789_00000.png"
+    ],
+    "icon": "icons/lichess_handheld.png"
+  }
+}

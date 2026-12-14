@@ -1,0 +1,26 @@
+{
+  "name": "Komi Tube",
+  "id": "komi_tube",
+  "summary": "YouTube client for PSP.",
+  "author": "kouminiku-9900",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.2.0",
+      "url": "https://archive.org/download/komi-native/KOMI_TUBE.zip",
+      "published_at": "2026-09-24",
+      "size": 4057296,
+      "sha256": "d8785b43f2bc914ab9ad5a7651678b6b178d4cb902479dac4888abd8b490620a",
+      "eboot_md5": "b591d0f7f8689b480b9047251f068634"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/komi-native/KOMI00854_00000.png"
+    ],
+    "icon": "icons/komi_tube.png"
+  }
+}

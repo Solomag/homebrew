@@ -1,0 +1,26 @@
+{
+  "name": "Dustbound",
+  "id": "dustbound",
+  "summary": "Isometric western-samurai survival RPG for the PSP, inspired by Kenshi.",
+  "author": "andrewcirincione",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0.0",
+      "url": "https://archive.org/download/dustbound/Dust-1.0.0-PSP.zip",
+      "published_at": "2026-11-11",
+      "size": 9599496,
+      "sha256": "86beffcd0e53e21afa7931b4c6837cdc74513dac3e3bf82b053873be8a7835d7",
+      "eboot_md5": "5651f9a58e47903e7345993595f9feb9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dustbound/DUST00696_00002.png"
+    ],
+    "icon": "icons/dustbound.png"
+  }
+}

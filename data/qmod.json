@@ -1,0 +1,26 @@
+{
+  "name": "QMOD",
+  "id": "qmod",
+  "summary": "Sandbox game with\u00a0toolgun mechanics.",
+  "author": "ThatPolyDude",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.1",
+      "url": "https://archive.org/download/qmod-0.1/Qmod_0.1.zip",
+      "published_at": "2012-06-04",
+      "size": 7495518,
+      "sha256": "9641c5afbfaace363001e3f11503bf18847fa6a07b59524d04ea78727dba9b80",
+      "eboot_md5": "e59fb02c8b6852f86b86207544865a2b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/qmod-0.1/PHAT00573_00000.png"
+    ],
+    "icon": "icons/qmod.png"
+  }
+}

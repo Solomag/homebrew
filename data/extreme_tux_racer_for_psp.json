@@ -1,0 +1,26 @@
+{
+  "name": "Extreme Tux Racer for PSP",
+  "id": "extreme_tux_racer_for_psp",
+  "summary": "Port of Extreme Tux Racer 0.8.4.",
+  "author": "chriopter",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0.0",
+      "url": "https://archive.org/download/extremetuxracer-psp/extremetuxracer-psp.zip",
+      "published_at": "2026-10-04",
+      "size": 42812532,
+      "sha256": "ab67da5902f27fdcf41d444d581a0107b5e14ce09c387680ef3195cfb4321c5e",
+      "eboot_md5": "880953db82e9eedd83efbac08e724e95"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/extremetuxracer-psp/ETRX00001_00001.png"
+    ],
+    "icon": "icons/extreme_tux_racer_for_psp.png"
+  }
+}

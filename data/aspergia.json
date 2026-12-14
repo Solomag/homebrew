@@ -1,0 +1,26 @@
+{
+  "name": "Aspergia",
+  "id": "aspergia",
+  "summary": "Pong game with a story about scientists reversing a world-transforming accident.",
+  "author": "C. Sebastian Pereira C. (incpdo)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.9",
+      "url": "https://archive.org/download/aspergia-0.9/Aspergia%200.9.zip",
+      "published_at": "2010-09-10",
+      "size": 1940257,
+      "sha256": "b6581d3111d1747b2725efca272af66b10011236ad369457619a81f9568bb19a",
+      "eboot_md5": "7f8e6348e23eb223c2571a5a7a1c751a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/aspergia-0.9/ASPE00995_00000.png"
+    ],
+    "icon": "icons/aspergia.png"
+  }
+}

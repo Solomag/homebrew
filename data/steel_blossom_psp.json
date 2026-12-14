@@ -1,0 +1,26 @@
+{
+  "name": "Steel Blossom PSP",
+  "id": "steel_blossom_psp",
+  "summary": "Original action game for PSP.",
+  "author": "Elliott Wahl",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.01",
+      "url": "https://archive.org/download/steel-blossom-psp/SteelBlossomPSP.zip",
+      "published_at": "2026-08-26",
+      "size": 5017637,
+      "sha256": "1c8236529434abb019e0e20ca5cba0b53d862a116fe67b70e8f4dae2c8b063d8",
+      "eboot_md5": "71884459687809492b3c9a1e69c792b0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/steel-blossom-psp/EBOO00649_00000.png"
+    ],
+    "icon": "icons/steel_blossom_psp.png"
+  }
+}

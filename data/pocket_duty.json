@@ -1,0 +1,28 @@
+{
+  "name": "Pocket Duty",
+  "id": "pocket_duty",
+  "summary": "First-person shooter featuring 10-minute Team Deathmatch matches against tactical squad AI across 9 multi-level maps. Built from the procedurally generated browser game Claude of Duty, it requires a PSP-2000 or later to run.",
+  "author": "evan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.3.2",
+      "url": "https://archive.org/download/pocket-duty/pocket-duty-0.3.2-psp.zip",
+      "published_at": "2026-01-01",
+      "size": 46653797,
+      "sha256": "70a1e6042c88e841ded847df5515b8cbc73c88450e52c1f49d754dad6eb3088a",
+      "eboot_md5": "97dd8f1779f0938fe015b4ebeb86a483"
+    }
+  ],
+  "tags": [
+    "PSP-2000+ only"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pocket-duty/POCK01815_00001.png"
+    ],
+    "icon": "icons/pocket_duty.png"
+  }
+}

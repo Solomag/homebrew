@@ -1,0 +1,26 @@
+{
+  "name": "Messenger for PSP",
+  "id": "messenger_for_psp",
+  "summary": "Messaging client for the PSP that connects to a self-hosted Stoat API server. It supports browsing servers, channels, and direct/group messages, sending text and photos, replying with emoji reactions, viewing profiles, and managing friends. It also includes voice calls using direct IPv4 UDP with per-person volume and mute controls, using the PSP 3000's built-in microphone.",
+  "author": "stepigor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0.1",
+      "url": "https://archive.org/download/messenger-for-psp/Messenger-1.0.1-PSP.zip",
+      "published_at": "2026-11-09",
+      "size": 8652476,
+      "sha256": "dcaa8b0d7d791a3377a702d0ee6ba5e6d3eabba85875e576619823e76dc329c6",
+      "eboot_md5": "c42a19431da73f1eac5c9cda6a7894c9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/messenger-for-psp/MSGP00001_00000.png"
+    ],
+    "icon": "icons/messenger_for_psp.png"
+  }
+}

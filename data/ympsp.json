@@ -1,0 +1,26 @@
+{
+  "name": "YMPSP",
+  "id": "ympsp",
+  "summary": "Yandex Music client featuring direct TLS streaming. Requires a user token.",
+  "author": "amdray, Tsifrokayf",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.2",
+      "url": "https://archive.org/download/ympsp-v-0.2/YMPSP-v0.2.zip",
+      "published_at": "2026-09-15",
+      "size": 756276,
+      "sha256": "9232c18090eceb8447e9bd9eaea3f3bea3f6c08b62f1a9f6c57d250ea3e70336",
+      "eboot_md5": "e25588fc210553a1cae67f017ef40818"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ympsp-v-0.2/YMPS00409_00000.png"
+    ],
+    "icon": "icons/ympsp.png"
+  }
+}

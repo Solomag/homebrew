@@ -1,0 +1,26 @@
+{
+  "name": "PSPattern",
+  "id": "pspattern",
+  "summary": "Music tracker for the Sony PSP that lets you compose songs using built-in synthesizers, samplers, drum kits, and effects.",
+  "author": "HobbyChop",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.43.7b",
+      "url": "https://archive.org/download/pspattern-0.43.7b/PSPATTERN-0.43.7b.zip",
+      "published_at": "2026-09-22",
+      "size": 2132856,
+      "sha256": "dd04114e2316a7e92076401224142a63f95d99e825f3219127a2011eaad540c8",
+      "eboot_md5": "3ae3d2643c4472f04b4b666373bde3d8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspattern-0.43.7b/PSPA01146_00001.png"
+    ],
+    "icon": "icons/pspattern.png"
+  }
+}

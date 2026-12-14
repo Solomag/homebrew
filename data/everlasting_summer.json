@@ -1,0 +1,28 @@
+{
+  "name": "Everlasting Summer",
+  "id": "everlasting_summer",
+  "summary": "PSP port of the Russian visual novel \"\u0411\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u043e\u0435 \u041b\u0435\u0442\u043e\".",
+  "author": "YuliaTeam",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.2",
+      "url": "https://archive.org/download/everlasting-summer/Old%20Versions/Everlasting%20Summer.zip",
+      "published_at": "2024-08-04",
+      "size": 337843665,
+      "sha256": "4bbcc32e63f182bd84255a73d646f2b9971f66c7cd873e93d58593abe09ac379",
+      "eboot_md5": "0a4e724fd500ab14c8d1928225d1e892"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/everlasting-summer/SLUS00584_00002.png"
+    ],
+    "icon": "icons/everlasting_summer.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "GBAdhoc",
+  "id": "gbadhoc",
+  "summary": "Emulator for Game Boy Advance, Game Boy, and Game Boy Color titles with wireless ad hoc multiplayer link cable emulation and visual save states.",
+  "author": "ShoshinFauteux",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "3.5.0",
+      "url": "https://archive.org/download/gbadhoc-3.5.0/GBAdhoc-3.5.0.zip",
+      "published_at": "2026-10-04",
+      "size": 1212128,
+      "sha256": "e17dcc5f8fb089570a4763c570020b9455bd183b5fb97864b58b21ee5424881a",
+      "eboot_md5": "10b1d6b33a37328fd6dcfa0d747fb631"
+    }
+  ],
+  "tags": [
+    "ad-hoc support"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gbadhoc-3.5.0/GBAD00905_00000.png"
+    ],
+    "icon": "icons/gbadhoc.png"
+  }
+}

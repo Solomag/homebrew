@@ -1,0 +1,26 @@
+{
+  "name": "VVVVVV",
+  "id": "vvvvvv",
+  "summary": "Port of the commercial indie game, officially authorized for free distribution by the original creator. It supports custom levels and custom music converted to a PSP-compatible format.",
+  "author": "dntrnk",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "2.4.4",
+      "url": "https://archive.org/download/vvvvvv-psp/VVVVVV-PSP-2.4.4.zip",
+      "published_at": "2026-10-14",
+      "size": 26659378,
+      "sha256": "88a9be9e2ed6466207ad4483b50eae203da1c717a6e2a16aa4c7fc116501de53",
+      "eboot_md5": "359e3d00c5d2890ee651afda866d96a6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vvvvvv-psp/VVVV01095_00000.png"
+    ],
+    "icon": "icons/vvvvvv.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PSPoken",
+  "id": "pspoken",
+  "summary": "Audiobook player for the PSP that plays DRM-free .m4b files with chapters, covers, and automatic bookmarking.",
+  "author": "hm4rkus",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.8.0-alpha",
+      "url": "https://archive.org/download/pspoken/PSPoken-0.8.0-alpha.zip",
+      "published_at": "2026-11-01",
+      "size": 672102,
+      "sha256": "d4715cfecbc1fe073a780529c69fbc4d96c6a7f628d2847f1238e5126f982ac8",
+      "eboot_md5": "1b9be2fe87618b6e1743d84497d43c1a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspoken/PSPO01524_00000.png"
+    ],
+    "icon": "icons/pspoken.png"
+  }
+}

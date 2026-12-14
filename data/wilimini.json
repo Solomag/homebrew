@@ -1,0 +1,26 @@
+{
+  "name": "WiliMini",
+  "id": "wilimini",
+  "summary": "Bilibili client for PSP.",
+  "author": "xeonliu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.2",
+      "url": "https://archive.org/download/wilimini/WiliMini-v1.2.zip",
+      "published_at": "2026-10-30",
+      "size": 10643730,
+      "sha256": "9574ae57089e2e0d21e1e42b57881a9b8cd518e61124bd04f058512447310eec",
+      "eboot_md5": "4f5c02d366188b008863e1e2a92758dd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wilimini/WILI00802_00000.png"
+    ],
+    "icon": "icons/wilimini.png"
+  }
+}

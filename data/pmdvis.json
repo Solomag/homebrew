@@ -1,0 +1,26 @@
+{
+  "name": "PMDVIS",
+  "id": "pmdvis",
+  "summary": "PMD music player featuring real-time PC-98 YM2608 synthesis via the Media Engine.",
+  "author": "kan8223-dotcom",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/psp-pmdvis/psp-pmdvis.zip",
+      "published_at": "2026-04-08",
+      "size": 393761,
+      "sha256": "0914b3851491a67f87405e38c9eb5d993c05aef94cdbc6b18f8fdb829cae7095",
+      "eboot_md5": "c5a89747e68710ce28398361b28ff2ef"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-pmdvis/PSP-01043_00000.png"
+    ],
+    "icon": "icons/pmdvis.png"
+  }
+}

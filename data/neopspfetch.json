@@ -1,0 +1,26 @@
+{
+  "name": "NeoPspFetch",
+  "id": "neopspfetch",
+  "summary": "System information tool that displays firmware and battery details alongside text-based art, running on official and custom firmware.",
+  "author": "Wyped",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.2",
+      "url": "https://archive.org/download/neo-psp-fetch/NeoPspFetch.zip",
+      "published_at": "2026-06-03",
+      "size": 585020,
+      "sha256": "03863dc09341249f168b4523fe2e4ce936f7724f789ca9c3b783e40f56bdf4ca",
+      "eboot_md5": "5d2457e12ab041192a949ca51dce336c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/neo-psp-fetch/NEOP01087_00001.png"
+    ],
+    "icon": "icons/neopspfetch.png"
+  }
+}

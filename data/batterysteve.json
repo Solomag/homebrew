@@ -1,0 +1,26 @@
+{
+  "name": "BatterySteve",
+  "id": "batterysteve",
+  "summary": "Battery capacity tester for PSP.",
+  "author": "Koutsie",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.2.9-b43",
+      "url": "https://archive.org/download/battery-steve/BatterySteve.zip",
+      "published_at": "2025-01-01",
+      "size": 6161523,
+      "sha256": "c72323ba6efe28226f2ed5cbfbcaca51fdf6820b9ada442b78f0da00e7d67899",
+      "eboot_md5": "8e1fcf80b1b28e2cca4644e122feeb27"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/battery-steve/BATT01250_00001.png"
+    ],
+    "icon": "icons/batterysteve.png"
+  }
+}

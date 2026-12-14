@@ -1,0 +1,26 @@
+{
+  "name": "2 Player Games",
+  "id": "2_player_games",
+  "summary": "A bundle of 24 minigames, including Ping Pong, Chess, Bowling, Tank Battle, and Sumo.",
+  "author": "MBuTT3178",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.4.0",
+      "url": "https://archive.org/download/2-player-games/2PlayerGames.zip",
+      "published_at": "2026-10-24",
+      "size": 754622,
+      "sha256": "b1865776634d5406abea73a5e1d7108bfd4063a40bcdb5eeb38c652ee46e0587",
+      "eboot_md5": "75e8f311d1c0987c4d3ea4fef4dff4e2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/2-player-games/2PLA01164_00001.png"
+    ],
+    "icon": "icons/2_player_games.png"
+  }
+}

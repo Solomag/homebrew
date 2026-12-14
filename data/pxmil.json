@@ -1,0 +1,26 @@
+{
+  "name": "pxmil",
+  "id": "pxmil",
+  "summary": "Sharp X1 emulator. Based on X millennium (retropc.net/yui) / xmil-libretro.",
+  "author": "j3tm0t0",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "0.1.0",
+      "url": "https://archive.org/download/pxmil/pxmil.zip",
+      "published_at": "2026-10-06",
+      "size": 805228,
+      "sha256": "2bb7fb71194ca33dad9b884f39a6cf37a562842d36a78f68712ca9a58fc28dba",
+      "eboot_md5": "f28831dc1e9680c6042a41153bf9d2df"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pxmil/PXMI00554_00001.png"
+    ],
+    "icon": "icons/pxmil.png"
+  }
+}

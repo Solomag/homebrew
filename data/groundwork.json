@@ -1,0 +1,26 @@
+{
+  "name": "Groundwork",
+  "id": "groundwork",
+  "summary": "Life-tracker application with a calendar for daily entries that include notes.",
+  "author": "galaxyS4fan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "b0.64",
+      "url": "https://archive.org/download/groundworkB0.64/groundworkB0.64.zip",
+      "published_at": "2026-07-07",
+      "size": 497240,
+      "sha256": "ad83060fd1ffa5af58aa37dd54fd519132efe01f164eb2e907b356e6d866a896",
+      "eboot_md5": "abcc4db0ebb45f33d1eb24401ef1c787"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/groundworkB0.64/GROU01372_00000.png"
+    ],
+    "icon": "icons/groundwork.png"
+  }
+}

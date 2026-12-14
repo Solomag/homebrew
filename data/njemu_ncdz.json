@@ -1,0 +1,26 @@
+{
+  "name": "NJEMU NCDZ",
+  "id": "njemu_ncdz",
+  "summary": "Neo Geo CDZ console emulator.",
+  "author": "Francisco Javier Trujillo Mata (fjtrujy)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "3.0.3",
+      "url": "https://archive.org/download/njemu-ncdz/NCDZ.zip",
+      "published_at": "2026-10-14",
+      "size": 2442987,
+      "sha256": "dd5108c0ab24e258efd6b763cb5bfee1ccbbfe2ee59b53720bfaeb40fbbf63ae",
+      "eboot_md5": "d969d54ccda62280df90ab14f5922638"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/njemu-ncdz/NCDZ00303_00000.png"
+    ],
+    "icon": "icons/njemu_ncdz.png"
+  }
+}

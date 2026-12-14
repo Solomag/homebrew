@@ -1,0 +1,26 @@
+{
+  "name": "Hexfin",
+  "id": "hexfin",
+  "summary": "Turns your Sony PSP into a streaming client for your personal Jellyfin media server. It lets you browse your libraries and watch movies or TV shows directly on the console via Wi-Fi, keeping your watch progress synced across all your devices.",
+  "author": "Jose Ram\u00edrez (hexplus)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.2.0",
+      "url": "https://archive.org/download/hexfin-0.2.0/Hexfin%200.2.0.zip",
+      "published_at": "2026-09-26",
+      "size": 176903,
+      "sha256": "d63a95c901bcc6aa1221dd85f7be7d1f6e8e4847f82777c32f835eae47942593",
+      "eboot_md5": "64e4c016b167b63736b9fa5ddca27783"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hexfin-0.2.0/HEXF00880_00000.png"
+    ],
+    "icon": "icons/hexfin.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ToadGBA",
+  "id": "toadgba",
+  "summary": "Game Boy Advance emulator. Requires bios.",
+  "author": "Alfonso Vargas",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "1.0.43",
+      "url": "https://archive.org/download/toad-gba/ToadGBA.zip",
+      "published_at": "2026-07-02",
+      "size": 5610477,
+      "sha256": "c0a0c0ac3a17495b2ecd810cb0b06744337839a3521f7db98dbcff5321676dd3",
+      "eboot_md5": "3a1fc05da481e363835ce2fc97e9aeb5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/toad-gba/TOAD00594_00000.png"
+    ],
+    "icon": "icons/toadgba.png"
+  }
+}

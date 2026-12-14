@@ -1,0 +1,26 @@
+{
+  "name": "MP3P",
+  "id": "mp3p",
+  "summary": "MP3 player for the PSP using hardware decoding where possible.",
+  "author": "RegularRabbit05",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.1",
+      "url": "https://archive.org/download/mp3p_20260930/mp3p.zip",
+      "published_at": "2025-07-15",
+      "size": 682690,
+      "sha256": "7608115730ac6598670adcc64ff79aff089c46c923a2430a3c3d70dc2da93460",
+      "eboot_md5": "ef9df7f960a1b7f3fd8d733fd539d080"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mp3p_20260930/MP3P00384_00000.png"
+    ],
+    "icon": "icons/mp3p.png"
+  }
+}

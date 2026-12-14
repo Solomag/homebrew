@@ -1,0 +1,26 @@
+{
+  "name": "PTube",
+  "id": "ptube",
+  "summary": "YouTube client for PSP.",
+  "author": "Vilusia",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.6.0",
+      "url": "https://archive.org/download/ptube-native/PTube-native-build6.zip",
+      "published_at": "2026-11-10",
+      "size": 1343016,
+      "sha256": "b539e0a8fd789ef60a2c1115c3f64901f5da9b503b3947a84a0d1d4d9398d689",
+      "eboot_md5": "d31c770b319fc19e3428e5b232e14c9d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ptube-native/PTUB01799_00000.png"
+    ],
+    "icon": "icons/ptube.png"
+  }
+}

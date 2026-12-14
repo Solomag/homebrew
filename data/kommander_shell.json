@@ -1,0 +1,26 @@
+{
+  "name": "Kommander Shell",
+  "id": "kommander_shell",
+  "summary": "Custom XMB replacement and in-game overlay with game management, audio and video playback.",
+  "author": "Kommando",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1311",
+      "url": "https://archive.org/download/kommander-public-beta-v-1311/KOMMANDER-PUBLIC-BETA-V1311.zip",
+      "published_at": "2026-10-01",
+      "size": 34404966,
+      "sha256": "831cf655418f005839ff5bcaad188ae20b8513dcdeddd66b6efd62319ad68dc3",
+      "eboot_md5": "5ca6169912da56f6f96854bd091bef35"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kommander-public-beta-v-1311/KOMM00670_00000.png"
+    ],
+    "icon": "icons/kommander_shell.png"
+  }
+}

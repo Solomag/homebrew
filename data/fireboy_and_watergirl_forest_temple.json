@@ -1,0 +1,26 @@
+{
+  "name": "Fireboy and Watergirl: Forest Temple",
+  "id": "fireboy_and_watergirl_forest_temple",
+  "summary": "Homebrew port of the Flash game.",
+  "author": "Sumo1311",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "11",
+      "url": "https://archive.org/download/fireboy-and-watergirl-forest-temple/ForestTemple_PSP-build11.zip",
+      "published_at": "2026-11-11",
+      "size": 9476761,
+      "sha256": "262dfb071558a6fda0494abb8b1e1adaf44637edbc335976fb10d5326f61648b",
+      "eboot_md5": "57b1a77cf47245848fd05dc26ae7382f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fireboy-and-watergirl-forest-temple/FORE02251_00001.png"
+    ],
+    "icon": "icons/fireboy_and_watergirl_forest_temple.png"
+  }
+}

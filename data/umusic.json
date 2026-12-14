@@ -1,0 +1,26 @@
+{
+  "name": "UMusic",
+  "id": "umusic",
+  "summary": "A lightweight music application developed in Lua.",
+  "author": "Samuele Amato",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.1.0",
+      "url": "https://archive.org/download/umusic-main/UMusic-main.zip",
+      "published_at": "2024-06-29",
+      "size": 20924853,
+      "sha256": "1c2a207a0065fd346df7b12709363d6fd45383a7434d6648bf1a645fb59a3234",
+      "eboot_md5": "918cf3acb96c21c6d9642d14b6744370"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/umusic-main/UMUS01064_00000.png"
+    ],
+    "icon": "icons/umusic.png"
+  }
+}

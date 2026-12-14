@@ -1,0 +1,26 @@
+{
+  "name": "RetroShell",
+  "id": "retroshell",
+  "summary": "Retro game launcher. Supports Game Boy, Game Boy Advance,\u00a0NES, SNES (Super Nintendo), and Genesis.",
+  "author": "dadcapgamer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "1.0.0-beta.4",
+      "url": "https://archive.org/download/retro-shell-psp-v-1.0.0-beta.-4/RetroShell-PSP-v1.0.0-beta.4.zip",
+      "published_at": "2026-09-18",
+      "size": 2537241,
+      "sha256": "7a7b875ff272dc48060fdc1c3074a8b2a25f440f9748cd24cabc1094b1455107",
+      "eboot_md5": "13893427bd758a374c06c8492ed18666"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/retro-shell-psp-v-1.0.0-beta.-4/EBOO00649_00006.png"
+    ],
+    "icon": "icons/retroshell.png"
+  }
+}

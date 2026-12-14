@@ -1,0 +1,28 @@
+{
+  "name": "RIN GB Camera",
+  "id": "rin_gb_camera",
+  "summary": "Game Boy and Game Boy Color emulator with Game Boy Camera support via the Go!Cam and Game Boy Printer emulation.",
+  "author": "beckerd",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "1.4",
+      "url": "https://archive.org/download/rin-gbcamera-v-1.4/RIN_GBCamera_v1.4.zip",
+      "published_at": "2026-08-26",
+      "size": 394975,
+      "sha256": "f47a5a35d593b5c3c6f4367be52879b3c27c0ce53b706d812b3bd0610dd4ae7c",
+      "eboot_md5": "7c997e34be165fc3f5afc9fa7eb577ae"
+    }
+  ],
+  "tags": [
+    "Go!Cam"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rin-gbcamera-v-1.4/RIN_01410_00000.png"
+    ],
+    "icon": "icons/rin_gb_camera.png"
+  }
+}

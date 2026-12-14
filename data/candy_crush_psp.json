@@ -1,0 +1,26 @@
+{
+  "name": "Candy Crush PSP",
+  "id": "candy_crush_psp",
+  "summary": "Fan-made match-3 game for PSP, featuring power-ups, combo mechanics, multiple game modes, and an unlockable character store.",
+  "author": "Moe",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "4.3",
+      "url": "https://archive.org/download/candy-crush-psp-v-4.3/CandyCrush-PSP-v4.3.zip",
+      "published_at": "2026-10-07",
+      "size": 12738718,
+      "sha256": "b17a8455d61c7bccbd92fb4d4ff6db5a5d294e7b6c5ec4cf619027e9e60999b4",
+      "eboot_md5": "587eababaf3e6de0d6b60d3b7128191d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/candy-crush-psp-v-4.3/CAND01612_00000.png"
+    ],
+    "icon": "icons/candy_crush_psp.png"
+  }
+}

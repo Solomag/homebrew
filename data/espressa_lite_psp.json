@@ -1,0 +1,26 @@
+{
+  "name": "Espressa Lite PSP",
+  "id": "espressa_lite_psp",
+  "summary": "Drawing and simple image editing application built on LuaPlayer. Features an adjustable canvas, a customizable color palette loaded from an external config file, multiple brush shapes with adjustable sizes up to 50, pixel-precise cursor movement, and PNG screenshot saving.",
+  "author": "Devloaf",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "Alpha_0.4",
+      "url": "https://archive.org/download/espressa-lite-psp-a-0.4/EspressaLitePSP_a0.4.zip",
+      "published_at": "2026-06-03",
+      "size": 1798106,
+      "sha256": "8a18be3cf64fc0d034b329f5fb948f8a28084295dd65915092849908ccf1b4a6",
+      "eboot_md5": "7308e3d695407f970f0f89fdb8990f2e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/espressa-lite-psp-a-0.4/ESPR01818_00000.png"
+    ],
+    "icon": "icons/espressa_lite_psp.png"
+  }
+}

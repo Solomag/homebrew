@@ -1,0 +1,26 @@
+{
+  "name": "PSPTube",
+  "id": "psptube",
+  "summary": "YouTube client for PSP.",
+  "author": "KZE",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "2.0.2",
+      "url": "https://archive.org/download/psptube/PSPTube-v2.0.2-free.zip",
+      "published_at": "2026-11-03",
+      "size": 2573023,
+      "sha256": "8f544b80dc2f379ef355b0c09ab3f2bd064721dd6c3ee4b700992ae85dbcce86",
+      "eboot_md5": "935c963a40d4cec87dcae63ec2c8fdfb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psptube/PSPT00547_00000.png"
+    ],
+    "icon": "icons/psptube.png"
+  }
+}

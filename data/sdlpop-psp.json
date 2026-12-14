@@ -1,0 +1,26 @@
+{
+  "name": "SDLPoP-PSP",
+  "id": "sdlpop-psp",
+  "summary": "Prince of Persia port featuring real-time rewind with adjustable speeds and corrected visual effects.",
+  "author": "chanunnaki",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.1.0",
+      "url": "https://archive.org/download/sdlpo-p-psp-v-1.1.0/SDLPoP-PSP-v1.1.0.zip",
+      "published_at": "2026-09-14",
+      "size": 15874061,
+      "sha256": "2860f6eed844eb885af03538f28681aeea4e57c25e11b2e2a418c39b36804d9a",
+      "eboot_md5": "bc72bba886a581a4c7a68ac86428c55d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sdlpo-p-psp-v-1.1.0/SDLP00786_00000.png"
+    ],
+    "icon": "icons/sdlpop-psp.png"
+  }
+}

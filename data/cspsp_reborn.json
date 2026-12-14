@@ -1,0 +1,26 @@
+{
+  "name": "CSPSP Reborn",
+  "id": "cspsp_reborn",
+  "summary": "Fork of the classic PSP homebrew game by Kevin Chen.",
+  "author": "PspLover-dev",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "3.0",
+      "url": "https://archive.org/download/cspsp_202610/CSPSP.zip",
+      "published_at": "2026-09-19",
+      "size": 2736180,
+      "sha256": "27081537f5c87004e13f7fe33575e9c6a0b9660982fb5919d77a2ec0ee417a52",
+      "eboot_md5": "ab4d6433be0adc78c0cb5a8b6b650724"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cspsp_202610/CSPS00393_00000.png"
+    ],
+    "icon": "icons/cspsp_reborn.png"
+  }
+}

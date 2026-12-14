@@ -1,0 +1,26 @@
+{
+  "name": "Apotris PSP",
+  "id": "apotris_psp",
+  "summary": "Native PSP port of Apotris 4.1.0 by Akouzoukos and contributors, the block-stacking game originally made for the Game Boy Advance.",
+  "author": "dadcapgamer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "4.1.0-psp1",
+      "url": "https://archive.org/download/apotrisPSP-v4.1.0-psp1/apotrisPSP-v4.1.0-psp1.zip",
+      "published_at": "2026-10-09",
+      "size": 4330713,
+      "sha256": "61b6c0c0322b71c1e0f3d6c4ed6f3d7638c9f5927c18336a99e3a30d522aa9c9",
+      "eboot_md5": "c8eca0fb530521586138dbe8a2696b38"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/apotrisPSP-v4.1.0-psp1/APOT00546_00001.png"
+    ],
+    "icon": "icons/apotris_psp.png"
+  }
+}

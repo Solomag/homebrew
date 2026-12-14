@@ -1,0 +1,26 @@
+{
+  "name": "Llama2PSP",
+  "id": "llama2psp",
+  "summary": "Application executes text generation models on the PSP.",
+  "author": "Caio Madeira",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1",
+      "url": "https://archive.org/download/llama2pspv1/llama2pspv1.zip",
+      "published_at": "2025-08-31",
+      "size": 1413982,
+      "sha256": "da9a612ecec193d8cf71b385e363fcd63426372beba994a18ec4c9bd81675583",
+      "eboot_md5": "836f4af7c36e31408a6722a9818112c3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/llama2pspv1/LLAM01075_00000.png"
+    ],
+    "icon": "icons/llama2psp.png"
+  }
+}

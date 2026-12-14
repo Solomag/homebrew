@@ -1,0 +1,26 @@
+{
+  "name": "A Place Beyond PSP",
+  "id": "a_place_beyond_psp",
+  "summary": "Open-world adventure game, featuring the original painted art, music, and voices.",
+  "author": "bcaa777",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.9",
+      "url": "https://archive.org/download/a-place-beyond-psp-v-0.9/A-Place-Beyond-PSP-v0.9.zip",
+      "published_at": "2026-10-09",
+      "size": 46868806,
+      "sha256": "fec476a012dafbc6ccee3352377f062548db9964b82e80dbc1e177e8867358f1",
+      "eboot_md5": "4d66899e706213acdb814d721bdf8001"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/a-place-beyond-psp-v-0.9/A-PL01851_00000.png"
+    ],
+    "icon": "icons/a_place_beyond_psp.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "MK64 Portable",
+  "id": "mk64_portable",
+  "summary": "Mario Kart 64 port featuring 60 frames per second single-player races and ad hoc multiplayer. Requires original game files.",
+  "author": "beckerd",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.7",
+      "url": "https://archive.org/download/mk-64-portable-1.7/MK64Portable-1.7.zip",
+      "published_at": "2026-09-29",
+      "size": 1540470,
+      "sha256": "a05d1a0769986a3abf3e7e1ccf1c72c297eeb804373cb11eb5ec099cb0a883de",
+      "eboot_md5": "be75785245419ecca3aa61fe7e08687f"
+    }
+  ],
+  "tags": [
+    "game data required",
+    "ad-hoc support"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mk-64-portable-1.7/MK6401278_00001.png"
+    ],
+    "icon": "icons/mk64_portable.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Minecraft Pocket Edition",
+  "id": "minecraft_pocket_edition",
+  "summary": "Port of Minecraft Pocket Edition featuring original world logic, gamemodes, and mobs, running across all console models.",
+  "author": "Pencea-Flavius",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.9.9",
+      "url": "https://archive.org/download/mcpsp-v-1.9.9/MCPSP-v1.9.9.zip",
+      "published_at": "2026-09-25",
+      "size": 79517361,
+      "sha256": "575076729de3784fb002712e84453d583ec1a2bf88c75236c3ce940479ce7283",
+      "eboot_md5": "9e28881331b878a401363e9e08eda1cd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mcpsp-v-1.9.9/MCPS00387_00000.png"
+    ],
+    "icon": "icons/minecraft_pocket_edition.png"
+  }
+}

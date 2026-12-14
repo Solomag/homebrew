@@ -1,0 +1,26 @@
+{
+  "name": "SSSPlayer",
+  "id": "sssplayer",
+  "summary": "Music and video player supporting MP3 and H.264 playback. Accesses internal PSP Go storage.",
+  "author": "SergioSSantiago",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.2.6",
+      "url": "https://archive.org/download/sssplayer-0.2.6/SSSPlayer-0.2.6.zip",
+      "published_at": "2026-10-06",
+      "size": 121981,
+      "sha256": "ac766d7ebfb4ef256f453f067ff7cf5c17efcfa92dc051c3fef91eb0c38c2ca5",
+      "eboot_md5": "31f73c32a691f724d332b2713a8ac3e7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sssplayer-0.2.6/SSSP01159_00000.png"
+    ],
+    "icon": "icons/sssplayer.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Bookr+",
+  "id": "bookr+",
+  "summary": "E-book reader for the PSP, supporting plain text, PDF, EPUB, CHM, HTML, DjVu, and PalmDoc/Mobipocket formats.",
+  "author": "salcocer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0.0",
+      "url": "https://archive.org/download/bookr-plus/Bookr%2B.zip",
+      "published_at": "2026-10-30",
+      "size": 1856203,
+      "sha256": "772be1b25851544051ef55c03bb7bb3d2940dcf85d71314ff6e45d598c901229",
+      "eboot_md5": "1ad9566b077a42f6a845ff645204d706"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bookr-plus/BOOK00552_00000.png"
+    ],
+    "icon": "icons/bookr+.png"
+  }
+}

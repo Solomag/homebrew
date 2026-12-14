@@ -1,0 +1,26 @@
+{
+  "name": "FortnitePSP",
+  "id": "fortnitepsp",
+  "summary": "Demake of Fortnite for the PSP.",
+  "author": "mariopizcueta",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.12.1",
+      "url": "https://archive.org/download/fortnitepsp/FortnitePSP-v0.12.1.zip",
+      "published_at": "2026-10-26",
+      "size": 4433252,
+      "sha256": "fb8bd7124fe58ffa4755536bd182d57657337fdf8d77fcfcc3b6b2d6bbdd7b72",
+      "eboot_md5": "f685c688bcac2b02f609feeea151adaa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fortnitepsp/FNPS00001_00002.png"
+    ],
+    "icon": "icons/fortnitepsp.png"
+  }
+}

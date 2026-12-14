@@ -1,0 +1,26 @@
+{
+  "name": "NeverballPSP",
+  "id": "neverballpsp",
+  "summary": "PSP port of Neverball.",
+  "author": "DingleberryWasHere",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1",
+      "url": "https://archive.org/download/neverballpsp/NeverballPSP.zip",
+      "published_at": "2026-11-20",
+      "size": 104154784,
+      "sha256": "cabd9954ddba7f87ccaec877d0b3bf1ebc4cb7ec4a3f65fa98c89640c43ed05d",
+      "eboot_md5": "50ca90ab4f5bc0b0161065174aa3cbbf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/neverballpsp/NEVE01166_00000.png"
+    ],
+    "icon": "icons/neverballpsp.png"
+  }
+}

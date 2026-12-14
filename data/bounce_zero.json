@@ -1,0 +1,26 @@
+{
+  "name": "Bounce Zero",
+  "id": "bounce_zero",
+  "summary": "PSP port of Nokia\u2019s 2002 Java ME game \"Bounce\".",
+  "author": "amdray",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.1",
+      "url": "https://archive.org/download/bounce-zero-v-1.1/BounceZero-v1.1.zip",
+      "published_at": "2026-01-22",
+      "size": 164918,
+      "sha256": "a71e0d3554ca8ff497501685e5b4227d7923dfc18dca705ad7d3839fa8c33a2d",
+      "eboot_md5": "98a0e00a05e2799cf6c39984dbf34c94"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bounce-zero-v-1.1/BOUN01020_00000.png"
+    ],
+    "icon": "icons/bounce_zero.png"
+  }
+}

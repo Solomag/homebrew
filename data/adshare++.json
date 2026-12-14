@@ -1,0 +1,26 @@
+{
+  "name": "ADShare++",
+  "id": "adshare++",
+  "summary": "This application enables direct wireless file sharing between two PSPs.",
+  "author": "welabsdev",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "2.3.3",
+      "url": "https://archive.org/download/adshare/ADShare%2B%2B.zip",
+      "published_at": "2026-09-21",
+      "size": 163198,
+      "sha256": "34de71152cb7f0e3fba7722c526e1d3ff73434e7f8fc9c289db2bb61c49e8c03",
+      "eboot_md5": "78e6bfc7a4753653bdd9ec7a8a7ab1a1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/adshare/ADSH00718_00000.png"
+    ],
+    "icon": "icons/adshare++.png"
+  }
+}

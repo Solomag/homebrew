@@ -1,0 +1,26 @@
+{
+  "name": "Pocket Atlas",
+  "id": "pocket_atlas",
+  "summary": "Virtual tour application that lets users explore detailed 3D recreations of real-world locations, including specific spots in Tokyo, San Francisco, and Los Angeles.",
+  "author": "evan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.2.0",
+      "url": "https://archive.org/download/pocket-atlas/pocket-atlas-0.2.0-psp.zip",
+      "published_at": "2026-01-01",
+      "size": 30927485,
+      "sha256": "f65842a17ef240238d0ed8da290d481db53c4604092882df0d5b0c3123d08a20",
+      "eboot_md5": "b0214f1454db519fff2643363d959809"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pocket-atlas/POCK01891_00000.png"
+    ],
+    "icon": "icons/pocket_atlas.png"
+  }
+}

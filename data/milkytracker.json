@@ -1,0 +1,26 @@
+{
+  "name": "MilkyTracker",
+  "id": "milkytracker",
+  "summary": "Fasttracker II inspired music application for creating and replaying module files with ProTracker compatibility modes.",
+  "author": "TheMorc",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.04",
+      "url": "https://archive.org/download/milky-tracker_202610/MilkyTracker.zip",
+      "published_at": "2024-06-27",
+      "size": 2993283,
+      "sha256": "46856fdc53252c6bd531b2f52d239a6d2db2042ce963e327f707d62b5c033b03",
+      "eboot_md5": "452f304a448545f43be8ed607a0ef93f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/milky-tracker_202610/MILK01234_00000.png"
+    ],
+    "icon": "icons/milkytracker.png"
+  }
+}

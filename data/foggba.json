@@ -1,0 +1,26 @@
+{
+  "name": "FogGBA",
+  "id": "foggba",
+  "summary": "Game Boy Advance emulator. Requires bios file.",
+  "author": "masorub",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "1.3.0",
+      "url": "https://archive.org/download/fog-gba-psp/FogGBA_PSP.zip",
+      "published_at": "2026-07-19",
+      "size": 11260445,
+      "sha256": "023e1a862cc123c03fe59bec4f60dfd8444bcb767b9bb9cc07a59c5be08721a3",
+      "eboot_md5": "aad9a819023c900a7e3369546874ea0d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fog-gba-psp/FOGGBA001_00000.png"
+    ],
+    "icon": "icons/foggba.png"
+  }
+}

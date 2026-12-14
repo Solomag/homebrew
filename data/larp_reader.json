@@ -1,0 +1,26 @@
+{
+  "name": "Larp Reader",
+  "id": "larp_reader",
+  "summary": "EPUB reader for PSP. Features improved compatibility with Unicode filenames.",
+  "author": "Xergno",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.0.22",
+      "url": "https://archive.org/download/larp-reader/LarpReader-v0.0.22.zip",
+      "published_at": "2026-10-11",
+      "size": 2764594,
+      "sha256": "24b68dce1dec14857718216b42c9cc6ea6f99f3e27251c6def15792c7cfff601",
+      "eboot_md5": "41b8d276c499f7a44877a229b18afc3d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/larp-reader/LARP00994_00000.png"
+    ],
+    "icon": "icons/larp_reader.png"
+  }
+}

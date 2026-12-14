@@ -1,0 +1,26 @@
+{
+  "name": "YABT",
+  "id": "yabt",
+  "summary": "Button tester for PSP.",
+  "author": "Brennen Murphy (krazynez)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.1",
+      "url": "https://archive.org/download/yabt_20261003/YABT.zip",
+      "published_at": "2024-10-25",
+      "size": 642679,
+      "sha256": "a8ae34438f839ce9f09fdf764588c12bee9875ae926619f896997f12d120db4a",
+      "eboot_md5": "2bcc3f5f051375d47004ffa051c242f1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/yabt_20261003/YABT00304_00000.png"
+    ],
+    "icon": "icons/yabt.png"
+  }
+}

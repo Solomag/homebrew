@@ -1,0 +1,26 @@
+{
+  "name": "K\u0142e\u0142eAtoms PSP",
+  "id": "k\u0142e\u0142eatoms_psp",
+  "summary": "Strategy game where players place atoms on a grid to trigger explosions, chain reactions, and steal atoms from opponents.",
+  "author": "Nightwolf-47",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.1",
+      "url": "https://archive.org/download/kleleatoms-psp-1.1-signed/kleleatoms-psp-1.1.zip",
+      "published_at": "2025-12-23",
+      "size": 1496671,
+      "sha256": "45a71da6ca0d34f96979ed271e0f0ee12b21db71b28f882c7c0e3486b45840ef",
+      "eboot_md5": "e1784c32275c628788702ecb08c3063d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kleleatoms-psp-1.1-signed/KLEL01646_00000.png"
+    ],
+    "icon": "icons/k\u0142e\u0142eatoms_psp.png"
+  }
+}

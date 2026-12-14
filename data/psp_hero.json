@@ -1,0 +1,26 @@
+{
+  "name": "PSP Hero",
+  "id": "psp_hero",
+  "summary": "Rhythm game engine. Requires compatible song and chart files to play.",
+  "author": "Rafael Silva",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/psp-hero/PSP-Hero.zip",
+      "published_at": "2026-10-10",
+      "size": 5606737,
+      "sha256": "d14e5bfbabc62d6542948005ebb6f52e3e90cbe7492ef557061b31d6b6ef0117",
+      "eboot_md5": "853021b4cb8410e9478c9db680056b33"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-hero/PSP-00686_00000.png"
+    ],
+    "icon": "icons/psp_hero.png"
+  }
+}

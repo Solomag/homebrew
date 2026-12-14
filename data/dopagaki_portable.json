@@ -1,0 +1,26 @@
+{
+  "name": "Dopagaki Portable",
+  "id": "dopagaki_portable",
+  "summary": "Application that lets you hold the device vertically to watch YouTube Shorts at 240p resolution with search and local playlists.",
+  "author": "kouminiku-9900",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.1.0",
+      "url": "https://archive.org/download/dopagaki-portable/dopagaki-portable.zip",
+      "published_at": "2026-09-25",
+      "size": 1343237,
+      "sha256": "1fcd667a1c906369b407299d468c5b2d23e633304290ba80a3ffcd63f4bc0c90",
+      "eboot_md5": "3a9ac2dad85d5d24c22159d2aeb64e4b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dopagaki-portable/DOPA01734_00000.png"
+    ],
+    "icon": "icons/dopagaki_portable.png"
+  }
+}

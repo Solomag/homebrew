@@ -1,0 +1,30 @@
+{
+  "name": "Academic Aid",
+  "id": "academic_aid",
+  "summary": "Educational app for the PSP",
+  "author": "mistr305",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "6.0 Rev 769",
+      "url": "https://archive.org/download/academic-aid/Old%20Versions/AcademicAid3.zip",
+      "published_at": "2008-03-20",
+      "size": 1670570,
+      "sha256": "7fa4add302a1ce3b0fa7f8b8df773e7e828062f4fe388c7c9ae9793fa5047f97",
+      "eboot_md5": "12af9659199a01b041b63f01dd861714"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2007",
+    "NEO Spring Coding Compo 2008",
+    "PSPSource Summer Coding Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/academic-aid/ACAD01099_00001.png"
+    ],
+    "icon": "icons/academic_aid.png"
+  }
+}

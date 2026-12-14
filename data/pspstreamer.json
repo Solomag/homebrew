@@ -1,0 +1,26 @@
+{
+  "name": "PSPStreamer",
+  "id": "pspstreamer",
+  "summary": "App to stream and download movies, TV shows, and music directly from your PC, Plex, Jellyfin, or DLNA servers.",
+  "author": "Daniel Reimer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "2.4",
+      "url": "https://archive.org/download/pspstreamer-2.4/PSPStreamer-2.4.zip",
+      "published_at": "2026-10-07",
+      "size": 4514013,
+      "sha256": "909bb9fbafe68632b5c8a366fa377c4ca6192db5b5d8faa796be0dd4d7690575",
+      "eboot_md5": "4f5c2b5a12ec91dcd1fa31ea447ac6b2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspstreamer-2.4/PSPS01271_00000.png"
+    ],
+    "icon": "icons/pspstreamer.png"
+  }
+}

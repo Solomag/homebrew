@@ -1,0 +1,26 @@
+{
+  "name": "Grunio\u017ceca",
+  "id": "grunio\u017ceca",
+  "summary": "PSP port of the game \"Grunio\u017cerca\".",
+  "author": "zbieracz2000",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.2.4-beta",
+      "url": "https://archive.org/download/gruniozerca-v.1.0-beta/gruniozerca-v.1.2.4-beta.zip",
+      "published_at": "2024-09-02",
+      "size": 644517,
+      "sha256": "12084b89b7ef4b1d579b25f6fc0be7010912078ff2ce841486da6cffdf840ef6",
+      "eboot_md5": "341689e7cc6a521459d0fa27718ec82c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gruniozerca-v.1.0-beta/GRUN02002_00000.jpg"
+    ],
+    "icon": "icons/grunio\u017ceca.png"
+  }
+}

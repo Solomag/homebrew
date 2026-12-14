@@ -1,0 +1,26 @@
+{
+  "name": "Cannonball PSP",
+  "id": "cannonball_psp",
+  "summary": "Adaptation of the OutRun arcade game.",
+  "author": "Wa59",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.03",
+      "url": "https://archive.org/download/cb-psp-moreframes-0.03/CB-PSP_moresprites-0.03.zip",
+      "published_at": "2025-05-10",
+      "size": 10090987,
+      "sha256": "fdf394e1cec13835cdec46b4081a3966bdd1b06adb255c79eadfbcf5a7863233",
+      "eboot_md5": "36456504aadf14e74291fd872ff4b3f0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cb-psp-moreframes-0.03/CBHO00133_00000.png"
+    ],
+    "icon": "icons/cannonball_psp.png"
+  }
+}

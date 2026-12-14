@@ -1,0 +1,26 @@
+{
+  "name": "Gearbound",
+  "id": "gearbound",
+  "summary": "Custom robot action game featuring 72 interchangeable parts across eight slots for tactical mission-based combat.",
+  "author": "bunkaich",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.5.0",
+      "url": "https://archive.org/download/gearbound-v-0.5.0-psp/GEARBOUND-v0.5.0-PSP.zip",
+      "published_at": "2026-09-09",
+      "size": 23108969,
+      "sha256": "6fd43935b75b346543c529816f6d1e1443d264101d3906e453ff1d2d91a7f2a0",
+      "eboot_md5": "a7097d4000d5f57675428c0fefb43970"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gearbound-v-0.5.0-psp/GEAR01355_00000.png"
+    ],
+    "icon": "icons/gearbound.png"
+  }
+}

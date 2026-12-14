@@ -1,0 +1,26 @@
+{
+  "name": "Kobo Deluxe Go",
+  "id": "kobo_deluxe_go",
+  "summary": "Enhanced port of XKobo. Scrolling 2D shooter with responsive controls, 50 levels of increasingly difficult enemy ships and labyrinth bases, improved graphics/sound, four extra skill levels, and a Classic mode.",
+  "author": "speccy88",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.1.0",
+      "url": "https://archive.org/download/kobo-deluxe-go/KoboDeluxe-Go-v0.1.0.zip",
+      "published_at": "2026-11-16",
+      "size": 4309060,
+      "sha256": "e127d8c937c149d8691f62ca88fea6272ed8e1146fc31fe9f07020671024ede1",
+      "eboot_md5": "d7ba713a7704b50d0e366de92f4cae2c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kobo-deluxe-go/KOBO01637_00000.png"
+    ],
+    "icon": "icons/kobo_deluxe_go.png"
+  }
+}

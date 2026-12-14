@@ -1,0 +1,26 @@
+{
+  "name": "pspssh",
+  "id": "pspssh",
+  "summary": "Secure shell client using modern cryptography, offering an 80-column terminal and on-device host management.",
+  "author": "Mert Cobanov",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "2.1.1",
+      "url": "https://archive.org/download/pspssh/pspssh.zip",
+      "published_at": "2026-07-31",
+      "size": 644459,
+      "sha256": "b61a01962c08cc8c679851737f55e94a5504d8516b6b431886887fd095d5dfee",
+      "eboot_md5": "ce4757c57a239312603bab00b91070d7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspssh/PSPS00673_00000.png"
+    ],
+    "icon": "icons/pspssh.png"
+  }
+}

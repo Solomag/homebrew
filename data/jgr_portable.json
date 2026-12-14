@@ -1,0 +1,28 @@
+{
+  "name": "JGR Portable",
+  "id": "jgr_portable",
+  "summary": "Port of the Dreamcast game Jet Set Radio (Jet Grind Radio). Requires game data.",
+  "author": "beckerd",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0.2",
+      "url": "https://archive.org/download/jgr-portable/JGR_PORTABLE-1.0.2.zip",
+      "published_at": "2026-10-16",
+      "size": 3227585,
+      "sha256": "4eb44c94af6bc228e3c8b3575b45a560445355bed87ef39c21c2e316157e5d6f",
+      "eboot_md5": "a7b65c2128092f4ee49e357a86a67cee"
+    }
+  ],
+  "tags": [
+    "game data required"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jgr-portable/JGRV00001_00000.png"
+    ],
+    "icon": "icons/jgr_portable.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "TRAX",
+  "id": "trax",
+  "summary": "Music player supporting multiple formats, featuring a cassette view, equalizer, and lyrics.",
+  "author": "traxpsp",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0.0b9",
+      "url": "https://archive.org/download/trax.-1.0.0.beta.-9/TRAX.1.0.0.beta.9.zip",
+      "published_at": "2026-09-30",
+      "size": 11308933,
+      "sha256": "1f3fdfebcf110ec5db5b8bf3fb1f5d6cf9c51d3848dfc156ab22d8f38038c989",
+      "eboot_md5": "2c633a640221ae3457f0d32d8668eca5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/trax.-1.0.0.beta.-9/TRAX01163_00000.png"
+    ],
+    "icon": "icons/trax.png"
+  }
+}

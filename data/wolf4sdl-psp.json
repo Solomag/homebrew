@@ -1,0 +1,28 @@
+{
+  "name": "Wolf4SDL-PSP",
+  "id": "wolf4sdl-psp",
+  "summary": "Port of the first-person shooter Wolfenstein 3D. Requires game data.",
+  "author": "Andr\u00e9 Guilherme (Wolf3s)",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/wolf-4-sdl-psp.-v-1.0/Wolf4SDL-PSP.V1.0.zip",
+      "published_at": "2026-07-08",
+      "size": 1156739,
+      "sha256": "3758b5259d1c088ff1657405cacdc290a79f17ece3db70b35be9951a56996d18",
+      "eboot_md5": "ed8533a066886da49baa55e3aaa4ab16"
+    }
+  ],
+  "tags": [
+    "game data required"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wolf-4-sdl-psp.-v-1.0/EBOO00649_00000.png"
+    ],
+    "icon": "icons/wolf4sdl-psp.png"
+  }
+}

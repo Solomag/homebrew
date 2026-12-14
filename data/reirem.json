@@ -1,0 +1,26 @@
+{
+  "name": "ReiREM",
+  "id": "reirem",
+  "summary": "FinalBurn Neo-based emulator dedicated to Irem arcade hardware for the PSP. It supports 10 board families and 196 game sets.",
+  "author": "Reyanon",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "0.1.279",
+      "url": "https://archive.org/download/reirem/ReiREM_v0.1.279_psp.zip",
+      "published_at": "2026-10-17",
+      "size": 5595382,
+      "sha256": "7e744a309964472ea5b8d54c6a409498bcbc5afdc0e5916613209d932b1e88a0",
+      "eboot_md5": "4913a64b74a8dc2d79b9aa76b7002bf6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/reirem/REIR01514_00000.png"
+    ],
+    "icon": "icons/reirem.png"
+  }
+}

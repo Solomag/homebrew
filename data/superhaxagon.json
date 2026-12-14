@@ -1,0 +1,26 @@
+{
+  "name": "SuperHaxagon",
+  "id": "superhaxagon",
+  "summary": "Port of SuperHaxagon, an open-source clone of the game Super Hexagon. The objective is to survive as long as possible by dodging falling walls within a spinning, rhythm-based maze.",
+  "author": "dntrnk",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "3.9.1",
+      "url": "https://archive.org/download/superhaxagon/SuperHaxagon.zip",
+      "published_at": "2026-10-17",
+      "size": 17154045,
+      "sha256": "30651289061cf200533434d35aee0da1f07566bf9012ba6a9033b47d51802115",
+      "eboot_md5": "27f354f6a93cebc89d4ef766ce2205ea"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/superhaxagon/SUPE01237_00001.png"
+    ],
+    "icon": "icons/superhaxagon.png"
+  }
+}

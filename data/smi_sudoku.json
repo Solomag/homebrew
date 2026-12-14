@@ -1,0 +1,26 @@
+{
+  "name": "SMI Sudoku",
+  "id": "smi_sudoku",
+  "summary": "Sudoku puzzle game with five difficulty levels.",
+  "author": "Stuck Muck Interactive",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.1",
+      "url": "https://archive.org/download/smi-sudoku/SMI%20Sudoku.zip",
+      "published_at": "2026-02-08",
+      "size": 2525097,
+      "sha256": "8c09944634ebdc87c3de9218a87c9b02db749e3775f335a5a625a7a4e959d71f",
+      "eboot_md5": "79c7bec2453f12b3f605c5808a8e4660"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smi-sudoku/SMIX00900_00000.png"
+    ],
+    "icon": "icons/smi_sudoku.png"
+  }
+}

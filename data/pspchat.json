@@ -1,0 +1,26 @@
+{
+  "name": "PSPChat",
+  "id": "pspchat",
+  "summary": "Chat room client for PSP.",
+  "author": "CozyCoffin",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/pspchat/PSPChat%201.0.zip",
+      "published_at": "2026-11-21",
+      "size": 110942,
+      "sha256": "c211c7924b73ff9c238576e85d96a0d0d3a702dbde9beb164132efd2a60c2b9c",
+      "eboot_md5": "1510d9c5f63bca0bd5aeba2e92e62248"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspchat/PSPC00802_00000.png"
+    ],
+    "icon": "icons/pspchat.png"
+  }
+}

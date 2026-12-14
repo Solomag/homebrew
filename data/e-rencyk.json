@@ -1,0 +1,26 @@
+{
+  "name": "E-RENCYK",
+  "id": "e-rencyk",
+  "summary": "MP3 player for PSP styled as an early-2000s MiniDisc/Walkman Hi-Fi deck.",
+  "author": "fatihmerta",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0.0",
+      "url": "https://archive.org/download/e-rencyk/E-RENCYK-v1.0-PSP.zip",
+      "published_at": "2026-11-16",
+      "size": 1291668,
+      "sha256": "a0632319fe6e0f27932209357d3bbd2f05ccce7bbe3f9c54eecd6bb14c760115",
+      "eboot_md5": "3449a5887efc5cb0cfbef65d4a9dc36b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/e-rencyk/E-RE01168_00000.png"
+    ],
+    "icon": "icons/e-rencyk.png"
+  }
+}

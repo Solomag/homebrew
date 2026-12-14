@@ -1,0 +1,26 @@
+{
+  "name": "PSPeaBattle",
+  "id": "pspeabattle",
+  "summary": "A simple Battleship game for PlayStation Portable.",
+  "author": "Maxim Kovalchuk (bubblechuk)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.00",
+      "url": "https://archive.org/download/pspea-battle/PSPeaBattle.zip",
+      "published_at": "2026-04-12",
+      "size": 2471579,
+      "sha256": "e7a7e3d36137d815268d734e1668dee25c85babde2991e3e05b3b3c972f841f7",
+      "eboot_md5": "f406a7e33863771ddca5e88a9b95788c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspea-battle/EBOO00649_00001.png"
+    ],
+    "icon": "icons/pspeabattle.png"
+  }
+}

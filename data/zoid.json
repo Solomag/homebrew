@@ -1,0 +1,26 @@
+{
+  "name": "ZOID",
+  "id": "zoid",
+  "summary": "Media app for PSP. Plays music (MP3, FLAC, WAV incl. 24-bit, M4A/AAC) with gapless playback; H.264 MP4 video via the Media Engine with subtitles; internet radio (Radio Browser, iHeartRadio) and podcasts; and reads .cbz manga/comics. Nine themes with distinct layouts and fonts, plus battery-saving options (screen off on HOLD, 222 MHz mode).",
+  "author": "jacobversus",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/zoid-homebrew/ZOID-PSP-1.0.zip",
+      "published_at": "2026-11-17",
+      "size": 1086711,
+      "sha256": "6359dde1b4dbfb8e8ea4162bb59d86e3393a73e76cd6fb412b607d883479b36e",
+      "eboot_md5": "0e76a7a15edaa5e88bbe59fc57d1c172"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/zoid-homebrew/EBOO00649_00002.png"
+    ],
+    "icon": "icons/zoid.png"
+  }
+}

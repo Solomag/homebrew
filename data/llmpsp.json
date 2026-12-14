@@ -1,0 +1,28 @@
+{
+  "name": "LLMPSP",
+  "id": "llmpsp",
+  "summary": "A locally running conversational language model capable of basic text generation on PSP.",
+  "author": "thatblend",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.3",
+      "url": "https://archive.org/download/llmpsp-v-1.3/LLMPSP-v1.3.zip",
+      "published_at": "2026-09-07",
+      "size": 52371178,
+      "sha256": "363dc8d97d3419f5a5340516bc88406190871bea33586e6e311b9c0793b112ae",
+      "eboot_md5": "35a9b10bf02478e0dadad9b7e425f7c6"
+    }
+  ],
+  "tags": [
+    "PSP-2000+ only"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/llmpsp-v-1.3/LLMP00472_00000.png"
+    ],
+    "icon": "icons/llmpsp.png"
+  }
+}

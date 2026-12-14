@@ -1,0 +1,26 @@
+{
+  "name": "FrogGBA",
+  "id": "froggba",
+  "summary": "Game Boy Advance emulator. Requires bios.",
+  "author": "Tomasz \u017bubertowski",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "0.3.3",
+      "url": "https://archive.org/download/frog-gba-v-0.3.3/FrogGBA_v0.3.3.zip",
+      "published_at": "2025-09-03",
+      "size": 11208107,
+      "sha256": "dc70b15b250f831e8a4a2e7abf0a312ce5733f8397a767f28704d7b11d303e2e",
+      "eboot_md5": "387242b75cc41e3355047072d327ff99"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/frog-gba-v-0.3.3/FROG01055_00000.png"
+    ],
+    "icon": "icons/froggba.png"
+  }
+}

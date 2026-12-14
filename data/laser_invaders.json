@@ -1,0 +1,28 @@
+{
+  "name": "Laser Invaders",
+  "id": "laser_invaders",
+  "summary": "The game requires a PSP-300 camera.",
+  "author": "Brek Martin (Art)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "5",
+      "url": "https://archive.org/download/laser-invaders-v-5.7z/Laser%20Invaders%20V5.zip",
+      "published_at": "2008-11-10",
+      "size": 662894,
+      "sha256": "34ff20ba1ee9243d14e1417fd2019195474bb6ec72011981f24f10b831bff505",
+      "eboot_md5": "e1e6169f9830758f6ca15076266bf05e"
+    }
+  ],
+  "tags": [
+    "Go!Cam"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/laser-invaders-v-5.7z/LASE01534_00000.png"
+    ],
+    "icon": "icons/laser_invaders.png"
+  }
+}

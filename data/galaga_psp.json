@@ -1,0 +1,26 @@
+{
+  "name": "Galaga PSP",
+  "id": "galaga_psp",
+  "summary": "Galaga clone for PSP.",
+  "author": "MBuTT3178",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0.0",
+      "url": "https://archive.org/download/galaga-psp/GalagaPSP.zip",
+      "published_at": "2026-10-25",
+      "size": 197257,
+      "sha256": "9e87c3bb16562c4766ec019d745c44f0aebdf8e6bfd156eece395edad2ef6dbe",
+      "eboot_md5": "f631ddc7871c782b7f192dafefe8d392"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/galaga-psp/GALA00816_00000.png"
+    ],
+    "icon": "icons/galaga_psp.png"
+  }
+}

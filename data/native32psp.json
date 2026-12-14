@@ -1,0 +1,26 @@
+{
+  "name": "Native32PSP",
+  "id": "native32psp",
+  "summary": "Port of the Native32 emulator for running Native32 format games.",
+  "author": "wxwxwz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "1.3.0",
+      "url": "https://archive.org/download/native32psp/Native32PSP-20260920.zip",
+      "published_at": "2026-09-26",
+      "size": 5834570,
+      "sha256": "0b19476e4f8bacce271d175e794712fc544f5162f2acfec0e3bfec577dd2d72a",
+      "eboot_md5": "d49c63df3737c39089133999f998c036"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/native32psp/NATI01409_00000.png"
+    ],
+    "icon": "icons/native32psp.png"
+  }
+}

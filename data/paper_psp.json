@@ -1,0 +1,26 @@
+{
+  "name": "Paper PSP",
+  "id": "paper_psp",
+  "summary": "Paper.io-inspired single-player territory game where players capture space and fight bots by cutting trails.",
+  "author": "Jerome Berg",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.2",
+      "url": "https://archive.org/download/paper-psp-v0.2/paper-psp-v0.2.zip",
+      "published_at": "2026-07-08",
+      "size": 1088639,
+      "sha256": "43a6abce2c9df93f4bee535ef35005e4dbd81325ea150d9a8faaf2b85c27a612",
+      "eboot_md5": "6dc65b73726b4f01ef6c4bdcb0f25404"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/paper-psp-v0.2/PAPE01227_00000.png"
+    ],
+    "icon": "icons/paper_psp.png"
+  }
+}

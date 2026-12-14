@@ -1,0 +1,26 @@
+{
+  "name": "Wordle PSP",
+  "id": "wordle_psp",
+  "summary": "Port of the popular daily word game Wordle.",
+  "author": "Rohan Likhite",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.0.2",
+      "url": "https://archive.org/download/wordle-psp-v-0.0.2/WordlePSP_v0.0.2.zip",
+      "published_at": "2026-07-30",
+      "size": 2569676,
+      "sha256": "85b0adf11c1d51b09a530a66c1e396b5b2e05549e9ec1fb8d5ecc9e609994833",
+      "eboot_md5": "04e8b6b204d5df72a651f8c403a524ee"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wordle-psp-v-0.0.2/WORD01315_00000.png"
+    ],
+    "icon": "icons/wordle_psp.png"
+  }
+}

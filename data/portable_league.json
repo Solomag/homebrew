@@ -1,0 +1,26 @@
+{
+  "name": "Portable League",
+  "id": "portable_league",
+  "summary": "Car football game for PSP.",
+  "author": "Zimaxer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.5",
+      "url": "https://archive.org/download/portable-league-psp/PortableLeague_v0.5.zip",
+      "published_at": "2026-11-12",
+      "size": 2589954,
+      "sha256": "326fb7a50e508c179cef45d9fbdd314a0a2d1e774a2ea3e9a94bb451d9572760",
+      "eboot_md5": "4cccb82d5fb84cebf778e5c73da5ce30"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/portable-league-psp/PORT01780_00001.png"
+    ],
+    "icon": "icons/portable_league.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Vector-06C PSP",
+  "id": "vector-06c_psp",
+  "summary": "Emulator for the Vector-06C Soviet computer.",
+  "author": "Sarmin Alexey",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "1.0.2",
+      "url": "https://archive.org/download/vector-06-c-v-1.0.2/VECTOR06C-v1.0.2.zip",
+      "published_at": "2026-09-21",
+      "size": 962297,
+      "sha256": "bb51f3401a23220ea5616c84429be21e4f6187faeed5f18528097d67e0c843d4",
+      "eboot_md5": "ba83227690b7c5311c0ff8f69b70fd98"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vector-06-c-v-1.0.2/VECT01038_00000.png"
+    ],
+    "icon": "icons/vector-06c_psp.png"
+  }
+}

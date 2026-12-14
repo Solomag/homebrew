@@ -1,0 +1,26 @@
+{
+  "name": "Uncanny Cat Golf 1.0.3b for PSP",
+  "id": "uncanny_cat_golf_1.0.3b_for_psp",
+  "summary": "PSP port of the game. Playable: all 113 campaign holes across seven worlds.",
+  "author": "SandstoneDev",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "053 R9 Hotfix",
+      "url": "https://archive.org/download/uncanny-cat-golf-1-0-3b-for-psp/Uncanny-Cat-Golf-053-R9.zip",
+      "published_at": "2026-11-14",
+      "size": 725152892,
+      "sha256": "11b03d77fe02db5a738a58d0a337971e0924bd8e34fab1e183c8e14bd802da76",
+      "eboot_md5": "59335255a457aab675a8b495b18eacd7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/uncanny-cat-golf-1-0-3b-for-psp/UNCA01875_00000.png"
+    ],
+    "icon": "icons/uncanny_cat_golf_1.0.3b_for_psp.png"
+  }
+}

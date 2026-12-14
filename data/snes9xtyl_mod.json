@@ -1,0 +1,26 @@
+{
+  "name": "Snes9xTYL Mod",
+  "id": "snes9xtyl_mod",
+  "summary": "SNES (Super Nintendo) emulator.",
+  "author": "OniMock",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "1.9.01",
+      "url": "https://archive.org/download/snes9xTYLcm_mod/snes9xTYLme_mod.zip",
+      "published_at": "2026-04-10",
+      "size": 2563421,
+      "sha256": "07718a4c644893ee5b850b2c03505d74c867966d2f4d8c4f129cdfa35a1cd199",
+      "eboot_md5": "308fae45c98667276ee60beb930b5b45"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/snes9xTYLcm_mod/EBOO00649_00005.png"
+    ],
+    "icon": "icons/snes9xtyl_mod.png"
+  }
+}

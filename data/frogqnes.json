@@ -1,0 +1,26 @@
+{
+  "name": "FrogQNES",
+  "id": "frogqnes",
+  "summary": "NES emulator based on the QuickNES core.",
+  "author": "Tomasz \u017bubertowski",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "0.1.0",
+      "url": "https://archive.org/download/frog-qnes-v-0.1.0/FrogQNES_v0.1.0.zip",
+      "published_at": "2025-10-17",
+      "size": 349228,
+      "sha256": "35133470e143c67ea94f3c532c23ba886edefbf8fa0d1d5d427a2db886617ad6",
+      "eboot_md5": "ed94f773e7a2dd230e80a76022033594"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/frog-qnes-v-0.1.0/FROG01159_00000.png"
+    ],
+    "icon": "icons/frogqnes.png"
+  }
+}

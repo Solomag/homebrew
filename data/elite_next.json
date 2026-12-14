@@ -1,0 +1,26 @@
+{
+  "name": "Elite: Next",
+  "id": "elite_next",
+  "summary": "Space trading and combat homebrew inspired by Elite-A.",
+  "author": "roodmilk",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "2.5.156",
+      "url": "https://archive.org/download/elite-next-psp-v-2.5.156/ELITE-NEXT-PSP-v2.5.156.zip",
+      "published_at": "2026-09-26",
+      "size": 928913,
+      "sha256": "95c85596b3ccd15f6be3c0cd55e67ca13d581fb405d8e8aea3261ba011b6d740",
+      "eboot_md5": "d694956b5805e220cd96c35cc400e221"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/elite-next-psp-v-2.5.156/ELIT01537_00000.png"
+    ],
+    "icon": "icons/elite_next.png"
+  }
+}

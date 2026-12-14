@@ -1,0 +1,26 @@
+{
+  "name": "NJEMU CPS1",
+  "id": "njemu_cps1",
+  "summary": "Capcom Play System 1 (CPS1) arcade emulator.",
+  "author": "Francisco Javier Trujillo Mata (fjtrujy)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "3.0.3",
+      "url": "https://archive.org/download/njemu-cps1/CPS1.zip",
+      "published_at": "2026-10-14",
+      "size": 2398572,
+      "sha256": "2ac3667fb3cff80985a63ff4492c887f387d3e7dad095ab8ec7b3e9b3df910e5",
+      "eboot_md5": "fc7415fe5d2e2e0b0949fafe49176fb8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/njemu-cps1/CPS100279_00000.png"
+    ],
+    "icon": "icons/njemu_cps1.png"
+  }
+}

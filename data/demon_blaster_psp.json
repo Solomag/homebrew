@@ -1,0 +1,26 @@
+{
+  "name": "Demon Blaster PSP",
+  "id": "demon_blaster_psp",
+  "summary": "Original raycaster game with nine levels.",
+  "author": "Adam Lovatt",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.0.31",
+      "url": "https://archive.org/download/demon-blaster-v-0.0.31/Demon%20Blaster%20v0.0.31.zip",
+      "published_at": "2026-02-16",
+      "size": 131710,
+      "sha256": "9253066f688740d3cba135c94a2abe3aaa087e183b2fc24e3b47c27b5985349b",
+      "eboot_md5": "ba5a80dedb15db8b8eca4077c2d220e8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/demon-blaster-v-0.0.31/DEMO01686_00000.png"
+    ],
+    "icon": "icons/demon_blaster_psp.png"
+  }
+}

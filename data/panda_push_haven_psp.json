@@ -1,0 +1,26 @@
+{
+  "name": "Panda Push Haven PSP",
+  "id": "panda_push_haven_psp",
+  "summary": "A 200-level sokoban-style puzzle game about pushing pandas onto cushions.",
+  "author": "qdmware",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0.3",
+      "url": "https://archive.org/download/panda-push-haven-psp-v-1.0.3/Panda-Push-Haven-PSP-v1.0.3.zip",
+      "published_at": "2026-09-30",
+      "size": 5795007,
+      "sha256": "dadf9af38fdd1ec3840d8ec61b07624821425f43e638e0931e7821fd42c585b2",
+      "eboot_md5": "98d2b850575d7826ee6058f9ed7224bf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/panda-push-haven-psp-v-1.0.3/PAND-00001_00000.png"
+    ],
+    "icon": "icons/panda_push_haven_psp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Space Cobra",
+  "id": "space_cobra",
+  "summary": "2D pixelart platformer action game about Space pirate Cobra (manga/anime - Buichi Terasawa/Osamu Dezaki, 1982).",
+  "author": "MisterPix",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "4.5",
+      "url": "https://archive.org/download/space-cobra-v-3.2-psp-29.05.2022/SpaceCobra_v4.5.zip",
+      "published_at": "2024-05-21",
+      "size": 54685704,
+      "sha256": "2399124200b28e0e952dc8a298e2ffe2db08bb7222c1ca1edbb7ea3e2fae09cd",
+      "eboot_md5": "802769a8b57972d0edf6ddb975b9e6c7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/space-cobra-v-3.2-psp-29.05.2022/SPAC02270_00000.png"
+    ],
+    "icon": "icons/space_cobra.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PSP-BookReader",
+  "id": "psp-bookreader",
+  "summary": "Electronic book reader featuring cover art, vertical mode, and power-saving optimizations.",
+  "author": "sabraman",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.9.0",
+      "url": "https://archive.org/download/psp-book-reader-v-1.9.0/PSP-BookReader-v1.9.0.zip",
+      "published_at": "2006-01-28",
+      "size": 4359510,
+      "sha256": "6396d341700cf2617bfbefc7cc945a583e2e530986e765bae201f58f658767c1",
+      "eboot_md5": "44b680d2a81363f9fcc7ad670a46e8b6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-book-reader-v-1.9.0/PSP-01687_00000.png"
+    ],
+    "icon": "icons/psp-bookreader.png"
+  }
+}

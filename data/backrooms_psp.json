@@ -1,0 +1,26 @@
+{
+  "name": "Backrooms PSP",
+  "id": "backrooms_psp",
+  "summary": "First-person horror game where players navigate Level 0 and the Poolrooms to activate relays and escape while evading a pursuing enemy.",
+  "author": "Zerd0n",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "2.0.0",
+      "url": "https://archive.org/download/backrooms-psp-rebuilt-v-2.0/Backrooms-PSP-Rebuilt-v2.0.zip",
+      "published_at": "2026-09-05",
+      "size": 1232632,
+      "sha256": "9706ea95090c1c7dc53baa8b376300678b959acfe999f9a19f5aaf6a5bc85ada",
+      "eboot_md5": "9a241746b5405e49276179caba3ecb03"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/backrooms-psp-rebuilt-v-2.0/BACK02296_00000.png"
+    ],
+    "icon": "icons/backrooms_psp.png"
+  }
+}

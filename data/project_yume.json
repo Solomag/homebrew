@@ -1,0 +1,26 @@
+{
+  "name": "Project Yume",
+  "id": "project_yume",
+  "summary": "Easy portable rhythm game engine inspired by Project Diva series.",
+  "author": "AkatsukiNoYami",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.6.0",
+      "url": "https://archive.org/download/yume-psp-0.6.0/YumePSP-0.6.0.zip",
+      "published_at": "2026-09-13",
+      "size": 507885650,
+      "sha256": "3c17fdc36738471f398f42622f8c5efc1921c4376335d81cab416e2b01fbbbd4",
+      "eboot_md5": "e84e04c8cb675281a3c765e0fd87760a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/yume-psp-0.6.0/YUME00946_00000.png"
+    ],
+    "icon": "icons/project_yume.png"
+  }
+}

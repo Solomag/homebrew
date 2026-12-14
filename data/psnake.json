@@ -1,0 +1,26 @@
+{
+  "name": "PSnake",
+  "id": "psnake",
+  "summary": "A simple Nokia-style Snake game built for the PSP.",
+  "author": "Koutsie",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1",
+      "url": "https://archive.org/download/psnake-v-1/PSnake_V1.zip",
+      "published_at": "2026-04-08",
+      "size": 5595214,
+      "sha256": "9b91ab3ed5c96298e392ed1f68f48d0a7cd48b5982cc62e253b0dc41f67af842",
+      "eboot_md5": "54b105c9232539fc0b724acd143306ab"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psnake-v-1/PSNA00808_00000.png"
+    ],
+    "icon": "icons/psnake.png"
+  }
+}

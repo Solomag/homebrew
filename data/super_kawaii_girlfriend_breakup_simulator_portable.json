@@ -1,0 +1,26 @@
+{
+  "name": "Super Kawaii Girlfriend Breakup Simulator Portable",
+  "id": "super_kawaii_girlfriend_breakup_simulator_portable",
+  "summary": "Dating game adaptation where you must rapidly break up with Cat Grill before the timer expires.",
+  "author": "Anteger",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.1",
+      "url": "https://archive.org/download/breakup-sim-psp-release-v-1.1/BreakupSimPSP-release-v1.1.zip",
+      "published_at": "2024-02-15",
+      "size": 36063396,
+      "sha256": "291f67938b26c221b3e42d514bf58aed839e6f1776b6db08de6fb56c4190423a",
+      "eboot_md5": "65c46604a5632e55735e3b039af1a34e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/breakup-sim-psp-release-v-1.1/BREA02343_00000.png"
+    ],
+    "icon": "icons/super_kawaii_girlfriend_breakup_simulator_portable.png"
+  }
+}

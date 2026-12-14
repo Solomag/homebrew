@@ -1,0 +1,26 @@
+{
+  "name": "PSP5",
+  "id": "psp5",
+  "summary": "Custom homebrew launcher for the PSP that recreates the modern PS5 user interface.",
+  "author": "Mille Weber",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.2.0",
+      "url": "https://archive.org/download/psp5-v1.2.0/psp5-v1.2.0.zip",
+      "published_at": "2026-10-10",
+      "size": 807222,
+      "sha256": "2f64d23bdf145f0b0a98041e459d11c977a51878d20c914bd4aa424c049e819a",
+      "eboot_md5": "12b3dcfe3d7509a4b07189b17ffc2565"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp5-v1.2.0/PSP500296_00000.png"
+    ],
+    "icon": "icons/psp5.png"
+  }
+}

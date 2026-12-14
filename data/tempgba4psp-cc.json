@@ -1,0 +1,26 @@
+{
+  "name": "TempGBA4PSP-cc",
+  "id": "tempgba4psp-cc",
+  "summary": "Game Boy Advance emulator with color correction, Chinese filename support, and fixed save type detection.",
+  "author": "lakent",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "0.2",
+      "url": "https://archive.org/download/temp-gba-4-psp-cc-v-0.2/TempGBA4PSP_cc_v0.2.zip",
+      "published_at": "2024-11-05",
+      "size": 731190,
+      "sha256": "223674bfe8e098c2acd7f59d3e66dbd272327f535ba98bec32dcaedbc4af84f5",
+      "eboot_md5": "4b0179ecac610297297c1ee142a51a3d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/temp-gba-4-psp-cc-v-0.2/TEMP01553_00000.png"
+    ],
+    "icon": "icons/tempgba4psp-cc.png"
+  }
+}

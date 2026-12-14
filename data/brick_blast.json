@@ -1,0 +1,26 @@
+{
+  "name": "Brick Blast",
+  "id": "brick_blast",
+  "summary": "Tile-matching puzzle game built around an 8\u00d78 grid and 3-block sets.",
+  "author": "MBuTT3178",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.2.0",
+      "url": "https://archive.org/download/brick-blast/BrickBlast_PSP.zip",
+      "published_at": "2026-10-24",
+      "size": 3372990,
+      "sha256": "cd2f1e8cd907b92eaf7761b1e6b9ccccd81860dcb6a2e3358e7feb9b8f9e4597",
+      "eboot_md5": "8eb4fa85ad0e33491040b2d579203354"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/brick-blast/BRIC01331_00000.png"
+    ],
+    "icon": "icons/brick_blast.png"
+  }
+}

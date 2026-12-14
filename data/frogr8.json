@@ -1,0 +1,26 @@
+{
+  "name": "FrogR8",
+  "id": "frogr8",
+  "summary": "Minimal Retro8/libretro port for PSP. A lightweight Pico-8 runtime designed for real PSP hardware, focused on running older Pico-8 titles.",
+  "author": "Tomasz \u017bubertowski",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "0.1.1",
+      "url": "https://archive.org/download/frog-r-8-v-0.1.1/FrogR8_v0.1.1.zip",
+      "published_at": "2025-10-17",
+      "size": 741331,
+      "sha256": "dc805249e68e4f557e79b62a6bf22601832528e726c0e5592aa43310275afcaf",
+      "eboot_md5": "a3187cf69183545a4f231598edcb0d90"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/frog-r-8-v-0.1.1/FROG00987_00000.png"
+    ],
+    "icon": "icons/frogr8.png"
+  }
+}

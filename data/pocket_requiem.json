@@ -1,0 +1,26 @@
+{
+  "name": "Pocket Requiem",
+  "id": "pocket_requiem",
+  "summary": "Action game where you play as a mage fighting a headless army at night.",
+  "author": "evan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.1.0",
+      "url": "https://archive.org/download/pocket-requiem/pocket-requiem-0.1.0-psp.zip",
+      "published_at": "2026-01-01",
+      "size": 7455987,
+      "sha256": "64e16e5cbe6669a15586c9ee631ede783affa9de4499027edaa050bf95d16efd",
+      "eboot_md5": "8dfabb58ebabcfca164d2d692cf5842c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pocket-requiem/POCK02117_00000.png"
+    ],
+    "icon": "icons/pocket_requiem.png"
+  }
+}

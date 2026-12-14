@@ -1,0 +1,26 @@
+{
+  "name": "Amiga2GO",
+  "id": "amiga2go",
+  "summary": "Amiga OCS emulator for the Sony PSP, based on the PSPUAE project. Requires the file KICK13.ROM.",
+  "author": "vecttrz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/amiga2go/Amiga2GO-v1.0-PSP.zip",
+      "published_at": "2026-11-22",
+      "size": 1384606,
+      "sha256": "275510c95108dac30ff4adedfae46e94055b09b342b7e6b3ab10befc58fcd543",
+      "eboot_md5": "39ffb8671bc735f84bf498defb5ba7e9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/amiga2go/AMIG01273_00000.png"
+    ],
+    "icon": "icons/amiga2go.png"
+  }
+}

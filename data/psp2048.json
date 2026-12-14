@@ -1,0 +1,26 @@
+{
+  "name": "PSP2048",
+  "id": "psp2048",
+  "summary": "PSP version of the 2048 puzzle game. Includes classic and time-attack modes with a combo system.",
+  "author": "ShadowinFlight",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.1",
+      "url": "https://archive.org/download/psp2048/psp2048.zip",
+      "published_at": "2026-10-04",
+      "size": 472237,
+      "sha256": "2d48473bf89edc59024608c7c77ebe333219ae8f5da1171250e757ea87c44bb6",
+      "eboot_md5": "ec01125fe6d658ff88dfbd1c876e2e7e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp2048/PSP200545_00000.png"
+    ],
+    "icon": "icons/psp2048.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PSPMAN",
+  "id": "pspman",
+  "summary": "Music application supporting MP3 and FLAC playback with synchronized lyrics, an equalizer, and variable playback speeds.",
+  "author": "ObsoleteSony",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.1.0-alpha.6",
+      "url": "https://archive.org/download/pspman-v-0.1.0-alpha.-6/PSPMAN-v0.1.0-alpha.6.zip",
+      "published_at": "2026-09-25",
+      "size": 5507915,
+      "sha256": "9ddbf7ed8a715ca85bc40a883dbde33d4f42d06bbbd7e28d3c11c77dbd28fceb",
+      "eboot_md5": "a3840c6e4e9c42a3d18ef41bdb88e84f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspman-v-0.1.0-alpha.-6/PSPM00001_00000.png"
+    ],
+    "icon": "icons/pspman.png"
+  }
+}

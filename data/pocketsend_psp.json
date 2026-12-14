@@ -1,0 +1,26 @@
+{
+  "name": "PocketSend PSP",
+  "id": "pocketsend_psp",
+  "summary": "App that lets the console wirelessly swap files with a phone or computer over Wi-Fi, acting like a local AirDrop. Implements the LocalSend v2 protocol.",
+  "author": "caesarium25",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.2",
+      "url": "https://archive.org/download/pocketsend-psp/PocketSend-PSP-0.2.zip",
+      "published_at": "2026-10-24",
+      "size": 456010,
+      "sha256": "02c65b3bb780f43e8fe2fb04e68dc8a05dc4af97f199f66d7550c2ef3df5c93d",
+      "eboot_md5": "17b895ccb24f9b6a4c168b9dd1e03f94"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pocketsend-psp/POCK01485_00000.png"
+    ],
+    "icon": "icons/pocketsend_psp.png"
+  }
+}

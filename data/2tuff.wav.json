@@ -1,0 +1,26 @@
+{
+  "name": "2Tuff.wav",
+  "id": "2tuff.wav",
+  "summary": "MP3 player featuring synchronized lyrics, visualizers, and a 1-bit dithered aesthetic.",
+  "author": "ZaidRaed4",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "4.2.2",
+      "url": "https://archive.org/download/2tuff-wav-4.2.2-eboot/2tuff-wav-4.2.2-eboot.zip",
+      "published_at": "2026-09-27",
+      "size": 410949,
+      "sha256": "1fd35719c99f2965a4deb25cdcea553ea1204a5753ad2b789919ee6515e54ea6",
+      "eboot_md5": "18f7dd5d882f44018a566aa3aa033d7a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/2tuff-wav-4.2.2-eboot/2TUF01737_00000.png"
+    ],
+    "icon": "icons/2tuff.wav.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "MicroPython PSP",
+  "id": "micropython_psp",
+  "summary": "Port of MicroPython 1.29 to the PSP. It provides tools to interact with the system's hardware, enabling scripts to read controller inputs, draw 60 FPS graphics, play audio, and connect to Wi-Fi.",
+  "author": "thirdr",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "0.1.0",
+      "url": "https://archive.org/download/micropython-psp-0.1.0/micropython-psp-0.1.0.zip",
+      "published_at": "2026-10-05",
+      "size": 1344742,
+      "sha256": "10f931a38e1ce383b3c81692917051ade90d3a01de60c64848a28d713aa3834d",
+      "eboot_md5": "4a613cec007e3b7f8cc106c985d2373d"
+    }
+  ],
+  "tags": [
+    "python"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/micropython-psp-0.1.0/MICR01878_00000.png"
+    ],
+    "icon": "icons/micropython_psp.png"
+  }
+}

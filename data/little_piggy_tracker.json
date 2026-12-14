@@ -1,0 +1,26 @@
+{
+  "name": "Little Piggy Tracker",
+  "id": "little_piggy_tracker",
+  "summary": "Music tracker for portable consoles implementing the littlesounddj interface. Fork of LittleGPTracker.",
+  "author": "djdiskmachine",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.6.0-bacon20",
+      "url": "https://archive.org/download/lgpt-psp-1.6.0-bacon-20/LGPT-PSP-1.6.0-bacon20.zip",
+      "published_at": "2026-09-12",
+      "size": 78262144,
+      "sha256": "5a827de494e112e73d0b396c9a028eafed2f883f6d9035dfe27d966ec1de5c60",
+      "eboot_md5": "612b0e22cd04df666e2c006f43b1e1ef"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lgpt-psp-1.6.0-bacon-20/LGPT01545_00000.png"
+    ],
+    "icon": "icons/little_piggy_tracker.png"
+  }
+}

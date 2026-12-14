@@ -1,0 +1,26 @@
+{
+  "name": "Blockamok Remix",
+  "id": "blockamok_remix",
+  "summary": "PSP port of a custom 3D spaceship dodging game.",
+  "author": "Mode8fx",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.21",
+      "url": "https://archive.org/download/blockamok-remix-v-1.2-psp/BlockamokRemix-v1.2-psp.zip",
+      "published_at": "2025-11-29",
+      "size": 3807393,
+      "sha256": "f370da9b5896a6272a81998635ffb5eac9f8fc4761c2124c441c7733737fac1a",
+      "eboot_md5": "1c677700f3fc8c3610d4bbc3f6842022"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/blockamok-remix-v-1.2-psp/BLOC02124_00000.png"
+    ],
+    "icon": "icons/blockamok_remix.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Pocket Maneuver",
+  "id": "pocket_maneuver",
+  "summary": "Traversal game where players swing through a massive walled town using grappling wires to hunt and kill 32 giants.",
+  "author": "evan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.1.0",
+      "url": "https://archive.org/download/pocket-maneuver/pocket-maneuver-0.1.0-psp.zip",
+      "published_at": "2026-01-01",
+      "size": 12201598,
+      "sha256": "549aacb587c241b05e1ffe19260a0c4c6919b8a95dee9798dd6d2d8217b97f45",
+      "eboot_md5": "3a20ac7250cc1e931ef8db27e10141c2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pocket-maneuver/POCK02224_00000.png"
+    ],
+    "icon": "icons/pocket_maneuver.png"
+  }
+}

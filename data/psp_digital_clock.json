@@ -1,0 +1,26 @@
+{
+  "name": "PSP Digital Clock",
+  "id": "psp_digital_clock",
+  "summary": "Digital clock application for the PSP that doubles as a basic MP3 player.",
+  "author": "daniemun",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "2.2",
+      "url": "https://archive.org/download/psp-digital-clock/DigitalClockv2.2.zip",
+      "published_at": "2025-11-23",
+      "size": 250915,
+      "sha256": "927d2d7a49f8b462c882dc6f1cd39c751949d03f29758ae90e8329364ad73b68",
+      "eboot_md5": "724f9249b880fc805a1eab423f1b14aa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-digital-clock/DIGI_CLK2_00000.png"
+    ],
+    "icon": "icons/psp_digital_clock.png"
+  }
+}

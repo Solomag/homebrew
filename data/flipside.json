@@ -1,0 +1,26 @@
+{
+  "name": "Flipside",
+  "id": "flipside",
+  "summary": "Homebrew port of the Flash game.",
+  "author": "Sumo1311",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0.3",
+      "url": "https://archive.org/download/flipside-psp/Flipside_PSP-1.0.3.zip",
+      "published_at": "2026-11-11",
+      "size": 14385419,
+      "sha256": "5a9d1e16467fc437b7987ddab21d3c2c8fe0ff21591a3437d3b96ddbea08c23e",
+      "eboot_md5": "93e88fa9d0011490c751c2424393233f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/flipside-psp/FLIP01439_00000.png"
+    ],
+    "icon": "icons/flipside.png"
+  }
+}

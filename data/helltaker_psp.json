@@ -1,0 +1,26 @@
+{
+  "name": "Helltaker PSP",
+  "id": "helltaker_psp",
+  "summary": "Complete fan-made port of Helltaker and its free Examtaker bonus chapter for the PSP.",
+  "author": "SurelyNotVain",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.2",
+      "url": "https://archive.org/download/helltaker-psp/HelltakerPSP.zip",
+      "published_at": "2026-10-04",
+      "size": 68181515,
+      "sha256": "02b70e50b2be2c3c6aeba94ced36fb949b73984259502fed67cb367ddcc819c6",
+      "eboot_md5": "fa2026462ec9d06aec3f8edcb83ad5cb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/helltaker-psp/HELL01167_00000.png"
+    ],
+    "icon": "icons/helltaker_psp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "TouHou: \u041f\u0435\u0440\u0435\u043f\u043e\u043b\u043e\u0445 \u0432 \u0441\u0430\u0440\u0430\u0435",
+  "id": "touhou_\u043f\u0435\u0440\u0435\u043f\u043e\u043b\u043e\u0445_\u0432_\u0441\u0430\u0440\u0430\u0435",
+  "summary": "Touhou Project fan game for PSP.",
+  "author": "dranik544",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.2",
+      "url": "https://archive.org/download/th-piab-psp-0.2/TH_PIAB_psp_0.2.zip",
+      "published_at": "2025-01-01",
+      "size": 4938035,
+      "sha256": "cc86ae024655589416f78c65534c8cf4ad1fb57a17cfc2efbce618d5f523a35f",
+      "eboot_md5": "d1e08b7883e0c8ae6aecd01b1521b793"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/th-piab-psp-0.2/TH_P01208_00000.png"
+    ],
+    "icon": "icons/touhou_\u043f\u0435\u0440\u0435\u043f\u043e\u043b\u043e\u0445_\u0432_\u0441\u0430\u0440\u0430\u0435.png"
+  }
+}

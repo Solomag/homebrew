@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 temp/
 data/panel-pop.json
+data/gpsp-temp.json

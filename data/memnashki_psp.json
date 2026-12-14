@@ -1,0 +1,26 @@
+{
+  "name": "Memnashki PSP",
+  "id": "memnashki_psp",
+  "summary": "Slide puzzle game featuring internet memes.",
+  "author": "dntrnk",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/memnashki-psp-v-1.0/Memnashki%20PSP%20v1.0.zip",
+      "published_at": "2025-05-11",
+      "size": 9225134,
+      "sha256": "4e897b8d2f1b1ee49239526f03cc91351e716af1ca2b6e9c280adbe46121fcde",
+      "eboot_md5": "9b8ba06307ad0404a27a766f7bb9ee9b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/memnashki-psp-v-1.0/MEMN01493_00000.png"
+    ],
+    "icon": "icons/memnashki_psp.png"
+  }
+}

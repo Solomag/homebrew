@@ -1,0 +1,26 @@
+{
+  "name": "NexaManga PSP",
+  "id": "nexamanga_psp",
+  "summary": "Manga and comic reader supporting JPEG, PNG, and CBZ formats.",
+  "author": "iricho",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://archive.org/download/nexa-manga-psp/NexaMangaPSP.zip",
+      "published_at": "2026-09-04",
+      "size": 1456587,
+      "sha256": "f06d35d1d06aa6d629562b85854f3dfad3d321f2379b28b2a581b02afdd43a21",
+      "eboot_md5": "7ef753d801577e4aee545d413a4265a2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nexa-manga-psp/NEXA01123_00000.png"
+    ],
+    "icon": "icons/nexamanga_psp.png"
+  }
+}

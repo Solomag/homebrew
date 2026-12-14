@@ -1,0 +1,26 @@
+{
+  "name": "CIVPSP",
+  "id": "civpsp",
+  "summary": "Turn-based strategy game with a 64\u00d748 map and four civilizations. Bilingual Chinese/English interfaces.",
+  "author": "ShadowinFlight",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "0.2.2",
+      "url": "https://archive.org/download/civpsp/civpsp-v0.2.2.zip",
+      "published_at": "2026-10-22",
+      "size": 733691,
+      "sha256": "2b473b2aa889447424091ccc14bd26df010dff7672936267c6d67ab4fc5086fe",
+      "eboot_md5": "2b2c5c6811493b03dab8d2b3d4215edc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/civpsp/CIVP01064_00000.png"
+    ],
+    "icon": "icons/civpsp.png"
+  }
+}
