@@ -171,13 +171,15 @@ def get_homebrew_list(data_dir: str) -> list[Homebrew]:
                 data = json.loads(fd.read())
                 id = os.path.splitext(os.path.basename(file_name))[0]
                 homebrew = get_homebrew_from_json_data(id=id, data=data)
+                if not homebrew.icon:
+                    raise HomebrewProcessingException(f"Homebrew {homebrew.id} has no icon set")
                 homebrew_list.append(homebrew)
             except (json.JSONDecodeError, TypeError, HomebrewProcessingException):
                 logging.error("Could no load the content of %s as json", file_name, exc_info=True)
                 failed_to_load.append(file_name)
                 continue
     if len(failed_to_load) > 0:
-        raise HomebrewProcessingException(f"Failed to process {','.join(failed_to_load)}")
+        raise HomebrewProcessingException(f"Failed to process: '{'\' \''.join(failed_to_load)}'")
 
     homebrew_list.sort(reverse=True)
     return homebrew_list

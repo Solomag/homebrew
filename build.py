@@ -169,10 +169,11 @@ def create_binary_catalog(homebrew_list: list[Homebrew]) -> None:
             current_offset += name_length
 
             # Summary
-            summary_length = len(homebrew.summary.encode("utf-8"))
+            summary_max_length = pow(2, summary_length_size * 8) - 1
+            summary_length = min(len(homebrew.summary.encode("utf-8")), summary_max_length)
             fd.write(summary_length.to_bytes(summary_length_size, byteorder='little', signed=False))
             fd.write(current_offset.to_bytes(offset_size, byteorder='little', signed=False))
-            strings_to_append.append(homebrew.summary)
+            strings_to_append.append(homebrew.summary[0:summary_max_length])
             current_offset += summary_length
 
             # Author
