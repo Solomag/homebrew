@@ -21,7 +21,7 @@ source venv/bin/activate
 ./build.py
 ```
 
-The resulting website can be found in the newly created `dist` directory.
+The resulting website can be found in the newly created `dist` directory. Testing can be done by running `python3 -m http.server 8000` from a terminal within this directory.
 
 ## Adding new homebrew
 
