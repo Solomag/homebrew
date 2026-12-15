@@ -22,5 +22,6 @@
       "https://archive.org/download/tricky-towers-psp/TRIC01517_00000.png"
     ],
     "icon": "icons/tricky_towers_psp.png"
-  }
+  },
+  "source": "https://github.com/ninuzzomagno/TrickyTowersPSP"
 }

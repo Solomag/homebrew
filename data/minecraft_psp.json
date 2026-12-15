@@ -22,5 +22,6 @@
       "https://archive.org/download/minecraft-psp.-7z/MINE01292_00001.jpg"
     ],
     "icon": "icons/minecraft_psp.png"
-  }
+  },
+  "source": "https://github.com/Woolio/Minecraft-PSP"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/nexa-manga-psp/NEXA01123_00000.png"
     ],
     "icon": "icons/nexamanga_psp.png"
-  }
+  },
+  "source": "https://github.com/iricho/NexaManga_PSP"
 }

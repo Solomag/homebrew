@@ -24,5 +24,6 @@
       "https://archive.org/download/stickman-jump.-7z/STIC01270_00002.png"
     ],
     "icon": "icons/stickman_jump.png"
-  }
+  },
+  "source": "https://github.com/team-zenyth/StickmanJump"
 }

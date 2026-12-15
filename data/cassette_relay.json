@@ -22,5 +22,6 @@
       "https://archive.org/download/cassette-relay/CSRL00001_00000.png"
     ],
     "icon": "icons/cassette_relay.png"
-  }
+  },
+  "source": "https://github.com/stepigor/cassette_relay_psp_app"
 }

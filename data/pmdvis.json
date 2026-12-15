@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-pmdvis/PSP-01043_00000.png"
     ],
     "icon": "icons/pmdvis.png"
-  }
+  },
+  "source": "https://github.com/kan8223-dotcom/psp-pmdvis"
 }

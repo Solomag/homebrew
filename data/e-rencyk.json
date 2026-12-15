@@ -22,5 +22,6 @@
       "https://archive.org/download/e-rencyk/E-RE01168_00000.png"
     ],
     "icon": "icons/e-rencyk.png"
-  }
+  },
+  "source": "https://github.com/fatihmerta/E-RENCYK"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/native32psp/NATI01409_00000.png"
     ],
     "icon": "icons/native32psp.png"
-  }
+  },
+  "source": "https://github.com/wxwxwz/Native32PSP"
 }

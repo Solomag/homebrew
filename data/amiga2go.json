@@ -22,5 +22,6 @@
       "https://archive.org/download/amiga2go/AMIG01273_00000.png"
     ],
     "icon": "icons/amiga2go.png"
-  }
+  },
+  "source": "https://github.com/vecttrz/amiga2go"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/fog-gba-psp/FOGGBA001_00000.png"
     ],
     "icon": "icons/foggba.png"
-  }
+  },
+  "source": "https://github.com/masorub/FogGBA"
 }

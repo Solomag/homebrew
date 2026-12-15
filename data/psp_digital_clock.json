@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-digital-clock/DIGI_CLK2_00000.png"
     ],
     "icon": "icons/psp_digital_clock.png"
-  }
+  },
+  "source": "https://github.com/daniemun/DigitalClock-PSP"
 }

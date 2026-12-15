@@ -22,5 +22,6 @@
       "https://archive.org/download/yabt_20261003/YABT00304_00000.png"
     ],
     "icon": "icons/yabt.png"
-  }
+  },
+  "source": "https://github.com/krazynez/YABT"
 }

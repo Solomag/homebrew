@@ -22,5 +22,6 @@
       "https://archive.org/download/temp-gba-4-psp-cc-v-0.2/TEMP01553_00000.png"
     ],
     "icon": "icons/tempgba4psp-cc.png"
-  }
+  },
+  "source": "https://github.com/lakent/TempGBA4PSP-cc"
 }

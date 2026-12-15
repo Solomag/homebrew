@@ -22,5 +22,6 @@
       "https://archive.org/download/civpsp/CIVP01064_00000.png"
     ],
     "icon": "icons/civpsp.png"
-  }
+  },
+  "source": "https://github.com/ShadowinFlight/CIVPSP"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/peter-student-psp/PETE01588_00000.png"
     ],
     "icon": "icons/peter_student_psp.png"
-  }
+  },
+  "source": "https://github.com/MavikBow/Peter-Student-PSP"
 }
