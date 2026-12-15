@@ -22,5 +22,6 @@
       "https://archive.org/download/pspstreamer-2.4/PSPS01271_00000.png"
     ],
     "icon": "icons/pspstreamer.png"
-  }
+  },
+  "source": "https://github.com/dreimer1986/PSPStreamer"
 }

@@ -22,5 +22,7 @@
       "https://archive.org/download/bookr-plus/BOOK00552_00000.png"
     ],
     "icon": "icons/bookr+.png"
-  }
+  },
+  "website": "https://bookr.sourceforge.net/",
+  "source": "https://github.com/nguyenchitam/Bookr"
 }

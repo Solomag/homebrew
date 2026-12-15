@@ -22,5 +22,6 @@
       "https://archive.org/download/pxmil/PXMI00554_00001.png"
     ],
     "icon": "icons/pxmil.png"
-  }
+  },
+  "source": "https://github.com/j3tm0t0/pxmil"
 }

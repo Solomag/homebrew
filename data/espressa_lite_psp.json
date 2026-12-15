@@ -22,5 +22,6 @@
       "https://archive.org/download/espressa-lite-psp-a-0.4/ESPR01818_00000.png"
     ],
     "icon": "icons/espressa_lite_psp.png"
-  }
+  },
+  "source": "https://github.com/Devloaf/Espressa-Lite-PSP"
 }
