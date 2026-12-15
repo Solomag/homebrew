@@ -22,5 +22,6 @@
       "https://archive.org/download/heart-of-darkness-sdl-psp.-7z/HEAR02118_00001.png"
     ],
     "icon": "icons/heart_of_darkness.png"
-  }
+  },
+  "source": "https://github.com/cyxx/hode"
 }

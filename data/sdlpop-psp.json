@@ -22,5 +22,7 @@
       "https://archive.org/download/sdlpo-p-psp-v-1.1.0/SDLP00786_00000.png"
     ],
     "icon": "icons/sdlpop-psp.png"
-  }
+  },
+  "source": "https://github.com/chanunnaki/SDLPoP-PSP",
+  "license": "GPL-3.0"
 }

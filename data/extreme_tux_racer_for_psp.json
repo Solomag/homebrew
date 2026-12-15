@@ -22,5 +22,7 @@
       "https://archive.org/download/extremetuxracer-psp/ETRX00001_00001.png"
     ],
     "icon": "icons/extreme_tux_racer_for_psp.png"
-  }
+  },
+  "source": "https://github.com/chriopter/psp-tuxracer",
+  "license": "GPL-2.0"
 }

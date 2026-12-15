@@ -22,5 +22,7 @@
       "https://archive.org/download/dbeef-spelunky-psp.7z/DBEE01968_00000.jpg"
     ],
     "icon": "icons/spelunky.png"
-  }
+  },
+  "source": "https://github.com/dbeef/spelunky-psp",
+  "license": "GPL-3.0"
 }

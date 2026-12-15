@@ -22,5 +22,7 @@
       "https://archive.org/download/packslide-psp/PACK02025_00000.png"
     ],
     "icon": "icons/packslide_psp.png"
-  }
+  },
+  "source": "https://github.com/taka-tuos/packslide-psp",
+  "license": "MIT"
 }

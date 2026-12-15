@@ -22,5 +22,6 @@
       "https://archive.org/download/ccleste_psp-v1.0.4/CCLE01577_00000.png"
     ],
     "icon": "icons/ccleste.png"
-  }
+  },
+  "source": "https://github.com/fjtrujy/ccleste"
 }

@@ -22,5 +22,7 @@
       "https://archive.org/download/psp-connect-4-main/PSP_01697_00000.png"
     ],
     "icon": "icons/pspuissance_4.png"
-  }
+  },
+  "source": "https://github.com/guyver2/PSP_connect_4",
+  "license": "GPL-3.0"
 }

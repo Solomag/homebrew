@@ -22,5 +22,7 @@
       "https://archive.org/download/jolly2psp-main/JOLL01409_00000.png"
     ],
     "icon": "icons/jolly_2_psp.png"
-  }
+  },
+  "source": "https://github.com/maxdevpsp/jolly2psp",
+  "license": "MIT"
 }

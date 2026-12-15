@@ -22,5 +22,7 @@
       "https://archive.org/download/open-hcl.-7z/OPEN00617_00000.jpg"
     ],
     "icon": "icons/openhcl.png"
-  }
+  },
+  "source": "https://github.com/JeffRuLz/OpenHCL",
+  "license": "GPL-3.0"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/abuse-0.8-psp-r1.7z/ABUS01315_00000.png"
     ],
     "icon": "icons/abuse.png"
-  }
+  },
+  "website": "https://www.jjs.at/software/abuse.html"
 }
