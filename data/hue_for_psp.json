@@ -22,5 +22,6 @@
       "https://archive.org/download/hu-epsp-070.7z/HUEP00652_00000.jpg"
     ],
     "icon": "icons/hue_for_psp.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20051215061430/http://dev-e.sakura.ne.jp:80/"
 }

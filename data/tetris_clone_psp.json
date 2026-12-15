@@ -22,5 +22,6 @@
       "https://archive.org/download/tetris_202311/TETR00475_00000.png"
     ],
     "icon": "icons/tetris_clone_psp.png"
-  }
+  },
+  "source": "https://github.com/An0n1mity/tetris-clone-psp"
 }

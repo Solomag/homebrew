@@ -24,5 +24,6 @@
       "https://archive.org/download/pspircom08.7z/IRCO00378_00000.jpg"
     ],
     "icon": "icons/ir_commander.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20060203035809/http://www.ahman.co.nr:80/"
 }

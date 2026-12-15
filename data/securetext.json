@@ -22,5 +22,6 @@
       "https://archive.org/download/secure-text-psp-v-0.1.7z/SECU01726_00000.jpg"
     ],
     "icon": "icons/securetext.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20060218140031/http://globware.com/psphomebrew_securetext.php"
 }

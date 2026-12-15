@@ -22,5 +22,7 @@
       "https://archive.org/download/because-i-have-no-artistic-skills-part-01-02-0.1a.-7z/BIHN01308_00000.jpg"
     ],
     "icon": "icons/because_i_have_no_artistic_skills_-_i_try_hard.png"
-  }
+  },
+  "source": "https://github.com/PuKoren/bihnas-part1-i-try-hard",
+  "license": "GPL-2.0"
 }

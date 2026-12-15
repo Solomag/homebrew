@@ -22,5 +22,6 @@
       "https://archive.org/download/psxchecker_1.0.7z/PSXC00752_00000.jpg"
     ],
     "icon": "icons/psxchecker.png"
-  }
+  },
+  "source": "https://github.com/ansman/psxchecker"
 }

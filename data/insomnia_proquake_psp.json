@@ -24,5 +24,7 @@
       "https://archive.org/download/insomnia-slim.-7z/INSO01226_00005.png"
     ],
     "icon": "icons/insomnia_proquake_psp.png"
-  }
+  },
+  "source": "https://github.com/darkduke606/Insomnia-ProQuake-Engine",
+  "license": "GPL-2.0"
 }

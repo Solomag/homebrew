@@ -22,5 +22,8 @@
       "https://archive.org/download/pspgo.7z/IMG_0437.JPG"
     ],
     "icon": "icons/infinity.png"
-  }
+  },
+  "website": "https://infinity.lolhax.org/",
+  "source": "https://github.com/DaveeFTW/Infinity",
+  "license": "MIT"
 }

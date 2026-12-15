@@ -22,5 +22,7 @@
       "https://archive.org/download/lgpt_PSP.7z/LGPT00777_00002.png"
     ],
     "icon": "icons/littlegptracker.png"
-  }
+  },
+  "website": "https://littlegptracker.com/",
+  "source": "https://github.com/Mdashdotdashn/LittleGPTracker"
 }

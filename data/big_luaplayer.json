@@ -22,5 +22,6 @@
       "https://archive.org/download/big-lua-player-v-1.10.7z/BIG%2001622_00000.jpg"
     ],
     "icon": "icons/big_luaplayer.png"
-  }
+  },
+  "website": "https://code.google.com/archive/p/my-project-big-luaplayer-for-psp/"
 }

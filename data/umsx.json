@@ -22,5 +22,6 @@
       "https://archive.org/download/uMSX.7z/UMSX00365_00000.jpg"
     ],
     "icon": "icons/umsx.png"
-  }
+  },
+  "website": "https://code.google.com/archive/p/developia/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pspuae-0.41/PSPU00894_00000.png"
     ],
     "icon": "icons/psp-uae.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20051103015008/http://www.kaillera.com:80/pspuae/"
 }

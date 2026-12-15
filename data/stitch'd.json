@@ -22,5 +22,6 @@
       "https://archive.org/download/stitchd.-7z/STIT00762_00000.png"
     ],
     "icon": "icons/stitch'd.png"
-  }
+  },
+  "website": "https://code.google.com/archive/p/stitchd/"
 }

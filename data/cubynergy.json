@@ -24,5 +24,6 @@
       "https://archive.org/download/cubynergy.-7z/CUBY00952_00001.png"
     ],
     "icon": "icons/cubynergy.png"
-  }
+  },
+  "source": "https://github.com/team-zenyth/Cubynergy"
 }

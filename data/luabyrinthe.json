@@ -22,5 +22,6 @@
       "https://archive.org/download/luabyrinthe_v1.5.7z/LUAB01552_00000.jpg"
     ],
     "icon": "icons/luabyrinthe.png"
-  }
+  },
+  "source": "https://github.com/benja135/Luabyrinthe-PSP"
 }

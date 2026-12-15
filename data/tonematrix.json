@@ -22,5 +22,6 @@
       "https://archive.org/download/tonematrix-0.72.7z/TONE01282_00001.png"
     ],
     "icon": "icons/tonematrix.png"
-  }
+  },
+  "source": "https://github.com/Babkock/ToneMatrix"
 }

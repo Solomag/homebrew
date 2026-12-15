@@ -24,5 +24,6 @@
       "https://archive.org/download/ctorrentpsp_202108/CTOR01220_00000.png"
     ],
     "icon": "icons/ctorrentpsp.png"
-  }
+  },
+  "website": "http://localhost.geek.nz/2008/03/18/ctorrentpsp-torrent-client-for-psp-obv/"
 }

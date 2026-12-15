@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-java-button/PSP-01515_00000.png"
     ],
     "icon": "icons/java_button.png"
-  }
+  },
+  "source": "https://github.com/arigato-java/psp-java-button"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/paint-pro-0.1-pre-alpha/PAIN01959_00001.png"
     ],
     "icon": "icons/paint_pro.png"
-  }
+  },
+  "source": "https://github.com/MasterMenSilver/PSP-Paint-Pro"
 }

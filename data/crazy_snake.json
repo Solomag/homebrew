@@ -22,5 +22,6 @@
       "https://archive.org/download/crazy-snake.-7z/CRAZ01019_00000.png"
     ],
     "icon": "icons/crazy_snake.png"
-  }
+  },
+  "source": "https://github.com/georgesofianosgr/Crazy-Snake-PSP"
 }

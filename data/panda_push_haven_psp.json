@@ -22,5 +22,7 @@
       "https://archive.org/download/panda-push-haven-psp-v-1.0.3/PAND-00001_00000.png"
     ],
     "icon": "icons/panda_push_haven_psp.png"
-  }
+  },
+  "website": "https://qdmware.itch.io/panda-push-haven",
+  "source": "https://github.com/AndrewAltimit/rust-psp"
 }

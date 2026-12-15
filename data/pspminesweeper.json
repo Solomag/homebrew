@@ -24,5 +24,7 @@
       "https://archive.org/download/minesweeper.-7z_202101/PSPM02163_00001.png"
     ],
     "icon": "icons/pspminesweeper.png"
-  }
+  },
+  "source": "https://github.com/Ryp/PSPgames",
+  "license": "GPL-3.0"
 }

@@ -25,5 +25,6 @@
       "https://archive.org/download/pc4-1_1.7z/PC4-00501_00000.jpg"
     ],
     "icon": "icons/psp_connect_4.png"
-  }
+  },
+  "website": "http://www.adamcon.org/~dmwick/psp/"
 }

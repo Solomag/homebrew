@@ -22,5 +22,7 @@
       "https://archive.org/download/because-i-have-no-artistic-skills-part-03.7z/BECA03537_00001.png"
     ],
     "icon": "icons/because_i_have_no_artistic_skills_-_i_never_reach_it.png"
-  }
+  },
+  "source": "https://github.com/PuKoren/bihnas-part3-i-never-reach-it",
+  "license": "GPL-2.0"
 }

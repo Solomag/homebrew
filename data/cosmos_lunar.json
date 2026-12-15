@@ -24,5 +24,6 @@
       "https://archive.org/download/cosmos-lunar-french.-7z/COSM02104_00001.png"
     ],
     "icon": "icons/cosmos_lunar.png"
-  }
+  },
+  "source": "https://github.com/team-zenyth/Cosmos-Lunar"
 }

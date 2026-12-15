@@ -22,5 +22,6 @@
       "https://archive.org/download/viewer.7z/VIEW00658_00000.jpg"
     ],
     "icon": "icons/antimass_viewer.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20080523193319/http://www.antimass.com/zilt/"
 }

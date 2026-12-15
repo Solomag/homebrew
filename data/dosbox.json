@@ -22,5 +22,7 @@
       "https://archive.org/download/dosbox-psp.-7z/DOSB01059_00000.jpg"
     ],
     "icon": "icons/dosbox.png"
-  }
+  },
+  "source": "https://github.com/PSP-Archive/dosbox_psp",
+  "license": "GPL-2.0"
 }

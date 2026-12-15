@@ -22,5 +22,7 @@
       "https://archive.org/download/minecraft-psp-3.2.1-fat/MINE01721_00000.png"
     ],
     "icon": "icons/minecraft_psp_[fat].png"
-  }
+  },
+  "source": "https://github.com/Minecraft-PSP-2023/Minecraft-PSP",
+  "license": "GPL-2.0"
 }
