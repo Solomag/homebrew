@@ -1,0 +1,26 @@
+{
+  "name": "Pocketmon Quecksilver",
+  "id": "pocketmon_quecksilver",
+  "summary": "Pokemon fan game for PSP.",
+  "author": "Bumuckl",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070724",
+      "url": "https://archive.org/download/pocketmon_quecksilver.7z/pocketmon_quecksilver.zip",
+      "published_at": "2007-07-24",
+      "size": 5107181,
+      "sha256": "7902a0fae13cdfbe4d351f6e7ffc555516b33313d6a336125efa5eab0ae8329d",
+      "eboot_md5": "761d1a9cab9d1c9137903d8e77e8a689"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pocketmon_quecksilver.7z/POCK02269_00001.jpg"
+    ],
+    "icon": "icons/pocketmon_quecksilver.png"
+  }
+}

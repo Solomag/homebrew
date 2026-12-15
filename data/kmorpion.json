@@ -1,0 +1,26 @@
+{
+  "name": "KMorpion",
+  "id": "kmorpion",
+  "summary": "Noughts and crosses for PSP.",
+  "author": "KaoutchouX",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/kmorpion.-7z/KMorpion.zip",
+      "published_at": "2007-01-01",
+      "size": 236341,
+      "sha256": "b4a08dfe6d2b4fd41417e409b99de9127753f6ba031893ca5e3751f6a35da42c",
+      "eboot_md5": "3fe97099dfe8e719d493baee18b2fa17"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kmorpion.-7z/KMOR00815_00003.png"
+    ],
+    "icon": "icons/kmorpion.png"
+  }
+}

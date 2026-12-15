@@ -1,0 +1,26 @@
+{
+  "name": "Cave Story - Fire Red Version",
+  "id": "cave_story_-_fire_red_version",
+  "summary": "PSP port of a Cave Story mod.",
+  "author": "Andwhy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100605",
+      "url": "https://archive.org/download/cs-frv-psp.-7z/CS_FRV_PSP.zip",
+      "published_at": "2010-06-05",
+      "size": 1870216,
+      "sha256": "437c2357e400117733887cb7751bf073fc44baa1a7ce72a5a68394213cd5b933",
+      "eboot_md5": "5a05a4d268d36f17834a7d1a917d3d49"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cs-frv-psp.-7z/CS_F00821_00000.jpg"
+    ],
+    "icon": "icons/cave_story_-_fire_red_version.png"
+  }
+}

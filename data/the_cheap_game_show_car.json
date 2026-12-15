@@ -1,0 +1,26 @@
+{
+  "name": "The Cheap Game Show Car",
+  "id": "the_cheap_game_show_car",
+  "summary": "Simple dodging game for PSP.",
+  "author": "\u3075\u307f\u3075\u307f\u30ad\u30c3\u30af (FumiFumiKICK)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051029",
+      "url": "https://archive.org/download/tcgs_car_psp_bin_051028.7z/tcgs_car_psp_bin_051028.zip",
+      "published_at": "2005-10-29",
+      "size": 6802641,
+      "sha256": "1ebbfdb4968e0cef30a883b020937d9210d091ad373fd5016b956336b67de289",
+      "eboot_md5": "1364c6d91ec87bc786cc9363e6149a3f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tcgs_car_psp_bin_051028.7z/TCGS02079_00000.png"
+    ],
+    "icon": "icons/the_cheap_game_show_car.png"
+  }
+}

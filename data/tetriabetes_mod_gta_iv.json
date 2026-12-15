@@ -1,0 +1,26 @@
+{
+  "name": "TetriAbetes Mod GTA IV",
+  "id": "tetriabetes_mod_gta_iv",
+  "summary": "Modified version of the PSP puzzle game.",
+  "author": "Stifpsp",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080630",
+      "url": "https://archive.org/download/tetri-abetes-mod-gta-iv.-7z/TetriAbetes%20Mod%20GTA%20IV.zip",
+      "published_at": "2008-06-30",
+      "size": 3758153,
+      "sha256": "d6a91b71a7f567522a1c207ac05e945ce5eefe9e33eef142442bbda32abdf2a1",
+      "eboot_md5": "0a862940b9f8cb4a0856cd501a79e9f4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tetri-abetes-mod-gta-iv.-7z/TETR01879_00000.jpg"
+    ],
+    "icon": "icons/tetriabetes_mod_gta_iv.png"
+  }
+}

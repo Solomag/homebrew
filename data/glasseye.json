@@ -1,0 +1,26 @@
+{
+  "name": "GlassEye",
+  "id": "glasseye",
+  "summary": "Homebrew app for PSP.",
+  "author": "romero126",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20051227",
+      "url": "https://archive.org/download/glass-eye.-7z/GlassEye.zip",
+      "published_at": "2005-12-27",
+      "size": 979598,
+      "sha256": "e167467ddfc02f24c0850be77af5bf086076f85ba2dff7432d705dfec7e67c13",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/glass-eye.-7z/LUAP01126_00000.png"
+    ],
+    "icon": "icons/glasseye.png"
+  }
+}

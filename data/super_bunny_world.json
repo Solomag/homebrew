@@ -1,0 +1,26 @@
+{
+  "name": "Super Bunny World",
+  "id": "super_bunny_world",
+  "summary": "Mod for Super Mini Mario.",
+  "author": "MaDSouL",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060407",
+      "url": "https://archive.org/download/smm.-7z_202105/SMM.zip",
+      "published_at": "2006-04-07",
+      "size": 1018394,
+      "sha256": "4b35dddd5f8f3ad5198367c767754c86df686627b5c22d9c8ed396e7fe85a695",
+      "eboot_md5": "182626d6a94c8572d13a50a13516b33b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smm.-7z_202105/SMMH00237_00000.jpg"
+    ],
+    "icon": "icons/super_bunny_world.png"
+  }
+}

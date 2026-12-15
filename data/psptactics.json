@@ -1,0 +1,28 @@
+{
+  "name": "PSPtactics",
+  "id": "psptactics",
+  "summary": "Homebrew game for PSP.",
+  "author": "David Galvez Roca",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060330",
+      "url": "https://archive.org/download/psptactics.-7z/psptactics.zip",
+      "published_at": "2006-03-30",
+      "size": 2146588,
+      "sha256": "22835e0759184e1414eecd4d7d4ffa5455ac32d7e2f6eabbee5b46f16352acb7",
+      "eboot_md5": "5723e873392cddaea8edb47ce800a316"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psptactics.-7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/psptactics.png"
+  }
+}

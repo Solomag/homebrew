@@ -1,0 +1,26 @@
+{
+  "name": "Control The Square",
+  "id": "control_the_square",
+  "summary": "Homebrew game for PSP.",
+  "author": "Nevado0",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110506",
+      "url": "https://archive.org/download/control-the-square-.-7z/Control%20the%20Square%20%21.zip",
+      "published_at": "2011-05-06",
+      "size": 1026304,
+      "sha256": "3d5ddf7e371997574590c7a50fd8ce22629f8d477a08b7c9df0a9a49ab4b999d",
+      "eboot_md5": "e0a02b4892e86704b4d156674f0316f5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/control-the-square-.-7z/CONT01812_00000.jpg"
+    ],
+    "icon": "icons/control_the_square.png"
+  }
+}

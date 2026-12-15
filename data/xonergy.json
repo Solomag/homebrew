@@ -1,0 +1,28 @@
+{
+  "name": "Xonergy",
+  "id": "xonergy",
+  "summary": "Infinite runner for PSP.",
+  "author": "Team Zenyth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130512",
+      "url": "https://archive.org/download/xonergy.-7z/Xonergy.zip",
+      "published_at": "2013-05-12",
+      "size": 2941814,
+      "sha256": "7af7821d7976efd2a4cfb02903d07a35c86d08674f4673bdbb96b5022e3149f6",
+      "eboot_md5": "a3cafd286e780b45406321373e652b49"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/xonergy.-7z/XONE00748_00000.png"
+    ],
+    "icon": "icons/xonergy.png"
+  }
+}

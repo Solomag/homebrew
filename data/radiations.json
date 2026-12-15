@@ -1,0 +1,28 @@
+{
+  "name": "Radiations",
+  "id": "radiations",
+  "summary": "Homebrew game for PSP.",
+  "author": "Napsterk",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/radiations.-7z/Radiations.zip",
+      "published_at": "2007-01-01",
+      "size": 5315762,
+      "sha256": "0c281f2cd2f228ea4c22adc2a0bfb9a2805cada14e7b3a29d2a46151ecc1c559",
+      "eboot_md5": "5cbae1537e34f01ee27b05bd512b4613"
+    }
+  ],
+  "tags": [
+    "Gx-mod/XtreamLua 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/radiations.-7z/pic_0000.png"
+    ],
+    "icon": "icons/radiations.png"
+  }
+}

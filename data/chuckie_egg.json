@@ -1,0 +1,26 @@
+{
+  "name": "Chuckie Egg",
+  "id": "chuckie_egg",
+  "summary": "Homebrew game for PSP",
+  "author": "Richard Rose",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100209",
+      "url": "https://archive.org/download/snap004/chuckie.zip",
+      "published_at": "2010-02-09",
+      "size": 180125,
+      "sha256": "8e7c0922006530c6e0df787d1755d5e12b31b8b0080b637cc379bb3e1c04ca19",
+      "eboot_md5": "273394cee9c5196aa86cee08da953d85"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/snap004/snap004.bmp.png"
+    ],
+    "icon": "icons/chuckie_egg.png"
+  }
+}

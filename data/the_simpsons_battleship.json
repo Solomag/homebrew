@@ -1,0 +1,26 @@
+{
+  "name": "The Simpsons Battleship",
+  "id": "the_simpsons_battleship",
+  "summary": "Game of Battleship for PSP.",
+  "author": "k_man316",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060112",
+      "url": "https://archive.org/download/simpsons-battleship.-7z/SimpsonsBattleship.zip",
+      "published_at": "2006-01-12",
+      "size": 1125458,
+      "sha256": "201450680588dad40939c98a3273f0dd941e0816442b8df16e1c54b033cc18b5",
+      "eboot_md5": "55dfa1ec4b87e489c44a096e12cd2d7d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/simpsons-battleship.-7z/SIMP01900_00001.png"
+    ],
+    "icon": "icons/the_simpsons_battleship.png"
+  }
+}

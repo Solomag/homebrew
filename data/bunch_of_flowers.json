@@ -1,0 +1,28 @@
+{
+  "name": "Bunch of Flowers",
+  "id": "bunch_of_flowers",
+  "summary": "Homebrew game for PSP.",
+  "author": "mcidclan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/vsiuo-v2bunch-of-flowers.7z/vsiuo-v2%2Bbunch-of-flowers.zip",
+      "published_at": "2012-01-01",
+      "size": 1162698,
+      "sha256": "e667102c3cfac79c52570a340f7737c2e4afc54ce4cb7b6fe619233b654df60c",
+      "eboot_md5": "6ca712f7b9f5284b9b0b4b0c443b0b87"
+    }
+  ],
+  "tags": [
+    "XTreamContest Summer 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vsiuo-v2bunch-of-flowers.7z/VSIU02423_00000.png"
+    ],
+    "icon": "icons/bunch_of_flowers.png"
+  }
+}

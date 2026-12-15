@@ -1,0 +1,28 @@
+{
+  "name": "Blocks Fusion",
+  "id": "blocks_fusion",
+  "summary": "Puzzle game for PSP. Early builds are known as Elemental.",
+  "author": "Yan2Yan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071211",
+      "url": "https://archive.org/download/elemental371.7z/Old%20Versions/elemental371.zip",
+      "published_at": "2007-12-11",
+      "size": 3857766,
+      "sha256": "da629408cb9e6a9bb0aa328ab296c6d36393604bb03ea17550ccd56fb7efc052",
+      "eboot_md5": "acd7ac42d30f268e97c11fa2cfa2d64c"
+    }
+  ],
+  "tags": [
+    "Gx-mod/XtreamLua 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/elemental371.7z/BLOC01234_00000.jpg"
+    ],
+    "icon": "icons/blocks_fusion.png"
+  }
+}

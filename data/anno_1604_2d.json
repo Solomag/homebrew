@@ -1,0 +1,26 @@
+{
+  "name": "Anno 1604 2D",
+  "id": "anno_1604_2d",
+  "summary": "Homebrew strategy game for PSP.",
+  "author": "Fableboss1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080928",
+      "url": "https://archive.org/download/anno-2-d-1604.7z/Anno%202D%201604.zip",
+      "published_at": "2008-09-28",
+      "size": 5558562,
+      "sha256": "eae5195a4b97e679d91ecad836679d18528f67d35bd8c3bb94e3317b3821cdae",
+      "eboot_md5": "5fef17aa5146a0d2838ae715e9b10044"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/anno-2-d-1604.7z/20210809001807.png"
+    ],
+    "icon": "icons/anno_1604_2d.png"
+  }
+}

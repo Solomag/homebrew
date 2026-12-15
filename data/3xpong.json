@@ -1,0 +1,26 @@
+{
+  "name": "3XPong",
+  "id": "3xpong",
+  "summary": "Version of Pong for PSP.",
+  "author": "KilleRxElite",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060107",
+      "url": "https://archive.org/download/3-xpong.-7z/3XPong.zip",
+      "published_at": "2006-01-07",
+      "size": 880091,
+      "sha256": "3e83a2bc6e460160adc9fe68c572051d90fd44f4ecbb2ae54254b02da0b8fe70",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/3-xpong.-7z/3XPO00543_00001.jpg"
+    ],
+    "icon": "icons/3xpong.png"
+  }
+}

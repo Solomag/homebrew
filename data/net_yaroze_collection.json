@@ -1,0 +1,26 @@
+{
+  "name": "Net Yaroze Collection",
+  "id": "net_yaroze_collection",
+  "summary": "Collection of PlayStation homebrews, created through the Net Yaroze program.",
+  "author": "Michele Di Somma",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130819",
+      "url": "https://archive.org/download/net-yaroze.-7z/Net%20yaroze.zip",
+      "published_at": "2013-08-19",
+      "size": 41684443,
+      "sha256": "02dcb824817da20789c7c374dd0a5b15e161c41eb427b1058cf36c4ba3f20b24",
+      "eboot_md5": "f192bfd98b83582091fe5ee1ad8cc972"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/net-yaroze.-7z/pic_0001.png"
+    ],
+    "icon": "icons/net_yaroze_collection.png"
+  }
+}

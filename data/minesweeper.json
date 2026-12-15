@@ -1,0 +1,28 @@
+{
+  "name": "Minesweeper",
+  "id": "minesweeper",
+  "summary": "Minesweeper for PSP.",
+  "author": "Jordan Rehn (SG57)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/minesweeper.-7z/Minesweeper.zip",
+      "published_at": "2008-01-01",
+      "size": 228362,
+      "sha256": "fd67a4ac4ee5dde3c1691bc286124bf2a7195cc0d36c23872711fdb71e77d09b",
+      "eboot_md5": "99bdf43a103833cfad727aea337d4691"
+    }
+  ],
+  "tags": [
+    "NEO 2008 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/minesweeper.-7z/MINE01156_00000.jpg"
+    ],
+    "icon": "icons/minesweeper.png"
+  }
+}

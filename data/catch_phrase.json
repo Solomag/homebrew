@@ -1,0 +1,26 @@
+{
+  "name": "Catch Phrase",
+  "id": "catch_phrase",
+  "summary": "Homebrew game for PSP.",
+  "author": "Evhoria, BowenJ",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20101125",
+      "url": "https://archive.org/download/catch-phrase.-7z/Catch%20Phrase.zip",
+      "published_at": "2010-11-25",
+      "size": 2400908,
+      "sha256": "da4bc14e0e992869c306814777e993d46518a2fde18ba213533580a58786c1da",
+      "eboot_md5": "865debeb895062a0431ddaf13468a68f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/catch-phrase.-7z/CATC01126_00000.jpg"
+    ],
+    "icon": "icons/catch_phrase.png"
+  }
+}

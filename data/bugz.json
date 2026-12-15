@@ -1,0 +1,28 @@
+{
+  "name": "Bugz",
+  "id": "bugz",
+  "summary": "Bugz is a puzzle game where players trigger chain reactions to pop bugs across seventeen levels. It includes an online high score table and supports custom MP3 soundtracks.",
+  "author": "David Perry (InsertWittyName)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080319",
+      "url": "https://archive.org/download/bugz.7z/bugz.zip",
+      "published_at": "2008-03-19",
+      "size": 2636948,
+      "sha256": "583f1670ec146432e56b640876934221186204cd8d40be7fa4cf61ebfca5f3e7",
+      "eboot_md5": "cb2769be744ad37a7724e95c9cc1780a"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bugz.7z/BUGZ00440_00003.png"
+    ],
+    "icon": "icons/bugz.png"
+  }
+}

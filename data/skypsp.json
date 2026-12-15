@@ -1,0 +1,28 @@
+{
+  "name": "skyPSP",
+  "id": "skypsp",
+  "summary": "Webcam client for PSP.",
+  "author": "Ben Saraceno (caliFrag)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/skyPSP.7z/skyPSP.zip",
+      "published_at": "2007-01-01",
+      "size": 824401,
+      "sha256": "d3c946db492e979caf0a4f43f21cd3d828d3cff37d2e66a6b8bfe6adf9ff7050",
+      "eboot_md5": "a607c5b50c8309a21a1df82be3ac076c"
+    }
+  ],
+  "tags": [
+    "Go!Cam"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/skyPSP.7z/20210728222001.png"
+    ],
+    "icon": "icons/skypsp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Sonic Avol 3",
+  "id": "sonic_avol_3",
+  "summary": "Fan game for PSP.",
+  "author": "Xodiac21",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060401",
+      "url": "https://archive.org/download/sonic-avol-3.7z/Sonic%20Avol%203.zip",
+      "published_at": "2006-04-01",
+      "size": 1650686,
+      "sha256": "536cd50af108655dc2c5d845b280b5903ab823151c035b14e31957d04cb3520e",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sonic-avol-3.7z/LUAP01126_00001.jpg"
+    ],
+    "icon": "icons/sonic_avol_3.png"
+  }
+}

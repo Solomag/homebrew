@@ -1,0 +1,26 @@
+{
+  "name": "PSP Bop It Extreme",
+  "id": "psp_bop_it_extreme",
+  "summary": "Soundbox app for PSP.",
+  "author": "ktix007",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090408",
+      "url": "https://archive.org/download/pspbopit-extremeesp.-7z/PSPBopitEXTREMEesp.zip",
+      "published_at": "2009-04-08",
+      "size": 1837855,
+      "sha256": "c9df4b5b71f4a08bae8a49d7e246c0e3cbf187914f0d646f4806b4a30f53f099",
+      "eboot_md5": "e70e2372f10304060ccc00692e54e8d0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspbopit-extremeesp.-7z/BOP%2000869_00000.png"
+    ],
+    "icon": "icons/psp_bop_it_extreme.png"
+  }
+}

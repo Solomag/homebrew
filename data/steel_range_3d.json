@@ -1,0 +1,26 @@
+{
+  "name": "Steel Range 3D",
+  "id": "steel_range_3d",
+  "summary": "First-person shooting range game with multiple modes, weapons, and maps.",
+  "author": "kfirkreshtino-lgtm",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20260726",
+      "url": "https://archive.org/download/range-3-d/RANGE3D.zip",
+      "published_at": "2026-07-26",
+      "size": 1919312,
+      "sha256": "7fd6da71658f411ba2ef90356aebf93ae270a88c81ef6a872cd131898fd304c6",
+      "eboot_md5": "a8a50535e7a0f20dd3d5a873865a8165"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/range-3-d/RANG00484_00000.png"
+    ],
+    "icon": "icons/steel_range_3d.png"
+  }
+}

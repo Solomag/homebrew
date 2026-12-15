@@ -1,0 +1,26 @@
+{
+  "name": "Showsprite",
+  "id": "showsprite",
+  "summary": "This game was created to abide the following restrictions: make a game in Lua in &lt;4k with no external files or graphics.",
+  "author": "HardHat",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070924",
+      "url": "https://archive.org/download/showsprite.7z/showsprite.zip",
+      "published_at": "2007-09-24",
+      "size": 390241,
+      "sha256": "50fa0ae79a13c7fef86e26f5f0a25aa304e354fe083683deaf4ce9894fc1cf84",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/showsprite.7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/showsprite.png"
+  }
+}

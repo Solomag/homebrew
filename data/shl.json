@@ -1,0 +1,26 @@
+{
+  "name": "SHL",
+  "id": "shl",
+  "summary": "UI shell for PSP.",
+  "author": "sony psp player",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070526",
+      "url": "https://archive.org/download/shl-en.7z/shl-en.zip",
+      "published_at": "2007-05-26",
+      "size": 1293719,
+      "sha256": "04349772a0400258f4b4f4de6f4b8f5f774bdfa477383f63b3c8bad6cfd9dc49",
+      "eboot_md5": "ed7a255c2a6da7bc05c29b98fe432297"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/shl-en.7z/SHLH00327_00000.png"
+    ],
+    "icon": "icons/shl.png"
+  }
+}

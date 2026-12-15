@@ -1,0 +1,30 @@
+{
+  "name": "Yume Miru Kusuri PSP",
+  "id": "yume_miru_kusuri_psp",
+  "summary": "PSP port of the visual novel for PC. Data files from the original game are required.",
+  "author": "soywiz (Tales Translations)",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/yumemirukusuri.7z/yumemirukusuri.zip",
+      "published_at": "2009-01-01",
+      "size": 54775229,
+      "sha256": "042763bd82817175383db2e9c4c866bfecc84adf190b277b34e90b2261d9991c",
+      "eboot_md5": "e2b7a48ce7cf6095020029aa2a7707a0"
+    }
+  ],
+  "tags": [
+    "visual novel",
+    "game data required",
+    "NSFW"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/yumemirukusuri.7z/YUME01568_00000.png"
+    ],
+    "icon": "icons/yume_miru_kusuri_psp.png"
+  }
+}

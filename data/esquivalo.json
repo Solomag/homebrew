@@ -1,0 +1,26 @@
+{
+  "name": "Esquivalo",
+  "id": "esquivalo",
+  "summary": "Homebrew game for PSP.",
+  "author": "Dioni0396, PSPrekiem",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110524",
+      "url": "https://archive.org/download/esquivalo.-7z/Esquivalo%21.zip",
+      "published_at": "2011-05-24",
+      "size": 2640908,
+      "sha256": "59ca0e5d52df7c9ee6743f7bf3b3b609defd45e8c4a796e46bea5c676af0838e",
+      "eboot_md5": "0025643ae40b16b166bf597f93e8aada"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/esquivalo.-7z/ESQU00986_00000.jpg"
+    ],
+    "icon": "icons/esquivalo.png"
+  }
+}

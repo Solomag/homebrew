@@ -1,0 +1,26 @@
+{
+  "name": "Buzz para PSP",
+  "id": "buzz_para_psp",
+  "summary": "Quiz game for PSP.",
+  "author": "Jose M Corral Martin",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080429",
+      "url": "https://archive.org/download/buss-para-psp.-7z/BussParaPSP.zip",
+      "published_at": "2008-04-29",
+      "size": 32704372,
+      "sha256": "e1dff3317b7cd136cca088dd3aa3f50d5e1dc19d6cdbbceed4999df61e425218",
+      "eboot_md5": "a7fe53ec3b26a8fb0b4e53cd9df8ebaa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/buss-para-psp.-7z/BUSS01044_00000.jpg"
+    ],
+    "icon": "icons/buzz_para_psp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "HaloPSP",
+  "id": "halopsp",
+  "summary": "Halo fan game running on the Doom engine.",
+  "author": "persish1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120409",
+      "url": "https://archive.org/download/halopsp/halopsp.zip",
+      "published_at": "2012-04-09",
+      "size": 10633214,
+      "sha256": "eff8f5ecfc2c0ee08f530ac0c8a90f74085805a8919f64c9e88806767a572881",
+      "eboot_md5": "2cd233642a0cdb9d2487680e90705b95"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/halopsp/HALO00420_00000.png"
+    ],
+    "icon": "icons/halopsp.png"
+  }
+}

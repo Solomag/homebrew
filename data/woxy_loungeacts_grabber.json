@@ -1,0 +1,26 @@
+{
+  "name": "Woxy Loungeacts Grabber",
+  "id": "woxy_loungeacts_grabber",
+  "summary": "Homebrew app for PSP.",
+  "author": "ModSyn",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060104",
+      "url": "https://archive.org/download/woxy-lounge.-7z/WoxyLounge.zip",
+      "published_at": "2006-01-04",
+      "size": 1226262,
+      "sha256": "bf51426c64608773c939a325c09974d770dc8c8bd350434989e2ccbdb8014057",
+      "eboot_md5": "c0d08566a40e0fd05831e49569020862"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/woxy-lounge.-7z/20210731031902.png"
+    ],
+    "icon": "icons/woxy_loungeacts_grabber.png"
+  }
+}

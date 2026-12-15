@@ -1,0 +1,26 @@
+{
+  "name": "Graph",
+  "id": "graph",
+  "summary": "Homebrew game for PSP.",
+  "author": "MTN",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090904",
+      "url": "https://archive.org/download/graph.-7z/GRAPH.zip",
+      "published_at": "2009-09-04",
+      "size": 282611,
+      "sha256": "30de9339ace19e4d8e6e976b277770a360a462ff8b9674b3707fbefb8b2e9fbf",
+      "eboot_md5": "2a36092b3a59313b639e8403a9d84740"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/graph.-7z/snap.png"
+    ],
+    "icon": "icons/graph.png"
+  }
+}

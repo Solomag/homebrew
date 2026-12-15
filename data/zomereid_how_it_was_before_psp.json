@@ -1,0 +1,28 @@
+{
+  "name": "Zomereid How it Was Before PSP",
+  "id": "zomereid_how_it_was_before_psp",
+  "summary": "Visual novel for PSP.",
+  "author": "Semiror_78",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20230902",
+      "url": "https://archive.org/download/zomereid-hiwb/Zomereid%20HIWB.zip",
+      "published_at": "2023-09-02",
+      "size": 23296830,
+      "sha256": "75cd9295f708f0e46413a2e26fb1fffd8a6d77a8c2bfb16c779c68571161fdd0",
+      "eboot_md5": "84875d842bf23d53c85783206adef44e"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/zomereid-hiwb/ZOME01161_00000.png"
+    ],
+    "icon": "icons/zomereid_how_it_was_before_psp.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "The Answer",
+  "id": "the_answer",
+  "summary": "Visual novel ported to PSP.",
+  "author": "4LS",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130712",
+      "url": "https://archive.org/download/the_answer.7z/the_answer.zip",
+      "published_at": "2013-07-12",
+      "size": 10448760,
+      "sha256": "373f65c1b299b19dc5a29ca4f3c2ebb9f2873d0c41aa5bc1625aceade53cbdef",
+      "eboot_md5": "ddb1ea86cc2e82ad19fa1fcae3dbd76d"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the_answer.7z/RENP00715_00000.jpg"
+    ],
+    "icon": "icons/the_answer.png"
+  }
+}

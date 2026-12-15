@@ -1,0 +1,26 @@
+{
+  "name": "Remonics",
+  "id": "remonics",
+  "summary": "Memo/notepad app for the PSP where users create, name, and edit text memos through an on-screen keyboard.",
+  "author": "Branin, Lmelior",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060823",
+      "url": "https://archive.org/download/remonics-v-1-1.7z/RemonicsV1_1.zip",
+      "published_at": "2006-08-23",
+      "size": 1888090,
+      "sha256": "975d4ec1f0e6fe2fe17657b59df7715d2497ef36e57d78195cfa86297101cf0c",
+      "eboot_md5": "ee22c8f515a1412f6a57d0447c2afac9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/remonics-v-1-1.7z/REMO01111_00002.png"
+    ],
+    "icon": "icons/remonics.png"
+  }
+}

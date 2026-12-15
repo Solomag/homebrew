@@ -1,0 +1,28 @@
+{
+  "name": "JAZT - Just Another Zombie Tale",
+  "id": "jazt_-_just_another_zombie_tale",
+  "summary": "Homebrew game for PSP.",
+  "author": "catadevelop",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090905",
+      "url": "https://archive.org/download/jatz.-7z/JATZ.zip",
+      "published_at": "2009-09-05",
+      "size": 7194138,
+      "sha256": "e2aaf31ea87dbffea63bf4ba7db5e0dd976aa982fe3082602b5c541204b0bd04",
+      "eboot_md5": "1131f56bf11844bcba4d1ac4c5ad32b5"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jatz.-7z/JATZ00313_00002.jpg"
+    ],
+    "icon": "icons/jazt_-_just_another_zombie_tale.png"
+  }
+}

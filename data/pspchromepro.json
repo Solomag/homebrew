@@ -1,0 +1,26 @@
+{
+  "name": "PSPChromePro",
+  "id": "pspchromepro",
+  "summary": "Homebrew app for PSP.",
+  "author": "Applelo, Samir88nasri",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20120517",
+      "url": "https://archive.org/download/pspchrome-pro.-7z/PSPChromePro.zip",
+      "published_at": "2012-05-17",
+      "size": 8938334,
+      "sha256": "8dac48016c96d6c657602060a9b3c6d16aa0103155759e3e616fba9aaae59b71",
+      "eboot_md5": "3a56f6882f2c6c6c326ff7b78923d878"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspchrome-pro.-7z/PSPC01154_00000.png"
+    ],
+    "icon": "icons/pspchromepro.png"
+  }
+}

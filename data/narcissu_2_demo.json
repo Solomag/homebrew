@@ -1,0 +1,28 @@
+{
+  "name": "Narcissu 2 Demo",
+  "id": "narcissu_2_demo",
+  "summary": "Narcissu: Side 2nd's plot revolves around Setsumi, the heroine from the original visual novel, and the people and circumstances that formed her into the character presented in the first game. She will share the limelight with new characters, including Himeko, Yuka and Chihiro. [From Wikipedia ]",
+  "author": "Stage-nana & Regista & Sekai Project",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060831",
+      "url": "https://archive.org/download/narcissu-2-demo.-7z/narcissu%202%20demo.zip",
+      "published_at": "2006-08-31",
+      "size": 33762417,
+      "sha256": "3fc41672ac2929be79cb303df6d8c30903f69349ae02df27c2dfd642c9655bb7",
+      "eboot_md5": "d92a05c2fd3184ef910caf927f2d126b"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/narcissu-2-demo.-7z/NARC01407_00002.png"
+    ],
+    "icon": "icons/narcissu_2_demo.png"
+  }
+}

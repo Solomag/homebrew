@@ -1,0 +1,26 @@
+{
+  "name": "Block Jumps",
+  "id": "block_jumps",
+  "summary": "Homebrew game for PSP.",
+  "author": "Zasisem",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111112",
+      "url": "https://archive.org/download/jumps.-7z/Jumps.zip",
+      "published_at": "2011-11-12",
+      "size": 1574454,
+      "sha256": "5fcab3131954d95234c6d16c1e2bee168693a5aaa9f9012ea65762c07b88bea1",
+      "eboot_md5": "8e976e3897822d7205fe66028b9e77d1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jumps.-7z/JUMP00527_00002.png"
+    ],
+    "icon": "icons/block_jumps.png"
+  }
+}

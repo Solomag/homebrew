@@ -1,0 +1,26 @@
+{
+  "name": "Allumettes",
+  "id": "allumettes",
+  "summary": "Homebrew game for PSP.",
+  "author": "Arthur42asse",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110822",
+      "url": "https://archive.org/download/psp-allumettes.-7z/PSP%20Allumettes.zip",
+      "published_at": "2011-08-22",
+      "size": 1685389,
+      "sha256": "9661a9fae1252abacf8b78c0dc56e82ecf1a4573ca97381764c523f96b5909dd",
+      "eboot_md5": "a37d790faca3ffbf05e564a1c96752f0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-allumettes.-7z/PSP%2001331_00000.jpg"
+    ],
+    "icon": "icons/allumettes.png"
+  }
+}

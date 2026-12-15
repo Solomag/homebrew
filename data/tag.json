@@ -1,0 +1,26 @@
+{
+  "name": "Tag",
+  "id": "tag",
+  "summary": "Simple two-player game of tag played on a single PSP. Player One uses the D-pad, while Player Two uses the face buttons.",
+  "author": "Adam Metcalf (Gamblore)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20050824",
+      "url": "https://archive.org/download/tag.7z/tag.zip",
+      "published_at": "2005-08-24",
+      "size": 38740,
+      "sha256": "5f736d0f0d84c288480354a9a5864b20a82e24c58248265335eef9c330a59421",
+      "eboot_md5": "1d204cf15949179884d2b7d077a00959"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tag.7z/TAGH00316_00000.png"
+    ],
+    "icon": "icons/tag.png"
+  }
+}

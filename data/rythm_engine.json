@@ -1,0 +1,28 @@
+{
+  "name": "Rythm Engine",
+  "id": "rythm_engine",
+  "summary": "Homebrew game for PSP.",
+  "author": "Brick",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/rythm-engine-rbm.-7z/RythmEngineRBM.zip",
+      "published_at": "2008-01-01",
+      "size": 26611933,
+      "sha256": "f2c6ef13c7303ca81f8bc01f2cf36e555bddccc725811afb52b493889a21362d",
+      "eboot_md5": "a1ff98c36773cc09afc8235c75ec73f8"
+    }
+  ],
+  "tags": [
+    "Homebrew Idol (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rythm-engine-rbm.-7z/RYTH01355_00000.jpg"
+    ],
+    "icon": "icons/rythm_engine.png"
+  }
+}

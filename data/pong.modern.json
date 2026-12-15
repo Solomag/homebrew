@@ -1,0 +1,26 @@
+{
+  "name": "Pong.Modern",
+  "id": "pong.modern",
+  "summary": "Pong for PSP",
+  "author": "Daniel Chan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080831",
+      "url": "https://archive.org/download/pong.MODERN.7z/pong.MODERN.zip",
+      "published_at": "2008-08-31",
+      "size": 8902062,
+      "sha256": "a301444c88dcd79eb06f7dcb520e3050481a4cdb89129159b92b62d9e7b3e81b",
+      "eboot_md5": "9d3807cd199c7d53553554856eec92a4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pong.MODERN.7z/PONG00935_00001.png"
+    ],
+    "icon": "icons/pong.modern.png"
+  }
+}

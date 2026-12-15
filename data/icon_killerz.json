@@ -1,0 +1,26 @@
+{
+  "name": "Icon KillerZ",
+  "id": "icon_killerz",
+  "summary": "PSP Dungeons mod.",
+  "author": "VettaCossX",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080118",
+      "url": "https://archive.org/download/dungeons.-7z_202103/Dungeons.zip",
+      "published_at": "2008-01-18",
+      "size": 14806933,
+      "sha256": "d3e0ebc9b0448e5d70d0519eedebe374165f30baf2e549356f5ef73d9ed9a9f3",
+      "eboot_md5": "0a2c9fdf076c82fef2e16a1489416f25"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dungeons.-7z_202103/DUNG00835_00000.jpg"
+    ],
+    "icon": "icons/icon_killerz.png"
+  }
+}

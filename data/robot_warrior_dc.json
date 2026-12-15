@@ -1,0 +1,26 @@
+{
+  "name": "Robot Warrior DC",
+  "id": "robot_warrior_dc",
+  "summary": "Homebrew game for PSP.",
+  "author": "Thecobra, Waywardson",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080511",
+      "url": "https://archive.org/download/robot-warrior.-7z/RobotWarrior.zip",
+      "published_at": "2008-05-11",
+      "size": 158719,
+      "sha256": "e6f51beb2b4d70476dd25950e4ae33d59cbad9a1170b51baa1915ec2777d3b6d",
+      "eboot_md5": "bcee3f30e8a69cb57797d0fe3d149fc0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/robot-warrior.-7z/ROBO01260_00000.png"
+    ],
+    "icon": "icons/robot_warrior_dc.png"
+  }
+}

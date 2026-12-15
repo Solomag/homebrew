@@ -1,0 +1,26 @@
+{
+  "name": "Super Mario Power Coins",
+  "id": "super_mario_power_coins",
+  "summary": "Homebrew game for PSP.",
+  "author": "Xandu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061230",
+      "url": "https://archive.org/download/smpc-psp.-7z/SMPC.zip",
+      "published_at": "2006-12-30",
+      "size": 3775171,
+      "sha256": "94f5951af19a9cac1238797a74d4ab3a3f3f39ff91061caa3f0d21f54cfaea73",
+      "eboot_md5": "257ca860a1935313520c56101bfc469e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smpc-psp.-7z/snap000.bmp.png"
+    ],
+    "icon": "icons/super_mario_power_coins.png"
+  }
+}

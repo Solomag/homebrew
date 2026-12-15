@@ -1,0 +1,26 @@
+{
+  "name": "FNaF Sister Location: Custom Night PSP",
+  "id": "fnaf_sister_location_custom_night_psp",
+  "summary": "A remake of the sister location custom night for the Sony PSP written in c++. Currently, not all features are implemented (due to limited time for the game jam) but the game is playable and fun! Expect a few bugs and crashes (please report them here) Notes: A 3ds port will be developed soon! The code will be made open source! It will not work on a psp 1000 Controls: Cross (X) = Interact on the cams, click on bonnet, confirm R trigger (right shoulder button) = Open cam tablet DPAD Left = Move to the next cam on the left, select character in custom night. DPAD Right = Move to the next cam on the right, select character in custom night. DPAD Down = Decrease the character's level in the custom night menu. DPAD UP = Increase the character's level in the custom night menu. Square = Open/close left door Circle = Open/close right door Triangle = Open/close vent",
+  "author": "technicaljicama",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20230801",
+      "url": "https://archive.org/download/fnafsl_psp/FNAFSL103.zip",
+      "published_at": "2023-08-01",
+      "size": 10843821,
+      "sha256": "7c78e445bafa03893d60c8bd1a7e3ab5860bde4d5918fcea7d2f1927bba6b7a5",
+      "eboot_md5": "0450e86807329580170ec751f028ce69"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fnafsl_psp/FNAFSL.jpg"
+    ],
+    "icon": "icons/fnaf_sister_location_custom_night_psp.png"
+  }
+}

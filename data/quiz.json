@@ -1,0 +1,26 @@
+{
+  "name": "Quiz",
+  "id": "quiz",
+  "summary": "Quiz app for PSP.",
+  "author": "PSPfreak Dev Team",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081102",
+      "url": "https://archive.org/download/quiz.-7z/QUIZ.zip",
+      "published_at": "2008-11-02",
+      "size": 1031178,
+      "sha256": "b527b976636b299da9f12b1f023b45e98838730e986a4a98854df58ac5f055ec",
+      "eboot_md5": "4845f8c1f3c1930c373075ec64809720"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quiz.-7z/QUIZ00329_00000.jpg"
+    ],
+    "icon": "icons/quiz.png"
+  }
+}

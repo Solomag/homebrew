@@ -1,0 +1,28 @@
+{
+  "name": "Punani",
+  "id": "punani",
+  "summary": "Eboot editor for PSP.",
+  "author": "hallo007",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/punani.-7z/PUNANI.zip",
+      "published_at": "2007-01-01",
+      "size": 620880,
+      "sha256": "7ec111135a4cc0380274f97a96fbb755d277f00d7f0dca125f4ec75553d4e15b",
+      "eboot_md5": "744a07c36bb77907d38690a26f0c8a90"
+    }
+  ],
+  "tags": [
+    "NEO Spring Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/punani.-7z/pic_0001.png"
+    ],
+    "icon": "icons/punani.png"
+  }
+}

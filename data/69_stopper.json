@@ -1,0 +1,26 @@
+{
+  "name": "69 Stopper",
+  "id": "69_stopper",
+  "summary": "Homebrew game for PSP.",
+  "author": "Jordan Rehn (SG57)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/stopper_69_with_source.7z/stopper_69_with_source.zip",
+      "published_at": "2006-01-01",
+      "size": 705569,
+      "sha256": "b0b233159382d6c033d9a992a7513850e0cc8a2ff2d3c2777976fbf147b35bd0",
+      "eboot_md5": "81211d16ea4daf4245dfea0ad9468556"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/stopper_69_with_source.7z/STOP02278_00002.jpg"
+    ],
+    "icon": "icons/69_stopper.png"
+  }
+}

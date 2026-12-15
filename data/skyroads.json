@@ -1,0 +1,26 @@
+{
+  "name": "SkyRoads",
+  "id": "skyroads",
+  "summary": "3D game for PSP.",
+  "author": "Martijn Gerkes (zeroZshadow)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081203",
+      "url": "https://archive.org/download/sky-roads.-7z/SkyRoads.zip",
+      "published_at": "2008-12-03",
+      "size": 330022,
+      "sha256": "4ce3a8abfbcde8ef87b276ad76a21a5c377cbe064ffb0a04d1c816f3f0f88397",
+      "eboot_md5": "bf6298ff90f532469c016922b995ebcd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sky-roads.-7z/SKYR00816_00000.jpg"
+    ],
+    "icon": "icons/skyroads.png"
+  }
+}

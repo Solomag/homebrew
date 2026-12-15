@@ -1,0 +1,28 @@
+{
+  "name": "AsterSpace3D",
+  "id": "asterspace3d",
+  "summary": "3D homebrew game for PSP.",
+  "author": "PSPflashsystem",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090323",
+      "url": "https://archive.org/download/asterSpace3D.7z/asterSpace3D.zip",
+      "published_at": "2009-03-23",
+      "size": 2146791,
+      "sha256": "53c1e8e1d810007ca2a7e5c3a17f93902e059712e4bf67b90bc01f9faa3a13b4",
+      "eboot_md5": "0bc87b6975df4610250a8ab9cd8c2294"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/asterSpace3D.7z/20210725025414.png"
+    ],
+    "icon": "icons/asterspace3d.png"
+  }
+}

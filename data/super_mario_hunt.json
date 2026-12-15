@@ -1,0 +1,26 @@
+{
+  "name": "Super Mario Hunt",
+  "id": "super_mario_hunt",
+  "summary": "Fan game for PSP.",
+  "author": "Sp3ct0r",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080102",
+      "url": "https://archive.org/download/super-mario-hunt.-7z/Super%20Mario%20Hunt.zip",
+      "published_at": "2008-01-02",
+      "size": 2645271,
+      "sha256": "c3a271f3fa7469b34391d8386a9b67229a4d1a0134d869bd40229d10f1521c7d",
+      "eboot_md5": "fad9c9067e9ec239d4e1b0caab2ceba4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/super-mario-hunt.-7z/pic_0000.png"
+    ],
+    "icon": "icons/super_mario_hunt.png"
+  }
+}

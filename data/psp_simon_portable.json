@@ -1,0 +1,28 @@
+{
+  "name": "PSP Simon Portable",
+  "id": "psp_simon_portable",
+  "summary": "Version of thememory game Simon. Players repeat generated color patterns using the PSP's face buttons, which are mapped to match the game's traditional colors.",
+  "author": "saulotmalo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070414",
+      "url": "https://archive.org/download/simon.7z/simon.zip",
+      "published_at": "2007-04-14",
+      "size": 2472267,
+      "sha256": "5d133b9927e4e6fe1abcb28fcec44f0e71d7636e731dd86e5d6d2e4cf81c2af6",
+      "eboot_md5": "e708a89eede351c4e3f55fe88f59038a"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/simon.7z/SIMO00550_00001.jpg"
+    ],
+    "icon": "icons/psp_simon_portable.png"
+  }
+}

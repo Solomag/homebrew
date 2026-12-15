@@ -1,0 +1,28 @@
+{
+  "name": "Republic of Zombies",
+  "id": "republic_of_zombies",
+  "summary": "3D homebrew game for PSP.",
+  "author": "Oby1Chick",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100913",
+      "url": "https://archive.org/download/republicof-zombies-vinicial-cfplus-en.-7z/ROZ.zip",
+      "published_at": "2010-09-13",
+      "size": 12588254,
+      "sha256": "be4715d64acdcfa8b0287908607382770ae16e177d1fe0f64bc80aede58f8475",
+      "eboot_md5": "44cfe5b88c69f3a787ea87debaa13404"
+    }
+  ],
+  "tags": [
+    "Homebrew Idol 3 (2010)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/republicof-zombies-vinicial-cfplus-en.-7z/ROZH00251_00001.png"
+    ],
+    "icon": "icons/republic_of_zombies.png"
+  }
+}

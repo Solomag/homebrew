@@ -1,0 +1,28 @@
+{
+  "name": "Save The Sun",
+  "id": "save_the_sun",
+  "summary": "Dodging game for PSP.",
+  "author": "Orezero",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/save-the-sunsigned.-7z/Save_The_Sun%28signed%29.zip",
+      "published_at": "2011-01-01",
+      "size": 9222451,
+      "sha256": "03e7ff37aefda4a3b400223a02ed7ac5073ceb564d2668526609b092e6435cdd",
+      "eboot_md5": "28894e894c86142c67c658aab37d7e97"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/save-the-sunsigned.-7z/pic_0001.png"
+    ],
+    "icon": "icons/save_the_sun.png"
+  }
+}

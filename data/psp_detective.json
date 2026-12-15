@@ -1,0 +1,26 @@
+{
+  "name": "PSP Detective",
+  "id": "psp_detective",
+  "summary": "Tool to display system information about the PSP.",
+  "author": "galaxyhaxz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20220301",
+      "url": "https://archive.org/download/psp-detect/psp-detect-20220301.zip",
+      "published_at": "2022-03-01",
+      "size": 70555,
+      "sha256": "9c19a72d60d63e4c1f7a79d10408f56ffaebb9168becb7da17d48a775e29ab9b",
+      "eboot_md5": "9bc81031c07725f833c521f325c7ad44"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-detect/pic_0000.jpg"
+    ],
+    "icon": "icons/psp_detective.png"
+  }
+}

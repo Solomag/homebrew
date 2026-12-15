@@ -1,0 +1,28 @@
+{
+  "name": "Mario Machine Fruits",
+  "id": "mario_machine_fruits",
+  "summary": "Homebrew game for PSP.",
+  "author": "zombieSkull",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130705",
+      "url": "https://archive.org/download/mario-fruits.-7z/MarioFruits.zip",
+      "published_at": "2013-07-05",
+      "size": 1736998,
+      "sha256": "c778cf4379064bc3994e90648c6f29c8dcaf1bb2d6c7897f8e41dd9fa9f804d6",
+      "eboot_md5": "f2e88f5eebb4df208141ac4f81d70135"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mario-fruits.-7z/MARI01141_00000.jpg"
+    ],
+    "icon": "icons/mario_machine_fruits.png"
+  }
+}

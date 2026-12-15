@@ -1,0 +1,26 @@
+{
+  "name": "Medium",
+  "id": "medium",
+  "summary": "Number-guessing homebrew game for PSP.",
+  "author": "Zouzzz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20201117",
+      "url": "https://archive.org/download/medium_202203/Magie.zip",
+      "published_at": "2020-11-17",
+      "size": 1465485,
+      "sha256": "6a6945d906fe58e0584e4da262e4aae523fd569ca26e4de2c52d829c436feaa9",
+      "eboot_md5": "769fb9735a7c6f1c747a17cbfa63355d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/medium_202203/snap.png"
+    ],
+    "icon": "icons/medium.png"
+  }
+}

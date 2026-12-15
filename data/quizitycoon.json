@@ -1,0 +1,26 @@
+{
+  "name": "QuiziTycoon",
+  "id": "quizitycoon",
+  "summary": "Quiz game for PSP.",
+  "author": "Supermagicien",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100113",
+      "url": "https://archive.org/download/quizi-tycoon.-7z/QuiziTycoon.zip",
+      "published_at": "2010-01-13",
+      "size": 3814213,
+      "sha256": "7f0c11cfdd5934ae385a3240d22fa548aa49821695e7ca509836e1b51654a077",
+      "eboot_md5": "fe8844f85a6989cf3552864d9c054b7d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quizi-tycoon.-7z/QUIZ01166_00000.jpg"
+    ],
+    "icon": "icons/quizitycoon.png"
+  }
+}

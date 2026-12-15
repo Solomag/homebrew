@@ -1,0 +1,28 @@
+{
+  "name": "Spacial Warfare",
+  "id": "spacial_warfare",
+  "summary": "Shoot 'em up for PSP.",
+  "author": "Team HnR",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110828",
+      "url": "https://archive.org/download/special-warfare.-7z/Special%20Warfare.zip",
+      "published_at": "2011-08-28",
+      "size": 2135743,
+      "sha256": "7856d801dd565b93f681481672a671bc363782beba8f81d2ea7c3867a33879b0",
+      "eboot_md5": "1f72bdcd49dc4e9daddf69f94f01c729"
+    }
+  ],
+  "tags": [
+    "NEO Retro Coding Compo 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/special-warfare.-7z/SPEC01449_00000.jpg"
+    ],
+    "icon": "icons/spacial_warfare.png"
+  }
+}

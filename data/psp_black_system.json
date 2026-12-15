@@ -1,0 +1,26 @@
+{
+  "name": "PSP Black System",
+  "id": "psp_black_system",
+  "summary": "Homebrew app for PSP.",
+  "author": "JJ_94",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090614",
+      "url": "https://archive.org/download/pspblack.7z/pspblack.zip",
+      "published_at": "2009-06-14",
+      "size": 2394144,
+      "sha256": "09a18144a42c1dead933092235d204e9e50e107e78a0083d4751ab3bf62ba2ce",
+      "eboot_md5": "60c35ecfc7b1f801347a2f2e27520a22"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspblack.7z/PSPB00848_00000.jpg"
+    ],
+    "icon": "icons/psp_black_system.png"
+  }
+}

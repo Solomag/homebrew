@@ -1,0 +1,26 @@
+{
+  "name": "Peter Student PSP",
+  "id": "peter_student_psp",
+  "summary": "A little platformer made for PSP using the QuickGame API",
+  "author": "MavikBow",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20230831",
+      "url": "https://archive.org/download/peter-student-psp/Peter-Student-PSP.zip",
+      "published_at": "2023-08-31",
+      "size": 354357,
+      "sha256": "3624977b741ed499f6ca99de8467530f73b2bb81e91bebee939a606e05e388c0",
+      "eboot_md5": "fa8ac0bec32467b1a7fe22e4decb83c8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/peter-student-psp/PETE01588_00000.png"
+    ],
+    "icon": "icons/peter_student_psp.png"
+  }
+}

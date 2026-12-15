@@ -1,0 +1,26 @@
+{
+  "name": "Portable Meditation Engine",
+  "id": "portable_meditation_engine",
+  "summary": "Homebrew application for PSP.",
+  "author": "Psilocybeing",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060502",
+      "url": "https://archive.org/download/pme-0205.7z/PME_0205.zip",
+      "published_at": "2006-05-02",
+      "size": 421061,
+      "sha256": "2253382246a9aee96cd5e0e93eacc7628e0f6fa829e23424ac5697bf81c40660",
+      "eboot_md5": "2d85f2821c25902b9a53ce3db1fc810d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pme-0205.7z/PMEH00322_00000.jpg"
+    ],
+    "icon": "icons/portable_meditation_engine.png"
+  }
+}

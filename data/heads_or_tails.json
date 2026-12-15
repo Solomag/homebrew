@@ -1,0 +1,26 @@
+{
+  "name": "Heads or Tails",
+  "id": "heads_or_tails",
+  "summary": "Homebrew game for PSP.",
+  "author": "x323, playa93",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080510",
+      "url": "https://archive.org/download/pile-ou-face-2.0-en.-7z/Pile_ou_Face_2.0_EN.zip",
+      "published_at": "2008-05-10",
+      "size": 1114808,
+      "sha256": "fca9c8c410586a5931b37f78ad8648379ee0246f93b6fc1293e796aaa6f48989",
+      "eboot_md5": "f565f5a887eae861a251d28d572256e0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pile-ou-face-2.0-en.-7z/PILE01660_00000.png"
+    ],
+    "icon": "icons/heads_or_tails.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "The Magic Number",
+  "id": "the_magic_number",
+  "summary": "Number-guessing game.",
+  "author": "littlevish",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080502",
+      "url": "https://archive.org/download/magic-number.-7z/Magic%20Number.zip",
+      "published_at": "2008-05-02",
+      "size": 2012006,
+      "sha256": "61dd15a08f228b18da49647c8a42fa29bf2d2b5f6a8aca557aad1e91eca68fec",
+      "eboot_md5": "955b4b01c22f69c4c50e7255943ecaab"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/magic-number.-7z/MAGI01098_00000.png"
+    ],
+    "icon": "icons/the_magic_number.png"
+  }
+}

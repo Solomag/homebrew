@@ -1,0 +1,26 @@
+{
+  "name": "Sudoku Solver",
+  "id": "sudoku_solver",
+  "summary": "Sudoku puzzle solver for PSP.",
+  "author": "bigboss, Claudio Mura",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080103",
+      "url": "https://archive.org/download/sudokusolverpsp.7z/sudokusolverpsp.zip",
+      "published_at": "2008-01-03",
+      "size": 759383,
+      "sha256": "db0521634ce5950766b13abc3a1b5ff5c95077ba4cfcb256c5e3452e41839674",
+      "eboot_md5": "de5e69286252aca2b417d2d08597a6d7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sudokusolverpsp.7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/sudoku_solver.png"
+  }
+}

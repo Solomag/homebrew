@@ -1,0 +1,26 @@
+{
+  "name": "Goldfever City",
+  "id": "goldfever_city",
+  "summary": "2D shooter game for PSP.",
+  "author": "Cau'XPROD",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080506",
+      "url": "https://archive.org/download/goldfever.-7z/Goldfever.zip",
+      "published_at": "2008-05-06",
+      "size": 21105005,
+      "sha256": "9e1a98ede1eda6c4b5c00b6ce8bfdcf4e1041cc5e2771d5f0cdd22479e79caba",
+      "eboot_md5": "098af3a3a7580c5a77252b9a2aa8bab5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/goldfever.-7z/GOLD00926_00002.png"
+    ],
+    "icon": "icons/goldfever_city.png"
+  }
+}

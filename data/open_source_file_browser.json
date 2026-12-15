@@ -1,0 +1,26 @@
+{
+  "name": "Open Source File Browser",
+  "id": "open_source_file_browser",
+  "summary": "Homebrew app for PSP.",
+  "author": "Maxence Ardouin",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20081001",
+      "url": "https://archive.org/download/open-browser.-7z/Open%20Browser.zip",
+      "published_at": "2008-10-01",
+      "size": 54770,
+      "sha256": "0fafe3d2e25d24d38d5f9a2b7c306c3d7c970482be92cd2f09dd4edcaf03261d",
+      "eboot_md5": "2b25dada46056c5b76e08b15e6aba23a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/open-browser.-7z/BINH00281_00001.jpg"
+    ],
+    "icon": "icons/open_source_file_browser.png"
+  }
+}

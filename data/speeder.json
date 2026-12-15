@@ -1,0 +1,26 @@
+{
+  "name": "Speeder",
+  "id": "speeder",
+  "summary": "Homebrew game for PSP.",
+  "author": "gibbocool",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061003",
+      "url": "https://archive.org/download/speederbhKh.7z/speederbhKh.zip",
+      "published_at": "2006-10-03",
+      "size": 276327,
+      "sha256": "1c1be63a81d002490608e2c649e38b1099bdf29160fa78e1a4f250953a0db8de",
+      "eboot_md5": "7bb432674c62534e107cc388e68b3919"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/speederbhKh.7z/SPEE00712_00000.jpg"
+    ],
+    "icon": "icons/speeder.png"
+  }
+}

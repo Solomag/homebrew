@@ -1,0 +1,26 @@
+{
+  "name": "Open Source FlashConnect",
+  "id": "open_source_flashconnect",
+  "summary": "Allows access to the flash memory through USB. Improper use of this app can damage your device.",
+  "author": "Chiri_13",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110108",
+      "url": "https://archive.org/download/flash-connect.-7z/FlashConnect.zip",
+      "published_at": "2011-01-08",
+      "size": 64264,
+      "sha256": "30b1490cc18b1ce2f2f83d7cdd7c671e0c0154047309e21dfd6f31020252789b",
+      "eboot_md5": "3ae38430b0ff7dc2ef25a50b4f918bf3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/flash-connect.-7z/20210604091854.png"
+    ],
+    "icon": "icons/open_source_flashconnect.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Mario Fusion",
+  "id": "mario_fusion",
+  "summary": "2D platformer for PSP.",
+  "author": "Zack",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/mario-fusion-nm.-7z/MARIOFUSION_NM.zip",
+      "published_at": "2010-01-01",
+      "size": 9990716,
+      "sha256": "14c20bffd72d1a2823f4cfd4f3e410cc4e7106c11907b2a4a01e8a0755f36f8a",
+      "eboot_md5": "c51d520403a75704273ad60eeff707b6"
+    }
+  ],
+  "tags": [
+    "NEO Retro Coding Compo 2010"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mario-fusion-nm.-7z/MARI01189_00000.png"
+    ],
+    "icon": "icons/mario_fusion.png"
+  }
+}

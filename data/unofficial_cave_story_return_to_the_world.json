@@ -1,0 +1,28 @@
+{
+  "name": "Unofficial Cave Story: Return to the World",
+  "id": "unofficial_cave_story_return_to_the_world",
+  "summary": "Simple homebrew game for PSP.",
+  "author": "Leviadragon",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/un-cave-story-rtws.-7z/UnCave%20StoryRTWS.zip",
+      "published_at": "2008-01-01",
+      "size": 3182704,
+      "sha256": "b1d7278e35dc5c97cd0414714d0186bb8a53e483521c21f42c3eb5e89506d4ca",
+      "eboot_md5": "976ecdccb816904e1f37c7c1038af5b3"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/un-cave-story-rtws.-7z/UNCA01491_00000.jpg"
+    ],
+    "icon": "icons/unofficial_cave_story_return_to_the_world.png"
+  }
+}

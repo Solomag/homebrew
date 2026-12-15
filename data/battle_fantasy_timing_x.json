@@ -1,0 +1,26 @@
+{
+  "name": "Battle Fantasy Timing X",
+  "id": "battle_fantasy_timing_x",
+  "summary": "2D fighting game for PSP.",
+  "author": "Dark_Shark",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/fantasy-battle-timing-x.-7z/Fantasy%20Battle%20-%20Timing%20X.zip",
+      "published_at": "2009-01-01",
+      "size": 5521056,
+      "sha256": "bc7b857cf4e8f68cf9ad474b38f99bb37f6f17f5b15a39a61b9fcab6af7093b7",
+      "eboot_md5": "93d85927b4c7979b6a70ae12a6647f1d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fantasy-battle-timing-x.-7z/FANT02207_00006.png"
+    ],
+    "icon": "icons/battle_fantasy_timing_x.png"
+  }
+}

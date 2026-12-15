@@ -1,0 +1,28 @@
+{
+  "name": "eTiremoonZ",
+  "id": "etiremoonz",
+  "summary": "Homebrew game for PSP.",
+  "author": "Sined95",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20101226",
+      "url": "https://archive.org/download/eTiremoonZ.7z/eTiremoonZ.zip",
+      "published_at": "2010-12-26",
+      "size": 723906,
+      "sha256": "a2e5394a8712af686924fa36683e538d5b0b6e48c6c4439e42973d49ea131ad1",
+      "eboot_md5": "41f79fadf95a287deb1e3c397350231b"
+    }
+  ],
+  "tags": [
+    "XtreamContest Winter 2010/2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/eTiremoonZ.7z/ETIR01036_00000.jpg"
+    ],
+    "icon": "icons/etiremoonz.png"
+  }
+}

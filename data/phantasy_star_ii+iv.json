@@ -1,0 +1,28 @@
+{
+  "name": "Phantasy Star II+IV",
+  "id": "phantasy_star_ii+iv",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "Nick Pizanias",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100223",
+      "url": "https://archive.org/download/phantasy-star-ii-ivdemo.-7z/PhantasyStarII_IVdemo.zip",
+      "published_at": "2010-02-23",
+      "size": 12775889,
+      "sha256": "44452d9f34d8c4f9e6bbe57132b0957d5eba15b7d4cb276b9432afcc04005644",
+      "eboot_md5": "c4b5723a9f656142abfc4179e08b6d04"
+    }
+  ],
+  "tags": [
+    "openBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/phantasy-star-ii-ivdemo.-7z/PHAN02071_00000.jpg"
+    ],
+    "icon": "icons/phantasy_star_ii+iv.png"
+  }
+}

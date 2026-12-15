@@ -1,0 +1,26 @@
+{
+  "name": "Phyalgeom Aid",
+  "id": "phyalgeom_aid",
+  "summary": "Homebrew app for PSP.",
+  "author": "Mr305",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/phyalgeom-aidv-1-caveman.-7z/Phyalgeom_Aidv1Caveman.zip",
+      "published_at": "2007-01-01",
+      "size": 1516548,
+      "sha256": "ee8cfcc264b7498a90e8ee430fdae51792751d28b9a4fc66f99ad6b285f317fa",
+      "eboot_md5": "a5db712e092fec417ccfed161bd88851"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/phyalgeom-aidv-1-caveman.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/phyalgeom_aid.png"
+  }
+}

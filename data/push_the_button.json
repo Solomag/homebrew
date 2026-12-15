@@ -1,0 +1,26 @@
+{
+  "name": "Push The Button",
+  "id": "push_the_button",
+  "summary": "Simple button-pressing homebrew game for the PSP.",
+  "author": "Basfreak",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080106",
+      "url": "https://archive.org/download/ptb.-7z/PTB.zip",
+      "published_at": "2008-01-06",
+      "size": 4445116,
+      "sha256": "58d4a8fb4ca310c098cccbde5d8060681867cfba6218eac1de36c8e934800e80",
+      "eboot_md5": "07113e24a2740ecfb0d9f2863f6d2b16"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ptb.-7z/PTBH00230_00002.png"
+    ],
+    "icon": "icons/push_the_button.png"
+  }
+}

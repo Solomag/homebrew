@@ -1,0 +1,26 @@
+{
+  "name": "Rush Hour",
+  "id": "rush_hour",
+  "summary": "Homebrew game for PSP.",
+  "author": "Crazy Coder",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060909",
+      "url": "https://archive.org/download/rush.-7z/Rush.zip",
+      "published_at": "2006-09-09",
+      "size": 2746577,
+      "sha256": "cc6753de4c832e7f8243c53653cfe13a13be1418375054ea73bd2be52fa4b72e",
+      "eboot_md5": "89347dfc201d15b693246964ea57b2c7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rush.-7z/RUSH00418_00001.jpg"
+    ],
+    "icon": "icons/rush_hour.png"
+  }
+}

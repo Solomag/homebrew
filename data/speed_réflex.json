@@ -1,0 +1,26 @@
+{
+  "name": "Speed R\u00e9flex",
+  "id": "speed_r\u00e9flex",
+  "summary": "Homebrew game for PSP.",
+  "author": "Stewart06, Skity",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070502",
+      "url": "https://archive.org/download/speed-reflexv-2.5.7z/SpeedReflexv2.5.zip",
+      "published_at": "2007-05-02",
+      "size": 7850318,
+      "sha256": "4a29c55d85e2bab15dbd05bc598db8ba51d212277a56a3cb0c0436186ab85bcb",
+      "eboot_md5": "d0bb1fd4608112b45bb5f027be4ccc7b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/speed-reflexv-2.5.7z/SPEE01378_00001.jpg"
+    ],
+    "icon": "icons/speed_r\u00e9flex.png"
+  }
+}

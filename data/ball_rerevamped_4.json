@@ -1,0 +1,26 @@
+{
+  "name": "Ball ReRevamped 4",
+  "id": "ball_rerevamped_4",
+  "summary": "Version of the Flash game Ball Revamped 4, programmed in Lua.",
+  "author": "Nielkie",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/ball-re-revamped-4.7z/Ball%20ReRevamped%204.zip",
+      "published_at": "2008-01-01",
+      "size": 4073115,
+      "sha256": "139f81ebddc5321e5ce76b8bd0c72e56bf8f41e1315ef86fbf8aad6da8218eef",
+      "eboot_md5": "f7c60bea846c3622559d5f2fd6f18534"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ball-re-revamped-4.7z/BALL01498_00000.jpg"
+    ],
+    "icon": "icons/ball_rerevamped_4.png"
+  }
+}

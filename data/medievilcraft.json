@@ -1,0 +1,26 @@
+{
+  "name": "Medievilcraft",
+  "id": "medievilcraft",
+  "summary": "Mod of Lamecraft, the Minecraft fan game for PSP.",
+  "author": "Me7i",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110718",
+      "url": "https://archive.org/download/lamecraft-medievilcraft.-7z/Lamecraft%20medievilcraft.zip",
+      "published_at": "2011-07-18",
+      "size": 3312976,
+      "sha256": "0ff0ca1d48e7290e246c9561fc85640c68eec6a3097f1a09cb0d2d3e53f0764d",
+      "eboot_md5": "001deaf3e0631cad38ff6e031767864f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lamecraft-medievilcraft.-7z/LAME02318_00001.jpg"
+    ],
+    "icon": "icons/medievilcraft.png"
+  }
+}

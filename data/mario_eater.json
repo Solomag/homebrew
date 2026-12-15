@@ -1,0 +1,26 @@
+{
+  "name": "Mario Eater",
+  "id": "mario_eater",
+  "summary": "Eat the falling Marios.",
+  "author": "Roland Yonaba (SeanPaul223)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080502",
+      "url": "https://archive.org/download/eater.-7z/Eater.zip",
+      "published_at": "2008-05-02",
+      "size": 3544401,
+      "sha256": "66f11453e2c8494d5480013613dfdb390a45ea9a1e9791f90e2fe3768dcf6829",
+      "eboot_md5": "fb1e52503636cbcfaaa4b0d0413e86c9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/eater.-7z/EATE00497_00000.png"
+    ],
+    "icon": "icons/mario_eater.png"
+  }
+}

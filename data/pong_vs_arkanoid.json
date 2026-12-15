@@ -1,0 +1,28 @@
+{
+  "name": "Pong VS Arkanoid",
+  "id": "pong_vs_arkanoid",
+  "summary": "Homebrew game for PSP.",
+  "author": "P22",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/pong-vs-arkanoid.-7z/PONG%20vs%20ARKANOID.zip",
+      "published_at": "2008-01-01",
+      "size": 1683432,
+      "sha256": "502b57f57984c2e025ef9b1e8316eb11749c7fffb1604d256e1fa1602364da8a",
+      "eboot_md5": "7a59c242764c74ee18dff4b15daf3afe"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pong-vs-arkanoid.-7z/EBOO00649_00001.png"
+    ],
+    "icon": "icons/pong_vs_arkanoid.png"
+  }
+}

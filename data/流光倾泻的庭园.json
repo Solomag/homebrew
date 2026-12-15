@@ -1,0 +1,28 @@
+{
+  "name": "\u6d41\u5149\u503e\u6cfb\u7684\u5ead\u56ed",
+  "id": "\u6d41\u5149\u503e\u6cfb\u7684\u5ead\u56ed",
+  "summary": "Homebrew game for PSP.",
+  "author": "love_xiaolu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20091209",
+      "url": "https://archive.org/download/liuguangtingtuan_PSP/liuguangtingtuan_PSP.zip",
+      "published_at": "2009-12-09",
+      "size": 30876473,
+      "sha256": "646be962023d4719e912d392f1e296a028a0c84292e247de0b2010999942b7ec",
+      "eboot_md5": "5656bf061bf2b55ff26f1c0bdb6afffa"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/liuguangtingtuan_PSP/LIUG02072_00001.png"
+    ],
+    "icon": "icons/\u6d41\u5149\u503e\u6cfb\u7684\u5ead\u56ed.png"
+  }
+}

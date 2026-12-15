@@ -1,0 +1,28 @@
+{
+  "name": "TimeShifter",
+  "id": "timeshifter",
+  "summary": "2D homebrew game where players control a particle navigating through fields of hostile entities using a unique time-stopping mechanic. It features two gameplay modes, objective-based navigation and capture-the-flag.",
+  "author": "Akabane87",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/time-shifter-psp.-7z/TimeShifterPSP.zip",
+      "published_at": "2011-01-01",
+      "size": 1997552,
+      "sha256": "fdf74bbcea406feab48b390ad31bc8da01db15e3de98ca4872038cc760e4c135",
+      "eboot_md5": "2e193ba506f2abfd62ef7ffb51644691"
+    }
+  ],
+  "tags": [
+    "XTreamContest Summer 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/time-shifter-psp.-7z/TIME01367_00000.png"
+    ],
+    "icon": "icons/timeshifter.png"
+  }
+}

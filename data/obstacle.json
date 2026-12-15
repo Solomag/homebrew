@@ -1,0 +1,26 @@
+{
+  "name": "Obstacle",
+  "id": "obstacle",
+  "summary": "Simple dodging game for PSP.",
+  "author": "fede94boss",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110906",
+      "url": "https://archive.org/download/obstacle.-7z/OBSTACLE.zip",
+      "published_at": "2011-09-06",
+      "size": 8096950,
+      "sha256": "638d05c1c8a074eb1ede382d247a305f921f61681428bd9ef1ce310d33fbe358",
+      "eboot_md5": "07d3c80937ac78a4e38fcdd1df56014a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/obstacle.-7z/pic_0001.png"
+    ],
+    "icon": "icons/obstacle.png"
+  }
+}

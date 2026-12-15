@@ -1,0 +1,26 @@
+{
+  "name": "Conker Mini",
+  "id": "conker_mini",
+  "summary": "Fan game for PSP.",
+  "author": "pspman16",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061021",
+      "url": "https://archive.org/download/conker-mini.-7z/ConkerMini.zip",
+      "published_at": "2006-10-21",
+      "size": 3922837,
+      "sha256": "0487d14181bf1c4033930bffe4aa870d5cd376801435d32514e7b2cda5e56ac4",
+      "eboot_md5": "fce3e0163b12280b8b49d3f2c0cf6236"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/conker-mini.-7z/pic_0000.png"
+    ],
+    "icon": "icons/conker_mini.png"
+  }
+}

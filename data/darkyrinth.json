@@ -1,0 +1,28 @@
+{
+  "name": "Darkyrinth",
+  "id": "darkyrinth",
+  "summary": "Homebrew game for PSP.",
+  "author": "Nicovideo, Cloos",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070701",
+      "url": "https://archive.org/download/darkyrinth.-7z/Darkyrinth.zip",
+      "published_at": "2007-07-01",
+      "size": 5066990,
+      "sha256": "a8d66f20b72d7f70819db3c92794d8ffc6a7810d6dbf2cbc57bdb33ddbfbd937",
+      "eboot_md5": "d801b75e70f060c886b1f915b6353f47"
+    }
+  ],
+  "tags": [
+    "Gx-mod/XtreamLua 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/darkyrinth.-7z/pic_0003.png"
+    ],
+    "icon": "icons/darkyrinth.png"
+  }
+}

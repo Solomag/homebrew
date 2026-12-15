@@ -1,0 +1,26 @@
+{
+  "name": "DSONPSP Mod",
+  "id": "dsonpsp_mod",
+  "summary": "Nintendo DS emulator for PSP.",
+  "author": "RNB_PSP",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20101202",
+      "url": "https://archive.org/download/dsonpsp-mod-by-rnb-psp.-7z/DSONPSP%20mod%20by%20RNB_PSP.zip",
+      "published_at": "2010-12-02",
+      "size": 2243152,
+      "sha256": "30eb8452d3c7d4ce01ff7146e5e1361958058c5581cc63fd92ada54b02588d61",
+      "eboot_md5": "d79e665c51577e4d9febd886daa04827"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dsonpsp-mod-by-rnb-psp.-7z/DSON01750_00000.png"
+    ],
+    "icon": "icons/dsonpsp_mod.png"
+  }
+}

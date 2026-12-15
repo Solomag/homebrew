@@ -1,0 +1,26 @@
+{
+  "name": "Kestrel: Static City",
+  "id": "kestrel_static_city",
+  "summary": "8-bit beat 'em up featuring a 30-level revenge campaign set across a city overrun by gangs. It includes a free-roam hub world and side quests and combo-driven combat with 11 breakable weapons.",
+  "author": "Caution Interactive",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20261008",
+      "url": "https://archive.org/download/kestrel-static-city/KESTREL.zip",
+      "published_at": "2026-10-08",
+      "size": 227636,
+      "sha256": "8f8df85cb1b38eae5760750cfd8f631e03eea07ad0654c24b4aecac94a2d4e48",
+      "eboot_md5": "5570531320fd8686e9db020c41f63262"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kestrel-static-city/KEST00538_00001.png"
+    ],
+    "icon": "icons/kestrel_static_city.png"
+  }
+}

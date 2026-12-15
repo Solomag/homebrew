@@ -1,0 +1,28 @@
+{
+  "name": "Python Collection",
+  "id": "python_collection",
+  "summary": "Four games/apps created to showcase the PSP port of Stackless Python.",
+  "author": "Acid_Snake",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/python-collection.-7z/Python%20Collection.zip",
+      "published_at": "2012-01-01",
+      "size": 4498162,
+      "sha256": "a18236911bc33ec022d0f773a9e1c0a54d189916adc84f999af99f94238e35d0",
+      "eboot_md5": "e2e59530b0f81c49b5d07de86071d2e4"
+    }
+  ],
+  "tags": [
+    "python"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/python-collection.-7z/PYTH01710_00000.png"
+    ],
+    "icon": "icons/python_collection.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PSPLBreakout2",
+  "id": "psplbreakout2",
+  "summary": "Breakout for PSP, based on LBreakout2 2.6beta.",
+  "author": "Michael Speck",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090328",
+      "url": "https://archive.org/download/psplbreakout2.7z/psplbreakout2.zip",
+      "published_at": "2009-03-28",
+      "size": 3693355,
+      "sha256": "e0cc703b6a1f3efad5168b8726f5f1acfd7cee1108f5863841199477c782bdb1",
+      "eboot_md5": "2c8a4ec0e0eaa47f3fc88fcd49b188c1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psplbreakout2.7z/PSPL01358_00000.png"
+    ],
+    "icon": "icons/psplbreakout2.png"
+  }
+}

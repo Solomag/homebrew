@@ -1,0 +1,26 @@
+{
+  "name": "Test Your Might",
+  "id": "test_your_might",
+  "summary": "Homebrew game for PSP.",
+  "author": "Dragula96",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061014",
+      "url": "https://archive.org/download/testyourmight.7z/testyourmight.zip",
+      "published_at": "2006-10-14",
+      "size": 5646289,
+      "sha256": "936fbac76672f0758771d2d42d81627a9920a4e861934f3994452ed055094d7f",
+      "eboot_md5": "d76553d429b0427c63fef22fc4729300"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/testyourmight.7z/TEST01448_00000.jpg"
+    ],
+    "icon": "icons/test_your_might.png"
+  }
+}

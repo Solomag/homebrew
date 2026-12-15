@@ -1,0 +1,28 @@
+{
+  "name": "Loki",
+  "id": "loki",
+  "summary": "Homebrew game for PSP.",
+  "author": "William Eadmeades",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051020",
+      "url": "https://archive.org/download/loki.-7z/Loki.zip",
+      "published_at": "2005-10-20",
+      "size": 3447142,
+      "sha256": "0548a9afd60d125d52bf32c8db571d2be954242b5b7482a5d4308da09c7ebeac",
+      "eboot_md5": "3fd77c8280ce23fb8cf91b2528f5dd51"
+    }
+  ],
+  "tags": [
+    "PSP NEWS & Lik Sang 30 Day Coding Comp (2005)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/loki.-7z/pic_0001.png"
+    ],
+    "icon": "icons/loki.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Fighter Revolution",
+  "id": "fighter_revolution",
+  "summary": "Homebrew game for PSP.",
+  "author": "Ya2ron1, Juan11962, Belto1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090609",
+      "url": "https://archive.org/download/fighter-revolution.-7z/Fighter%20Revolution.zip",
+      "published_at": "2009-06-09",
+      "size": 4143816,
+      "sha256": "e65e8e457b81d74eafbc10e0008cc1450c97b228894afc5ccec1f8b8f3cd8743",
+      "eboot_md5": "63adebccfd5f01cb9723378132ae619b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fighter-revolution.-7z/snap.png"
+    ],
+    "icon": "icons/fighter_revolution.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "FastReflex",
+  "id": "fastreflex",
+  "summary": "Homebrew game for PSP.",
+  "author": "Supermagicien",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100501",
+      "url": "https://archive.org/download/fast-reflex.-7z/FastReflex.zip",
+      "published_at": "2010-05-01",
+      "size": 1349190,
+      "sha256": "6ef9d744e00cca7a8960ebe1bf8873069dec4bef1c1c03f04838b5cc341e7084",
+      "eboot_md5": "f4afa11956f3223cc6f7510c05046d8d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fast-reflex.-7z/FAST01012_00000.jpg"
+    ],
+    "icon": "icons/fastreflex.png"
+  }
+}

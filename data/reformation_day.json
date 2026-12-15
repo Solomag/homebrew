@@ -1,0 +1,28 @@
+{
+  "name": "Reformation Day",
+  "id": "reformation_day",
+  "summary": "Martin is an ordinary lecturer who finds himself defending his unpopular statements.",
+  "author": "jenneygames.com",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20200101",
+      "url": "https://archive.org/download/reformation_day.7z/reformation_day.zip",
+      "published_at": "2020-01-01",
+      "size": 5062952,
+      "sha256": "d4ae8110f373c9fc6a00f51fe96c8355204e48d1fd866861d1277b3ab3656005",
+      "eboot_md5": "a04e49c32a3351252dd6a9a5c27b68c1"
+    }
+  ],
+  "tags": [
+    "2020 PSP Halloween Game Jam"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/reformation_day.7z/snap.png"
+    ],
+    "icon": "icons/reformation_day.png"
+  }
+}

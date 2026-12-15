@@ -1,0 +1,28 @@
+{
+  "name": "PSPSnake",
+  "id": "pspsnake",
+  "summary": "Snake for PSP.",
+  "author": "Gambiting (Wojciech Musialkiewicz)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/pspsnake-109216.7z/PSPSnake_109216.zip",
+      "published_at": "2006-01-01",
+      "size": 5166700,
+      "sha256": "4486f080f0acdf0792dad2180c1e82e83025dcb0f3289aafacb9b78d3752e198",
+      "eboot_md5": "cba01713ff672e286887ba4bd6186f20"
+    }
+  ],
+  "tags": [
+    "QJ.NET and Lik-sang Summer Homebrew Competition (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspsnake-109216.7z/PSPS00741_00000.jpg"
+    ],
+    "icon": "icons/pspsnake.png"
+  }
+}

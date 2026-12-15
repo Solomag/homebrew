@@ -1,0 +1,28 @@
+{
+  "name": "Metal Gear Classic Collection",
+  "id": "metal_gear_classic_collection",
+  "summary": "Frontend to launch the two Metal Gear games for MSX/MSX2 (not included).",
+  "author": "Caio Oliveira",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20150101",
+      "url": "https://archive.org/download/mgscc.-7z/MGSCC.zip",
+      "published_at": "2015-01-01",
+      "size": 7919502,
+      "sha256": "e1cb97548a1d9b4aabfcb556b76d33910a141003f6980e50cb2d74aba424c040",
+      "eboot_md5": "ba2379bff6e5a8a5b3cb4a0deecf0171"
+    }
+  ],
+  "tags": [
+    "game data required"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mgscc.-7z/MGSC00365_00000.jpg"
+    ],
+    "icon": "icons/metal_gear_classic_collection.png"
+  }
+}

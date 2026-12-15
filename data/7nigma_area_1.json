@@ -1,0 +1,27 @@
+{
+  "name": "7nigma Area 1",
+  "id": "7nigma_area_1",
+  "summary": "3D point-and-click exploration game for PSP.",
+  "author": "Mcidclan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20210101",
+      "url": "https://archive.org/download/7nigma-area-1.7z/7nigma-area1.zip",
+      "published_at": "2021-01-01",
+      "size": 1068392,
+      "sha256": "8bdf06f32ae7885b4895bf380026191ca94ff8548d7afbd70f4424d4a01ed5a1",
+      "eboot_md5": "7ce42adf7137ca2bd8b1a9594bf23193"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/7nigma-area-1.7z/EBOO00649_00000.jpg",
+      "https://archive.org/download/7nigma-area-1.7z/EBOO00649_00001.jpg"
+    ],
+    "icon": "icons/7nigma_area_1.png"
+  }
+}

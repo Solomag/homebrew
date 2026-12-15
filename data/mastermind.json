@@ -1,0 +1,26 @@
+{
+  "name": "Mastermind",
+  "id": "mastermind",
+  "summary": "Homebrew game for PSP.",
+  "author": "Team280",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061121",
+      "url": "https://archive.org/download/mastermind.7z/mastermind.zip",
+      "published_at": "2006-11-21",
+      "size": 3796506,
+      "sha256": "4964c651f6f4f0180fb79496fc7814a815ee880bbe86493cd0f12bd2387b6cd1",
+      "eboot_md5": "2085f0531384eae7742c4682180fa7fc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mastermind.7z/MAST01076_00000.jpg"
+    ],
+    "icon": "icons/mastermind.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PSPWebcam",
+  "id": "pspwebcam",
+  "summary": "Homebrew app for PSP.",
+  "author": "X4rr0",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060603",
+      "url": "https://archive.org/download/pspwebcam.-7z/PSPWebcam.zip",
+      "published_at": "2006-06-03",
+      "size": 2827138,
+      "sha256": "12647cc34f15523fa338f8d3266c639d1029b8400a2f58849a5acd47af5a4e96",
+      "eboot_md5": "0f1be4f3ed0e04fc2bce350010578d5f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspwebcam.-7z/20210720214711.png"
+    ],
+    "icon": "icons/pspwebcam.png"
+  }
+}

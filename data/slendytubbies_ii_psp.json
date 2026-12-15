@@ -1,0 +1,26 @@
+{
+  "name": "Slendytubbies II PSP",
+  "id": "slendytubbies_ii_psp",
+  "summary": "Fan game built on the Quake engine.",
+  "author": "PECausa666PSP",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20261025",
+      "url": "https://archive.org/download/slendytubbies-ii-psp/Slendytubbies-II-PSP.zip",
+      "published_at": "2026-10-25",
+      "size": 21578394,
+      "sha256": "bc341b87e88fc128d2f6cae936c9b9941d959307d3aab155e62c0167d66c194e",
+      "eboot_md5": "e4525bebb2b5bac46123c1f47a0bab2a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/slendytubbies-ii-psp/SLEN01852_00001.png"
+    ],
+    "icon": "icons/slendytubbies_ii_psp.png"
+  }
+}

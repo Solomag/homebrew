@@ -1,0 +1,26 @@
+{
+  "name": "RALAephemera",
+  "id": "ralaephemera",
+  "summary": "Turn-based bullet hell action RPG. The demo includes a tutorial, multiple boss fights, dungeons, and a town hub.",
+  "author": "solmare",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20261019",
+      "url": "https://archive.org/download/ralaephemera/RALAEPHEMERA.zip",
+      "published_at": "2026-10-19",
+      "size": 17777680,
+      "sha256": "4782aad018602a42784f97bc99f125a2d749bce2dd9ce2b416beb576c81502a8",
+      "eboot_md5": "49331c790632e9ffc1e018fa8e61889a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ralaephemera/RALA00871_00000.png"
+    ],
+    "icon": "icons/ralaephemera.png"
+  }
+}

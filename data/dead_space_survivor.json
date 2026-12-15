@@ -1,0 +1,26 @@
+{
+  "name": "Dead Space Survivor",
+  "id": "dead_space_survivor",
+  "summary": "Homebrew game for PSP.",
+  "author": "Honkytonkman (Adriano)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20220101",
+      "url": "https://archive.org/download/DSPSPHTM/DSPSPHTM.zip",
+      "published_at": "2022-01-01",
+      "size": 18362032,
+      "sha256": "4b4a617b793d483dae342f85ad9090c5b3ec92f432a9d5485f2d556f3ef7ceb9",
+      "eboot_md5": "1c9c0352ac4229af711b354fe854aaa0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/DSPSPHTM/DSPS00627_00000.png"
+    ],
+    "icon": "icons/dead_space_survivor.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "The Cheap Game Show Cave",
+  "id": "the_cheap_game_show_cave",
+  "summary": "Simple racing game where players navigate a cave without hitting walls. It offers both a 3D time-attack mode and a retro 2D version, with the 3D mode utilizing a rolling mechanic for faster vertical movement.",
+  "author": "\u3075\u307f\u3075\u307f\u30ad\u30c3\u30af (FumiFumiKICK)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061130",
+      "url": "https://archive.org/download/tcgs_cave_psp_bin_061130.7z/tcgs_cave_psp_bin_061130.zip",
+      "published_at": "2006-11-30",
+      "size": 7711140,
+      "sha256": "6426614fcfadf3b3d4dfbec791a7d461bc7867932a95ac359c0251934ee81790",
+      "eboot_md5": "ec8bd19c68185ed42eb6aed040f1ef26"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tcgs_cave_psp_bin_061130.7z/TCGS02179_00001.png"
+    ],
+    "icon": "icons/the_cheap_game_show_cave.png"
+  }
+}

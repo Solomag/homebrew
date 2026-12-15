@@ -1,0 +1,26 @@
+{
+  "name": "Nicky II",
+  "id": "nicky_ii",
+  "summary": "PSP port of the game.",
+  "author": "Denis Televnyy (Deniska)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080508",
+      "url": "https://archive.org/download/nicky2.7z/nicky2_PSP.zip",
+      "published_at": "2008-05-08",
+      "size": 1140146,
+      "sha256": "f64b909c231078f634852c586945809bb60729d130c8a873ddef16d61ed2fec6",
+      "eboot_md5": "0e286a2f0ff27b0ca18d0129b4bca0ae"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nicky2.7z/NICK00930_00001.png"
+    ],
+    "icon": "icons/nicky_ii.png"
+  }
+}

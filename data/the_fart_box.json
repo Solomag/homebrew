@@ -1,0 +1,26 @@
+{
+  "name": "The Fart Box",
+  "id": "the_fart_box",
+  "summary": "Sound app for PSP.",
+  "author": "Garrus_V",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/fart-box/Fart%20Box.zip",
+      "published_at": "2010-01-01",
+      "size": 1196678,
+      "sha256": "1da788cb869463cd48c506f656f67056e029102999f98edcb481a9340f030512",
+      "eboot_md5": "7bb825a3efbad267d86c4176e221e346"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fart-box/FART00726_00000.png"
+    ],
+    "icon": "icons/the_fart_box.png"
+  }
+}

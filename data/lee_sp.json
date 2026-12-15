@@ -1,0 +1,28 @@
+{
+  "name": "Lee SP",
+  "id": "lee_sp",
+  "summary": "Homebrew game for PSP.",
+  "author": "SliverFox",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070513",
+      "url": "https://archive.org/download/lee-sp.-7z/Old%20Versions/LeeSP.zip",
+      "published_at": "2007-05-13",
+      "size": 6200747,
+      "sha256": "37ae33e3d356eef6344a4751eac1bbed270caa4feadec1f6778f936c7d4d6e7d",
+      "eboot_md5": "144b4b52c410d701f0508bfea6f342f3"
+    }
+  ],
+  "tags": [
+    "PSP-Hacks Homebrew Competition (2007)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lee-sp.-7z/LEES00705_00000.png"
+    ],
+    "icon": "icons/lee_sp.png"
+  }
+}

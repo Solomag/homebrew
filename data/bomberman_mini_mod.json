@@ -1,0 +1,26 @@
+{
+  "name": "Bomberman Mini Mod",
+  "id": "bomberman_mini_mod",
+  "summary": "Homebrew game for PSP.",
+  "author": "123kemps123",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060621",
+      "url": "https://archive.org/download/bomberman-ssmm.-7z/BombermanSSMM.zip",
+      "published_at": "2006-06-21",
+      "size": 2168960,
+      "sha256": "efd4f4a04abc4f7e3db7e9e5b5d78a960b0e0ff32b2fda7d831e7da9652cc6a4",
+      "eboot_md5": "189b80ce391aec8d2959193b3a14d5e1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bomberman-ssmm.-7z/BOMB01235_00000.jpg"
+    ],
+    "icon": "icons/bomberman_mini_mod.png"
+  }
+}

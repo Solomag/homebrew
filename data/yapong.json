@@ -1,0 +1,26 @@
+{
+  "name": "Yapong",
+  "id": "yapong",
+  "summary": "Pong for PSP.",
+  "author": "Xerpi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140116",
+      "url": "https://archive.org/download/yapong_v1.7z/yapong_v1.zip",
+      "published_at": "2014-01-16",
+      "size": 50025,
+      "sha256": "88fc18a0a550c7e2060cb05f2a507c18b7bf3de20d64042fae9d7d8b418c322c",
+      "eboot_md5": "244f2589a276a54f1585a866a1df503e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/yapong_v1.7z/YAPO00916_00000.jpg"
+    ],
+    "icon": "icons/yapong.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Diferencia SP 3D",
+  "id": "diferencia_sp_3d",
+  "summary": "Find the differences in the pictures; supports a 3D mode.",
+  "author": "Team Mex",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/diferencia-sp-3-d.-7z/DiferenciaSP-3D.zip",
+      "published_at": "2011-01-01",
+      "size": 22252389,
+      "sha256": "e4499d7429e922b092e715ecba882640b29ae89a55fca60cb128cd23a29354ba",
+      "eboot_md5": "ca31f5ee59ab2a7353c24c52a08bc7ee"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2010"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/diferencia-sp-3-d.-7z/DIFE01329_00000.png"
+    ],
+    "icon": "icons/diferencia_sp_3d.png"
+  }
+}

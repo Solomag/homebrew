@@ -1,0 +1,28 @@
+{
+  "name": "PSPickr",
+  "id": "pspickr",
+  "summary": "A simple color picking game originally made by Sean M. Tracey, re-created on PSP with slight changes.",
+  "author": "Joel16",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221021",
+      "url": "https://archive.org/download/PSPickr/PSPickr.zip",
+      "published_at": "2022-10-21",
+      "size": 402878,
+      "sha256": "d4bb7f7cbd9c396b571b4ce26758d66551fdc7e74730e70da3966462795015cb",
+      "eboot_md5": "a8b885a0590cb7fd65842dee36bd29fd"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/PSPickr/PSPI00668_00000.png"
+    ],
+    "icon": "icons/pspickr.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Last Card",
+  "id": "last_card",
+  "summary": "Homebrew card game for PSP.",
+  "author": "Mathfacts",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080912",
+      "url": "https://archive.org/download/lastcard.7z/lastcard.zip",
+      "published_at": "2008-09-12",
+      "size": 1966207,
+      "sha256": "133b65cf5efbbe26c1215520fae3f17cb10eb729e8d7362a2f2ec74ae96d5550",
+      "eboot_md5": "0e4073afaf331500c88eaecacc17a643"
+    }
+  ],
+  "tags": [
+    "PSPUpdates Summer Homebrew Contest (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lastcard.7z/LAST00846_00000.png"
+    ],
+    "icon": "icons/last_card.png"
+  }
+}

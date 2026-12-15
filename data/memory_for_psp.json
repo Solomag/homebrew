@@ -1,0 +1,26 @@
+{
+  "name": "Memory for PSP",
+  "id": "memory_for_psp",
+  "summary": "Card game of Memory for PSP.",
+  "author": "V4gab0nd",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080514",
+      "url": "https://archive.org/download/memory.-7z/Memory.zip",
+      "published_at": "2008-05-14",
+      "size": 2259185,
+      "sha256": "0e91e882ea18ff41d07ea451955a8a4b624e6dea4ea363f40be5691fd7ff7dd6",
+      "eboot_md5": "14299baa607eedc72c50f1e59ba8e113"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/memory.-7z/MEMO00633_00000.jpg"
+    ],
+    "icon": "icons/memory_for_psp.png"
+  }
+}

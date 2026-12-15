@@ -1,0 +1,26 @@
+{
+  "name": "Bomb Brusher",
+  "id": "bomb_brusher",
+  "summary": "Minesweeper for PSP.",
+  "author": "miinaturvat",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090529",
+      "url": "https://archive.org/download/bombBrusher.7z/bombBrusher.zip",
+      "published_at": "2009-05-29",
+      "size": 54646,
+      "sha256": "d69888900499439a7de69d51676b2bb46685be049b334aeb768eb2507f0dc2e9",
+      "eboot_md5": "6cc10ae8b8ed1f7fc772a5c2724e90a6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bombBrusher.7z/BOMB01147_00002.png"
+    ],
+    "icon": "icons/bomb_brusher.png"
+  }
+}

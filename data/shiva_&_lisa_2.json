@@ -1,0 +1,28 @@
+{
+  "name": "Shiva & Lisa 2",
+  "id": "shiva_&_lisa_2",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "MasterDerico",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090118",
+      "url": "https://archive.org/download/shiva-lisa-2.7z/Shiva%20%26%20Lisa%202.zip",
+      "published_at": "2009-01-18",
+      "size": 97912347,
+      "sha256": "ee908591d3bb78d59277b812cc37defb4c5fb3f38f0127a51092f127fd205ccb",
+      "eboot_md5": "6b295f926f465c27c2aedae9e331cd91"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/shiva-lisa-2.7z/SHIV01084_00001.jpg"
+    ],
+    "icon": "icons/shiva_&_lisa_2.png"
+  }
+}

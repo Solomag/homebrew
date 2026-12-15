@@ -1,0 +1,29 @@
+{
+  "name": "Luarry",
+  "id": "luarry",
+  "summary": "Homebrew game for PSP.",
+  "author": "Kiketoreador, P22, Dark_Cloud, guillermo_cornielle",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080810",
+      "url": "https://archive.org/download/luarry.-7z/Luarry.zip",
+      "published_at": "2008-08-10",
+      "size": 4254265,
+      "sha256": "d4d23819573711d2775eab31ef90319575b65a960d95b1d08cd463f6eba80571",
+      "eboot_md5": "855b3d5fa25ae41e1a48780af20592bc"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2008",
+    "Concurso TodoPSP (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/luarry.-7z/snap.png"
+    ],
+    "icon": "icons/luarry.png"
+  }
+}

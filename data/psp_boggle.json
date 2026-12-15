@@ -1,0 +1,26 @@
+{
+  "name": "PSP Boggle",
+  "id": "psp_boggle",
+  "summary": "Homebrew game for PSP.",
+  "author": "David Storm",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060308",
+      "url": "https://archive.org/download/boggle.-7z/Boggle.zip",
+      "published_at": "2006-03-08",
+      "size": 618837,
+      "sha256": "7ffa25b21f5fcd5eac5bc7f6745d5133332d9d5b46815c1a81666c1970771d0a",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/boggle.-7z/LUAP01126_00000.jpg"
+    ],
+    "icon": "icons/psp_boggle.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "XtreamLua Quizz Engine",
+  "id": "xtreamlua_quizz_engine",
+  "summary": "Quiz game for PSP.",
+  "author": "Leo Michel",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110222",
+      "url": "https://archive.org/download/xqe.-7z/XQE.zip",
+      "published_at": "2011-02-22",
+      "size": 1049775,
+      "sha256": "2ca426c5ce584a919037e03d6a9d79143bb90a76535354794a6f86dd7e138318",
+      "eboot_md5": "9ade562570b45431b23e4a7f131719eb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/xqe.-7z/XQEH00238_00000.jpg"
+    ],
+    "icon": "icons/xtreamlua_quizz_engine.png"
+  }
+}

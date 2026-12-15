@@ -1,0 +1,26 @@
+{
+  "name": "pspKax",
+  "id": "pspkax",
+  "summary": "Homebrew game for PSP.",
+  "author": "Germano Fabio (Gefa)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080915",
+      "url": "https://archive.org/download/pspKax.7z/pspKax.zip",
+      "published_at": "2008-09-15",
+      "size": 5708872,
+      "sha256": "db05cdef48874de5182f8ca755e0a5d99002c4f8e08bfe46882f53fd369822d4",
+      "eboot_md5": "f23542dfb4ffd049345daa3a1c48eab9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspKax.7z/PSPK00631_00000.png"
+    ],
+    "icon": "icons/pspkax.png"
+  }
+}

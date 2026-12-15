@@ -1,0 +1,26 @@
+{
+  "name": "Alice in Pasta Crocket",
+  "id": "alice_in_pasta_crocket",
+  "summary": "Homebrew game for PSP.",
+  "author": "240-185",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140101",
+      "url": "https://archive.org/download/past-01220-00000/PastaCrocket.zip",
+      "published_at": "2014-01-01",
+      "size": 39074663,
+      "sha256": "e301adbb56ba6411f7edb73f5afee1d9d78af7ef1695e2c68d4ff8471b39a2b4",
+      "eboot_md5": "53db87507299e50bba888363f276d4c1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/past-01220-00000/20210723014955.png"
+    ],
+    "icon": "icons/alice_in_pasta_crocket.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Ironaki for PSP",
+  "id": "ironaki_for_psp",
+  "summary": "PSP port of the visual novel NOeSIS\u5916\u4f1d\u301c\u8272\u4ea1\u304d\u4e16\u754c\u301c.",
+  "author": "\u4f43\u716e (Judah0209)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140222",
+      "url": "https://archive.org/download/ironaki-for-psp/Ironaki%20for%20PSP.zip",
+      "published_at": "2014-02-22",
+      "size": 76353177,
+      "sha256": "9d331f7f0e58797a4c4d3afb3572313f62ec7411c0fecd2359c29b9ce5814658",
+      "eboot_md5": "20acbc20ef476bc86570f530f9d6ce22"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ironaki-for-psp/IRON01351_00000.png"
+    ],
+    "icon": "icons/ironaki_for_psp.png"
+  }
+}

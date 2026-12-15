@@ -1,0 +1,26 @@
+{
+  "name": "Metal Gear Fusion - Freedom Party",
+  "id": "metal_gear_fusion_-_freedom_party",
+  "summary": "Collection of two homebrew fan games.",
+  "author": "Werewolf87",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100516",
+      "url": "https://archive.org/download/metal-gear.-7z/METAL%20GEAR.zip",
+      "published_at": "2010-05-16",
+      "size": 3515023,
+      "sha256": "6c66b864e0f07413ee4b019443e06bd7ef2f76dd7973fea502571b332e606e43",
+      "eboot_md5": "7820a08cd370dd0433a1db9d4509c70e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/metal-gear.-7z/META00690_00001.png"
+    ],
+    "icon": "icons/metal_gear_fusion_-_freedom_party.png"
+  }
+}

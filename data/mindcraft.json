@@ -1,0 +1,28 @@
+{
+  "name": "MindCraft",
+  "id": "mindcraft",
+  "summary": "2D homebrew game for PSP.",
+  "author": "Roland Perli",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/mind-craft.-7z/MindCraft.zip",
+      "published_at": "2011-01-01",
+      "size": 7827616,
+      "sha256": "2207a3f1e3ea7967a4c39df0a8eae5911fa79dd06d83b08f18e340cd122bb89c",
+      "eboot_md5": "89d22a190144b8ac4374030ca5a909c7"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mind-craft.-7z/MIND00888_00000.jpg"
+    ],
+    "icon": "icons/mindcraft.png"
+  }
+}

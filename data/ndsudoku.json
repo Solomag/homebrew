@@ -1,0 +1,26 @@
+{
+  "name": "ndSudoku",
+  "id": "ndsudoku",
+  "summary": "Version of Sudoku running on the NanoDesktop engine.",
+  "author": "Germano Fabio (Gefa)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/ndSudokuv100CFPlusEng.7z/ndSudokuv100CFPlusEng.zip",
+      "published_at": "2009-01-01",
+      "size": 3735550,
+      "sha256": "e223f92d1877d2b3d27dac02b6ef8374ad063cb33e1f0955df2e2580ad4b3b7f",
+      "eboot_md5": "9eaf1b6c1870b77833e00d04ce95f75b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ndSudokuv100CFPlusEng.7z/NDSU00845_00000.jpg"
+    ],
+    "icon": "icons/ndsudoku.png"
+  }
+}

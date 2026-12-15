@@ -1,0 +1,26 @@
+{
+  "name": "Ascii Invaders",
+  "id": "ascii_invaders",
+  "summary": "PSP port of Ascii Invaders by Thomas Munro.",
+  "author": "Justin Sharrad",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061222",
+      "url": "https://archive.org/download/ascii_invaders.7z/ascii_invaders.zip",
+      "published_at": "2006-12-22",
+      "size": 77696,
+      "sha256": "f352c6ca8a347b8315fff1cc23f645ed1ade5b06022f6b4f4be370d80366d7e3",
+      "eboot_md5": "0db08bb08f255d47baa1be323224d63f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ascii_invaders.7z/ASCI01476_00000.jpg"
+    ],
+    "icon": "icons/ascii_invaders.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "OSLua",
+  "id": "oslua",
+  "summary": "Lua interpreter with support for OSLib MOD bindings.",
+  "author": "Nick Borko",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/oslua/oslua.zip",
+      "published_at": "2009-01-01",
+      "size": 1913069,
+      "sha256": "478ee18b15b200ed254cc240bf3ac29b0baedf11f7fe2189d708823940bbd0ba",
+      "eboot_md5": "6609d5f696c5355addd8d54e0aea85f2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/oslua/OSLU00548_00000.png"
+    ],
+    "icon": "icons/oslua.png"
+  }
+}

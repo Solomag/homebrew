@@ -1,0 +1,26 @@
+{
+  "name": "Quake III PSP",
+  "id": "quake_iii_psp",
+  "summary": "PSP port of Quake III. Data files from the demo version (and the 1.32 patch) are included.",
+  "author": "Sergey Galushko (Crow_bar)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/quake-3-psp.-7z/Quake3PSP.zip",
+      "published_at": "2010-01-01",
+      "size": 77050516,
+      "sha256": "0e5cdfaa991fce4902db7c1e2c55206aeb2331353ca12ee584cd7740627b1d88",
+      "eboot_md5": "e0e6bf1a3432e1adb71edb348a481784"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quake-3-psp.-7z/QUAK00797_00004.jpg"
+    ],
+    "icon": "icons/quake_iii_psp.png"
+  }
+}

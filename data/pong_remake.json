@@ -1,0 +1,28 @@
+{
+  "name": "Pong Remake",
+  "id": "pong_remake",
+  "summary": "Pong for PSP.",
+  "author": "Alexandre Rimbot (Kinow)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20101219",
+      "url": "https://archive.org/download/pong-remake.-7z/Pong%20Remake.zip",
+      "published_at": "2010-12-19",
+      "size": 14810716,
+      "sha256": "e0544f519f19d18928b7e56a92858777966ae3a475304a813cd86e1b2a26cf8e",
+      "eboot_md5": "ea8dd22c4254fcf587c908342f9bc772"
+    }
+  ],
+  "tags": [
+    "XtreamContest Winter 2010/2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pong-remake.-7z/PONG01033_00000.jpg"
+    ],
+    "icon": "icons/pong_remake.png"
+  }
+}

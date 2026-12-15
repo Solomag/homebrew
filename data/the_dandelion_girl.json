@@ -1,0 +1,28 @@
+{
+  "name": "The Dandelion Girl",
+  "id": "the_dandelion_girl",
+  "summary": "A middle-aged man on his summer vacation meets a strange girl who claims to be from the future. Adapted from a short story by Robert F. Young.",
+  "author": "/jp/ project & Outis Media",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100219",
+      "url": "https://archive.org/download/the-dandelion-girl.-7z/The%20Dandelion%20Girl.zip",
+      "published_at": "2010-02-19",
+      "size": 67932334,
+      "sha256": "9544ea1326576686663d8df9c95d6313c04d8f1f615001f81bd4bd0c6ecf1a4a",
+      "eboot_md5": "5e6a169dacbc35a06f472ce805f7d5c8"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-dandelion-girl.-7z/THE%2001661_00001.png"
+    ],
+    "icon": "icons/the_dandelion_girl.png"
+  }
+}

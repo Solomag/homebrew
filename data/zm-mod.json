@@ -1,0 +1,26 @@
+{
+  "name": "ZM-Mod",
+  "id": "zm-mod",
+  "summary": "Zombie mod of CSPSP.",
+  "author": "Hellangel98",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20101018",
+      "url": "https://archive.org/download/zm-mod-final-v-1.7z/ZM_MOD_final_v1.zip",
+      "published_at": "2010-10-18",
+      "size": 3479043,
+      "sha256": "48c384829cf9d499a12f1bc7cb928bb7cbcc2b25a0cc94626de7a1c347f44fca",
+      "eboot_md5": "152aab17fb10424e23d3e0a32b10fece"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/zm-mod-final-v-1.7z/ZM_M01365_00000.jpg"
+    ],
+    "icon": "icons/zm-mod.png"
+  }
+}

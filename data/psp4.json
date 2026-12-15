@@ -1,0 +1,26 @@
+{
+  "name": "PSP4",
+  "id": "psp4",
+  "summary": "Homebrew game for PSP.",
+  "author": "Arnaud Sintobin",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081207",
+      "url": "https://archive.org/download/psp-4.7z/PSP4.zip",
+      "published_at": "2008-12-07",
+      "size": 5402691,
+      "sha256": "bf8a4286a479a0d13a0c3721d5eb9e267046508e9eb74bf6403b15582656e226",
+      "eboot_md5": "609874cdf54f75b23c8599c9bc1d0978"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-4.7z/PSP400295_00000.png"
+    ],
+    "icon": "icons/psp4.png"
+  }
+}

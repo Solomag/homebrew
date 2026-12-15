@@ -1,0 +1,26 @@
+{
+  "name": "Basilisk II PSP",
+  "id": "basilisk_ii_psp",
+  "summary": "Mac OS Classic emulator for PSP. Requires a mac.rom file to boot.",
+  "author": "ChaosKnight",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20051011",
+      "url": "https://archive.org/download/basilisk-iipsp.-7z/BasiliskIIPSP.zip",
+      "published_at": "2005-10-11",
+      "size": 3754875,
+      "sha256": "69a91a1836cc549f5e5680f3cb699766ef005ab7084ca3a977b140ca2732d904",
+      "eboot_md5": "3f9aa69bfaca636e9c665690bbfc7db4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/basilisk-iipsp.-7z/snap.png"
+    ],
+    "icon": "icons/basilisk_ii_psp.png"
+  }
+}

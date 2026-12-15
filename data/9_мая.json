@@ -1,0 +1,26 @@
+{
+  "name": "9 \u041c\u0430\u044f",
+  "id": "9_\u043c\u0430\u044f",
+  "summary": "Port of the Russian-language visual novel, running on the RenPSP engine.",
+  "author": "Erogame Project",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130712",
+      "url": "https://archive.org/download/9-.-7z/9%20%D0%9C%D0%B0%D1%8F.zip",
+      "published_at": "2013-07-12",
+      "size": 20826733,
+      "sha256": "d97c3fc0ab4c758995b83d039e2f8657d1a1f93b184c655eb1474a9386006872",
+      "eboot_md5": "ddb1ea86cc2e82ad19fa1fcae3dbd76d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/9-.-7z/9%20%D0%9C-0347_00000.png"
+    ],
+    "icon": "icons/9_\u043c\u0430\u044f.png"
+  }
+}

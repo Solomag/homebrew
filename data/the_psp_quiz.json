@@ -1,0 +1,28 @@
+{
+  "name": "The PSP Quiz",
+  "id": "the_psp_quiz",
+  "summary": "Quiz game for PSP.",
+  "author": "Xerpi12",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/thepspquiz.-7z/THEPSPQUIZ.zip",
+      "published_at": "2008-01-01",
+      "size": 1144918,
+      "sha256": "28ba2bef36d0f0948723b5768f8dd302b20fd9e99b5e480368041f209fbf1ebe",
+      "eboot_md5": "5698ca3b02cad473228b19e04a6b8fe9"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/thepspquiz.-7z/THEP00797_00000.jpg"
+    ],
+    "icon": "icons/the_psp_quiz.png"
+  }
+}

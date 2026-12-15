@@ -1,0 +1,26 @@
+{
+  "name": "RIN RX",
+  "id": "rin_rx",
+  "summary": "Game Boy emulator for PSP.",
+  "author": "KrK",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20170401",
+      "url": "https://archive.org/download/rin-rx.-7z/RIN_RX.zip",
+      "published_at": "2017-04-01",
+      "size": 804545,
+      "sha256": "afbab0352fb0b26b81a37974700cd9c4d0d9c858c66521af012e6b8ceaab91fe",
+      "eboot_md5": "313a36ff1d36c8b3690aaf793bbbbe9e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rin-rx.-7z/RIN_00498_00000.png"
+    ],
+    "icon": "icons/rin_rx.png"
+  }
+}

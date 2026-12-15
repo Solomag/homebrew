@@ -1,0 +1,26 @@
+{
+  "name": "Palisade Guardian",
+  "id": "palisade_guardian",
+  "summary": "2D shooter for PSP.",
+  "author": "James Cutter, TH3_H!TCHER",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110821",
+      "url": "https://archive.org/download/palisade-guardian.-7z/Palisade%20Guardian.zip",
+      "published_at": "2011-08-21",
+      "size": 2428323,
+      "sha256": "026ccaddd2c7267d22310370ef29cef5d774a0186d8432aa3649ca6789395b0c",
+      "eboot_md5": "4acf6ba849b094fc40178184a35f4b2c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/palisade-guardian.-7z/PALI01646_00000.png"
+    ],
+    "icon": "icons/palisade_guardian.png"
+  }
+}

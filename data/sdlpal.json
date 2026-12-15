@@ -1,0 +1,28 @@
+{
+  "name": "SDLPAL",
+  "id": "sdlpal",
+  "summary": "PSP port of the 1995 Chinese game, Legend of Sword and Fairy (\u4ed9\u528d\u5947\u4fe0\u50b3). Requires data files from the DOS version of the game.",
+  "author": "156692474",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20101228",
+      "url": "https://archive.org/download/SDLPAL/SDLAPL.zip",
+      "published_at": "2010-12-28",
+      "size": 1410902,
+      "sha256": "e3ff25aa105936b6990b2154c48581665d9a880d9b5625f8a8ae13d0517b86a1",
+      "eboot_md5": "2e183325e68ba8b5d804c2a9d726fd09"
+    }
+  ],
+  "tags": [
+    "game data required"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/SDLPAL/SDLA00448_00000.png"
+    ],
+    "icon": "icons/sdlpal.png"
+  }
+}

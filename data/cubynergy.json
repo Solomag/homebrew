@@ -1,0 +1,28 @@
+{
+  "name": "Cubynergy",
+  "id": "cubynergy",
+  "summary": "Homebrew game for PSP.",
+  "author": "Team Zenyth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130331",
+      "url": "https://archive.org/download/cubynergy.-7z/Cubynergy.zip",
+      "published_at": "2013-03-31",
+      "size": 2468056,
+      "sha256": "15d77a487d81500ee96db9c8550bf0f7059d092e770d96d950d233daa594f43f",
+      "eboot_md5": "bf793d7434e730f40688f3a3d0cde1fe"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cubynergy.-7z/CUBY00952_00001.png"
+    ],
+    "icon": "icons/cubynergy.png"
+  }
+}

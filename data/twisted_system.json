@@ -1,0 +1,26 @@
+{
+  "name": "Twisted System",
+  "id": "twisted_system",
+  "summary": "2D clone of the Twisted System mini-game from Xbox's Fusion Frenzy. Jump over low beams and duck under high beams as the speed progressively increases.",
+  "author": "Soadnation",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060312",
+      "url": "https://archive.org/download/twisted-system.-7z/Twisted%20System.zip",
+      "published_at": "2006-03-12",
+      "size": 583688,
+      "sha256": "6ce70adf78f6920f3913507a47986381e07bce0bc3e7a3da971154f2657d2998",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/twisted-system.-7z/TWIS01417_00000.png"
+    ],
+    "icon": "icons/twisted_system.png"
+  }
+}

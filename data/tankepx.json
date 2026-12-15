@@ -1,0 +1,29 @@
+{
+  "name": "TankePX",
+  "id": "tankepx",
+  "summary": "PSP version of the classic handheld game.",
+  "author": "MABZ",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/tanke-px.-7z/TankePX.zip",
+      "published_at": "2011-01-01",
+      "size": 8794904,
+      "sha256": "65ba7e4a544a857d6b8a621eb92b9540572fdc1865c3cef233e45dce082a3aca",
+      "eboot_md5": "a43f0afc563de662164fb46278e1aa10"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011",
+    "Scenery Beta 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tanke-px.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/tankepx.png"
+  }
+}

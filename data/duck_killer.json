@@ -1,0 +1,26 @@
+{
+  "name": "Duck Killer",
+  "id": "duck_killer",
+  "summary": "Homebrew game for PSP.",
+  "author": "JoeDaStudd",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060107",
+      "url": "https://archive.org/download/duck-killer.-7z/Duck%20Killer.zip",
+      "published_at": "2006-01-07",
+      "size": 641651,
+      "sha256": "9f241549d20fb0e2d200e07b9614016e0d1488bfa229551242ac3e558491692a",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/duck-killer.-7z/LUAP01126_00000.jpg"
+    ],
+    "icon": "icons/duck_killer.png"
+  }
+}

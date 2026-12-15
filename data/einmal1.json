@@ -1,0 +1,26 @@
+{
+  "name": "EinMal1",
+  "id": "einmal1",
+  "summary": "Calculator app for PSP.",
+  "author": "Dyspros",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070228",
+      "url": "https://archive.org/download/einmal-1.7z/Einmal1.zip",
+      "published_at": "2007-02-28",
+      "size": 1327184,
+      "sha256": "644c4514237d49d819437a980b7686d7fd0beb562332f5821619086919f5c654",
+      "eboot_md5": "74659133b2804dfcba68dde3be7159fd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/einmal-1.7z/__SC01214_00000.jpg"
+    ],
+    "icon": "icons/einmal1.png"
+  }
+}

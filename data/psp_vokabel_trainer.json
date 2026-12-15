@@ -1,0 +1,26 @@
+{
+  "name": "PSP Vokabel Trainer",
+  "id": "psp_vokabel_trainer",
+  "summary": "Homebrew app for PSP.",
+  "author": "Anadox",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080222",
+      "url": "https://archive.org/download/vokabeltrainer.-7z/Vokabeltrainer.zip",
+      "published_at": "2008-02-22",
+      "size": 3833977,
+      "sha256": "ae16762e69992acdda369649a06d498b2ebbb089b3a189c817db3a264ed8af66",
+      "eboot_md5": "81fdec78accfc21e0959b8cfb1e0ee21"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vokabeltrainer.-7z/VOKA01465_00000.jpg"
+    ],
+    "icon": "icons/psp_vokabel_trainer.png"
+  }
+}

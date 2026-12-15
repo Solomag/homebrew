@@ -1,0 +1,28 @@
+{
+  "name": "Become a Bodyguard",
+  "id": "become_a_bodyguard",
+  "summary": "Navigate obstacles to reach the goal. PSP homebrew game.",
+  "author": "Alface",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/bbgd-english.-7z/BBGD%20english.zip",
+      "published_at": "2011-01-01",
+      "size": 7715014,
+      "sha256": "d1c9cf3e1685f47b225024b37a61affaf8950f7d068ba676398906b9883cebd7",
+      "eboot_md5": "a839978a988093c564b696496510f5e8"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bbgd-english.-7z/BBGD01049_00000.png"
+    ],
+    "icon": "icons/become_a_bodyguard.png"
+  }
+}

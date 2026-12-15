@@ -1,0 +1,26 @@
+{
+  "name": "Memorama",
+  "id": "memorama",
+  "summary": "Memory game for PSP.",
+  "author": "Barney77",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110615",
+      "url": "https://archive.org/download/memorama-sb.-7z/Memorama%20SB.zip",
+      "published_at": "2011-06-15",
+      "size": 2165689,
+      "sha256": "74e04e9fb934e3db9261d59edf382fc7cf369fb3e4de1a08103661ec6a56c99d",
+      "eboot_md5": "2580cf67ac07f14b30565d85ed558f1b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/memorama-sb.-7z/MEMO00996_00000.jpg"
+    ],
+    "icon": "icons/memorama.png"
+  }
+}

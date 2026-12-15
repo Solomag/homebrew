@@ -1,0 +1,26 @@
+{
+  "name": "Fuse Moxa PSP",
+  "id": "fuse_moxa_psp",
+  "summary": "Homebrew game for PSP. Also known as Lua Mosser.",
+  "author": "gamma",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060622",
+      "url": "https://archive.org/download/mosser.-7z/Old%20Versions/Mosser.zip",
+      "published_at": "2006-06-22",
+      "size": 578010,
+      "sha256": "379de63b40922effd93b459c067d79167ec96fa9970c8edc81e09fabec2af8fc",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mosser.-7z/LUAP01126_00000.jpg"
+    ],
+    "icon": "icons/fuse_moxa_psp.png"
+  }
+}

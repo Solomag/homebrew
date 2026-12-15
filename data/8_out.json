@@ -1,0 +1,26 @@
+{
+  "name": "8 Out",
+  "id": "8_out",
+  "summary": "Homebrew game for PSP.",
+  "author": "10$man",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111231",
+      "url": "https://archive.org/download/8out.-7z/8out.zip",
+      "published_at": "2011-12-31",
+      "size": 2010676,
+      "sha256": "9cdb55deea2d79cd3eb4eb1c7377d3482e4680fda51c1baa3ab6d77a2b403dc3",
+      "eboot_md5": "d40fd6b21ebda48ecc64ec9da9da8ba7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/8out.-7z/8OUT00400_00001.jpg"
+    ],
+    "icon": "icons/8_out.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Calcula PSP",
+  "id": "calcula_psp",
+  "summary": "Calculator app for PSP.",
+  "author": "Team Mex",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20111113",
+      "url": "https://archive.org/download/calcula-psp-pspinfo.ru-v-1.7z/Calcula%2BPSP_pspinfo.ru_V1.zip",
+      "published_at": "2011-11-13",
+      "size": 2003626,
+      "sha256": "f26537f7913beaa45c68d4f2936bc8762e1225719dcd57512bed01fe13954ee6",
+      "eboot_md5": "8104c2acc1107dd5e8c9ea861e94a7ee"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/calcula-psp-pspinfo.ru-v-1.7z/CALC02348_00000.jpg"
+    ],
+    "icon": "icons/calcula_psp.png"
+  }
+}

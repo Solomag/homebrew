@@ -1,0 +1,28 @@
+{
+  "name": "AIO Tuner",
+  "id": "aio_tuner",
+  "summary": "Instrument tuner for PSP.",
+  "author": "ai3gtmc",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/aio-tuner.-7z/AIO%20Tuner.zip",
+      "published_at": "2008-01-01",
+      "size": 2164781,
+      "sha256": "ac9e62f5b07e724657875c6cf629d7860ffa0cbf7c79631dd13a058436fce491",
+      "eboot_md5": "a4c5c0aee1d4c7e816cbbb3f7152bfc8"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/aio-tuner.-7z/AIO%2000775_00000.jpg"
+    ],
+    "icon": "icons/aio_tuner.png"
+  }
+}

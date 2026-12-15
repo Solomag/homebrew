@@ -1,0 +1,28 @@
+{
+  "name": "The Stroke of Link",
+  "id": "the_stroke_of_link",
+  "summary": "Puzzle game for PSP.",
+  "author": "YodaJr",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/stroke.-7z/Stroke.zip",
+      "published_at": "2006-01-01",
+      "size": 9324744,
+      "sha256": "2042b21c95b5194b649d210fa671399a9c5786e296f99f82d067b50c71661f98",
+      "eboot_md5": "14797bdf49f61d7e7904dbd30bb0e7a8"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/stroke.-7z/STRO00632_00000.jpg"
+    ],
+    "icon": "icons/the_stroke_of_link.png"
+  }
+}

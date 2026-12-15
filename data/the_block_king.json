@@ -1,0 +1,26 @@
+{
+  "name": "The Block King",
+  "id": "the_block_king",
+  "summary": "Homebrew game for PSP.",
+  "author": "Neodudeman",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060508",
+      "url": "https://archive.org/download/block-king.-7z/Block%20King.zip",
+      "published_at": "2006-05-08",
+      "size": 581063,
+      "sha256": "a106f3e612b479b9d395d45a4ef12fb1050916aa843a776432baa3e9c7df8aed",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/block-king.-7z/LUAP01126_00001.jpg"
+    ],
+    "icon": "icons/the_block_king.png"
+  }
+}

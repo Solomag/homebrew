@@ -1,0 +1,26 @@
+{
+  "name": "Neutron",
+  "id": "neutron",
+  "summary": "Tron-style light cycle game where the action takes place on the exterior surface of a 3D cube. Single-player only, pitting the player against a basic AI opponent.",
+  "author": "Josep Florit (notboolean)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081216",
+      "url": "https://archive.org/download/neutron_psp_v1.7z/neutron_psp_v1.zip",
+      "published_at": "2008-12-16",
+      "size": 2154168,
+      "sha256": "c354ec4ff0b81a8fbebfff5c4351a9707e606e881ceb68c17784008f84a2e3d9",
+      "eboot_md5": "3c3d9671bc3473252b8ff25050361a9f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/neutron_psp_v1.7z/20220127231239.png"
+    ],
+    "icon": "icons/neutron.png"
+  }
+}

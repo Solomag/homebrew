@@ -1,0 +1,28 @@
+{
+  "name": "Plants Vs. Zombies 2",
+  "id": "plants_vs._zombies_2",
+  "summary": "Fan game for PSP.",
+  "author": "SGI",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130616",
+      "url": "https://archive.org/download/plants-vs.-zombies-2.7z/Plants%20vs.%20Zombies%202.zip",
+      "published_at": "2013-06-16",
+      "size": 3370533,
+      "sha256": "f88c8c8f4f38ed54553ae250d513ffd929bc4a002eda4e0c2c27f00c40051d45",
+      "eboot_md5": "7bb87ea06110304c2e5d8fc2aaa0f434"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/plants-vs.-zombies-2.7z/PLAN01780_00001.png"
+    ],
+    "icon": "icons/plants_vs._zombies_2.png"
+  }
+}

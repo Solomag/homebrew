@@ -1,0 +1,28 @@
+{
+  "name": "The Police Competition",
+  "id": "the_police_competition",
+  "summary": "Homebrew game for PSP.",
+  "author": "Rubenelportero",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/the-police-competition.-7z/ThePoliceCompetition.zip",
+      "published_at": "2010-01-01",
+      "size": 6633928,
+      "sha256": "2efb5419942553010cadea839d2c13873c6f3993d4514dba0726e7f715f83fa6",
+      "eboot_md5": "fa34b8f7beaf4ec22d16d0ce207c2859"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2010"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-police-competition.-7z/THEP02056_00000.jpg"
+    ],
+    "icon": "icons/the_police_competition.png"
+  }
+}

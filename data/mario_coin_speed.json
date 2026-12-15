@@ -1,0 +1,26 @@
+{
+  "name": "Mario Coin Speed",
+  "id": "mario_coin_speed",
+  "summary": "Fan game for PSP.",
+  "author": "Pilout, Kalitay",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071114",
+      "url": "https://archive.org/download/mario-speed-coins.-7z/mariocoinspeedV3.zip",
+      "published_at": "2007-11-14",
+      "size": 3342134,
+      "sha256": "ecf6511a263a2e20ef43bb91efe49804e027297b0aef97ea737d51c3ef7025ef",
+      "eboot_md5": "7deb5fba18a46c1e48795b25b35b0ba4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mario-speed-coins.-7z/MARI01627_00000.png"
+    ],
+    "icon": "icons/mario_coin_speed.png"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "PSPBilliards",
+  "id": "pspbilliards",
+  "summary": "Homebrew game of pool for the PSP.",
+  "author": "slicer4ever",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080820",
+      "url": "https://archive.org/download/pspbillards.-7z/PSPBillards.zip",
+      "published_at": "2008-08-20",
+      "size": 4680750,
+      "sha256": "afb72b6a3c413bc934af069881788683aa6fde1ac7ffe9743189a742930c4e40",
+      "eboot_md5": "4a0dcfd1ad64a690303029033a083722"
+    }
+  ],
+  "tags": [
+    "ad-hoc support",
+    "NEO 2008 Summer Compo",
+    "Homebrew Idol (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspbillards.-7z/PSPB01056_00001.png"
+    ],
+    "icon": "icons/pspbilliards.png"
+  }
+}

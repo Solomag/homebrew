@@ -1,0 +1,26 @@
+{
+  "name": "Poker",
+  "id": "poker",
+  "summary": "Card game for PSP.",
+  "author": "MOoToO, Dave",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070817",
+      "url": "https://archive.org/download/pokerby-moo-too.-7z/POKERbyMooToo.zip",
+      "published_at": "2007-08-17",
+      "size": 31276447,
+      "sha256": "c55630553b5e12fa55e209fdb2f5e733dd17b1a36e2e4799ec5f22acfd986494",
+      "eboot_md5": "517dfb3087fe7e486cbb9ea02616ff8b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pokerby-moo-too.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/poker.png"
+  }
+}

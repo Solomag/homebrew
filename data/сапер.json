@@ -1,0 +1,26 @@
+{
+  "name": "\u0421\u0430\u043f\u0435\u0440",
+  "id": "\u0441\u0430\u043f\u0435\u0440",
+  "summary": "Minesweeper for PSP.",
+  "author": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0422\u0440\u0443\u043d\u043e\u0432 (da-nie)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080816",
+      "url": "https://archive.org/download/saper.-7z/Saper.zip",
+      "published_at": "2008-08-16",
+      "size": 53418,
+      "sha256": "e088d990b676e22312ba61a0aa35730a26188b90d7cbbf16870e4fdc5412c7e0",
+      "eboot_md5": "638f0c950c9d6ae38302a54e0be226c0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/saper.-7z/SAPE00507_00002.png"
+    ],
+    "icon": "icons/\u0441\u0430\u043f\u0435\u0440.png"
+  }
+}

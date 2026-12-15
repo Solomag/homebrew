@@ -1,0 +1,28 @@
+{
+  "name": "PSParty",
+  "id": "psparty",
+  "summary": "Homebrew game for PSP.",
+  "author": "PSPHax0r9",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060904",
+      "url": "https://archive.org/download/psparty.-7z/PSParty.zip",
+      "published_at": "2006-09-04",
+      "size": 10914800,
+      "sha256": "a56e2faafe0430a389c17393a2436a6c1fbb3389439ed3be6d2401dcb0da90ec",
+      "eboot_md5": "23edd723258cfb6032f3b639a3a10807"
+    }
+  ],
+  "tags": [
+    "QJ.NET and Lik-sang Summer Homebrew Competition (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psparty.-7z/PSPA00691_00000.jpg"
+    ],
+    "icon": "icons/psparty.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Zelda: Return of the Hylian",
+  "id": "zelda_return_of_the_hylian",
+  "summary": "PSP version of the fan game by Vincent Jouillat.",
+  "author": "Randall Spychalla",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20101203",
+      "url": "https://archive.org/download/zelda-roth.-7z/ZeldaROTH.zip",
+      "published_at": "2010-12-03",
+      "size": 34879652,
+      "sha256": "b7d8eb0803d5bcf92449044e524ba7e55ebe60da0869f26d770dbb1ef15d3293",
+      "eboot_md5": "4078d7c3ee5579b68b850822dee3d27e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/zelda-roth.-7z/ZELD00813_00000.jpg"
+    ],
+    "icon": "icons/zelda_return_of_the_hylian.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Planet Fighter",
+  "id": "planet_fighter",
+  "summary": "Homebrew game for PSP.",
+  "author": "Kenny Lindahl (HaxxBlaster)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060415",
+      "url": "https://archive.org/download/planet-fighter.-7z_202104/Planet%20Fighter.zip",
+      "published_at": "2006-04-15",
+      "size": 2022964,
+      "sha256": "f5da65decf77759df288ed78bfa335e827da8e539cf7252a3df7042774ca2781",
+      "eboot_md5": "ad0b864542ab5f608a85cf19c4fa1e1b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/planet-fighter.-7z_202104/pic_0001.png"
+    ],
+    "icon": "icons/planet_fighter.png"
+  }
+}

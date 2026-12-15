@@ -1,0 +1,26 @@
+{
+  "name": "Status Monitor",
+  "id": "status_monitor",
+  "summary": "Homebrew app for PSP.",
+  "author": "AVI",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090329",
+      "url": "https://archive.org/download/status-monitor.-7z/StatusMonitor.zip",
+      "published_at": "2009-03-29",
+      "size": 948022,
+      "sha256": "b0b175c85d9bdcd473d3f5a7cf4bd8138f04e14d22ed9d326d49a0800f9f63ac",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/status-monitor.-7z/20210731032003.png"
+    ],
+    "icon": "icons/status_monitor.png"
+  }
+}

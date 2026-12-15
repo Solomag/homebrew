@@ -1,0 +1,26 @@
+{
+  "name": "Puzzle Bobble PSP Trainer",
+  "id": "puzzle_bobble_psp_trainer",
+  "summary": "Trainer for the game Puzzle Bobble PSP.",
+  "author": "WAB",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20050624",
+      "url": "https://archive.org/download/puzzle-bobble-psp-trainer/Puzzle_Bobble_PSP_Trainer.zip",
+      "published_at": "2005-06-24",
+      "size": 168797,
+      "sha256": "63f7a5895938596332f7ea4227b1aa699eacc6a9c5edeec9da15c00f7cab0bb8",
+      "eboot_md5": "464cc2d8d81dec2b8c1be96e4aaf6e6e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/puzzle-bobble-psp-trainer/PUZZ02485_00001.png"
+    ],
+    "icon": "icons/puzzle_bobble_psp_trainer.png"
+  }
+}

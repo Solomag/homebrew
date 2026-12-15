@@ -1,0 +1,26 @@
+{
+  "name": "Cut the Rope",
+  "id": "cut_the_rope",
+  "summary": "PSP version of the mobile game.",
+  "author": "tbag, Samir88nasri",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130125",
+      "url": "https://archive.org/download/cut-the-rope.-7z/Cut%20The%20Rope.zip",
+      "published_at": "2013-01-25",
+      "size": 2615874,
+      "sha256": "fcbbef578b8b9fa6bd72ed9dc44920c757839ce20564d635da4f9a3c515a92fa",
+      "eboot_md5": "500a9ad294e54b0d33e3acb5ad52dd4b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cut-the-rope.-7z/CUT%2001059_00000.jpg"
+    ],
+    "icon": "icons/cut_the_rope.png"
+  }
+}

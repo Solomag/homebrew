@@ -1,0 +1,26 @@
+{
+  "name": "1337bells",
+  "id": "1337bells",
+  "summary": "Homebrew game for PSP.",
+  "author": "ro0kie42",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070415",
+      "url": "https://archive.org/download/1337bells.-7z/1337bells.zip",
+      "published_at": "2007-04-15",
+      "size": 2845787,
+      "sha256": "ff5d0421d4b3cbbb8de61e114ec5713c26e7e0eb0a39ab351863832d915fdaee",
+      "eboot_md5": "2b1ba93181129fbaaae2ec61d174edda"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/1337bells.-7z/pic_0001.png"
+    ],
+    "icon": "icons/1337bells.png"
+  }
+}

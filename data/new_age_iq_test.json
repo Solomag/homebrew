@@ -1,0 +1,26 @@
+{
+  "name": "New Age IQ Test",
+  "id": "new_age_iq_test",
+  "summary": "Quiz app for PSP.",
+  "author": "Access_Denied",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061107",
+      "url": "https://archive.org/download/new-age-iqtest.-7z/NewAgeIQTest.zip",
+      "published_at": "2006-11-07",
+      "size": 1236167,
+      "sha256": "ce1ba9c6a01ba0754c66b5add18e56e365d527f7b6ed4e36fda08541589a10fd",
+      "eboot_md5": "9459c5ad424352bdf3664634e9c745d9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/new-age-iqtest.-7z/NEWA01137_00000.jpg"
+    ],
+    "icon": "icons/new_age_iq_test.png"
+  }
+}

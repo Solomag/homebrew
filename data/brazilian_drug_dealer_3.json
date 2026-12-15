@@ -1,0 +1,26 @@
+{
+  "name": "Brazilian Drug Dealer 3",
+  "id": "brazilian_drug_dealer_3",
+  "summary": "First-person shooter utilizing the Quake engine.",
+  "author": "Joeveno",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20260814",
+      "url": "https://archive.org/download/psp-aviaozinho-3/PSP%20Aviaozinho%203.zip",
+      "published_at": "2026-08-14",
+      "size": 35694346,
+      "sha256": "14ee83f4e78c9119d898c013a239d7810f50fed509fdf848daad80a2a7827157",
+      "eboot_md5": "623a58e87652cc8e896dd23f72798f0a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-aviaozinho-3/PSPX01406_00000.png"
+    ],
+    "icon": "icons/brazilian_drug_dealer_3.png"
+  }
+}

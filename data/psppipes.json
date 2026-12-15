@@ -1,0 +1,28 @@
+{
+  "name": "PSPPipes",
+  "id": "psppipes",
+  "summary": "Version of the puzzle game Pipes, written in Python. Rearrange tiles using the face buttons to create an unbroken pipe before a 10-second timer runs out.",
+  "author": "Germano Fabio (Gefa)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081219",
+      "url": "https://archive.org/download/psppipes.-7z/PSPPipes.zip",
+      "published_at": "2008-12-19",
+      "size": 1282779,
+      "sha256": "1aa1972e4fa8e77345de65e5c722511f53deac7bef77eb7d8819c4d6ca2379e6",
+      "eboot_md5": "17dbd6635fb1554df3834ac9b9b51f1e"
+    }
+  ],
+  "tags": [
+    "python"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psppipes.-7z/pic_0000.png"
+    ],
+    "icon": "icons/psppipes.png"
+  }
+}

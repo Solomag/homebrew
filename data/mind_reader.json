@@ -1,0 +1,28 @@
+{
+  "name": "Mind Reader",
+  "id": "mind_reader",
+  "summary": "Homebrew game for PSP.",
+  "author": "Walook",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/mind-reader.-7z/Mind%20reader.zip",
+      "published_at": "2011-01-01",
+      "size": 4400248,
+      "sha256": "744f2943e1fbbaf0a3797d9c833b8084cff4999ee19a6e2d17fc1e28779bd13d",
+      "eboot_md5": "06f302ffae9f9f12b002277381cd6804"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mind-reader.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/mind_reader.png"
+  }
+}

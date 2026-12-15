@@ -1,0 +1,26 @@
+{
+  "name": "Cubez",
+  "id": "cubez",
+  "summary": "Puzzle game where falling cubes are cleared by pressing the corresponding face button matching their symbol. Chaining consecutive matches increases the score, while letting cubes reach the bottom raises a \"LOST\" meter that ends the game at 100.",
+  "author": "Gozy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051005",
+      "url": "https://archive.org/download/cubez.7z/cubez.zip",
+      "published_at": "2005-10-05",
+      "size": 76060,
+      "sha256": "c8e8167a26d3e129e6c478b232b9d8d370498736302c16a23ae1584922a09012",
+      "eboot_md5": "6962d502302f062822dc66b12ea7ecda"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cubez.7z/CUBE00537_00000.jpg"
+    ],
+    "icon": "icons/cubez.png"
+  }
+}

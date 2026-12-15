@@ -1,0 +1,26 @@
+{
+  "name": "Simple Guitar Tuner",
+  "id": "simple_guitar_tuner",
+  "summary": "Homebrew app for PSP.",
+  "author": "Tacoman1423",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20091219",
+      "url": "https://archive.org/download/guitartuner.7z/guitartuner.zip",
+      "published_at": "2009-12-19",
+      "size": 6167152,
+      "sha256": "98640c2853d92ea391bb5189671e79772b9a133a59c8f6add278d8d9114ca719",
+      "eboot_md5": "84923fd460515d861e99257c4ba536ef"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/guitartuner.7z/GUIT01210_00004.png"
+    ],
+    "icon": "icons/simple_guitar_tuner.png"
+  }
+}

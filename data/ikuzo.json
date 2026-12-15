@@ -1,0 +1,28 @@
+{
+  "name": "Ikuzo",
+  "id": "ikuzo",
+  "summary": "Vertical shooter for PSP.",
+  "author": "St\u00e9phane L\u00e9vesque",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051108",
+      "url": "https://archive.org/download/ikuzo.-7z/IKUZO.zip",
+      "published_at": "2005-11-08",
+      "size": 2210887,
+      "sha256": "c912004d44944eadc0e29d1d4650ed3b7fde11a84f989dd69235e464030a5bd8",
+      "eboot_md5": "861b1614aa4496da733b826da2673e6c"
+    }
+  ],
+  "tags": [
+    "PSP NEWS & Lik Sang 30 Day Coding Comp (2005)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ikuzo.-7z/IKUZ00402_00000.jpg"
+    ],
+    "icon": "icons/ikuzo.png"
+  }
+}

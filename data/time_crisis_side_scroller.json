@@ -1,0 +1,28 @@
+{
+  "name": "Time Crisis Side Scroller",
+  "id": "time_crisis_side_scroller",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "NickyP",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110901",
+      "url": "https://archive.org/download/time_crisis_side_scroller_demov1.7z/time_crisis_side_scroller_demov1.zip",
+      "published_at": "2011-09-01",
+      "size": 17181195,
+      "sha256": "1b705dd5c314963e0383f34477c82e92abefc834c87224cdeeed5013481cb1d5",
+      "eboot_md5": "087a16dcaffd8172b92668d19e627ce4"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/time_crisis_side_scroller_demov1.7z/TIME03343_00000.jpg"
+    ],
+    "icon": "icons/time_crisis_side_scroller.png"
+  }
+}

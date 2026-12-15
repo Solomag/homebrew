@@ -1,0 +1,28 @@
+{
+  "name": "Evil Teddy",
+  "id": "evil_teddy",
+  "summary": "Homebrew game for PSP.",
+  "author": "Alchemy Studios",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130107",
+      "url": "https://archive.org/download/evil-teddy.-7z/EvilTeddy.zip",
+      "published_at": "2013-01-07",
+      "size": 4796551,
+      "sha256": "c17eb4a5f3be3e26d9c090858052bee667eed593f9ed55a27f55a46710e1c4dc",
+      "eboot_md5": "4b9afbe2f02a47b7d464ff37a82a5e0f"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/evil-teddy.-7z/EVIL00906_00000.jpg"
+    ],
+    "icon": "icons/evil_teddy.png"
+  }
+}

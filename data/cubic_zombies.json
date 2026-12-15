@@ -1,0 +1,28 @@
+{
+  "name": "Cubic Zombies",
+  "id": "cubic_zombies",
+  "summary": "3D homebrew game for PSP.",
+  "author": "A_Noob",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/cubicZombies.7z/cubicZombies.zip",
+      "published_at": "2009-01-01",
+      "size": 1206345,
+      "sha256": "0e9bae4a50c0f1826d9afeae456f8613c55ae081f7621a5a118673dc266506b2",
+      "eboot_md5": "e2ac44a9ff1e2987df2dc817cd164934"
+    }
+  ],
+  "tags": [
+    "NEO 2009 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cubicZombies.7z/CUBI01247_00007.png"
+    ],
+    "icon": "icons/cubic_zombies.png"
+  }
+}

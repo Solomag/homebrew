@@ -1,0 +1,26 @@
+{
+  "name": "Bush Shooter 2008",
+  "id": "bush_shooter_2008",
+  "summary": "Assassinate W; PSP homebrew game.",
+  "author": "thecraziness1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090604",
+      "url": "https://archive.org/download/bush-shooter-2008.7z/Bush%20Shooter%202008.zip",
+      "published_at": "2009-06-04",
+      "size": 2286176,
+      "sha256": "e61a1743994bd554ecb0bb697e54c5aea5d17aecc5494e225d120a402ba35728",
+      "eboot_md5": "9732d16722272cc176054112646dbc17"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bush-shooter-2008.7z/BUSH01408_00001.png"
+    ],
+    "icon": "icons/bush_shooter_2008.png"
+  }
+}

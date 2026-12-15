@@ -1,0 +1,26 @@
+{
+  "name": "Wubly PSP",
+  "id": "wubly_psp",
+  "summary": "PSP port of the game.",
+  "author": "Chocodino",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/wubly-psp.-7z/Wubly%20PSP.zip",
+      "published_at": "2010-01-01",
+      "size": 6887848,
+      "sha256": "e68234e0b242d233cccd61ada030234955f96edd0d58fce2230c3995a3396506",
+      "eboot_md5": "bbd1ccc45e9c71397d9f2a22515ad19c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wubly-psp.-7z/WUBL00806_00002.jpg"
+    ],
+    "icon": "icons/wubly_psp.png"
+  }
+}

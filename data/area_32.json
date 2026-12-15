@@ -1,0 +1,26 @@
+{
+  "name": "Area 32",
+  "id": "area_32",
+  "summary": "Homebrew game for PSP.",
+  "author": "Green Fort",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20210101",
+      "url": "https://archive.org/download/area-32/Area32.zip",
+      "published_at": "2021-01-01",
+      "size": 1073907,
+      "sha256": "d56f5ee9f3daa176c9e533d57f4f0e3418d088dd0a9c163d09ca9a62c0d22d9d",
+      "eboot_md5": "ac06ac9e81bde0e796dbb9857b037642"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/area-32/AREA00478_00001.png"
+    ],
+    "icon": "icons/area_32.png"
+  }
+}

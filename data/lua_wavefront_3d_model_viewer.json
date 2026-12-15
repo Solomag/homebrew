@@ -1,0 +1,26 @@
+{
+  "name": "Lua Wavefront 3D Model Viewer",
+  "id": "lua_wavefront_3d_model_viewer",
+  "summary": "Homebrew app for PSP.",
+  "author": "Merick",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/lua-wavefront-3d-model-viewer.-7z/Lua_Wavefront_3d_model_viewer.zip",
+      "published_at": "2007-01-01",
+      "size": 1559512,
+      "sha256": "dceff19fc8c18765767f239d59802300bec4a9d9b6f49c347f3a0927efbfd9ba",
+      "eboot_md5": "e1fba6c7add280f8f13db468640372e0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lua-wavefront-3d-model-viewer.-7z/vlcsnap-2021-07-04-11h47m21s624.png"
+    ],
+    "icon": "icons/lua_wavefront_3d_model_viewer.png"
+  }
+}

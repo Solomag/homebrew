@@ -1,0 +1,26 @@
+{
+  "name": "Formido",
+  "id": "formido",
+  "summary": "Homebrew game for PSP.",
+  "author": "Percival",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060605",
+      "url": "https://archive.org/download/formido.7z/formido.zip",
+      "published_at": "2006-06-05",
+      "size": 9346078,
+      "sha256": "dc5fba4a8215baf651238eefce5a75e538ac5d334b6d680aa69584cf713d7ab3",
+      "eboot_md5": "ebcce0ef251bdf6e5e92db589433abc8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/formido.7z/FORM00752_00000.jpg"
+    ],
+    "icon": "icons/formido.png"
+  }
+}

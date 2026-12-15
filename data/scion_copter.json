@@ -1,0 +1,26 @@
+{
+  "name": "Scion Copter",
+  "id": "scion_copter",
+  "summary": "Homebrew game for PSP.",
+  "author": "jpn0",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090617",
+      "url": "https://archive.org/download/scion-copter.-7z/Scion%20Copter.zip",
+      "published_at": "2009-06-17",
+      "size": 579498,
+      "sha256": "ace0cdaab7218118327acea48fce717c84c35a7838ef0621775eacfb92d40312",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/scion-copter.-7z/LUAP01126_00000.png"
+    ],
+    "icon": "icons/scion_copter.png"
+  }
+}

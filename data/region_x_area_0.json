@@ -1,0 +1,28 @@
+{
+  "name": "Region X Area 0",
+  "id": "region_x_area_0",
+  "summary": "This homebrew game requires a Go!Cam to function.",
+  "author": "mcidclan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100328",
+      "url": "https://archive.org/download/region-x-area-0.7z/RegionX_area0.zip",
+      "published_at": "2010-03-28",
+      "size": 1120366,
+      "sha256": "b403c7cc17e221ccf4816e06acf4db631d0b05347b45d55c1381f255b04e1bcd",
+      "eboot_md5": "9c42bb57f77abb3ddfa511243818f198"
+    }
+  ],
+  "tags": [
+    "Go!Cam"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/region-x-area-0.7z/area0.jpg"
+    ],
+    "icon": "icons/region_x_area_0.png"
+  }
+}

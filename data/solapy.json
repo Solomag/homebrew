@@ -1,0 +1,26 @@
+{
+  "name": "Solapy",
+  "id": "solapy",
+  "summary": "Six-episode adventure RPG programmed in Lua. It follows an Aye-Aye lemur through a dark, story-driven campaign involving demons, death, and resurrection, featuring 2D platforming and puzzle-solving gameplay.",
+  "author": "Blaster's Death",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/solapy.-7z/Old%20Versions/Solapy-1.0.zip",
+      "published_at": "2011-01-01",
+      "size": 14892401,
+      "sha256": "6f14154e6f151d662218300ca7052f92ac49e427f05fa28a3380e7989dbcc176",
+      "eboot_md5": "519c64fcfe7956d02b3e360acf7d9866"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/solapy.-7z/SOLA00820_00002.png"
+    ],
+    "icon": "icons/solapy.png"
+  }
+}

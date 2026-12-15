@@ -1,0 +1,28 @@
+{
+  "name": "DeSmuME PSP",
+  "id": "desmume_psp",
+  "summary": "Nintendo DS emulator for PSP.",
+  "author": "Xiro, HCF, IridescentRose1337, z2442, Wally",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20210610",
+      "url": "https://archive.org/download/desmume-psp-20200927.7z/desmume_psp_2021-06-10.zip",
+      "published_at": "2021-06-10",
+      "size": 2682896,
+      "sha256": "e07405954f5fa136133de7904e8bf4a6cbed6f07560accd415cb51f1cf06d359",
+      "eboot_md5": "bd1035b2a4c68314cc819d28a32491c7"
+    }
+  ],
+  "tags": [
+    "PSP-2000+ only"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/desmume-psp-20200927.7z/20210724182134.png"
+    ],
+    "icon": "icons/desmume_psp.png"
+  }
+}

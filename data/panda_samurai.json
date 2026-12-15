@@ -1,0 +1,28 @@
+{
+  "name": "Panda Samurai",
+  "id": "panda_samurai",
+  "summary": "Once upon a time, there lived a panda samurai, brave and true. The rest, dear reader, is up to you! [From insani ]",
+  "author": "KEN and Beniiro",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060819",
+      "url": "https://archive.org/download/panda-samurai.-7z/panda%20samurai.zip",
+      "published_at": "2006-08-19",
+      "size": 4312101,
+      "sha256": "f1ea4ee61c1dc6bb17f61987219893f7590f5dbce454fa9433f2d9decf7a43a6",
+      "eboot_md5": "0bed22fb1513e7b69c4d9621ad589995"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/panda-samurai.-7z/PAND01302_00001.jpg"
+    ],
+    "icon": "icons/panda_samurai.png"
+  }
+}

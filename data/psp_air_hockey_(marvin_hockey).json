@@ -1,0 +1,26 @@
+{
+  "name": "PSP Air Hockey (Marvin Hockey)",
+  "id": "psp_air_hockey_(marvin_hockey)",
+  "summary": "Homebrew game for PSP.",
+  "author": "Carlos Aldana, djslick",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20050907",
+      "url": "https://archive.org/download/marvin-hockey.-7z/MarvinHockey.zip",
+      "published_at": "2005-09-07",
+      "size": 2599952,
+      "sha256": "6e3e75314bb50be124b97895f7223e41e30570a8c8f9bef7518cc199ba10a14a",
+      "eboot_md5": "17b0fa010674747fd3f82009212bc46a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/marvin-hockey.-7z/MARV01232_00000.jpg"
+    ],
+    "icon": "icons/psp_air_hockey_(marvin_hockey).png"
+  }
+}

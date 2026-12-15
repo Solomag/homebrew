@@ -1,0 +1,28 @@
+{
+  "name": "Agnus Dei",
+  "id": "agnus_dei",
+  "summary": "A crossover game that ZigZag released for its previous titles for the April Fool's Day 2008.",
+  "author": "ZIGZAG",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080422",
+      "url": "https://archive.org/download/agnus-dei.-7z/agnus-dei.zip",
+      "published_at": "2008-04-22",
+      "size": 15592893,
+      "sha256": "5436472b3c161784872bb076a212a7f67dea7778bef14c241a269a24ebddc3d8",
+      "eboot_md5": "afbb05272fde7b27bc29ab9a619dbbe6"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/agnus-dei.-7z/AGNU00816_00002.png"
+    ],
+    "icon": "icons/agnus_dei.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Purple Motion",
+  "id": "purple_motion",
+  "summary": "Fast-paced racing game where players must complete races before the time limit while avoiding traps on the track.",
+  "author": "Realtech VR, vertex origin",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080110",
+      "url": "https://archive.org/download/purple-motion.-7z/Purple%20Motion.zip",
+      "published_at": "2008-01-10",
+      "size": 10238703,
+      "sha256": "25b84fc9dd3dd76ae9a361b33b98198823d210a16db5472301975a49a05aa83c",
+      "eboot_md5": "6e9ecd1083b1eced1836b79383b21a9a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/purple-motion.-7z/PURP01294_00000.png"
+    ],
+    "icon": "icons/purple_motion.png"
+  }
+}

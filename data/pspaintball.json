@@ -1,0 +1,26 @@
+{
+  "name": "PSPaintball",
+  "id": "pspaintball",
+  "summary": "Homebrew game for PSP.",
+  "author": "slicer4ever, mr.game",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060107",
+      "url": "https://archive.org/download/pspaintball.7z/pspaintball.zip",
+      "published_at": "2006-01-07",
+      "size": 979715,
+      "sha256": "a568be8ad24c0bde0e28554a55a4c00bdbebb4cfd6031088c30c665f9c449d1e",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspaintball.7z/LUAP01126_00001.png"
+    ],
+    "icon": "icons/pspaintball.png"
+  }
+}

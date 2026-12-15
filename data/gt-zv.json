@@ -1,0 +1,26 @@
+{
+  "name": "Gt-Zv",
+  "id": "gt-zv",
+  "summary": "Quiz game for PSP.",
+  "author": "GylberTz, Magz, Cam-maker",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111027",
+      "url": "https://archive.org/download/gtzv.-7z/Gtzv.zip",
+      "published_at": "2011-10-27",
+      "size": 8548998,
+      "sha256": "d72f162ad941c007dbaaa548082c439fd3a97088a0b718405c93a88e8592448c",
+      "eboot_md5": "88e91cd01f15fe00777ce0c5152d8e2c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gtzv.-7z/GTZV00427_00000.jpg"
+    ],
+    "icon": "icons/gt-zv.png"
+  }
+}

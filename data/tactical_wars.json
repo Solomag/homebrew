@@ -1,0 +1,26 @@
+{
+  "name": "Tactical Wars",
+  "id": "tactical_wars",
+  "summary": "Homebrew game for PSP.",
+  "author": "Oslord",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/tactical-wars.-7z/TacticalWars.zip",
+      "published_at": "2011-01-01",
+      "size": 3082155,
+      "sha256": "1783efd2c7f345efcca99a5125e4da45c43999402857a281e8713d3d9f5606eb",
+      "eboot_md5": "68cfcc28904c87cfa10071ba62d6e962"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tactical-wars.-7z/TACT01218_00001.png"
+    ],
+    "icon": "icons/tactical_wars.png"
+  }
+}

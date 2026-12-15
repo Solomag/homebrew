@@ -1,0 +1,26 @@
+{
+  "name": "HanView Mod",
+  "id": "hanview_mod",
+  "summary": "Homebrew app for PSP.",
+  "author": "fishdrop",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20071227",
+      "url": "https://archive.org/download/hanview4npsp_20071227-sadtobit/hanview4npsp_20071227-sadtobit.zip",
+      "published_at": "2007-12-27",
+      "size": 605876,
+      "sha256": "233188d2d95a53e4b7dcbe603a095357fd4801c7c824f20ddac968c6fdae9f69",
+      "eboot_md5": "0fae9d3ed242715f43071755e0d46163"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hanview4npsp_20071227-sadtobit/EBOO00649_00001.png"
+    ],
+    "icon": "icons/hanview_mod.png"
+  }
+}

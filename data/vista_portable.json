@@ -1,0 +1,26 @@
+{
+  "name": "Vista Portable",
+  "id": "vista_portable",
+  "summary": "UI shell for PSP.",
+  "author": "Deagle, Pihas",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110123",
+      "url": "https://archive.org/download/vp.-7z/VP.zip",
+      "published_at": "2011-01-23",
+      "size": 9241022,
+      "sha256": "608db7c6b6dae3341aa06a711fbeff38f3529c7c2343398cc1ee9c3d8489f182",
+      "eboot_md5": "91f617f0f86620a60dddfa33aafa1406"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vp.-7z/20210723225653.png"
+    ],
+    "icon": "icons/vista_portable.png"
+  }
+}

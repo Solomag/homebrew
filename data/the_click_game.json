@@ -1,0 +1,26 @@
+{
+  "name": "The Click Game",
+  "id": "the_click_game",
+  "summary": "Button-pressing game for PSP.",
+  "author": "PSP7",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070311",
+      "url": "https://archive.org/download/theclickgame.7z/theclickgame.zip",
+      "published_at": "2007-03-11",
+      "size": 6366166,
+      "sha256": "4766209198dd3191f8109ed6cbb5086e6ae529dfc1b178307d22938b14af5241",
+      "eboot_md5": "ea627a23ed778bac61391473d6d86f41"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/theclickgame.7z/THEC01249_00003.jpg"
+    ],
+    "icon": "icons/the_click_game.png"
+  }
+}

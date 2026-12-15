@@ -1,0 +1,26 @@
+{
+  "name": "Autogaz",
+  "id": "autogaz",
+  "summary": "Game featuring simple one or two-button controls.",
+  "author": "Egemen Ku\u015f",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20210604",
+      "url": "https://archive.org/download/autogaz-psp/autogaz-psp.zip",
+      "published_at": "2021-06-04",
+      "size": 1295999,
+      "sha256": "a4af063cb3d8eb2e2b0c7a4e236e8d024b546a8e856f4bd212f53b664d3f4b7d",
+      "eboot_md5": "d16cc673be603923ddd0c7e04ea873ad"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/autogaz-psp/AUTO01147_00000.png"
+    ],
+    "icon": "icons/autogaz.png"
+  }
+}

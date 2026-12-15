@@ -1,0 +1,28 @@
+{
+  "name": "PSPUtilities",
+  "id": "psputilities",
+  "summary": "Homebrew app for PSP.",
+  "author": "aleex.rg",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090903",
+      "url": "https://archive.org/download/PSPUtilities/PSPUtilities.zip",
+      "published_at": "2009-09-03",
+      "size": 3041142,
+      "sha256": "08e89b7528a18b20e70220c23501c0d2087c978a084d1332ac6266e078248958",
+      "eboot_md5": "9ee51174f7d6cad46af79060a2aa236c"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/PSPUtilities/PSPU01199_00000.png"
+    ],
+    "icon": "icons/psputilities.png"
+  }
+}

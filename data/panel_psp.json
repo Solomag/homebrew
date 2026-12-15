@@ -1,0 +1,26 @@
+{
+  "name": "Panel PSP",
+  "id": "panel_psp",
+  "summary": "Diagnostic app for PSP.",
+  "author": "JuanCarlosGP",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20261114",
+      "url": "https://archive.org/download/panel-psp/Panel-PSP.zip",
+      "published_at": "2026-11-14",
+      "size": 325146,
+      "sha256": "df82885563a40889d0b23d596dafccf811ecec37797a3846e414239f323e54b8",
+      "eboot_md5": "04d01fa738f03b627150231be9f15505"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/panel-psp/PANE00784_00000.png"
+    ],
+    "icon": "icons/panel_psp.png"
+  }
+}

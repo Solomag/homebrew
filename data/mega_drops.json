@@ -1,0 +1,26 @@
+{
+  "name": "Mega Drops",
+  "id": "mega_drops",
+  "summary": "Homebrew puzzle game.",
+  "author": "Kern David (daaa)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080308",
+      "url": "https://archive.org/download/mega-drops.-7z/Mega%20Drops.zip",
+      "published_at": "2008-03-08",
+      "size": 16005141,
+      "sha256": "a7d35fd060e05f9a4784a4dbfe47b86c6b06c8eb4d190975896128c4fc6aa565",
+      "eboot_md5": "8631751ecb49c5b3e6df1f3115ec90f0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mega-drops.-7z/MEGA00930_00000.jpg"
+    ],
+    "icon": "icons/mega_drops.png"
+  }
+}

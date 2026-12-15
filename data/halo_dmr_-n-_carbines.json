@@ -1,0 +1,26 @@
+{
+  "name": "Halo Dmr -n- Carbines",
+  "id": "halo_dmr_-n-_carbines",
+  "summary": "Mod of Halo Revamped Rev. 17.",
+  "author": "Mexicouger, Jomart2000",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/halo2psp.7z/halo2%2Bpsp.zip",
+      "published_at": "2012-01-01",
+      "size": 144449342,
+      "sha256": "76077d3f93f52fa53c4a88a269a02ec99e46d386624a4f3398da4816049cd570",
+      "eboot_md5": "4d4f2b4b3b8902cb76704aa476821abc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/halo2psp.7z/HALO00852_00000.jpg"
+    ],
+    "icon": "icons/halo_dmr_-n-_carbines.png"
+  }
+}

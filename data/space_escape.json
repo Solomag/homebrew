@@ -1,0 +1,28 @@
+{
+  "name": "Space Escape",
+  "id": "space_escape",
+  "summary": "3D space shooter for PSP.",
+  "author": "Nikhil Dixit (Grimfate126), David Perry (InsertWittyName)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/space-escape.-7z/SpaceEscapeRevA.zip",
+      "published_at": "2007-01-01",
+      "size": 4267681,
+      "sha256": "f1f058d5471bc9f9edbb5cff1de76e0342373a28240bf2775c8fe01e63e05d4f",
+      "eboot_md5": "9619ad542bdbc1e03a9a356b46c70d79"
+    }
+  ],
+  "tags": [
+    "NEO Spring Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/space-escape.-7z/SPAC01451_00003.png"
+    ],
+    "icon": "icons/space_escape.png"
+  }
+}

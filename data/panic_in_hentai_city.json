@@ -1,0 +1,29 @@
+{
+  "name": "Panic In Hentai City",
+  "id": "panic_in_hentai_city",
+  "summary": "Adult homebrew game for PSP.",
+  "author": "k_du_mal, Ripfire",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120731",
+      "url": "https://archive.org/download/panic-in-hentai-city.-7z/Panic%20in%20Hentai%20City.zip",
+      "published_at": "2012-07-31",
+      "size": 45030533,
+      "sha256": "adf56f535c2305a0497a6bdbae37e56f1406347763f4cc2184c0be6a21cf5425",
+      "eboot_md5": "d8d5e7d23c62e32511f45a4d58464b2f"
+    }
+  ],
+  "tags": [
+    "NSFW",
+    "openBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/panic-in-hentai-city.-7z/OPEN00629_00001.jpg"
+    ],
+    "icon": "icons/panic_in_hentai_city.png"
+  }
+}

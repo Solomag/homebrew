@@ -1,0 +1,26 @@
+{
+  "name": "1808",
+  "id": "1808",
+  "summary": "Lua-based strategy game where two players share a single PSP to battle as French or Spanish forces during the 1808 Spanish War of Independence. Inspired by the classic game North and South, it features turn-based map movement and tactical real-time battles.",
+  "author": "mikethunder",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20150324",
+      "url": "https://archive.org/download/1808.7z/1808.zip",
+      "published_at": "2015-03-24",
+      "size": 971212,
+      "sha256": "586f5f42e6c80ef607c8ec6c858899e9c3eb1a3bcc258762309e270e18f50e41",
+      "eboot_md5": "3b378ea27194f2342ca170ae9529132e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/1808.7z/180800209_00000.jpg"
+    ],
+    "icon": "icons/1808.png"
+  }
+}

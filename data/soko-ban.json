@@ -1,0 +1,26 @@
+{
+  "name": "Soko-Ban",
+  "id": "soko-ban",
+  "summary": "Homebrew game for PSP.",
+  "author": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0422\u0440\u0443\u043d\u043e\u0432 (da-nie)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080816",
+      "url": "https://archive.org/download/sokoban.-7z_202107/Sokoban.zip",
+      "published_at": "2008-08-16",
+      "size": 192181,
+      "sha256": "b5881757ece1ff8683b7e35d0b1e1a734c1eaf96642b6b402a4de0dcf082209a",
+      "eboot_md5": "4f96be06c22ce2fe1f3fd8c1b0289422"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sokoban.-7z_202107/SOKO00717_00002.png"
+    ],
+    "icon": "icons/soko-ban.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PSPokemon Star",
+  "id": "pspokemon_star",
+  "summary": "Pokemon fan game for PSP.",
+  "author": "Banon",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20160525",
+      "url": "https://archive.org/download/pspokemon-star.-7z/PSPokemon%20Star.zip",
+      "published_at": "2016-05-25",
+      "size": 10616010,
+      "sha256": "ac409cd02aa44b29e192ef1d6a4e1e8e43f5c9796f0c9c7c5057a27709f497fd",
+      "eboot_md5": "b842ca612c11aaf93d5a46ca872f5356"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspokemon-star.-7z/PSPO01334_00000.png"
+    ],
+    "icon": "icons/pspokemon_star.png"
+  }
+}

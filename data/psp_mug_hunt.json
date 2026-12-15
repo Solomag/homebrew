@@ -1,0 +1,26 @@
+{
+  "name": "PSP Mug Hunt",
+  "id": "psp_mug_hunt",
+  "summary": "Homebrew game for PSP.",
+  "author": "XccessX",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/mug-hunt.-7z/MUG-HUNT.zip",
+      "published_at": "2006-01-01",
+      "size": 2197182,
+      "sha256": "19b1a8b7ad53bfcb06b96fe4774fd39913cfc5251bf6992104434affe9a424a1",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mug-hunt.-7z/LUAP01126_00001.png"
+    ],
+    "icon": "icons/psp_mug_hunt.png"
+  }
+}

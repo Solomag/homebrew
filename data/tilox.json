@@ -1,0 +1,26 @@
+{
+  "name": "Tilox",
+  "id": "tilox",
+  "summary": "Homebrew game for PSP.",
+  "author": "xerpi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110418",
+      "url": "https://archive.org/download/tilox.-7z/Tilox.zip",
+      "published_at": "2011-04-18",
+      "size": 586268,
+      "sha256": "299300c9df3a7966be48c5574ba5ae47ffc7298c0715ddd15af2e36e2dcfcc8d",
+      "eboot_md5": "7a719d103078994d9f5b1fc86e86d57b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tilox.-7z/TILO00528_00002.png"
+    ],
+    "icon": "icons/tilox.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Brox",
+  "id": "brox",
+  "summary": "Homebrew game for PSP.",
+  "author": "Raveous",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090923",
+      "url": "https://archive.org/download/brox.-7z/BROX.zip",
+      "published_at": "2009-09-23",
+      "size": 735877,
+      "sha256": "79ed566a80d313be81ada314d03ab2fb6db538dcc12cf8320a03e3fa3c74ca95",
+      "eboot_md5": "7abae601fc8c23a55446dbd30cf4ab84"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/brox.-7z/BROX00315_00000.jpg"
+    ],
+    "icon": "icons/brox.png"
+  }
+}

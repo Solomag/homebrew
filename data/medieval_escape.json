@@ -1,0 +1,28 @@
+{
+  "name": "Medieval Escape",
+  "id": "medieval_escape",
+  "summary": "Homebrew game for PSP.",
+  "author": "Chicky",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/medieval-escape.-7z/Medieval%20Escape.zip",
+      "published_at": "2011-01-01",
+      "size": 2652919,
+      "sha256": "7509fbdcb326b633c2c4ab6300916f81a26bd7d243fdedbb8cc90f3c349c6242",
+      "eboot_md5": "b1a456bc40c2fcdc61bede8319519709"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/medieval-escape.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/medieval_escape.png"
+  }
+}

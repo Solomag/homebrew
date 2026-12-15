@@ -1,0 +1,28 @@
+{
+  "name": "Red Shift",
+  "id": "red_shift",
+  "summary": "This is how the most selfish girl in the world and the most selfish boy in the world make peace: Bells in the darkness that ensnare Heaven's silver light inside the inscrutable polyphony of far-off constellations. [From insani ]",
+  "author": "Team Extra",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090415",
+      "url": "https://archive.org/download/red-shift-psp.-7z/Red%20Shift%20PSP.zip",
+      "published_at": "2009-04-15",
+      "size": 27171528,
+      "sha256": "733d77c15bcd0d938eb2af6181ea50222585b2d80513963c3ebc99bfc64e1790",
+      "eboot_md5": "2776720cc8c3a37f27c832828a03b4eb"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/red-shift-psp.-7z/RED%2001100_00000.png"
+    ],
+    "icon": "icons/red_shift.png"
+  }
+}

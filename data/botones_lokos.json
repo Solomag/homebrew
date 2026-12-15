@@ -1,0 +1,26 @@
+{
+  "name": "BoToNeS LoKoS",
+  "id": "botones_lokos",
+  "summary": "Button-mashing game.",
+  "author": "to\u00f1os, krlos",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090710",
+      "url": "https://archive.org/download/botoneslokos.7z/botoneslokos.zip",
+      "published_at": "2009-07-10",
+      "size": 3291124,
+      "sha256": "15c1b8ba6af2f9e7c006d40818d2e46e8a7cce4c96407c8eefe2ab8602ccdcb3",
+      "eboot_md5": "c5ab6e023242282bed57e1f16ca191cc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/botoneslokos.7z/BOTO01314_00000.jpg"
+    ],
+    "icon": "icons/botones_lokos.png"
+  }
+}

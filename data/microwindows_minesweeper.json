@@ -1,0 +1,26 @@
+{
+  "name": "Microwindows Minesweeper",
+  "id": "microwindows_minesweeper",
+  "summary": "Homebrew game for PSP, running on the Nano-X windowing system.",
+  "author": "Yale Huang",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20050712",
+      "url": "https://archive.org/download/mine.7z/mine.zip",
+      "published_at": "2005-07-12",
+      "size": 177448,
+      "sha256": "b16d4964af1c37fbe1dda9541f962ef275a9987fe3fccc1addfb0e52a1ed6f62",
+      "eboot_md5": "96414eb2f9319c942401f1aa9ca0df77"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mine.7z/MINE00425_00000.jpg"
+    ],
+    "icon": "icons/microwindows_minesweeper.png"
+  }
+}

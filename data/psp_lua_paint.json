@@ -1,0 +1,26 @@
+{
+  "name": "PSP Lua Paint",
+  "id": "psp_lua_paint",
+  "summary": "Homebrew app for PSP.",
+  "author": "psp333",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060209",
+      "url": "https://archive.org/download/plp.-7z/PLP.zip",
+      "published_at": "2006-02-09",
+      "size": 581297,
+      "sha256": "72a7287635112eff3408365474271a1767c16da3acb69c6ce5099b47c33fddf6",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/plp.-7z/PLPH00236_00000.png"
+    ],
+    "icon": "icons/psp_lua_paint.png"
+  }
+}

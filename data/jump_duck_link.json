@@ -1,0 +1,26 @@
+{
+  "name": "Jump Duck Link",
+  "id": "jump_duck_link",
+  "summary": "Homebrew game for PSP.",
+  "author": "Waywardson",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080102",
+      "url": "https://archive.org/download/jumpducklink.7z/jumpducklink.zip",
+      "published_at": "2008-01-02",
+      "size": 1035371,
+      "sha256": "a026a41666165bd595ba3e5f8c5434a33136f8e56dc997893198cfbf7ede6d65",
+      "eboot_md5": "85388ea69feb7aef65fbf0e68161151e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jumpducklink.7z/JUMP01297_00001.jpg"
+    ],
+    "icon": "icons/jump_duck_link.png"
+  }
+}

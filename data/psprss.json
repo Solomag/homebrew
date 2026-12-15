@@ -1,0 +1,26 @@
+{
+  "name": "pspRSS",
+  "id": "psprss",
+  "summary": "RSS homebrew app for PSP.",
+  "author": "FreePlay",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060328",
+      "url": "https://archive.org/download/pspRSS_v0.61b.7z/pspRSS-2006.03.28.zip",
+      "published_at": "2006-03-28",
+      "size": 767888,
+      "sha256": "b7d5c35d722a64a6a99b9dcea4d368233156185925730712dd56a3bfd436b12b",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspRSS_v0.61b.7z/20210720175341.png"
+    ],
+    "icon": "icons/psprss.png"
+  }
+}

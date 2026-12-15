@@ -1,0 +1,26 @@
+{
+  "name": "Laserix 3",
+  "id": "laserix_3",
+  "summary": "Homebrew game for PSP.",
+  "author": "Sunny",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/laserix-3.7z/Laserix%203.zip",
+      "published_at": "2009-01-01",
+      "size": 15307905,
+      "sha256": "29c0f9581404696e71db4469b810086679b0bd187fbd99c37ba26cf81ac7bf37",
+      "eboot_md5": "934a97a4685e4ceef71b86d68861947b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/laserix-3.7z/LASE00811_00001.jpg"
+    ],
+    "icon": "icons/laserix_3.png"
+  }
+}

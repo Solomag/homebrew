@@ -1,0 +1,28 @@
+{
+  "name": "My Snake Pet",
+  "id": "my_snake_pet",
+  "summary": "Solid Snake pet simulator.",
+  "author": "Leviadragon",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090821",
+      "url": "https://archive.org/download/pspsnake-pet.-7z/PSPSnakePET.zip",
+      "published_at": "2009-08-21",
+      "size": 4343876,
+      "sha256": "c2bdaa943df6dcc9bd53cd15442161f60f03a86736d8e48abe83c5934711077c",
+      "eboot_md5": "f551884a21eec0434c8a5f14ede46d94"
+    }
+  ],
+  "tags": [
+    "NEO 2009 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspsnake-pet.-7z/PSPS00974_00000.jpg"
+    ],
+    "icon": "icons/my_snake_pet.png"
+  }
+}

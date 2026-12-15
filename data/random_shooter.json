@@ -1,0 +1,28 @@
+{
+  "name": "Random Shooter",
+  "id": "random_shooter",
+  "summary": "Homebrew game for PSP.",
+  "author": "Zack",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/randomShooter.7z/randomShooter.zip",
+      "published_at": "2009-01-01",
+      "size": 6120112,
+      "sha256": "cb44bbb902b22f599b0a655a20ec2e0f2d5f555a87e15a022698de6113d47eed",
+      "eboot_md5": "97892e3f4d917461892544fc9df1a907"
+    }
+  ],
+  "tags": [
+    "NEO 2009 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/randomShooter.7z/RAND01381_00000.jpg"
+    ],
+    "icon": "icons/random_shooter.png"
+  }
+}

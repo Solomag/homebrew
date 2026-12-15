@@ -1,0 +1,28 @@
+{
+  "name": "Kitty Must Escape",
+  "id": "kitty_must_escape",
+  "summary": "Help Celeste escape and find a better place to claim as her own.",
+  "author": "jenneygames.com",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221021",
+      "url": "https://archive.org/download/kitty-must-escape/easyrpg.zip",
+      "published_at": "2022-10-21",
+      "size": 47940181,
+      "sha256": "8f18ec468e3f484fa9a17958a6aa8aa069fec105749c5824f41d001518dbc8d4",
+      "eboot_md5": "12872c480b6fbb83671d45ff73e7a991"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kitty-must-escape/EASY00763_00000.png"
+    ],
+    "icon": "icons/kitty_must_escape.png"
+  }
+}

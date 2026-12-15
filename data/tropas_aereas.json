@@ -1,0 +1,28 @@
+{
+  "name": "Tropas Aereas",
+  "id": "tropas_aereas",
+  "summary": "Airplane shooter game.",
+  "author": "Luizaoooo_SPBR",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130107",
+      "url": "https://archive.org/download/tropas-aereas.-7z/Tropas%20Aereas.zip",
+      "published_at": "2013-01-07",
+      "size": 10968966,
+      "sha256": "c33142320391e2dc6e6224d7014c0e301d0be42b9747af492ba89712d0f64516",
+      "eboot_md5": "a0681f3a93fa4549ac4a81d6366cb179"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tropas-aereas.-7z/TROP01258_00001.jpg"
+    ],
+    "icon": "icons/tropas_aereas.png"
+  }
+}

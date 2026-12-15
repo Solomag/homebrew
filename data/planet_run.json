@@ -1,0 +1,28 @@
+{
+  "name": "Planet Run",
+  "id": "planet_run",
+  "summary": "Homebrew game for PSP.",
+  "author": "Bastian Pflieger (Illogical.de)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070607",
+      "url": "https://archive.org/download/planetrun.7z/planetrun.zip",
+      "published_at": "2007-06-07",
+      "size": 1722362,
+      "sha256": "5199b7954280d6076f558198f83bbc4cf426fe019e223857ceb7bd3b784a65a1",
+      "eboot_md5": "9031f75b9891391696c1266ea1e4a9db"
+    }
+  ],
+  "tags": [
+    "GBAX 2007 Coding Competition"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/planetrun.7z/PLAN00985_00005.png"
+    ],
+    "icon": "icons/planet_run.png"
+  }
+}

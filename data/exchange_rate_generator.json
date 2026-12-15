@@ -1,0 +1,26 @@
+{
+  "name": "Exchange Rate Generator",
+  "id": "exchange_rate_generator",
+  "summary": "Lua-based currency converter.",
+  "author": "Imtlmt",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20061006",
+      "url": "https://archive.org/download/exchange-rate-generator.-7z/exchange%20rate%20generator.zip",
+      "published_at": "2006-10-06",
+      "size": 575521,
+      "sha256": "a213edc33249c3ce9d5f14ce4a11fcc754bf878d5fe02186047b5243c1a9c1bb",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/exchange-rate-generator.-7z/EXCH02294_00001.jpg"
+    ],
+    "icon": "icons/exchange_rate_generator.png"
+  }
+}

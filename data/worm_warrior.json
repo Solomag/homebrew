@@ -1,0 +1,26 @@
+{
+  "name": "Worm Warrior",
+  "id": "worm_warrior",
+  "summary": "Homebrew game for PSP.",
+  "author": "cdoty",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120922",
+      "url": "https://archive.org/download/worm-warrior-psp.-7z/WormWarriorPSP.zip",
+      "published_at": "2012-09-22",
+      "size": 6503727,
+      "sha256": "a5aae3008af0db545c8154462df5fd8fddc42d9face9a14ea32de17d586cfeb2",
+      "eboot_md5": "ccf252567d45836fadaac7f1ad81e943"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/worm-warrior-psp.-7z/WORM01406_00000.jpg"
+    ],
+    "icon": "icons/worm_warrior.png"
+  }
+}

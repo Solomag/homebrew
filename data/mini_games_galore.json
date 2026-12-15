@@ -1,0 +1,26 @@
+{
+  "name": "Mini Games Galore",
+  "id": "mini_games_galore",
+  "summary": "Collection of 3 Lua games.",
+  "author": "tippyplayer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060421",
+      "url": "https://archive.org/download/mini-games-galore.-7z/Mini%20Games%20Galore.zip",
+      "published_at": "2006-04-21",
+      "size": 711306,
+      "sha256": "b7a61e5b73ad461629f34e222a12bcaaf7e3a11f60b7a370f6e86a80c536bb43",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mini-games-galore.-7z/vlcsnap-2021-04-08-20h54m54s710.png"
+    ],
+    "icon": "icons/mini_games_galore.png"
+  }
+}

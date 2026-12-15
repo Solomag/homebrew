@@ -1,0 +1,26 @@
+{
+  "name": "ColorPlay",
+  "id": "colorplay",
+  "summary": "Homebrew app for PSP.",
+  "author": "Ben Saraceno (caliFrag)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060326",
+      "url": "https://archive.org/download/colorPlay.7z/colorPlay.zip",
+      "published_at": "2006-03-26",
+      "size": 1201253,
+      "sha256": "a9f64d8f7c151415a9a7ffe46e0cac1ae779a204bfd13cffe0227a31ff429417",
+      "eboot_md5": "9bf031d4c0270912b2b0bd82bc4d144e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/colorPlay.7z/snap.png"
+    ],
+    "icon": "icons/colorplay.png"
+  }
+}

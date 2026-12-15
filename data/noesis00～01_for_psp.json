@@ -1,0 +1,28 @@
+{
+  "name": "NOeSIS00\uff5e01 for PSP",
+  "id": "noesis00\uff5e01_for_psp",
+  "summary": "PSP port of the freeware visual novel \"NOeSIS\uff5e\u5618\u3092\u5410\u3044\u305f\u8a18\u61b6\u306e\u7269\u8a9e\uff5e\".",
+  "author": "\u4f43\u716e (Judah0209)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20131119",
+      "url": "https://archive.org/download/noe-sis-00-01-for-psp-20131119/NOeSIS01%20for%20PSP.zip",
+      "published_at": "2013-11-19",
+      "size": 69121731,
+      "sha256": "671702417ca74fa3e0b8ff5a7972b647710e3a312c6c83c39082be9e81a4edeb",
+      "eboot_md5": "0a1028804d879eef872d25e3fa07b470"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/noe-sis-00-01-for-psp-20131119/NOES01227_00001.png"
+    ],
+    "icon": "icons/noesis00\uff5e01_for_psp.png"
+  }
+}

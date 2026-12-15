@@ -1,0 +1,26 @@
+{
+  "name": "River",
+  "id": "river",
+  "summary": "Homebrew game for PSP.",
+  "author": "Zouzzz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20151201",
+      "url": "https://archive.org/download/river.-7z/River.zip",
+      "published_at": "2015-12-01",
+      "size": 7380636,
+      "sha256": "7d48bfeb8c19bd6e10bc699a986c0269479fa9588051bb31057b593f63fd9f6d",
+      "eboot_md5": "487ddfeb559a8e3eb56817b03984f01e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/river.-7z/RIVE00520_00000.jpg"
+    ],
+    "icon": "icons/river.png"
+  }
+}

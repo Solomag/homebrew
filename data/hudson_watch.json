@@ -1,0 +1,26 @@
+{
+  "name": "Hudson Watch",
+  "id": "hudson_watch",
+  "summary": "Digital clock for PSP.",
+  "author": "Samir88Nasri",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20120612",
+      "url": "https://archive.org/download/hudson.-7z/Hudson.zip",
+      "published_at": "2012-06-12",
+      "size": 1143353,
+      "sha256": "a97e1f3f53f0579d548a0820e210ecd39d66e388fe938565ae0be1f1dba58351",
+      "eboot_md5": "c634f620208bcb4807c4a1c83ea84fd7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hudson.-7z/HUDS00625_00000.jpg"
+    ],
+    "icon": "icons/hudson_watch.png"
+  }
+}

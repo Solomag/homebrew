@@ -1,0 +1,26 @@
+{
+  "name": "Pad & Remocon Test",
+  "id": "pad_&_remocon_test",
+  "summary": "Homebrew app for PSP.",
+  "author": "Kako",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20051101",
+      "url": "https://archive.org/download/remocon-test.7z/remocon-test.zip",
+      "published_at": "2005-11-01",
+      "size": 22361,
+      "sha256": "b8cedd2f33e72d5181f436178e7d267d4b1abf82d33ce9267b9dd008fe71bd8f",
+      "eboot_md5": "996797837f596181d525b73bbfb510cf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/remocon-test.7z/REMO01248_00000.png"
+    ],
+    "icon": "icons/pad_&_remocon_test.png"
+  }
+}

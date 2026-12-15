@@ -1,0 +1,26 @@
+{
+  "name": "KETM - Star Wars Mod",
+  "id": "ketm_-_star_wars_mod",
+  "summary": "Mod of the homebrew game, KETM.",
+  "author": "Jahsg",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060309",
+      "url": "https://archive.org/download/ketmstarwarsmod.-7z/KETMStarwarsmod.zip",
+      "published_at": "2006-03-09",
+      "size": 2732888,
+      "sha256": "3f93d7c764d38223b2b9698a505919759813c3d1849f01ab6b60b9083cb6f5e0",
+      "eboot_md5": "a3f5d5136c9e4fd3985a4e1dc6e4cf87"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ketmstarwarsmod.-7z/KETM01480_00002.png"
+    ],
+    "icon": "icons/ketm_-_star_wars_mod.png"
+  }
+}

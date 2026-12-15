@@ -1,0 +1,26 @@
+{
+  "name": "Tic-Tac-Toe PSP",
+  "id": "tic-tac-toe_psp",
+  "summary": "Noughts and crosses for PSP.",
+  "author": "John Blakeman (BlackPhoenix)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060224",
+      "url": "https://archive.org/download/tic-tac-toe.-7z/TicTacToe.zip",
+      "published_at": "2006-02-24",
+      "size": 1249049,
+      "sha256": "b8b4986af686dcaf05b8cf4dd8a0e5f371715bb8712abfdc8c99df1774f5e8ba",
+      "eboot_md5": "ef4da8ce2e3beeeedd80247dff455c1e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tic-tac-toe.-7z/TICT00864_00001.jpg"
+    ],
+    "icon": "icons/tic-tac-toe_psp.png"
+  }
+}

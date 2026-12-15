@@ -1,0 +1,26 @@
+{
+  "name": "Eternity",
+  "id": "eternity",
+  "summary": "Homebrew adventure game.",
+  "author": "Blaster's Death",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/eternity.-7z/Eternity.zip",
+      "published_at": "2012-01-01",
+      "size": 13719448,
+      "sha256": "89dc15b28872bf3ba9e46aaee34336ae3d3937eb756ae224c8f236cc4baa2cd5",
+      "eboot_md5": "be50839a9a93fd28c73abdedc02a11b8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/eternity.-7z/ETER00852_00000.png"
+    ],
+    "icon": "icons/eternity.png"
+  }
+}

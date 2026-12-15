@@ -1,0 +1,28 @@
+{
+  "name": "Kingdom Hearts",
+  "id": "kingdom_hearts",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "Nick Pizanias",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110105",
+      "url": "https://archive.org/download/kingdomhearts_bor_demo.7z/kingdomhearts_bor_demo.zip",
+      "published_at": "2011-01-05",
+      "size": 13515618,
+      "sha256": "7312a17a92ba525c3f40bc0562d061c4dafb0d97abc3164ddf9a84d98423050d",
+      "eboot_md5": "6b295f926f465c27c2aedae9e331cd91"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kingdomhearts_bor_demo.7z/OPEN00629_00001.png"
+    ],
+    "icon": "icons/kingdom_hearts.png"
+  }
+}

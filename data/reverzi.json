@@ -1,0 +1,26 @@
+{
+  "name": "Reverzi",
+  "id": "reverzi",
+  "summary": "PSP port of Reversi by Jakub Drnec.",
+  "author": "Denis Televnyy (Deniska)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080414",
+      "url": "https://archive.org/download/reverzi.7z/reverzi.zip",
+      "published_at": "2008-04-14",
+      "size": 1796585,
+      "sha256": "74b0b04f06347684714ee4abcbe47cd7707942c227dec5e6d3510e0b389e0375",
+      "eboot_md5": "16e80bcf1a8f04d3b3782e4d22e11871"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/reverzi.7z/REVE00775_00000.png"
+    ],
+    "icon": "icons/reverzi.png"
+  }
+}

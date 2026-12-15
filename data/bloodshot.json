@@ -1,0 +1,28 @@
+{
+  "name": "Bloodshot",
+  "id": "bloodshot",
+  "summary": "Don't get killed by the hired hitmen.",
+  "author": "Selina Knaepen, Sebastiaan de Schaetzen",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20200101",
+      "url": "https://archive.org/download/bloodshot.7z/bloodshot.zip",
+      "published_at": "2020-01-01",
+      "size": 535531,
+      "sha256": "9694bc2cc99141929bfb64e65c481864e83ad343009b1608c8ef410ec0457549",
+      "eboot_md5": "295190b3b4ed788dd90e603b3b00600b"
+    }
+  ],
+  "tags": [
+    "PSP Awakening Game Jam 2020"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bloodshot.7z/BLOO00974_00004.png"
+    ],
+    "icon": "icons/bloodshot.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Radiosi Mod (Dru Mod)",
+  "id": "radiosi_mod_(dru_mod)",
+  "summary": "Homebrew game based on the Dungeons 3D engine.",
+  "author": "Drew Medina",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061216",
+      "url": "https://archive.org/download/dungeons.-7z/Dungeons.zip",
+      "published_at": "2006-12-16",
+      "size": 10206367,
+      "sha256": "e4b4d5a45f680f08f00766e4edb675bd854a346f49bd5d35097e74e7daa9254e",
+      "eboot_md5": "4a57bbd95031b34641ca401b2ece8690"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dungeons.-7z/DUNG00835_00000.jpg"
+    ],
+    "icon": "icons/radiosi_mod_(dru_mod).png"
+  }
+}

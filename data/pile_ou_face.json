@@ -1,0 +1,26 @@
+{
+  "name": "Pile ou Face",
+  "id": "pile_ou_face",
+  "summary": "Homebrew game for PSP.",
+  "author": "TeamPCT",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090120",
+      "url": "https://archive.org/download/pile-ou-face.-7z/Pile%20ou%20Face.zip",
+      "published_at": "2009-01-20",
+      "size": 912767,
+      "sha256": "b903a39190199ae6252c6d3388a03dfff255b3056dda2bb30fbea918f63a80ee",
+      "eboot_md5": "9792a4bc29ced4c0bf43d8a8a6ba74d3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pile-ou-face.-7z/PILE01053_00000.png"
+    ],
+    "icon": "icons/pile_ou_face.png"
+  }
+}

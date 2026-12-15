@@ -1,0 +1,26 @@
+{
+  "name": "Move your flower",
+  "id": "move_your_flower",
+  "summary": "Homebrew game for PSP.",
+  "author": "Zouzzz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060710",
+      "url": "https://archive.org/download/ftmove-flower.-7z/FTMoveFlower.zip",
+      "published_at": "2006-07-10",
+      "size": 4021955,
+      "sha256": "ed73ba42ec2d76eb77ba7d52df35e95b8f2ad6b8a8afeaa80a7f2378dc6d2659",
+      "eboot_md5": "24a079b3b59331668d7f6d9180a9e9fd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ftmove-flower.-7z/FTMO01184_00000.jpg"
+    ],
+    "icon": "icons/move_your_flower.png"
+  }
+}

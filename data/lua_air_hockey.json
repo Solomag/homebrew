@@ -1,0 +1,26 @@
+{
+  "name": "Lua Air Hockey",
+  "id": "lua_air_hockey",
+  "summary": "Homebrew game for PSP.",
+  "author": "Xodiac21, Vanden 9",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060308",
+      "url": "https://archive.org/download/lua-air-hockey-0309/Lua_Air_Hockey_0309.zip",
+      "published_at": "2006-03-08",
+      "size": 1410277,
+      "sha256": "2e13941baf3d39b0cab09672edf3982bd88f800eb20f3368e68ebd59cb42a9ff",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lua-air-hockey-0309/LUA_01674_00000.png"
+    ],
+    "icon": "icons/lua_air_hockey.png"
+  }
+}

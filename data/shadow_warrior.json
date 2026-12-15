@@ -1,0 +1,26 @@
+{
+  "name": "Shadow Warrior",
+  "id": "shadow_warrior",
+  "summary": "PSP port of Shadow Warrior. The shareware version of the game is included.",
+  "author": "Sergey Galushko (Crow_bar)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20131018",
+      "url": "https://archive.org/download/shadow-warrior-psp.-7z/Shadow%20Warrior%20PSP.zip",
+      "published_at": "2013-10-18",
+      "size": 13340160,
+      "sha256": "5894805ade17e2697456fd3bcfb90ba6144f544644806985aebe94aa792a6ba0",
+      "eboot_md5": "dea213a876c910dd0d6913a35eb89d19"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/shadow-warrior-psp.-7z/SHAD01663_00000.jpg"
+    ],
+    "icon": "icons/shadow_warrior.png"
+  }
+}

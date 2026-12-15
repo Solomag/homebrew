@@ -1,0 +1,26 @@
+{
+  "name": "PSP Football",
+  "id": "psp_football",
+  "summary": "Football game where you use the D-Pad to run past four defenders without being tackled. Includes 10 difficulty levels.",
+  "author": "mathfacts",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060602",
+      "url": "https://archive.org/download/pspfootball.7z/pspfootball.zip",
+      "published_at": "2006-06-02",
+      "size": 1539301,
+      "sha256": "1c37ca1c67192d847d12520d63581fc2a1ace7847baf9f8a2af810fe9f0e2d3c",
+      "eboot_md5": "f979486b22cf4146b67c29e7910383cf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspfootball.7z/PSPF01190_00000.jpg"
+    ],
+    "icon": "icons/psp_football.png"
+  }
+}

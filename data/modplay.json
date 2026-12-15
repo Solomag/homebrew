@@ -1,0 +1,26 @@
+{
+  "name": "ModPlay",
+  "id": "modplay",
+  "summary": "Homebrew app for PSP.",
+  "author": "Spike_132000",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/mod-play.-7z/ModPlay.zip",
+      "published_at": "2007-01-01",
+      "size": 967504,
+      "sha256": "a20d68f01d584f748224f0ea16f1447250bc2ce5b8e2aee059f8193308e83e28",
+      "eboot_md5": "db447bc348ea7baaced8618a1391ea17"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mod-play.-7z/20210708221623.png"
+    ],
+    "icon": "icons/modplay.png"
+  }
+}

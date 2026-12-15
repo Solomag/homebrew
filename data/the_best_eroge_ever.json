@@ -1,0 +1,28 @@
+{
+  "name": "The Best Eroge Ever",
+  "id": "the_best_eroge_ever",
+  "summary": "A 5 minute eroge parody that covers everything from Jun Maeda to Hyakugojyuuichi. It's the best eroge ever. * Note that this game is not actually an eroge. It does contain offensive language and content, but nothing 18+",
+  "author": "Moogy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071104",
+      "url": "https://archive.org/download/the-best-eroge-ever.-7z/The%20Best%20Eroge%20Ever.zip",
+      "published_at": "2007-11-04",
+      "size": 5885619,
+      "sha256": "819b0774ffe6bf037762a62453f79c736b87c12fa5f4580ca45162ced9adf3a8",
+      "eboot_md5": "68813127f8dceeb81e6d880bee0917f2"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-best-eroge-ever.-7z/THE%2001683_00001.png"
+    ],
+    "icon": "icons/the_best_eroge_ever.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Lost In Space - Asteroid Mission",
+  "id": "lost_in_space_-_asteroid_mission",
+  "summary": "Homebrew game for PSP.",
+  "author": "Fullarms",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/l.-i.-s-b-4-en.-7z/L.I.S%20%20B4%20en.zip",
+      "published_at": "2011-01-01",
+      "size": 3785984,
+      "sha256": "bee7578809224e5f2fc1443d3dee6eae418051961130f2db92c11941118f4894",
+      "eboot_md5": "34ff0595ac9e1b44656179f8a0ef5bbb"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/l.-i.-s-b-4-en.-7z/L.I.00749_00000.jpg"
+    ],
+    "icon": "icons/lost_in_space_-_asteroid_mission.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "LuaApp",
+  "id": "luaapp",
+  "summary": "Homebrew app for PSP.",
+  "author": "CristianoH",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090302",
+      "url": "https://archive.org/download/lua-app.-7z/LuaAPP.zip",
+      "published_at": "2009-03-02",
+      "size": 1409613,
+      "sha256": "0a832d7a80e80444cba857cbabffca313b76d7d3e6138b9d004c2ef90767390f",
+      "eboot_md5": "c2b86ea9586924e5b0e9caaee416a21d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lua-app.-7z/LUAA00515_00000.png"
+    ],
+    "icon": "icons/luaapp.png"
+  }
+}

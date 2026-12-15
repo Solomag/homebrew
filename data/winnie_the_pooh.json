@@ -1,0 +1,26 @@
+{
+  "name": "Winnie the Pooh",
+  "id": "winnie_the_pooh",
+  "summary": "Fan game for PSP.",
+  "author": "Team Atlantis, Andres1408",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120613",
+      "url": "https://archive.org/download/winnie-the-pooh.-7z/WinnieThePooh.zip",
+      "published_at": "2012-06-13",
+      "size": 8197367,
+      "sha256": "f7ee05044754df93540b464c92f3e131e55708d51f155d73b57b4877d7af2be3",
+      "eboot_md5": "07deaa6b87aef6483349e7a043d88522"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/winnie-the-pooh.-7z/WINN01313_00000.jpg"
+    ],
+    "icon": "icons/winnie_the_pooh.png"
+  }
+}

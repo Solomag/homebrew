@@ -1,0 +1,26 @@
+{
+  "name": "Dangerous Rise",
+  "id": "dangerous_rise",
+  "summary": "Homebrew game for PSP.",
+  "author": "Lua_user",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060710",
+      "url": "https://archive.org/download/ftdangerous-rise.-7z/FTDangerousRise.zip",
+      "published_at": "2006-07-10",
+      "size": 1960408,
+      "sha256": "ac1c2201b179dd590fc3b1c956e36b5008a4ccf319e2f947115f298a2d09a03e",
+      "eboot_md5": "bff48bd20d08ecc233a4a95643f35144"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ftdangerous-rise.-7z/FTDA01493_00003.jpg"
+    ],
+    "icon": "icons/dangerous_rise.png"
+  }
+}

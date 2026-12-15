@@ -1,0 +1,26 @@
+{
+  "name": "Map Editor Mario Version",
+  "id": "map_editor_mario_version",
+  "summary": "Map editor for PSP.",
+  "author": "danielrandell",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080612",
+      "url": "https://archive.org/download/map-editor-mario-version.-7z/Map%20Editor%20-%20Mario%20version.zip",
+      "published_at": "2008-06-12",
+      "size": 877968,
+      "sha256": "5be4a5192eacb7541b6db155ca6efdcf9f1773b8e560fc2e23989459af9c652d",
+      "eboot_md5": "fa34b8f7beaf4ec22d16d0ce207c2859"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/map-editor-mario-version.-7z/MAP%2002352_00000.jpg"
+    ],
+    "icon": "icons/map_editor_mario_version.png"
+  }
+}

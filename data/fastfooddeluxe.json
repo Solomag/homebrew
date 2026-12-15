@@ -1,0 +1,26 @@
+{
+  "name": "FastFoodDeluxe",
+  "id": "fastfooddeluxe",
+  "summary": "Homebrew game for PSP.",
+  "author": "Bumuckl",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080820",
+      "url": "https://archive.org/download/fast-food-deluxe.-7z/FastFoodDeluxe.zip",
+      "published_at": "2008-08-20",
+      "size": 1804909,
+      "sha256": "d38ed40215c38c1146d7615d1f7971d4f4562217b71da559b7e4219d4c37500d",
+      "eboot_md5": "9d0fe6f685586129aecacba398599cc0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fast-food-deluxe.-7z/FAST01405_00001.jpg"
+    ],
+    "icon": "icons/fastfooddeluxe.png"
+  }
+}

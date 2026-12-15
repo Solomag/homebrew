@@ -1,0 +1,28 @@
+{
+  "name": "Hide & Seek",
+  "id": "hide_&_seek",
+  "summary": "3D homebrew for PSP.",
+  "author": "3.4 lettres",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100917",
+      "url": "https://archive.org/download/hide-and-seek.-7z/Hide-And-Seek.zip",
+      "published_at": "2010-09-17",
+      "size": 22403010,
+      "sha256": "18bde94a1a12a88807cf074b7b7539358af958ad20a620388e18e54d0a30a06d",
+      "eboot_md5": "fdf6a99c213f886371fdc739eab44f6b"
+    }
+  ],
+  "tags": [
+    "Homebrew Idol 3 (2010)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hide-and-seek.-7z/HIDE01135_00000.jpg"
+    ],
+    "icon": "icons/hide_&_seek.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Tiro al Blanco 2",
+  "id": "tiro_al_blanco_2",
+  "summary": "Target-shooting game for PSP.",
+  "author": "NauTiluS1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110409",
+      "url": "https://archive.org/download/tiro-al-blanco.-7z/Tiro%20al%20Blanco.zip",
+      "published_at": "2011-04-09",
+      "size": 1661302,
+      "sha256": "6553f12aef4f866fa3a1b60df2997a2f8368fc3fc0aa44061a182a9c81b88283",
+      "eboot_md5": "23fced0fcea5ddb3f7f4cadc8221b7a7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tiro-al-blanco.-7z/TIRO01274_00001.jpg"
+    ],
+    "icon": "icons/tiro_al_blanco_2.png"
+  }
+}

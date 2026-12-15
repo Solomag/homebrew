@@ -1,0 +1,26 @@
+{
+  "name": "Burntico",
+  "id": "burntico",
+  "summary": "Homebrew game for PSP.",
+  "author": "Alexandre Rimbot",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/burntico.-7z/Burntico.zip",
+      "published_at": "2010-01-01",
+      "size": 1016704,
+      "sha256": "2bf2fec47139ecdaef23bf5cf516910ed1f0bee3bb41c29c676fe3510828e889",
+      "eboot_md5": "5bf61c4ef5a6d39f43e112c18ce27f95"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/burntico.-7z/BURN00838_00001.png"
+    ],
+    "icon": "icons/burntico.png"
+  }
+}

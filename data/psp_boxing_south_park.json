@@ -1,0 +1,26 @@
+{
+  "name": "PSP Boxing South Park",
+  "id": "psp_boxing_south_park",
+  "summary": "Homebrew game for PSP.",
+  "author": "Miles",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081215",
+      "url": "https://archive.org/download/pspBoxingSouthPark.7z/pspBoxingSouthPark.zip",
+      "published_at": "2008-12-15",
+      "size": 1859638,
+      "sha256": "fedce4187cbf33d550ee8654145e223eb29342a12f046d6e771b15d454d8f5e5",
+      "eboot_md5": "b665c0971efbea82c212b64a0880e73f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspBoxingSouthPark.7z/PSPB01883_00001.png"
+    ],
+    "icon": "icons/psp_boxing_south_park.png"
+  }
+}

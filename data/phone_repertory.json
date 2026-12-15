@@ -1,0 +1,26 @@
+{
+  "name": "Phone Repertory",
+  "id": "phone_repertory",
+  "summary": "Homebrew app for PSP.",
+  "author": "Creative Team",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20100201",
+      "url": "https://archive.org/download/phone-repertory.-7z/Phone%20Repertory.zip",
+      "published_at": "2010-02-01",
+      "size": 1774931,
+      "sha256": "620f61f1be81dc06b12406225718cdfe250b3759c2fa40b0e495bc60a283be06",
+      "eboot_md5": "252565b0b2f86230ac40539db6229339"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/phone-repertory.-7z/PHON01510_00000.jpg"
+    ],
+    "icon": "icons/phone_repertory.png"
+  }
+}

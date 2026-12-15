@@ -1,0 +1,26 @@
+{
+  "name": "The Boondocks JGJ Mod",
+  "id": "the_boondocks_jgj_mod",
+  "summary": "Jump Gunnar Jump with Boondocks characters.",
+  "author": "Vettacossx",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/theboondocks-jmv-jgjmodpack.-7z/THEBoondocksJMV-JGJModpack.zip",
+      "published_at": "2006-01-01",
+      "size": 5404356,
+      "sha256": "ff0809a1072ea9994d907a091e7899408971ba4232b7d5b3695d0c844ea04e85",
+      "eboot_md5": "dccc9d9e795a1552912b53bfd922545a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/theboondocks-jmv-jgjmodpack.-7z/THEB02359_00000.jpg"
+    ],
+    "icon": "icons/the_boondocks_jgj_mod.png"
+  }
+}

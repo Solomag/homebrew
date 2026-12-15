@@ -1,0 +1,26 @@
+{
+  "name": "PSPCalendar CN",
+  "id": "pspcalendar_cn",
+  "summary": "Calendar app for PSP.",
+  "author": "3G365\u7f16\u7a0b\u6d6a\u5b50",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/pspcalendar-cn/PSPCalendarCN.zip",
+      "published_at": "2008-01-01",
+      "size": 9571729,
+      "sha256": "9cc5a0b670abdf454670730e7fea4fa6eb6e6a7c1a9568508f4254fcc5f33529",
+      "eboot_md5": "755515cbdf5c2da3220621d1e2961dde"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspcalendar-cn/PSPC01182_00000.png"
+    ],
+    "icon": "icons/pspcalendar_cn.png"
+  }
+}

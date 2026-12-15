@@ -1,0 +1,26 @@
+{
+  "name": "XtremmShell",
+  "id": "xtremmshell",
+  "summary": "UI shell for PSP.",
+  "author": "flav1994",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20081130",
+      "url": "https://archive.org/download/shell.-7z/Shell.zip",
+      "published_at": "2008-11-30",
+      "size": 7377787,
+      "sha256": "a55e87f8d3188b25c474d9072e0b145eaeb844f64ae6a86cf4d7caf6d969130b",
+      "eboot_md5": "2f351f75331f06ecf6191006cad46fc5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/shell.-7z/SHEL00504_00000.jpg"
+    ],
+    "icon": "icons/xtremmshell.png"
+  }
+}

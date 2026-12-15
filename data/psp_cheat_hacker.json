@@ -1,0 +1,26 @@
+{
+  "name": "PSP Cheat Hacker",
+  "id": "psp_cheat_hacker",
+  "summary": "Cheat device for the PSP. It allows users to apply cheat codes, adjust CPU clock speeds, perform memory dumps to reverse engineer games, and utilize external game loaders to boot newer titles.",
+  "author": "\u306d\u3053\u304b\u3076 (Nekokabu)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060509",
+      "url": "https://archive.org/download/pspcheat012/pspcheat012.zip",
+      "published_at": "2006-05-09",
+      "size": 503628,
+      "sha256": "8868aeeea636d5345c84b0775fcac1f222a67ac80a4816faf53608217f0e82ca",
+      "eboot_md5": "a9d17f57af4f9414609ccf37bd62ebf5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspcheat012/CHEA00485_00000.png"
+    ],
+    "icon": "icons/psp_cheat_hacker.png"
+  }
+}

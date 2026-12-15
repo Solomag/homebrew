@@ -1,0 +1,26 @@
+{
+  "name": "Vive les canards",
+  "id": "vive_les_canards",
+  "summary": "Homebrew game for PSP.",
+  "author": "Chardetm",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080707",
+      "url": "https://archive.org/download/vive-les-canards.-7z/ViveLesCanards.zip",
+      "published_at": "2008-07-07",
+      "size": 1538895,
+      "sha256": "5b81cd7770955a582ebd1bf281a9af6d70bb764d2b606ae6f45ba1d15dd17dc2",
+      "eboot_md5": "03ae7f1cdef15aeef7776c227cae6bb1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vive-les-canards.-7z/VIVE01402_00000.jpg"
+    ],
+    "icon": "icons/vive_les_canards.png"
+  }
+}

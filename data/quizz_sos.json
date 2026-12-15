@@ -1,0 +1,26 @@
+{
+  "name": "Quizz SOS",
+  "id": "quizz_sos",
+  "summary": "Quiz app for PSP.",
+  "author": "Alexitl12",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080524",
+      "url": "https://archive.org/download/quizz-sos.-7z/Quizz%20SOS.zip",
+      "published_at": "2008-05-24",
+      "size": 1722124,
+      "sha256": "6d2dfe0680c4bc42e3785cbddb438b4d60f0dd9fc60ab25457733028dfe79e2a",
+      "eboot_md5": "8c700069d3b89826a7ab9b2569d0afd2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quizz-sos.-7z/QUIZ00824_00000.jpg"
+    ],
+    "icon": "icons/quizz_sos.png"
+  }
+}

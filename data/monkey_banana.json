@@ -1,0 +1,26 @@
+{
+  "name": "Monkey Banana",
+  "id": "monkey_banana",
+  "summary": "Homebrew game for PSP.",
+  "author": "Irving Prog",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110424",
+      "url": "https://archive.org/download/monkey-banana.-7z/MonkeyBanana.zip",
+      "published_at": "2011-04-24",
+      "size": 978005,
+      "sha256": "4281dfcb18f52d4d6ec183b2c9f3252f98831b5e80268ae6f3f8ee8f408134b7",
+      "eboot_md5": "4acc6c8eb61829a31892e041be20e535"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/monkey-banana.-7z/MONK01204_00000.jpg"
+    ],
+    "icon": "icons/monkey_banana.png"
+  }
+}

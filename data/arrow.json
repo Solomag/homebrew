@@ -1,0 +1,26 @@
+{
+  "name": "Arrow",
+  "id": "arrow",
+  "summary": "Homebrew game for PSP.",
+  "author": "Alexandre Rimbot (Kinow)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100121",
+      "url": "https://archive.org/download/arrow.-7z/Arrow.zip",
+      "published_at": "2010-01-21",
+      "size": 1556460,
+      "sha256": "32bfe27f2c2c426540865308d337d867f9eb04beed80283e7476a37a22da0017",
+      "eboot_md5": "22f607bf2ccc3098bf7a2cb88ac8d359"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/arrow.-7z/ARRO00523_00000.png"
+    ],
+    "icon": "icons/arrow.png"
+  }
+}

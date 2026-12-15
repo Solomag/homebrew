@@ -1,0 +1,26 @@
+{
+  "name": "Golden Axe Genesis",
+  "id": "golden_axe_genesis",
+  "summary": "Homebrew OpenBOR game.",
+  "author": "Sergio e Enrico Production",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/golden-axe.-7z/OpenBOR.zip",
+      "published_at": "2007-01-01",
+      "size": 14501800,
+      "sha256": "d8f7b9ae69178cc559d90511e88e4a86d5eeae16b980e1c68c5469ff3259d2a4",
+      "eboot_md5": "6b295f926f465c27c2aedae9e331cd91"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/golden-axe.-7z/OPEN00629_00000.jpg"
+    ],
+    "icon": "icons/golden_axe_genesis.png"
+  }
+}

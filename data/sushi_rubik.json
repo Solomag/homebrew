@@ -1,0 +1,28 @@
+{
+  "name": "Sushi Rubik",
+  "id": "sushi_rubik",
+  "summary": "Rubik's cube for PSP.",
+  "author": "Team Sushi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/sushirubik.7z/sushirubik.zip",
+      "published_at": "2008-01-01",
+      "size": 1234098,
+      "sha256": "f1f8f50d674b353f3679299d627c8b68208058df4fb45e194c573a86002162f5",
+      "eboot_md5": "c7f1071a8f90009df3151162056f2ec8"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sushirubik.7z/SUSH01097_00000.jpg"
+    ],
+    "icon": "icons/sushi_rubik.png"
+  }
+}

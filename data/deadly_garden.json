@@ -1,0 +1,28 @@
+{
+  "name": "Deadly Garden",
+  "id": "deadly_garden",
+  "summary": "Plants Versus Zombies for PSP.",
+  "author": "James Cutter",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/deadly-garden.-7z_202101/Deadly%20Garden.zip",
+      "published_at": "2011-01-01",
+      "size": 2024988,
+      "sha256": "9062823e314d45ae3d873db7f09ee9d4a6c54398886665b12e917cf049a3fbfc",
+      "eboot_md5": "7785204988d957ff7ee3d9484e910537"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/deadly-garden.-7z_202101/DEAD01220_00000.png"
+    ],
+    "icon": "icons/deadly_garden.png"
+  }
+}

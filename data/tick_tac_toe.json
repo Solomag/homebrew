@@ -1,0 +1,26 @@
+{
+  "name": "Tick Tac Toe",
+  "id": "tick_tac_toe",
+  "summary": "2-player-only Tic Tac Toe game written in Lua. It lacks an AI opponent.",
+  "author": "stvnkch, Bright_K",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070316",
+      "url": "https://archive.org/download/tic-tac-toelua.-7z/tic%20tac%20toe%28lua%29.zip",
+      "published_at": "2007-03-16",
+      "size": 1057327,
+      "sha256": "54b206df2f995830a54ad98e2f5ea13dd98070a1b816375c8cfaed42c46bf413",
+      "eboot_md5": "3ecf03211acda89300bc1b9cb4ca0bf9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tic-tac-toelua.-7z/TIC%2001427_00000.png"
+    ],
+    "icon": "icons/tick_tac_toe.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Rapid Roll",
+  "id": "rapid_roll",
+  "summary": "Homebrew game for PSP.",
+  "author": "Chimecho",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100213",
+      "url": "https://archive.org/download/rapid-roll.-7z/Rapid%20Roll.zip",
+      "published_at": "2010-02-13",
+      "size": 1311947,
+      "sha256": "3ffa73937ae3415eac11695d0602d37843556121b870f87665023b581513df39",
+      "eboot_md5": "f5c7a9bb032a2c267502a58b119fbf92"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rapid-roll.-7z/pic_0002.png"
+    ],
+    "icon": "icons/rapid_roll.png"
+  }
+}

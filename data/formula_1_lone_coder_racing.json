@@ -1,0 +1,26 @@
+{
+  "name": "Formula 1 Lone Coder Racing",
+  "id": "formula_1_lone_coder_racing",
+  "summary": "PSP port of the Formula 1 Lone Coder Racing game.",
+  "author": "Brek Martin (Art)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20170807",
+      "url": "https://archive.org/download/f-1-lc.-7z/F1LC.zip",
+      "published_at": "2017-08-07",
+      "size": 437033,
+      "sha256": "de23eebf4ef6ce8f11f4fc17a97762ee3361243ae0e250b58be26ea2b02e96b8",
+      "eboot_md5": "470f497e9d0d21125ca368a0ed150ccd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/f-1-lc.-7z/F1LC00262_00000.jpg"
+    ],
+    "icon": "icons/formula_1_lone_coder_racing.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Paf the Blork Reloaded",
+  "id": "paf_the_blork_reloaded",
+  "summary": "Homebrew game for PSP.",
+  "author": "Joalb",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20131208",
+      "url": "https://archive.org/download/paf-the-blork.-7z/PafTheBlork.zip",
+      "published_at": "2013-12-08",
+      "size": 15260200,
+      "sha256": "e6ba53654b32b7bd744281e94e54e312d1d79a5f636375154112862cb7ed18ad",
+      "eboot_md5": "2e01cbe48effb404bc7a51fbc7d840ee"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/paf-the-blork.-7z/PAFT01074_00000.jpg"
+    ],
+    "icon": "icons/paf_the_blork_reloaded.png"
+  }
+}

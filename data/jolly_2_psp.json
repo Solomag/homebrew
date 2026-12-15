@@ -1,0 +1,26 @@
+{
+  "name": "Jolly 2 PSP",
+  "id": "jolly_2_psp",
+  "summary": "PSP port of Jolly 2, a Five Nights at Freddy's fan-game originally created by IvanG. Programmed in Lua, it closely replicates the gameplay of the original PC version.",
+  "author": "maxdevpsp",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221231",
+      "url": "https://archive.org/download/jolly2psp-main/jolly2psp-main.zip",
+      "published_at": "2022-12-31",
+      "size": 48060110,
+      "sha256": "3fc454e646abae9af1e7d3c819eda6534742546188887e7ebd9010aef441a4b8",
+      "eboot_md5": "0d0fa8a2314b8df3c7bb10bda84c3be8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jolly2psp-main/JOLL01409_00000.png"
+    ],
+    "icon": "icons/jolly_2_psp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Drag Mini Mod",
+  "id": "drag_mini_mod",
+  "summary": "Mod of the homebrew game Drag Mini.",
+  "author": "savagefreak",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060923",
+      "url": "https://archive.org/download/drag-mini-mod.-7z/DRAG_MINI_MOD.zip",
+      "published_at": "2006-09-23",
+      "size": 1753992,
+      "sha256": "1977e1d9679fb4ba2532edda3136a9cafbcb78d39a0ec6303c196035440f35bf",
+      "eboot_md5": "f1932b75eb950d99ca1f93f3d647dbbc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/drag-mini-mod.-7z/DRAG01001_00000.jpg"
+    ],
+    "icon": "icons/drag_mini_mod.png"
+  }
+}

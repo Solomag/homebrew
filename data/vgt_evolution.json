@@ -1,0 +1,28 @@
+{
+  "name": "VGT Evolution",
+  "id": "vgt_evolution",
+  "summary": "Alternative shell for PSP.",
+  "author": "Team VGT",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090901",
+      "url": "https://archive.org/download/vgt-evolution/VGT%20Evolution.zip",
+      "published_at": "2009-09-01",
+      "size": 2777308,
+      "sha256": "84da6166dd4b2a0c9984a55a405601a15a27a6ca5b103c96ca0a58c159eed287",
+      "eboot_md5": "fc563c170e688e3c6d6c987beed5f0fe"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vgt-evolution/20210814172121.png"
+    ],
+    "icon": "icons/vgt_evolution.png"
+  }
+}

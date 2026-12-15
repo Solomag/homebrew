@@ -1,0 +1,28 @@
+{
+  "name": "Quick Japanese",
+  "id": "quick_japanese",
+  "summary": "Language learning app.",
+  "author": "HeaD_ShOt",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/quick-japanese.-7z/Quick%20Japanese.zip",
+      "published_at": "2007-01-01",
+      "size": 1391631,
+      "sha256": "708dbf15ad1c5d040d27315c4dc8cc038e258e56992d03e1c94101bd7c6273ad",
+      "eboot_md5": "ba3dfb22bf747b588367f00d50eaf24c"
+    }
+  ],
+  "tags": [
+    "PxP Homebrew Competition (2007)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quick-japanese.-7z/pic_0000.png"
+    ],
+    "icon": "icons/quick_japanese.png"
+  }
+}

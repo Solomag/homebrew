@@ -1,0 +1,26 @@
+{
+  "name": "PSPFPS",
+  "id": "pspfps",
+  "summary": "Homebrew game for PSP.",
+  "author": "CloudMracek",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20250107",
+      "url": "https://archive.org/download/PSPFPS/build.zip",
+      "published_at": "2025-01-07",
+      "size": 12956860,
+      "sha256": "78664797f1acabdfad48a1b03d8675649d5ea473d9ad257e6cf6b61dac2d5409",
+      "eboot_md5": "8ebfee8f710507c2f232e297f5628432"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/PSPFPS/BUIL00528_00000.png"
+    ],
+    "icon": "icons/pspfps.png"
+  }
+}

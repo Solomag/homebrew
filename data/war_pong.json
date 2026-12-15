@@ -1,0 +1,26 @@
+{
+  "name": "War Pong",
+  "id": "war_pong",
+  "summary": "Pong for PSP.",
+  "author": "Tdude_gamer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081008",
+      "url": "https://archive.org/download/war-pong.-7z/War%20Pong.zip",
+      "published_at": "2008-10-08",
+      "size": 1160125,
+      "sha256": "3713abb3430e8584033d0d440d2e2d10e2e927b6326ae6204502d02de9dd8b5e",
+      "eboot_md5": "9b35b668a57b3f95ee56e35f13d4b9fb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/war-pong.-7z/WAR%2000734_00002.png"
+    ],
+    "icon": "icons/war_pong.png"
+  }
+}

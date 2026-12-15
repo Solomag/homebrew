@@ -1,0 +1,28 @@
+{
+  "name": "Battlecruiser Lua",
+  "id": "battlecruiser_lua",
+  "summary": "Homebrew game for PSP.",
+  "author": "Rabierre",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061205",
+      "url": "https://archive.org/download/battlecruiser-lua.-7z/Battlecruiser%20Lua.zip",
+      "published_at": "2006-12-05",
+      "size": 7020340,
+      "sha256": "a87711c209c5b94e4da83cc3d514b62ce46d2b3ca3a85e50b29fd663bb4932f2",
+      "eboot_md5": "d2e000831fc05a376cf90f8b3b061d37"
+    }
+  ],
+  "tags": [
+    "XtreamLua/Gx-mod Lua contest (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/battlecruiser-lua.-7z/BATT01691_00001.jpg"
+    ],
+    "icon": "icons/battlecruiser_lua.png"
+  }
+}

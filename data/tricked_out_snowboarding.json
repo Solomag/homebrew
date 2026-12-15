@@ -1,0 +1,26 @@
+{
+  "name": "Tricked Out Snowboarding",
+  "id": "tricked_out_snowboarding",
+  "summary": "Homebrew game for PSP.",
+  "author": "cubiCPixel",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/tricked-out.-7z/TrickedOut.zip",
+      "published_at": "2006-01-01",
+      "size": 2073735,
+      "sha256": "9cf0c49d27593bc154ff4bf60e53b356244ef3701ff5f44c364e81625b6ad0f1",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tricked-out.-7z/TRIC01022_00001.jpg"
+    ],
+    "icon": "icons/tricked_out_snowboarding.png"
+  }
+}

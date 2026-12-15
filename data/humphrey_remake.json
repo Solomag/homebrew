@@ -1,0 +1,26 @@
+{
+  "name": "Humphrey Remake",
+  "id": "humphrey_remake",
+  "summary": "PSP port of the game.",
+  "author": "Diedel",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081105",
+      "url": "https://archive.org/download/humphrey_202207/Humphrey.zip",
+      "published_at": "2008-11-05",
+      "size": 2763392,
+      "sha256": "d8e9b40ae40286d516dee8298d6af77ac69042d57318d887422db90d006e2faa",
+      "eboot_md5": "503503e6cffd52534952341505bba8d4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/humphrey_202207/HUMP00850_00001.png"
+    ],
+    "icon": "icons/humphrey_remake.png"
+  }
+}

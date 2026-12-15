@@ -1,0 +1,26 @@
+{
+  "name": "Rebota",
+  "id": "rebota",
+  "summary": "Homebrew game for PSP.",
+  "author": "Carlosgs",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090109",
+      "url": "https://archive.org/download/rebota.-7z/Rebota.zip",
+      "published_at": "2009-01-09",
+      "size": 142677,
+      "sha256": "68e604521705b2dc3dbfeaefb01859453886e5cc688bf69c6fc5e14bd9bcbc24",
+      "eboot_md5": "6d5a86567bab9649bfd207cc355bda78"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rebota.-7z/REBO00605_00000.jpg"
+    ],
+    "icon": "icons/rebota.png"
+  }
+}

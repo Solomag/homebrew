@@ -1,0 +1,28 @@
+{
+  "name": "Visions From The Other Side",
+  "id": "visions_from_the_other_side",
+  "summary": "For reasons completely unknown, Chisato Mikogami kills herself. She comes back as a ghost and wanders the earth, meeting the many interesting spirits and ghosts that make up the afterlife. Like Fishman, a fish spirit with a grudge against Chisato; Chisato's crazy sister who experiments on her, Chiyu; and their insanely powerful Mom. [From V-N.net ]",
+  "author": "Treasures",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060819",
+      "url": "https://archive.org/download/visions-from-the-other-side.-7z/Visions%20from%20the%20Other%20Side.zip",
+      "published_at": "2006-08-19",
+      "size": 4434817,
+      "sha256": "7fd43cf0489213e8014bc745b9d432a53ae28e3c79fb66716fb5fd076b56c786",
+      "eboot_md5": "57d01d8b1626a23dd293a49f8106254c"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/visions-from-the-other-side.-7z/VISI02535_00000.png"
+    ],
+    "icon": "icons/visions_from_the_other_side.png"
+  }
+}

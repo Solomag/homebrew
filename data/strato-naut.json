@@ -1,0 +1,28 @@
+{
+  "name": "Strato-Naut",
+  "id": "strato-naut",
+  "summary": "Alpha of an open world space survival game.",
+  "author": "anashalideen",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221021",
+      "url": "https://archive.org/download/Stratonaut/Stratonaut.zip",
+      "published_at": "2022-10-21",
+      "size": 19238205,
+      "sha256": "ba6e06ba1894e337701fd255db8d41c5a9b1325613a52a24180a308b0e61a652",
+      "eboot_md5": "918cf3acb96c21c6d9642d14b6744370"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/Stratonaut/STRA01077_00000.png"
+    ],
+    "icon": "icons/strato-naut.png"
+  }
+}

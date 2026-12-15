@@ -1,0 +1,26 @@
+{
+  "name": "PSPrank \u2013 Hidden Menu",
+  "id": "psprank_\u2013_hidden_menu",
+  "summary": "Joke app that pretends to destroy the flash memory.",
+  "author": "LoGikz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070927",
+      "url": "https://archive.org/download/psprank.-7z/PSPrank.zip",
+      "published_at": "2007-09-27",
+      "size": 1865517,
+      "sha256": "2c8f65207062b2d3fb75f4f8df8e10dd2fb67162cdd86c3a49c5ce2693fdc533",
+      "eboot_md5": "61a1fc8e04e9b6946c946e3106aaba99"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psprank.-7z/PSPR00671_00000.jpg"
+    ],
+    "icon": "icons/psprank_\u2013_hidden_menu.png"
+  }
+}

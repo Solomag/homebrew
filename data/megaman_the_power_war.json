@@ -1,0 +1,28 @@
+{
+  "name": "MegaMan The Power War",
+  "id": "megaman_the_power_war",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "Nick Pizanias",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090729",
+      "url": "https://archive.org/download/mmpw.-7z/MMPW.zip",
+      "published_at": "2009-07-29",
+      "size": 21226465,
+      "sha256": "e27d89881f9a8e8f268e92c8cc661751bb51915c5d634ffb68fdf0e114bc7673",
+      "eboot_md5": "d2e4c7e1c1458890a607e5a121c2c752"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mmpw.-7z/OPEN00629_00000.jpg"
+    ],
+    "icon": "icons/megaman_the_power_war.png"
+  }
+}

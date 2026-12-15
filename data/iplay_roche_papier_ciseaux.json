@@ -1,0 +1,28 @@
+{
+  "name": "iPlay Roche Papier Ciseaux",
+  "id": "iplay_roche_papier_ciseaux",
+  "summary": "Rock Paper Scissors game for the PSP. It supports matches against the CPU, local multiplayer on a single console, and ad-hoc multiplayer.",
+  "author": "J3r3mie, NetM@n",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080923",
+      "url": "https://archive.org/download/i-play-roche-papier-ciseaux.-7z/iPlay%20Roche%20Papier%20Ciseaux.zip",
+      "published_at": "2008-09-23",
+      "size": 2393695,
+      "sha256": "b4335e065bf796eaa409ad4ebf28674cbca55cf2f78ed2c49c2ee773773b3603",
+      "eboot_md5": "7c7ed9a6da54d0ba20093865cfbc8655"
+    }
+  ],
+  "tags": [
+    "ad-hoc support"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/i-play-roche-papier-ciseaux.-7z/IPLA02435_00001.png"
+    ],
+    "icon": "icons/iplay_roche_papier_ciseaux.png"
+  }
+}

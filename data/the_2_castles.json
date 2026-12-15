@@ -1,0 +1,26 @@
+{
+  "name": "The 2 Castles",
+  "id": "the_2_castles",
+  "summary": "Homebrew game for PSP.",
+  "author": "Predricted",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/the-2-castles.-7z/The%202%20Castles.zip",
+      "published_at": "2008-01-01",
+      "size": 1628602,
+      "sha256": "92bc36a9605b6071cfe53076d8757663338c0b6ab8904e90f08d7e76624a8442",
+      "eboot_md5": "4b57f1babf50dfcebe9fe5100346d9c7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-2-castles.-7z/pic_0001.png"
+    ],
+    "icon": "icons/the_2_castles.png"
+  }
+}

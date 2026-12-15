@@ -1,0 +1,26 @@
+{
+  "name": "DCatch",
+  "id": "dcatch",
+  "summary": "Homebrew game for PSP.",
+  "author": "Dioni0396",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110621",
+      "url": "https://archive.org/download/dcatch.-7z/DCatch.zip",
+      "published_at": "2011-06-21",
+      "size": 678058,
+      "sha256": "9946be773dd27456f043f3aa7182204d1afe557baa9d8a78471da58ea37967d1",
+      "eboot_md5": "b266913b0c3717beb3e2d310ae59eb6c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dcatch.-7z/DCAT00551_00001.jpg"
+    ],
+    "icon": "icons/dcatch.png"
+  }
+}

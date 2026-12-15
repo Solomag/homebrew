@@ -1,0 +1,26 @@
+{
+  "name": "ScreenMeaver",
+  "id": "screenmeaver",
+  "summary": "Screen tester for PSP.",
+  "author": "Koutsie",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20251023",
+      "url": "https://archive.org/download/screen-meaver/ScreenMeaver.zip",
+      "published_at": "2025-10-23",
+      "size": 1664908,
+      "sha256": "0fbe0ea56b6b44282c8adf7a1839743ec9d6f951b9bc6c8af88e1cc0e09e20fe",
+      "eboot_md5": "e997e59eb102d705846266f60daab223"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/screen-meaver/SCRE01216_00000.png"
+    ],
+    "icon": "icons/screenmeaver.png"
+  }
+}

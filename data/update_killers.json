@@ -1,0 +1,26 @@
+{
+  "name": "Update Killers",
+  "id": "update_killers",
+  "summary": "Homebrew game for PSP.",
+  "author": "Kiwidoggie",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060915",
+      "url": "https://archive.org/download/update-killers.-7z/Update%20Killers.zip",
+      "published_at": "2006-09-15",
+      "size": 980910,
+      "sha256": "6a025f46df2c923d3e399ffd6d54e42aaeed19ca223cf726ff8a74d04ad4058d",
+      "eboot_md5": "a56bee5aaf414136b6bb98b56a5565bf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/update-killers.-7z/UPDA01369_00000.jpg"
+    ],
+    "icon": "icons/update_killers.png"
+  }
+}

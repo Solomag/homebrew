@@ -1,0 +1,26 @@
+{
+  "name": "PSP Sideshow Alley",
+  "id": "psp_sideshow_alley",
+  "summary": "Homebrew game for PSP.",
+  "author": "Rowanmcau, Johnny McKinney",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061023",
+      "url": "https://archive.org/download/psp-sideshow-alley.-7z/PSP%20Sideshow%20Alley.zip",
+      "published_at": "2006-10-23",
+      "size": 1049266,
+      "sha256": "ae0ecff188b0deba15ad84e7c0c92299d8dc19fde513bfe867cf769768fef615",
+      "eboot_md5": "e1d4cc08fbd300dac78e118de98ce95c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-sideshow-alley.-7z/LUAP01126_00000.jpg"
+    ],
+    "icon": "icons/psp_sideshow_alley.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Jooleem PSP",
+  "id": "jooleem_psp",
+  "summary": "Puzzle game for PSP.",
+  "author": "ZordaK",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060324",
+      "url": "https://archive.org/download/joolem-psp-fw-1.5.7z/Joolem_psp_fw1.5.zip",
+      "published_at": "2006-03-24",
+      "size": 1804283,
+      "sha256": "55ce2299055979f94473feb6e46edc3f819bf6b01a79097989ef08b3d7ba63f1",
+      "eboot_md5": "5a85f074b7f01cc6f5d1f22af62f599b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/joolem-psp-fw-1.5.7z/JOOL01512_00000.png"
+    ],
+    "icon": "icons/jooleem_psp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Crack Attack",
+  "id": "crack_attack",
+  "summary": "Puzzle game for PSP.",
+  "author": "Majinbou",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060427",
+      "url": "https://archive.org/download/ca.-7z/CA.zip",
+      "published_at": "2006-04-27",
+      "size": 3238126,
+      "sha256": "e85fb846b77063e7fa02c96b6c9ebc3f785f23475adfba3e653cd6be7bff835d",
+      "eboot_md5": "c504476999feac214d2bd41f9293e704"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ca.-7z/CAHO00132_00000.jpg"
+    ],
+    "icon": "icons/crack_attack.png"
+  }
+}

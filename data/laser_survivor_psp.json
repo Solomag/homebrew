@@ -1,0 +1,26 @@
+{
+  "name": "Laser Survivor PSP",
+  "id": "laser_survivor_psp",
+  "summary": "Dodge the lasers and collect stars.",
+  "author": "Arthur42asse",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110917",
+      "url": "https://archive.org/download/laser-survivor-psp.-7z/Laser%20Survivor%20PSP.zip",
+      "published_at": "2011-09-17",
+      "size": 1542035,
+      "sha256": "caac07c1c0a1e7ac634c8f4b3ca065b62e791ea7cdb9fdb5a96d8aff50fb36da",
+      "eboot_md5": "15139add6830798ec4dfe60fadea5920"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/laser-survivor-psp.-7z/LASE01690_00004.png"
+    ],
+    "icon": "icons/laser_survivor_psp.png"
+  }
+}

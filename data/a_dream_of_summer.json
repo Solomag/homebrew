@@ -1,0 +1,28 @@
+{
+  "name": "A Dream Of Summer",
+  "id": "a_dream_of_summer",
+  "summary": "Toshiki, the realist. Mizuna, the girl he met on the roof. And BROY, the school band whose members surround them. It's the summer of their third year, and Toshiki must face not only the school festival, but also a promise that he may never be able to fulfill. [From Deja Vu ]",
+  "author": "milkcat",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060801",
+      "url": "https://archive.org/download/a-dream-of-summer.-7z/a-dream-of-summer.zip",
+      "published_at": "2006-08-01",
+      "size": 97790329,
+      "sha256": "7a16598596a7929aaaea9933d7569a7583831a08e9573e8efa9c2f0c6eed412a",
+      "eboot_md5": "ae0d9f6599647b8c831309d25babfd32"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/a-dream-of-summer.-7z/A%20DR01592_00000.png"
+    ],
+    "icon": "icons/a_dream_of_summer.png"
+  }
+}

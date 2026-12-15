@@ -1,0 +1,26 @@
+{
+  "name": "Deaf Force Showdown",
+  "id": "deaf_force_showdown",
+  "summary": "Homebrew 2D fighting game for PSP.",
+  "author": "princealbreinesantos",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20180101",
+      "url": "https://archive.org/download/deaf-force-showdown.-7z/Deaf%20Force%20Showdown.zip",
+      "published_at": "2018-01-01",
+      "size": 3786247,
+      "sha256": "c490974f62e5d1f07092faf71dafef1b6dcfa82a443c4fec02da6c3d578e00bf",
+      "eboot_md5": "a59fa97835899a9f6babebe96742aa83"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/deaf-force-showdown.-7z/DEAF01784_00000.png"
+    ],
+    "icon": "icons/deaf_force_showdown.png"
+  }
+}

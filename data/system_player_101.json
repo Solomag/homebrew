@@ -1,0 +1,26 @@
+{
+  "name": "System Player 101",
+  "id": "system_player_101",
+  "summary": "Multi-feature Lua utility suite for PSP. Includes a main and system menu with system info, a file/music browser (browse, copy, paste, delete, play MP3s, read TXT, view PNG/JPG/BMP), plus extras: a 3D cube demo, WiFi connector demo, IRDA tester, colour tester for stuck pixels, and the Maze Game.",
+  "author": "Homemister",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/systemplayer101slimfat.7z/systemplayer101slimfat.zip",
+      "published_at": "2008-01-01",
+      "size": 1193578,
+      "sha256": "bcf6048fc1a6ee8b190e89fd786bc6bfcf7c3ff80f34850a0daaf1c56f480990",
+      "eboot_md5": "eeedd635c0c62bd75ac5b31de37d88e8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/systemplayer101slimfat.7z/ANDE00748_00000.jpg"
+    ],
+    "icon": "icons/system_player_101.png"
+  }
+}

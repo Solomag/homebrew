@@ -1,0 +1,28 @@
+{
+  "name": "Last Call",
+  "id": "last_call",
+  "summary": "Homebrew game for PSP.",
+  "author": "HardHat & Team",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/lastcall031.7z/lastcall031.zip",
+      "published_at": "2007-01-01",
+      "size": 4555246,
+      "sha256": "f75403468175905b086b6ea8a5d6f1c7b1f076c981ad849cc6dfa47126c1d395",
+      "eboot_md5": "6815f11b9ea53e6b0f0692e3a4380bd1"
+    }
+  ],
+  "tags": [
+    "GBAX 2007 Coding Competition"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lastcall031.7z/LAST00996_00001.png"
+    ],
+    "icon": "icons/last_call.png"
+  }
+}

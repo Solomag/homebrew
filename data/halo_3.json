@@ -1,0 +1,26 @@
+{
+  "name": "Halo 3",
+  "id": "halo_3",
+  "summary": "3D shooter homebrew for PSP.",
+  "author": "Alan Kabal",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/halo-3_202211/HALO%203.zip",
+      "published_at": "2011-01-01",
+      "size": 62178171,
+      "sha256": "b422c2361fb0e373c818a7bf616a9ab058ffe59c7a78442824e30dab22571dad",
+      "eboot_md5": "7d149db52a02c9f96f6866d1e301e650"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/halo-3_202211/HALO00375_00001.png"
+    ],
+    "icon": "icons/halo_3.png"
+  }
+}

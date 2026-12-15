@@ -1,0 +1,26 @@
+{
+  "name": "WiFiBoT",
+  "id": "wifibot",
+  "summary": "Application to control an RC car through Wi-Fi.",
+  "author": "Wifibot EURL",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/WIFIBOT/WIFIBOT.zip",
+      "published_at": "2007-01-01",
+      "size": 386655,
+      "sha256": "3c44d08238a52162859c2bda3543f58641a530939f7ce95e1c7167009d0bbf67",
+      "eboot_md5": "4a9146c661e51cd0ff17f90c15584f8d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/WIFIBOT/20220428201243.png"
+    ],
+    "icon": "icons/wifibot.png"
+  }
+}

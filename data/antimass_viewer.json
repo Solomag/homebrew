@@ -1,0 +1,26 @@
+{
+  "name": "Antimass Viewer",
+  "id": "antimass_viewer",
+  "summary": "3D model viewer.",
+  "author": "zilt",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060711",
+      "url": "https://archive.org/download/viewer.7z/viewer.zip",
+      "published_at": "2006-07-11",
+      "size": 3706189,
+      "sha256": "a584509c9c7fa7748884e9e331211b409115a18937004cc2cf38bd50aed37457",
+      "eboot_md5": "5ad178d9765b632f610d3d11af112286"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/viewer.7z/VIEW00658_00000.jpg"
+    ],
+    "icon": "icons/antimass_viewer.png"
+  }
+}

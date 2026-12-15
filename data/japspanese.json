@@ -1,0 +1,26 @@
+{
+  "name": "JaPSPanese",
+  "id": "japspanese",
+  "summary": "Language learning app for PSP.",
+  "author": "transce080",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070912",
+      "url": "https://archive.org/download/ja-pspanese.-7z/JaPSPanese.zip",
+      "published_at": "2007-09-12",
+      "size": 1151346,
+      "sha256": "1579fa140fa6d5be698b2fed6e53b015dc291276231172ff8d8b8e1bcce066c9",
+      "eboot_md5": "1c05d4738f1d0f07024d6ed0966ff6dc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ja-pspanese.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/japspanese.png"
+  }
+}

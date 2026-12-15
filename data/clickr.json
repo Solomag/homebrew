@@ -1,0 +1,28 @@
+{
+  "name": "Clickr",
+  "id": "clickr",
+  "summary": "Homebrew game for PSP.",
+  "author": "ktix007",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090726",
+      "url": "https://archive.org/download/clickr-eng.-7z/Clickr%20ENG.zip",
+      "published_at": "2009-07-26",
+      "size": 1755836,
+      "sha256": "39cffb7a2444b7166d5373149f79ba5d9d82f7dbff086f6aaa39b01f5fa72562",
+      "eboot_md5": "94f2799f4eb58a46ef8efd0edcfe5142"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/clickr-eng.-7z/20210723012839.png"
+    ],
+    "icon": "icons/clickr.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Gym",
+  "id": "gym",
+  "summary": "Homebrew app for PSP.",
+  "author": "Jade2293",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20100104",
+      "url": "https://archive.org/download/gym.-7z/Gym.zip",
+      "published_at": "2010-01-04",
+      "size": 3841090,
+      "sha256": "bf290a4bd79386d59d812e5f83d15871daa8ae3c2179ec15bfaac360ca2bbde5",
+      "eboot_md5": "7e4bdce35f973139e9965a13f7fd1257"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gym.-7z/GYMH00301_00000.jpg"
+    ],
+    "icon": "icons/gym.png"
+  }
+}

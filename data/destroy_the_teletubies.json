@@ -1,0 +1,26 @@
+{
+  "name": "Destroy the Teletubies",
+  "id": "destroy_the_teletubies",
+  "summary": "Homebrew game for PSP.",
+  "author": "Nono4012, Casa62",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070510",
+      "url": "https://archive.org/download/destroy-teletubies.-7z/destroy%20teletubies.zip",
+      "published_at": "2007-05-10",
+      "size": 2467694,
+      "sha256": "4d11740a77d58f09ea872050e3692d602e108863ca7a051541e5a4df7bb5e006",
+      "eboot_md5": "3988f89ca2e682746d0b36bb8ae60a98"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/destroy-teletubies.-7z/pic_0005.png"
+    ],
+    "icon": "icons/destroy_the_teletubies.png"
+  }
+}

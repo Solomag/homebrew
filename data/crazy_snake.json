@@ -1,0 +1,26 @@
+{
+  "name": "Crazy Snake",
+  "id": "crazy_snake",
+  "summary": "Snake for PSP.",
+  "author": "George Sofianos (GeoCool)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110313",
+      "url": "https://archive.org/download/crazy-snake.-7z/CrazySnake.zip",
+      "published_at": "2011-03-13",
+      "size": 2140508,
+      "sha256": "18aa5537305e5f34156359a357ebdc0748cca729abd7d0094512b7a531445395",
+      "eboot_md5": "881686925b28a5edf6532dad37c314f8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/crazy-snake.-7z/CRAZ01019_00000.png"
+    ],
+    "icon": "icons/crazy_snake.png"
+  }
+}

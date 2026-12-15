@@ -1,0 +1,26 @@
+{
+  "name": "Cave Story - A Lost Land",
+  "id": "cave_story_-_a_lost_land",
+  "summary": "PSP port of a Cave Story mod.",
+  "author": "Andwhy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111116",
+      "url": "https://archive.org/download/lostlandpsp_r3.7z/lostlandpsp_r3.zip",
+      "published_at": "2011-11-16",
+      "size": 1833284,
+      "sha256": "34f1f1f83a031c51cd7934b28948a20ef024cfb03c3e1e06f9464fac57c65d7d",
+      "eboot_md5": "8b28186ef3a35501c807dbf6f58d4853"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lostlandpsp_r3.7z/LOST01464_00000.jpg"
+    ],
+    "icon": "icons/cave_story_-_a_lost_land.png"
+  }
+}

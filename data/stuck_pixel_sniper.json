@@ -1,0 +1,26 @@
+{
+  "name": "Stuck Pixel Sniper",
+  "id": "stuck_pixel_sniper",
+  "summary": "Homebrew app for PSP.",
+  "author": "Cmbeke",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20100423",
+      "url": "https://archive.org/download/stuck-pixel-sniper.-7z/Stuck%20Pixel%20Sniper.zip",
+      "published_at": "2010-04-23",
+      "size": 977358,
+      "sha256": "1cd432adf1862028b88fbb6010654ce763931fccd96297346038f7c6c46dd93e",
+      "eboot_md5": "8266987f3a6e6f0193230b17e4f4d693"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/stuck-pixel-sniper.-7z/STUC01725_00000.png"
+    ],
+    "icon": "icons/stuck_pixel_sniper.png"
+  }
+}

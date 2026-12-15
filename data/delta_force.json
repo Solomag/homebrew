@@ -1,0 +1,28 @@
+{
+  "name": "Delta Force",
+  "id": "delta_force",
+  "summary": "Homebrew game for PSP.",
+  "author": "dan369",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100902",
+      "url": "https://archive.org/download/delta-force.-7z/Delta%20Force.zip",
+      "published_at": "2010-09-02",
+      "size": 1355727,
+      "sha256": "026b5a40a89df464c1dcb3f8e551f5b7d6d8749dea9de23a8736331f35db6b98",
+      "eboot_md5": "bc38e2232abb6ecc64623ab4d823594e"
+    }
+  ],
+  "tags": [
+    "Homebrew Idol 3 (2010)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/delta-force.-7z/DELT01017_00002.jpg"
+    ],
+    "icon": "icons/delta_force.png"
+  }
+}

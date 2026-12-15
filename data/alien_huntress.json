@@ -1,0 +1,26 @@
+{
+  "name": "Alien Huntress",
+  "id": "alien_huntress",
+  "summary": "3D shooter for PSP.",
+  "author": "Adriano",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20180101",
+      "url": "https://archive.org/download/alien-huntress.-7z/ALIEN%20HUNTRESS.zip",
+      "published_at": "2018-01-01",
+      "size": 11148661,
+      "sha256": "4d8d4c1c8fd3fcbbd5f7d0eb1d449cb59c4f62790bb0bba5b9b0822559e8b29c",
+      "eboot_md5": "71b1fd3d2104d1dccb228f1008e439b0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/alien-huntress.-7z/ALIE01029_00001.jpg"
+    ],
+    "icon": "icons/alien_huntress.png"
+  }
+}

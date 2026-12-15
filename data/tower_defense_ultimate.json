@@ -1,0 +1,26 @@
+{
+  "name": "Tower Defense Ultimate",
+  "id": "tower_defense_ultimate",
+  "summary": "Tower defense homebrew game.",
+  "author": "Jorge_97",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120216",
+      "url": "https://archive.org/download/tdult1.7z/tdult1.zip",
+      "published_at": "2012-02-16",
+      "size": 914473,
+      "sha256": "0705baa6432663b27db2b5a6b78138cbfc84869db84c6c10d270730693a9a372",
+      "eboot_md5": "f0b64a83b414b16ff72d7fbe97e26784"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tdult1.7z/TDUL00606_00000.jpg"
+    ],
+    "icon": "icons/tower_defense_ultimate.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Snake 2 Joueurs",
+  "id": "snake_2_joueurs",
+  "summary": "Multiplayer version of Snake.",
+  "author": "Akabane87",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070514",
+      "url": "https://archive.org/download/snake_multi.7z/snake_multi.zip",
+      "published_at": "2007-05-14",
+      "size": 1195213,
+      "sha256": "4dd1e9450bad8cff4cb361736bea9cceb9a5ade1f95e65ade0be0cb96f7d90d4",
+      "eboot_md5": "d49774334d2d4f5ca4d9f90d88e4129d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/snake_multi.7z/SNAK01180_00000.jpg"
+    ],
+    "icon": "icons/snake_2_joueurs.png"
+  }
+}

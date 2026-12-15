@@ -1,0 +1,26 @@
+{
+  "name": "Multi Quiz Loader",
+  "id": "multi_quiz_loader",
+  "summary": "Quiz game for PSP.",
+  "author": "Mishka84",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110519",
+      "url": "https://archive.org/download/multi-qui-z.-7z/Multi%20QuiZ.zip",
+      "published_at": "2011-05-19",
+      "size": 32717766,
+      "sha256": "004cf7acf55307acd1b16ee4e5bf2437c4a24bd31f169dc45eed035c4677acc2",
+      "eboot_md5": "0af9de4a0c0fc8e84d603c3832e533fe"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/multi-qui-z.-7z/MULT00948_00000.jpg"
+    ],
+    "icon": "icons/multi_quiz_loader.png"
+  }
+}

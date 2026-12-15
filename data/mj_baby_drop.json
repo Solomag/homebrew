@@ -1,0 +1,26 @@
+{
+  "name": "MJ Baby Drop",
+  "id": "mj_baby_drop",
+  "summary": "Homebrew game for PSP.",
+  "author": "pspuser15",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061007",
+      "url": "https://archive.org/download/mj-baby-drop.-7z/MJ%20Baby%20Drop.zip",
+      "published_at": "2006-10-07",
+      "size": 1619937,
+      "sha256": "a1d6c73107f57a6a1235a352f9111b65719c8dc4f4afbec10157126d1df3c7df",
+      "eboot_md5": "d31216a3d45f0cc16c9c7c4b6aeab93f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mj-baby-drop.-7z/MJBA00938_00000.jpg"
+    ],
+    "icon": "icons/mj_baby_drop.png"
+  }
+}

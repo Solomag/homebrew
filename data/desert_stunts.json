@@ -1,0 +1,28 @@
+{
+  "name": "Desert Stunts",
+  "id": "desert_stunts",
+  "summary": "3D homebrew game for PSP.",
+  "author": "gorglucks",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/desert-stunts.-7z/Desert%20Stunts.zip",
+      "published_at": "2011-01-01",
+      "size": 13236961,
+      "sha256": "8f061253e3c7d8cdc0c2f73cf8f2e81e66fceda502d699ff5cb6bcf186210f17",
+      "eboot_md5": "7db822e3e2894feafd949b8b08c2a2dd"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/desert-stunts.-7z/DESE01304_00003.png"
+    ],
+    "icon": "icons/desert_stunts.png"
+  }
+}

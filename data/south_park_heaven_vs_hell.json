@@ -1,0 +1,26 @@
+{
+  "name": "South Park Heaven vs Hell",
+  "id": "south_park_heaven_vs_hell",
+  "summary": "Homebrew game for PSP.",
+  "author": "Preyker",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20091122",
+      "url": "https://archive.org/download/south-parks-heaven-vshellby-preyker.-7z/SouthParksHeavenVSHellbyPreyker.zip",
+      "published_at": "2009-11-22",
+      "size": 17416307,
+      "sha256": "51d98c5fc493799d9da178df1721a3d8fd93070aa1cd29655fc5c6428267102b",
+      "eboot_md5": "34b1dfdd73d463edac58d8ac64aecbdc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/south-parks-heaven-vshellby-preyker.-7z/SOUT03158_00000.jpg"
+    ],
+    "icon": "icons/south_park_heaven_vs_hell.png"
+  }
+}

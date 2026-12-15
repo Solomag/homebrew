@@ -1,0 +1,26 @@
+{
+  "name": "Calypso",
+  "id": "calypso",
+  "summary": "Homebrew game for PSP.",
+  "author": "TMNT",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080406",
+      "url": "https://archive.org/download/calypso.-7z/Calypso.zip",
+      "published_at": "2008-04-06",
+      "size": 3412768,
+      "sha256": "bc5a97d24898fdf801d4d38816fc67bf1dfd3fff16027904ea116647b49dc0a5",
+      "eboot_md5": "47c6bfe67f9b3eff0310ed24baac9637"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/calypso.-7z/CALY00731_00001.jpg"
+    ],
+    "icon": "icons/calypso.png"
+  }
+}

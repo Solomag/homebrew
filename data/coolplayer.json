@@ -1,0 +1,26 @@
+{
+  "name": "CoolPlayer",
+  "id": "coolplayer",
+  "summary": "Audio player for PSP. The player supports a wide range of audio formats, including APE, FLAC, WavPack (WV), AAC/M4A, MP3, and other formats.",
+  "author": "cooleyes",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060706",
+      "url": "https://archive.org/download/cool-player.-7z/CoolPlayer.zip",
+      "published_at": "2006-07-06",
+      "size": 2901009,
+      "sha256": "a1ebcbf9b8c08e7532d6db01775d3502871e6ca8835e4bde459c805b5d7c98ee",
+      "eboot_md5": "992e311432a468c79b2455426ac1137d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cool-player.-7z/20210806120256.png"
+    ],
+    "icon": "icons/coolplayer.png"
+  }
+}

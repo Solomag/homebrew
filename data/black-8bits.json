@@ -1,0 +1,26 @@
+{
+  "name": "Black-8bits",
+  "id": "black-8bits",
+  "summary": "Puzzle game for PSP.",
+  "author": "Blaster's Death",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/black-8bits.-7z/Black-8bits.zip",
+      "published_at": "2011-01-01",
+      "size": 5543503,
+      "sha256": "c24f8d37339337639be34dcd4e52cbfd10ceaf3396bf9626199cf7ecc44ce99e",
+      "eboot_md5": "850188bc012fb01ee40175395a70c1bf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/black-8bits.-7z/pic_0001.png"
+    ],
+    "icon": "icons/black-8bits.png"
+  }
+}

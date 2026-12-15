@@ -1,0 +1,26 @@
+{
+  "name": "Test Gaming Skills",
+  "id": "test_gaming_skills",
+  "summary": "Homebrew game for PSP.",
+  "author": "Croccio",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110614",
+      "url": "https://archive.org/download/tgs.-7z/TGS.zip",
+      "published_at": "2011-06-14",
+      "size": 1010194,
+      "sha256": "5d97c11d929c363c4ce2779ad41e5cd4048ec438efcf5ad34ea8f306c3a0adfa",
+      "eboot_md5": "8e976e3897822d7205fe66028b9e77d1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tgs.-7z/TGSH00238_00002.png"
+    ],
+    "icon": "icons/test_gaming_skills.png"
+  }
+}

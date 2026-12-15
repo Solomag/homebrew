@@ -1,0 +1,28 @@
+{
+  "name": "Evolution War",
+  "id": "evolution_war",
+  "summary": "Homebrew game for PSP.",
+  "author": "Streaper2",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061204",
+      "url": "https://archive.org/download/streaper-2s-evolution-war.-7z/Streaper2sEvolutionWar.zip",
+      "published_at": "2006-12-04",
+      "size": 10777495,
+      "sha256": "3e3ffd79df9835d620a43064b914e607132298adb4753b1ee8d3454df65c84a1",
+      "eboot_md5": "f7bb6d35523fac88959f57a42e154aff"
+    }
+  ],
+  "tags": [
+    "XtreamLua/Gx-mod Lua contest (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/streaper-2s-evolution-war.-7z/STRE02266_00000.jpg"
+    ],
+    "icon": "icons/evolution_war.png"
+  }
+}

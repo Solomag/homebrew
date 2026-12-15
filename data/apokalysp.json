@@ -1,0 +1,26 @@
+{
+  "name": "APokalySP",
+  "id": "apokalysp",
+  "summary": "Homebrew zombie game for PSP.",
+  "author": "Cau'XPROD",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/apokaly-sp.-7z/APokalySP.zip",
+      "published_at": "2010-01-01",
+      "size": 29338486,
+      "sha256": "b5da6dd443e4364fd2dbf92ba48a2157e9fd51c321774d2b3d75b55a32740634",
+      "eboot_md5": "b619381f7a2f140aa9ae536817c871e4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/apokaly-sp.-7z/APOK00852_00003.png"
+    ],
+    "icon": "icons/apokalysp.png"
+  }
+}

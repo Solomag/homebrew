@@ -1,0 +1,28 @@
+{
+  "name": "Hex-a-Hop",
+  "id": "hex-a-hop",
+  "summary": "Break the hexagonal tiles by hopping on them. PSP port of the game created by Tom Beaumont.",
+  "author": "Denis Televnyy (Deniska)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/hex-a-hop.7z/hex-a-hop.zip",
+      "published_at": "2007-01-01",
+      "size": 3200094,
+      "sha256": "417e80166900d103afaf1de6363969be64b22377f9baa888cc95fc825a84e180",
+      "eboot_md5": "cfc61a447ff685f7c55e57d4406bbc0b"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hex-a-hop.7z/HEX-00839_00000.png"
+    ],
+    "icon": "icons/hex-a-hop.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Bob in: The Ice Age",
+  "id": "bob_in_the_ice_age",
+  "summary": "Homebrew game for PSP.",
+  "author": "Alex Gilbert",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070630",
+      "url": "https://archive.org/download/bob.7z/bob.zip",
+      "published_at": "2007-06-30",
+      "size": 13935697,
+      "sha256": "689c44f1a4fab77b1aefddea571cbdf8ae012812c7f0f1e19645829fe4899c9c",
+      "eboot_md5": "796075012549c900084056fbc33b3327"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bob.7z/BOBH00307_00000.jpg"
+    ],
+    "icon": "icons/bob_in_the_ice_age.png"
+  }
+}

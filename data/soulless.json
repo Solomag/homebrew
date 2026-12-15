@@ -1,0 +1,28 @@
+{
+  "name": "Soulless",
+  "id": "soulless",
+  "summary": "Homebrew game for PSP.",
+  "author": "noche-x",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20200101",
+      "url": "https://archive.org/download/soulless.-7z/Soulless.zip",
+      "published_at": "2020-01-01",
+      "size": 6525001,
+      "sha256": "43030299123191e06b5bcea78d7e88d89e65ec1c69daa427d707d0fe032efdcc",
+      "eboot_md5": "1171a48855fa75027a110c99868f4b7d"
+    }
+  ],
+  "tags": [
+    "PSP Awakening Game Jam 2020"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/soulless.-7z/SOUL00858_00000.png"
+    ],
+    "icon": "icons/soulless.png"
+  }
+}

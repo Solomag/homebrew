@@ -1,0 +1,29 @@
+{
+  "name": "Box Destroyer",
+  "id": "box_destroyer",
+  "summary": "Homebrew game for PSP.",
+  "author": "walar",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080817",
+      "url": "https://archive.org/download/box-destroyer.-7z/Box%20Destroyer.zip",
+      "published_at": "2008-08-17",
+      "size": 2210354,
+      "sha256": "133f063e9a30af497b8ff8863675820e6308b9524cc702bb10f82a745a0a80e9",
+      "eboot_md5": "d279ca5370f7158d0cdcfc37a3e7515f"
+    }
+  ],
+  "tags": [
+    "NEO 2008 Summer Compo",
+    "NEO 2009 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/box-destroyer.-7z/pic_0007.png"
+    ],
+    "icon": "icons/box_destroyer.png"
+  }
+}

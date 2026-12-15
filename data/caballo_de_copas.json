@@ -1,0 +1,26 @@
+{
+  "name": "Caballo de Copas",
+  "id": "caballo_de_copas",
+  "summary": "Card game for PSP.",
+  "author": "Pipagerardo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080205",
+      "url": "https://archive.org/download/caballo-copas.-7z/Caballo_Copas.zip",
+      "published_at": "2008-02-05",
+      "size": 3573866,
+      "sha256": "baa583f1ef7305590447e5a4b1ce3d9b54d71f476a60ce683601eb14b21a848d",
+      "eboot_md5": "df660f26fe978e60bbca90bbd6046097"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/caballo-copas.-7z/CABA01283_00000.jpg"
+    ],
+    "icon": "icons/caballo_de_copas.png"
+  }
+}

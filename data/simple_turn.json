@@ -1,0 +1,26 @@
+{
+  "name": "Simple Turn",
+  "id": "simple_turn",
+  "summary": "Early PSP homebrew game.",
+  "author": "calcium",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20050514",
+      "url": "https://archive.org/download/simp-00787-00003/SIMPLETURN-PSP-050514.zip",
+      "published_at": "2005-05-14",
+      "size": 22523,
+      "sha256": "126530e2e7b1388b4efe2405f39f113a6d905339e736f7ae7ed92ccbc328b896",
+      "eboot_md5": "93615a97c4899d5aa6e92c38d8d06141"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/simp-00787-00003/SIMP00787_00000.png"
+    ],
+    "icon": "icons/simple_turn.png"
+  }
+}

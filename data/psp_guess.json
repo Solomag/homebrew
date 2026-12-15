@@ -1,0 +1,28 @@
+{
+  "name": "PSP Guess",
+  "id": "psp_guess",
+  "summary": "Number-guessing game for PSP.",
+  "author": "Acid Snake",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/psp-guess.-7z/PspGuess.zip",
+      "published_at": "2012-01-01",
+      "size": 3635633,
+      "sha256": "0599f0c02ded2441c381b9468541cf69dcbf31088572e190c22fc411e839f91c",
+      "eboot_md5": "4864d760ff1d9a936a7f1170e42c5dc0"
+    }
+  ],
+  "tags": [
+    "python"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-guess.-7z/PSPG00826_00000.png"
+    ],
+    "icon": "icons/psp_guess.png"
+  }
+}

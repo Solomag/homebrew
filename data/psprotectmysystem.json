@@ -1,0 +1,26 @@
+{
+  "name": "PSProtectMySystem",
+  "id": "psprotectmysystem",
+  "summary": "Homebrew app for PSP.",
+  "author": "FraPSP98",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/psprotectmysystem.7z/psprotectmysystem.zip",
+      "published_at": "2011-01-01",
+      "size": 2005206,
+      "sha256": "7a29ace5a81c7e0ed180c53e69fc873c3290858be1a0bdb9a2ece48bae60323f",
+      "eboot_md5": "4d670e2e344dd93e336328b6607a6ed5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psprotectmysystem.7z/20210724181854.png"
+    ],
+    "icon": "icons/psprotectmysystem.png"
+  }
+}

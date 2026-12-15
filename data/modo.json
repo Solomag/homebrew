@@ -1,0 +1,26 @@
+{
+  "name": "Modo",
+  "id": "modo",
+  "summary": "Mod tune player for PSP.",
+  "author": "Bastian Pflieger (wbb)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110112",
+      "url": "https://archive.org/download/modo-3xx-jun-16.7z/Old%20Versions/Modo_3xx_Jun16.zip",
+      "published_at": "2011-01-12",
+      "size": 1639959,
+      "sha256": "f65cb0bf0d776519dc2da33823bb58b4eb6ff64e32b42506e32aa193b675899a",
+      "eboot_md5": "a4d0ceffa0aaab193bc610cbc8a8cadb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/modo-3xx-jun-16.7z/MODO00627_00000.png"
+    ],
+    "icon": "icons/modo.png"
+  }
+}

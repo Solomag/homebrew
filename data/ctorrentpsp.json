@@ -1,0 +1,28 @@
+{
+  "name": "CTorrentPSP",
+  "id": "ctorrentpsp",
+  "summary": "Torrent client for PSP.",
+  "author": "Dave Leaver (Danzel)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080318",
+      "url": "https://archive.org/download/ctorrentpsp_202108/ctorrentpsp.zip",
+      "published_at": "2008-03-18",
+      "size": 2484638,
+      "sha256": "88e774497e3cfc6671e4301a8ab27e0c0bcf56ff07828588e4c8415df9e6f734",
+      "eboot_md5": "4cc5353e94b01c2e70b37bbe4ae250ab"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ctorrentpsp_202108/CTOR01220_00000.png"
+    ],
+    "icon": "icons/ctorrentpsp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Zelda Aventuras PSP",
+  "id": "zelda_aventuras_psp",
+  "summary": "Fan game for PSP.",
+  "author": "Team Mex",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100913",
+      "url": "https://archive.org/download/link-aventuraspsp.-7z/LinkAventuraspsp.zip",
+      "published_at": "2010-09-13",
+      "size": 3645209,
+      "sha256": "edd99bc8f7aeebe3f97991e0996258dc79c205e39669168a114d0a19340f3ae5",
+      "eboot_md5": "a27685eb071944951af908a115244d9e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/link-aventuraspsp.-7z/LINK01690_00001.jpg"
+    ],
+    "icon": "icons/zelda_aventuras_psp.png"
+  }
+}

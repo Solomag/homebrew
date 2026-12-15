@@ -1,0 +1,26 @@
+{
+  "name": "Bob in: The Ice Age 2",
+  "id": "bob_in_the_ice_age_2",
+  "summary": "Platform game for PSP.",
+  "author": "Alex Gilbert Studios",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110120",
+      "url": "https://archive.org/download/bobiceage2.7z/bobiceage2.zip",
+      "published_at": "2011-01-20",
+      "size": 13092441,
+      "sha256": "281fa625fa6464fa064311b73540ab388e9422425c026349648c0b2fbd9155d3",
+      "eboot_md5": "7d49ebbb319fd1864082a0d4af25ae63"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bobiceage2.7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/bob_in_the_ice_age_2.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "NCES",
+  "id": "nces",
+  "summary": "Nic Cage Eats Stuff on the PlayStation Portable.",
+  "author": "MotoLegacy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20200101",
+      "url": "https://archive.org/download/nces.-7z/NCES.zip",
+      "published_at": "2020-01-01",
+      "size": 604110,
+      "sha256": "970f3fa15b6dafda61ac2691bd09a55e4b0ddc2d67e759026b4c2f91a433be34",
+      "eboot_md5": "7df2fcefa2c00a64c1968cc0c82af61a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nces.-7z/NCES01288_00000.jpg"
+    ],
+    "icon": "icons/nces.png"
+  }
+}

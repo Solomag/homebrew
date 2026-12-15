@@ -1,0 +1,26 @@
+{
+  "name": "Tetris777",
+  "id": "tetris777",
+  "summary": "Version of Tetris created by Moogster, running as a demonstration of the BennuGD port for PSP.",
+  "author": "DCelso, Joseba",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110308",
+      "url": "https://archive.org/download/tetrisbgdi.7z/tetrisbgdi.zip",
+      "published_at": "2011-03-08",
+      "size": 705331,
+      "sha256": "2333ba26d206b812b1559e9cf905492b3a6e5143a425d120da8dfcb520f2ab9a",
+      "eboot_md5": "555772f728fbe0a2b83b6a52ed1b521f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tetrisbgdi.7z/pic_0005.png"
+    ],
+    "icon": "icons/tetris777.png"
+  }
+}

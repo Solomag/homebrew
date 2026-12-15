@@ -1,0 +1,26 @@
+{
+  "name": "El cubo de Rubik",
+  "id": "el_cubo_de_rubik",
+  "summary": "Rubik's cube for PSP.",
+  "author": "Carlosls",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071121",
+      "url": "https://archive.org/download/cubo-de-rubik-psp.-7z/CuboDeRubikPSP.zip",
+      "published_at": "2007-11-21",
+      "size": 807379,
+      "sha256": "0a9c0539ba2f67a88c63693c2333329eea1515cc0f65239b508d0bcdb3de5c04",
+      "eboot_md5": "6590614f3871fe2e1b804cf24758b668"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cubo-de-rubik-psp.-7z/CUBO01314_00002.jpg"
+    ],
+    "icon": "icons/el_cubo_de_rubik.png"
+  }
+}

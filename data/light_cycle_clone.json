@@ -1,0 +1,28 @@
+{
+  "name": "Light Cycle Clone",
+  "id": "light_cycle_clone",
+  "summary": "Homebrew game for PSP.",
+  "author": "Luke Ryan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/light-cycle-clone.-7z/Old%20Versions/LightCycleClone.zip",
+      "published_at": "2008-01-01",
+      "size": 6969708,
+      "sha256": "6caf7dd3ac92ae0f0805aeaea76095b19179379e65892a5c4febc5075ef8de59",
+      "eboot_md5": "0f45f0cd7cc2e324e66d3a498edfe9b8"
+    }
+  ],
+  "tags": [
+    "Homebrew Idol (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/light-cycle-clone.-7z/LIGH01728_00000.png"
+    ],
+    "icon": "icons/light_cycle_clone.png"
+  }
+}

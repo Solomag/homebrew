@@ -1,0 +1,28 @@
+{
+  "name": "\u300a\u5f7c\u5cb8\u82b1\u846c\u300b\u91cd\u5236\u7248",
+  "id": "\u300a\u5f7c\u5cb8\u82b1\u846c\u300b\u91cd\u5236\u7248",
+  "summary": "Visual novel for PSP.",
+  "author": "\u84dd\u5929\u4f7f\u5236\u4f5c\u7ec4",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/angels_blue/PSP%E3%80%8A%E5%BD%BC%E5%B2%B8%E8%8A%B1%E8%91%AC%E3%80%8B%E9%87%8D%E5%88%B6%E7%89%88.zip",
+      "published_at": "2010-01-01",
+      "size": 132253617,
+      "sha256": "f2e397a96726ed2fa286e73805e1ec97093598c468de2fdc86e38f07f59ac8ce",
+      "eboot_md5": "652ba6a24c5f90d3bdc705271fa0f807"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/angels_blue/UCJS10041_00008.png"
+    ],
+    "icon": "icons/\u300a\u5f7c\u5cb8\u82b1\u846c\u300b\u91cd\u5236\u7248.png"
+  }
+}

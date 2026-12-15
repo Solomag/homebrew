@@ -1,0 +1,26 @@
+{
+  "name": "PSP 2048",
+  "id": "psp_2048",
+  "summary": "PSP version of the game.",
+  "author": "Anderain Ryu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140101",
+      "url": "https://archive.org/download/psp-2048.7z/PSP2048.zip",
+      "published_at": "2014-01-01",
+      "size": 264836,
+      "sha256": "12e6c3cf378d5163d1f5f6405d1cfb329436fd4e86d2a386381a9938c0152262",
+      "eboot_md5": "513b831516393d66a5179e7f182e74a0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-2048.7z/PSP200449_00000.png"
+    ],
+    "icon": "icons/psp_2048.png"
+  }
+}

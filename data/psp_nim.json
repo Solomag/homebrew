@@ -1,0 +1,26 @@
+{
+  "name": "PSP Nim",
+  "id": "psp_nim",
+  "summary": "Homebrew game for PSP.",
+  "author": "Unknown Software",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090426",
+      "url": "https://archive.org/download/nimpsp.7z/nimpsp.zip",
+      "published_at": "2009-04-26",
+      "size": 814877,
+      "sha256": "7352851648b65b0a2d5d84c41443c7f626779f7dab0d86a31bf3421056ca889c",
+      "eboot_md5": "50792dbffcf4c0ae1f34d0bf0acf198e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nimpsp.7z/NIMP00663_00000.jpg"
+    ],
+    "icon": "icons/psp_nim.png"
+  }
+}

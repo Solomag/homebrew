@@ -1,0 +1,26 @@
+{
+  "name": "AntiNibbles",
+  "id": "antinibbles",
+  "summary": "Homebrew game for PSP.",
+  "author": "Elad_THC",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060605",
+      "url": "https://archive.org/download/anti-nibbles.-7z/AntiNibbles.zip",
+      "published_at": "2006-06-05",
+      "size": 175441,
+      "sha256": "586dcc94ff84c8f7d5aa30646c598852542b7f72246bac5ddd07440045104a89",
+      "eboot_md5": "979a1120e35cf31da22d83a173c242f7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/anti-nibbles.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/antinibbles.png"
+  }
+}

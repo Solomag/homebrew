@@ -1,0 +1,26 @@
+{
+  "name": "Mega Man: Triple Threat",
+  "id": "mega_man_triple_threat",
+  "summary": "Homebrew game for PSP.",
+  "author": "Stealth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140616",
+      "url": "https://archive.org/download/hcgepsp.-7z_202103/HCGEpsp.zip",
+      "published_at": "2014-06-16",
+      "size": 4759522,
+      "sha256": "c0dd5f102bf3d860e8cbbbc6d59fd0dd52e2e5261a8c76f4f412e0702bd13e1b",
+      "eboot_md5": "5f14050ad36d3e0b4bf6ac7fc5173ea5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hcgepsp.-7z_202103/HCGE00618_00001.jpg"
+    ],
+    "icon": "icons/mega_man_triple_threat.png"
+  }
+}

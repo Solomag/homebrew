@@ -1,0 +1,26 @@
+{
+  "name": "Breaker+",
+  "id": "breaker+",
+  "summary": "Breakout clone for PSP.",
+  "author": "Durka Durka Mahn",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080316",
+      "url": "https://archive.org/download/breaker.-7z/Breaker%2B.zip",
+      "published_at": "2008-03-16",
+      "size": 1243624,
+      "sha256": "a57cdd8bfb0c59d3eaeac9099d0f3b29eb9cb25e5d9310b58cb64ffc9059961c",
+      "eboot_md5": "a07878191e4b60e2bc278c1d302c980a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/breaker.-7z/BREA00743_00000.png"
+    ],
+    "icon": "icons/breaker+.png"
+  }
+}

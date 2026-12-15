@@ -1,0 +1,26 @@
+{
+  "name": "Chong",
+  "id": "chong",
+  "summary": "Pong for PSP.",
+  "author": "Tromedlov, Qwertycho",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060121",
+      "url": "https://archive.org/download/chong.-7z/Chong.zip",
+      "published_at": "2006-01-21",
+      "size": 1933688,
+      "sha256": "64252cc00fad8950673602a1923931540b879ebf80a9c84163a1a009240b822d",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/chong.-7z/LUAP01126_00001.jpg"
+    ],
+    "icon": "icons/chong.png"
+  }
+}

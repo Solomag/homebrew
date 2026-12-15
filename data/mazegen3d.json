@@ -1,0 +1,26 @@
+{
+  "name": "MazeGen3D",
+  "id": "mazegen3d",
+  "summary": "Homebrew game for PSP.",
+  "author": "Highsight",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070518",
+      "url": "https://archive.org/download/maze-gen-3-d.-7z/MazeGen3D.zip",
+      "published_at": "2007-05-18",
+      "size": 798614,
+      "sha256": "c0b2124e1bedc760763479c265d3c939f4c353d5ada7f75193abee0cb66bb6b3",
+      "eboot_md5": "e1fba6c7add280f8f13db468640372e0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/maze-gen-3-d.-7z/LUAP01449_00000.png"
+    ],
+    "icon": "icons/mazegen3d.png"
+  }
+}

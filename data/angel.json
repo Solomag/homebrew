@@ -1,0 +1,26 @@
+{
+  "name": "Angel",
+  "id": "angel",
+  "summary": "Homebrew game for PSP.",
+  "author": "Ney Estrabelli",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070701",
+      "url": "https://archive.org/download/angel_20221027/ANGEL.zip",
+      "published_at": "2007-07-01",
+      "size": 602258,
+      "sha256": "54233ff9363628cffcb51a4c1bd8eab782957c5ef123dbb7f9cc7419d62466e5",
+      "eboot_md5": "c0e98f2ffe2a837c5376ec232927521e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/angel_20221027/ANGE00359_00000.png"
+    ],
+    "icon": "icons/angel.png"
+  }
+}

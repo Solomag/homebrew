@@ -1,0 +1,26 @@
+{
+  "name": "THE RADIO CHASER",
+  "id": "the_radio_chaser",
+  "summary": "A 2D platformer with a level editor with 32 premade levels for PSP",
+  "author": "Trinith",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20240115",
+      "url": "https://archive.org/download/the-radio-chaser/THE%20RADIO%20CHASER.zip",
+      "published_at": "2024-01-15",
+      "size": 480867,
+      "sha256": "6cf58db4c735b06f3abb3fc8daf6a95270ba43715a11e25cef73309ace3210af",
+      "eboot_md5": "b596ce29ac020845122aa0d425322764"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-radio-chaser/ArchivePhoto.png"
+    ],
+    "icon": "icons/the_radio_chaser.png"
+  }
+}

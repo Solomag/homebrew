@@ -1,0 +1,28 @@
+{
+  "name": "Cosmos Lunar",
+  "id": "cosmos_lunar",
+  "summary": "Dodging game set in space.",
+  "author": "Team Zenyth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130422",
+      "url": "https://archive.org/download/cosmos-lunar-french.-7z/Cosmos%20Lunar%20%5BFrench%5D.zip",
+      "published_at": "2013-04-22",
+      "size": 910034,
+      "sha256": "5a3d2a8cca254ebdc67d85a44321661ea1e2ffea04bf8194026a98fdba76f0f6",
+      "eboot_md5": "4c2d2d225690a2c5a1b7b2c801b4fe23"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cosmos-lunar-french.-7z/COSM02104_00001.png"
+    ],
+    "icon": "icons/cosmos_lunar.png"
+  }
+}

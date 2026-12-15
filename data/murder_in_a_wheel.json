@@ -1,0 +1,26 @@
+{
+  "name": "Murder in a Wheel",
+  "id": "murder_in_a_wheel",
+  "summary": "PSP version of the Adventure Game Studio game.",
+  "author": "Renzo Th\u00f6nen (Eshaktaar)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140807",
+      "url": "https://archive.org/download/murder-in-a-wheel.-7z/Murder%20in%20a%20Wheel.zip",
+      "published_at": "2014-08-07",
+      "size": 5332325,
+      "sha256": "f99a0820a99e0542cadbe1381bd31d7609db3d01c7ca6f0fa7ce37135afd8f4b",
+      "eboot_md5": "883bc6e82d73dcb707fb8546252eaf13"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/murder-in-a-wheel.-7z/MURD01532_00001.jpg"
+    ],
+    "icon": "icons/murder_in_a_wheel.png"
+  }
+}

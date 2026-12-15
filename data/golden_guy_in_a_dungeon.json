@@ -1,0 +1,28 @@
+{
+  "name": "Golden Guy in a Dungeon",
+  "id": "golden_guy_in_a_dungeon",
+  "summary": "Homebrew game for PSP.",
+  "author": "JabuPL",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20200101",
+      "url": "https://archive.org/download/final-gg.-7z/FINAL_GG.zip",
+      "published_at": "2020-01-01",
+      "size": 929435,
+      "sha256": "44180bc1656f1a49c686dec5f578af759690fa95351803182deb1f3f71802660",
+      "eboot_md5": "24e5627ff46089a4eea878393f8db5c2"
+    }
+  ],
+  "tags": [
+    "PSP Awakening Game Jam 2020"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/final-gg.-7z/FINA00599_00000.jpg"
+    ],
+    "icon": "icons/golden_guy_in_a_dungeon.png"
+  }
+}

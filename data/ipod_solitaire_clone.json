@@ -1,0 +1,26 @@
+{
+  "name": "iPod Solitaire Clone",
+  "id": "ipod_solitaire_clone",
+  "summary": "Solitaire clone mimicking the Windows version, paired with a custom MP3 soundtrack player supporting file browsing and playlist queuing.",
+  "author": "Techni",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061026",
+      "url": "https://archive.org/download/solitaire.-7z_202103/solitaire.zip",
+      "published_at": "2006-10-26",
+      "size": 515507,
+      "sha256": "dd568ef99d7c95a684a6bfe413451f3f016221a4aaddf967f7105f34a1749f98",
+      "eboot_md5": "784233fe52c59caa94db7163191c16cb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/solitaire.-7z_202103/SOLI00940_00000.jpg"
+    ],
+    "icon": "icons/ipod_solitaire_clone.png"
+  }
+}

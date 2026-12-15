@@ -1,0 +1,26 @@
+{
+  "name": "Always In Fight - Power Of Tower",
+  "id": "always_in_fight_-_power_of_tower",
+  "summary": "Tower defense game for PSP.",
+  "author": "justBLINchik",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/AIFPOT/AIFPOT.zip",
+      "published_at": "2012-01-01",
+      "size": 1276570,
+      "sha256": "a44110484be3c4b75d8230fb4c9c84fc7ad4d25bd75e6f797b519cc909461b53",
+      "eboot_md5": "e336278a3387fe986baa3961cfcb2065"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/AIFPOT/AIFP00451_00000.png"
+    ],
+    "icon": "icons/always_in_fight_-_power_of_tower.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Moonshine",
+  "id": "moonshine",
+  "summary": "This is the story of the unnamed protagonist \u2014 who finds himself suddenly without a means to support himself due to factors completely outside his control. This is the story of an entire generation \u2014 that finds itself attempting to navigate the treacherous abyss that lies in between childhood and true adulthood. This is the story of a nation \u2014 that finds itself struggling to come to terms with a lost decade and a rapidly-changing social climate. This is a story of these things and more. This is a story of us all. [From al|together 2008 ]",
+  "author": "Sakura Mint",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081130",
+      "url": "https://archive.org/download/moonshine-psp.-7z/moonshine%20psp.zip",
+      "published_at": "2008-11-30",
+      "size": 96514564,
+      "sha256": "726b7bb40e48b4a2b720ca4649c224293b90847659741e50c47d5c8cb51b8f69",
+      "eboot_md5": "e3f6a89fc75ab67679bcc8e170afbc24"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/moonshine-psp.-7z/MOON01347_00002.png"
+    ],
+    "icon": "icons/moonshine.png"
+  }
+}

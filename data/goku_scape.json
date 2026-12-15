@@ -1,0 +1,26 @@
+{
+  "name": "Goku Scape",
+  "id": "goku_scape",
+  "summary": "Dodging homebrew game.",
+  "author": "Saya, Adrian",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081129",
+      "url": "https://archive.org/download/goku-scape.-7z/goku%20scape.zip",
+      "published_at": "2008-11-29",
+      "size": 1613946,
+      "sha256": "a66a5290673a3e6b30388d3944dbda99916a3270c11f8b1d4fa77c6dd1bc3894",
+      "eboot_md5": "1e679aeb4b7b9d72012f384e7737ab63"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/goku-scape.-7z/GOKU00994_00001.png"
+    ],
+    "icon": "icons/goku_scape.png"
+  }
+}

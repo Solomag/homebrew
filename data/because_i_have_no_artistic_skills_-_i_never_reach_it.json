@@ -1,0 +1,26 @@
+{
+  "name": "Because I Have No Artistic Skills - I Never Reach It",
+  "id": "because_i_have_no_artistic_skills_-_i_never_reach_it",
+  "summary": "Third part of the homebrew game series.",
+  "author": "Jonathan Muller",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130328",
+      "url": "https://archive.org/download/because-i-have-no-artistic-skills-part-03.7z/Because%20I%20Have%20No%20Artistic%20Skills%20Part%2003.zip",
+      "published_at": "2013-03-28",
+      "size": 564935,
+      "sha256": "590c13cb3927b3716ad8aafaf5a97e48f1f4c30141cb48000774669ed7eaf963",
+      "eboot_md5": "84d358b4ce855455075ad283781f42eb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/because-i-have-no-artistic-skills-part-03.7z/BECA03537_00001.png"
+    ],
+    "icon": "icons/because_i_have_no_artistic_skills_-_i_never_reach_it.png"
+  }
+}

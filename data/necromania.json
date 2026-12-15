@@ -1,0 +1,26 @@
+{
+  "name": "Necromania",
+  "id": "necromania",
+  "summary": "Homebrew game for PSP.",
+  "author": "Alo Marc, MarkAstu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/necromania.-7z/Necromania.zip",
+      "published_at": "2007-01-01",
+      "size": 1880269,
+      "sha256": "853ea49d06639676ee54ea8ad505b82708f43baa49def87d19271f1e3d1c3f74",
+      "eboot_md5": "785a3364db3557f0ad2ae7dc01f8c9aa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/necromania.-7z/NECR01021_00000.jpg"
+    ],
+    "icon": "icons/necromania.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Gems",
+  "id": "gems",
+  "summary": "Puzzle game for PSP.",
+  "author": "Valantin",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100115",
+      "url": "https://archive.org/download/gems.-7z/GEMS.zip",
+      "published_at": "2010-01-15",
+      "size": 841953,
+      "sha256": "a4ccbe63f42ec0602f110ed0df49da0bacca510bb641b02411ace9e9f9e4f006",
+      "eboot_md5": "df02383d846fb2833c42e024a44ab2be"
+    }
+  ],
+  "tags": [
+    "ITA's Winter Contest (2009)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gems.-7z/GEMS00300_00000.jpg"
+    ],
+    "icon": "icons/gems.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Super Homer Mini",
+  "id": "super_homer_mini",
+  "summary": "Super Mini Mario mod for PSP.",
+  "author": "Birdman1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060909",
+      "url": "https://archive.org/download/smh.-7z/SMH.zip",
+      "published_at": "2006-09-09",
+      "size": 502047,
+      "sha256": "c5233e90907b062e483aed5cc395838e136637a0d3f4277b49e4d54e17e43ca7",
+      "eboot_md5": "502220bc29f80b750011a6dc9f099d92"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smh.-7z/SMHH00232_00001.jpg"
+    ],
+    "icon": "icons/super_homer_mini.png"
+  }
+}

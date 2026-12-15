@@ -1,0 +1,26 @@
+{
+  "name": "BinaryWatch",
+  "id": "binarywatch",
+  "summary": "Clock app for PSP.",
+  "author": "V0odOo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20081108",
+      "url": "https://archive.org/download/binary-watch.-7z/BinaryWatch.zip",
+      "published_at": "2008-11-08",
+      "size": 842841,
+      "sha256": "27ea26eb430caa5adc64a1ba2e5fa41f6fbac75b7361239f4843c2891200ecb6",
+      "eboot_md5": "e24801c755ba06c41c028505e753c429"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/binary-watch.-7z/BINA01116_00001.jpg"
+    ],
+    "icon": "icons/binarywatch.png"
+  }
+}

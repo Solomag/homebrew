@@ -1,0 +1,26 @@
+{
+  "name": "MultiPixelFixel",
+  "id": "multipixelfixel",
+  "summary": "Homebrew app for PSP.",
+  "author": "MexicanSnake",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070324",
+      "url": "https://archive.org/download/multi-pixel-fixer.-7z/MultiPixelFixer.zip",
+      "published_at": "2007-03-24",
+      "size": 1026980,
+      "sha256": "61a79f581b27277e470eadfdb37abf586aa3529c2bbc3cee0a5d7005fb2141c2",
+      "eboot_md5": "44c837e8b9e15197ada2f9d2a0d6da99"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/multi-pixel-fixer.-7z/20210708221807.png"
+    ],
+    "icon": "icons/multipixelfixel.png"
+  }
+}

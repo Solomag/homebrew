@@ -1,0 +1,26 @@
+{
+  "name": "Target Renegade",
+  "id": "target_renegade",
+  "summary": "Homebrew game for PSP.",
+  "author": "Eskema",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061116",
+      "url": "https://archive.org/download/target-renegade.-7z/Target_renegade.zip",
+      "published_at": "2006-11-16",
+      "size": 1891201,
+      "sha256": "03816dca0169e16ae34585099cb88b58e1668ce509014fcc3d7f788142f00558",
+      "eboot_md5": "fde7e8b5a2483e5f8145bd86b47b8a41"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/target-renegade.-7z/TARG01537_00002.jpg"
+    ],
+    "icon": "icons/target_renegade.png"
+  }
+}

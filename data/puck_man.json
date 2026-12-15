@@ -1,0 +1,26 @@
+{
+  "name": "Puck Man",
+  "id": "puck_man",
+  "summary": "Clone of Pac-Man, programmed in Lua. Adds the ability to adjust the camera view using the shoulder triggers.",
+  "author": "Samy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20101224",
+      "url": "https://archive.org/download/puck-man.-7z/Puck_Man.zip",
+      "published_at": "2010-12-24",
+      "size": 5544811,
+      "sha256": "9c4f36939aa8d0fd70a1c81a3de3fe8ccc967240d7360cb0041d885324be2764",
+      "eboot_md5": "bfe8addf8a997b65629abd12252ccb33"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/puck-man.-7z/PUCK00782_00000.jpg"
+    ],
+    "icon": "icons/puck_man.png"
+  }
+}

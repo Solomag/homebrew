@@ -1,0 +1,26 @@
+{
+  "name": "PSP PassFinder",
+  "id": "psp_passfinder",
+  "summary": "Password retrieval app for PSP.",
+  "author": "Plongeurspro, Dynodzzo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/psp-pass-finder.-7z/PSP%20PassFinder.zip",
+      "published_at": "2011-01-01",
+      "size": 444902,
+      "sha256": "78647aba8822540f03d9ab185badbe4f5d960a0cd9b9c171ae3412f268340f11",
+      "eboot_md5": "bbd107e6254d551c978f9192590c8c27"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-pass-finder.-7z/pic_0000.png"
+    ],
+    "icon": "icons/psp_passfinder.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Numeros",
+  "id": "numeros",
+  "summary": "Homebrew game for PSP.",
+  "author": "Chimecho's Productions",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090405",
+      "url": "https://archive.org/download/numeros.-7z/Numeros.zip",
+      "published_at": "2009-04-05",
+      "size": 2478518,
+      "sha256": "85f91eba8bc27cd3b3a8037c24f3efb0fa860a39e8d80551099acd023545f41c",
+      "eboot_md5": "76930bebbb5337fce53e53b21350e304"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/numeros.-7z/NUME00745_00000.jpg"
+    ],
+    "icon": "icons/numeros.png"
+  }
+}

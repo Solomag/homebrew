@@ -1,0 +1,26 @@
+{
+  "name": "Laserix 4",
+  "id": "laserix_4",
+  "summary": "Homebrew game for PSP.",
+  "author": "Sunny",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130703",
+      "url": "https://archive.org/download/laserix-4.7z/Laserix%204.zip",
+      "published_at": "2013-07-03",
+      "size": 5738608,
+      "sha256": "20cf04d9dbcc60dbe9194cd362142b7a6d300ee9b93e699d3916ef85cb7f5652",
+      "eboot_md5": "a127d4e8762dce90075927a5aad5d5de"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/laserix-4.7z/LASE00812_00000.jpg"
+    ],
+    "icon": "icons/laserix_4.png"
+  }
+}

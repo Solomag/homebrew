@@ -1,0 +1,26 @@
+{
+  "name": "PSP Music Studio",
+  "id": "psp_music_studio",
+  "summary": "Music creation application for PSP.",
+  "author": "fveverv",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20260827",
+      "url": "https://archive.org/download/PSPMS/PSPMS.zip",
+      "published_at": "2026-08-27",
+      "size": 1241394,
+      "sha256": "92bccd213b6786a9309f3957567cf50b6aeae5f6f01ccb2e785cd8393b2ac9b7",
+      "eboot_md5": "265f93c001d6cbf499da3ee7ff4821fa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/PSPMS/PSPM00403_00000.png"
+    ],
+    "icon": "icons/psp_music_studio.png"
+  }
+}

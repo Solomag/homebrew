@@ -1,0 +1,28 @@
+{
+  "name": "Narcissu",
+  "id": "narcissu",
+  "summary": "The anonymous protagonist is diagnosed with a terminal illness shortly after his twentieth birthday, and is admitted to a hospital in Mito, Ibaraki. There he meets Setsumi, a woman a few years older, who is also terminally ill. Finding that they both reject to die either in hospital or at home, they steal a car and run away together. [Edited from Wikipedia ]",
+  "author": "Stage-nana & Regista & Sekai Project",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080319",
+      "url": "https://archive.org/download/narcissu.-7z/Narcissu.zip",
+      "published_at": "2008-03-19",
+      "size": 90068648,
+      "sha256": "05f67b61478b12cc9d4879342fe6a3c5bb6ed16a3574dc8bf936d918631471ad",
+      "eboot_md5": "2f0f0673abc30af0bac833cbd88b93de"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/narcissu.-7z/NARC00840_00000.png"
+    ],
+    "icon": "icons/narcissu.png"
+  }
+}

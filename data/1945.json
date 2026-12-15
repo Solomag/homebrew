@@ -1,0 +1,26 @@
+{
+  "name": "1945",
+  "id": "1945",
+  "summary": "Homebrew game for PSP.",
+  "author": "Shiftybill",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051215",
+      "url": "https://archive.org/download/1945.7z/1945.zip",
+      "published_at": "2005-12-15",
+      "size": 949365,
+      "sha256": "3d2f4775f6c18c231fb795232f28cda384c7584f13191ff150df3819b02dc722",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/1945.7z/pic_0001.png"
+    ],
+    "icon": "icons/1945.png"
+  }
+}

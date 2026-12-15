@@ -1,0 +1,26 @@
+{
+  "name": "Run Forever",
+  "id": "run_forever",
+  "summary": "Button-pressing homebrew game for PSP.",
+  "author": "Lord Dead",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080827",
+      "url": "https://archive.org/download/run-forever.-7z/Run%20Forever.zip",
+      "published_at": "2008-08-27",
+      "size": 9886537,
+      "sha256": "35f5dad0baef75e757ada334261a49d93dfe1e84f482401a0f189a85eea10fe8",
+      "eboot_md5": "e21687467c102ece48ed5ae55b3e6754"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/run-forever.-7z/RUN%2001070_00005.png"
+    ],
+    "icon": "icons/run_forever.png"
+  }
+}

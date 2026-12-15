@@ -1,0 +1,26 @@
+{
+  "name": "3D Tic Tac Toe",
+  "id": "3d_tic_tac_toe",
+  "summary": "Version of Noughts and Crosses for PSP.",
+  "author": "LMelior",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060820",
+      "url": "https://archive.org/download/3-d-tic-tac-toe.-7z/3D%20Tic%20Tac%20Toe.zip",
+      "published_at": "2006-08-20",
+      "size": 1496498,
+      "sha256": "beb2a019fba6e9dba85dee81edaa7db128a8497b8308215964473864bbd74c53",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/3-d-tic-tac-toe.-7z/pic_0004.png"
+    ],
+    "icon": "icons/3d_tic_tac_toe.png"
+  }
+}

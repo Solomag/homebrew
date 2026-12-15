@@ -1,0 +1,26 @@
+{
+  "name": "S.C.S. - (S)ide s(C)rolling (S)hooter",
+  "id": "s.c.s._-_(s)ide_s(c)rolling_(s)hooter",
+  "summary": "Homebrew game for PSP.",
+  "author": "Anonymous D",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070817",
+      "url": "https://archive.org/download/scs.-7z/SCS.zip",
+      "published_at": "2007-08-17",
+      "size": 1273610,
+      "sha256": "a21f5634d806d32a4d588b848b3f89a67420d79b3c2a0a6aaf0084a4a5254bb2",
+      "eboot_md5": "08e8a6d0bc5dc5f6ed026c1c8e4c2f41"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/scs.-7z/LUAP01292_00000.jpg"
+    ],
+    "icon": "icons/s.c.s._-_(s)ide_s(c)rolling_(s)hooter.png"
+  }
+}

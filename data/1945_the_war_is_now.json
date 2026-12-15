@@ -1,0 +1,28 @@
+{
+  "name": "1945 The War Is Now",
+  "id": "1945_the_war_is_now",
+  "summary": "Vertical Retro Scroller for the PSP where you play as a fighting plane",
+  "author": "Germano Fabio (Gefa)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080816",
+      "url": "https://archive.org/download/31945-the-war-is-now-v-1.1.0.7z/1945%20The%20War%20Is%20Now.zip",
+      "published_at": "2008-08-16",
+      "size": 629121,
+      "sha256": "1895db090b5cf606fb6111a0544907303c990c05ef869354a13bd907dad731c1",
+      "eboot_md5": "f421b2383949276036b48b325e924400"
+    }
+  ],
+  "tags": [
+    "NEO 2008 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/31945-the-war-is-now-v-1.1.0.7z/194501422_00000.jpg"
+    ],
+    "icon": "icons/1945_the_war_is_now.png"
+  }
+}

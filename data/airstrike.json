@@ -1,0 +1,26 @@
+{
+  "name": "AirStrike",
+  "id": "airstrike",
+  "summary": "Homebrew game for PSP.",
+  "author": "Cpasjuste",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070419",
+      "url": "https://archive.org/download/airstrike_psp.7z/airstrike_psp.zip",
+      "published_at": "2007-04-19",
+      "size": 1832732,
+      "sha256": "d536cb46d5d3daef309cb25687dc17c6075b6e376de17a05b097952913a52352",
+      "eboot_md5": "d76849690ea619b4145eec5f5fa65dad"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/airstrike_psp.7z/20220112083126.png"
+    ],
+    "icon": "icons/airstrike.png"
+  }
+}

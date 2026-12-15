@@ -1,0 +1,26 @@
+{
+  "name": "Talking Tom PSP",
+  "id": "talking_tom_psp",
+  "summary": "Talking Tom running via Scratch Everywhere.",
+  "author": "Objective_Bike_5221",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20260722",
+      "url": "https://archive.org/download/talking-tom-scratch/Talking-tom-scratch.zip",
+      "published_at": "2026-07-22",
+      "size": 10185975,
+      "sha256": "d86437317e52534a0446eec6b461e79f5421c4e3a43d25092d45a614baab58b0",
+      "eboot_md5": "2d99571fd8a82bef0ad0dd0c8c4bb33e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/talking-tom-scratch/SCRA01128_00000.png"
+    ],
+    "icon": "icons/talking_tom_psp.png"
+  }
+}

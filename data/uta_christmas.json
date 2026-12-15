@@ -1,0 +1,28 @@
+{
+  "name": "Uta Christmas",
+  "id": "uta_christmas",
+  "summary": "A short side story to Plain Song.",
+  "author": "Eno Yamamoto Ten",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090416",
+      "url": "https://archive.org/download/plainsongxmas.7z/plainsongxmas.zip",
+      "published_at": "2009-04-16",
+      "size": 20088847,
+      "sha256": "16568ca67cfd31956cba3506e57a4d2effe8a417959b8459bcb5f5bdcad29aa2",
+      "eboot_md5": "baca048d3ed87f5e5b7f9b41253fa6bd"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/plainsongxmas.7z/PLAI01412_00001.png"
+    ],
+    "icon": "icons/uta_christmas.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Baby Christmas Turkey Express",
+  "id": "baby_christmas_turkey_express",
+  "summary": "Homebrew game for PSP.",
+  "author": "TMD Games",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071215",
+      "url": "https://archive.org/download/baby-christmas-v-02b.-7z/BabyChristmasV02b.zip",
+      "published_at": "2007-12-15",
+      "size": 3515928,
+      "sha256": "8b5a21bd2abe7b1bb3b108b573dc6aad9ff43eae61f2a125864f9ad48bf6bd9d",
+      "eboot_md5": "5e634e54e67e83ee7abe73917a21458f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/baby-christmas-v-02b.-7z/BABY01606_00001.png"
+    ],
+    "icon": "icons/baby_christmas_turkey_express.png"
+  }
+}

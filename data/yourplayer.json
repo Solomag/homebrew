@@ -1,0 +1,26 @@
+{
+  "name": "YourPlayer",
+  "id": "yourplayer",
+  "summary": "Media player for PSP.",
+  "author": "Umin",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090731",
+      "url": "https://archive.org/download/you-rlayer.-7z/YouRlayer.zip",
+      "published_at": "2009-07-31",
+      "size": 2875112,
+      "sha256": "06344e7f8a5049f2b67e3d5bb207af65f4b3ec0cd8af785c7c4f4632638d5a5f",
+      "eboot_md5": "641cdb66e7e2e037843b47431a9d96ca"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/you-rlayer.-7z/20210620004028.png"
+    ],
+    "icon": "icons/yourplayer.png"
+  }
+}

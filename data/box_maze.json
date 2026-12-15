@@ -1,0 +1,26 @@
+{
+  "name": "Box Maze",
+  "id": "box_maze",
+  "summary": "Homebrew game for PSP.",
+  "author": "andyauff",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080415",
+      "url": "https://archive.org/download/boxMaze.7z/boxMaze.zip",
+      "published_at": "2008-04-15",
+      "size": 786903,
+      "sha256": "24a6369957bb21ad5dff0a0f7995375c6fd367427478a027140d8e0b9ef4cf35",
+      "eboot_md5": "e9a7b6f94e625b91eeacc9153ffe267d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/boxMaze.7z/BOXM00726_00000.jpg"
+    ],
+    "icon": "icons/box_maze.png"
+  }
+}

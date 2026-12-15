@@ -1,0 +1,26 @@
+{
+  "name": "Ashura the Hedgehog",
+  "id": "ashura_the_hedgehog",
+  "summary": "Sonic fan game for PSP.",
+  "author": "waywardson",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080210",
+      "url": "https://archive.org/download/ashurademo.7z/ashurademo.zip",
+      "published_at": "2008-02-10",
+      "size": 3858047,
+      "sha256": "6996bd020bf8714d45c020588e958a422095ff88d1f12b1ac077a22dae5bbdf1",
+      "eboot_md5": "401642655c9f22f73da337b87167e755"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ashurademo.7z/ASHU01249_00000.jpg"
+    ],
+    "icon": "icons/ashura_the_hedgehog.png"
+  }
+}

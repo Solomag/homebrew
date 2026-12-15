@@ -1,0 +1,26 @@
+{
+  "name": "Hackers VS Sony",
+  "id": "hackers_vs_sony",
+  "summary": "Homebrew game for PSP.",
+  "author": "VIrons, Dreadnaught",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060715",
+      "url": "https://archive.org/download/hackers_vs_sony.7z/hackers_vs_sony.zip",
+      "published_at": "2006-07-15",
+      "size": 1756673,
+      "sha256": "333b47d41b6188878a578e813d94a38d7de7e3564d972866e08afa1469e86d69",
+      "eboot_md5": "95c0a87e50c1f1945af25b6868ab3cdc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hackers_vs_sony.7z/HACK02270_00000.jpg"
+    ],
+    "icon": "icons/hackers_vs_sony.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Laserix 2",
+  "id": "laserix_2",
+  "summary": "Puzzle game for PSP. This version of the game was reworked to run on the Phoenix Game Engine, for compatibility with modern firmware.",
+  "author": "fafenstein, retrobits",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20091024",
+      "url": "https://archive.org/download/laserix-2-pge.-7z/Laserix2_PGE.zip",
+      "published_at": "2009-10-24",
+      "size": 5687187,
+      "sha256": "106476df765f16abeadc025ce6d8d7ac229a60eb940c31d94cdbceec84926285",
+      "eboot_md5": "b87661f5820db09dfab80301be945144"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/laserix-2-pge.-7z/LASE01093_00000.jpg"
+    ],
+    "icon": "icons/laserix_2.png"
+  }
+}

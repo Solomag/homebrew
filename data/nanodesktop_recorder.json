@@ -1,0 +1,28 @@
+{
+  "name": "Nanodesktop Recorder",
+  "id": "nanodesktop_recorder",
+  "summary": "Homebrew app for PSP. Requires a camera to work.",
+  "author": "bigboss",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/nanodesktop-recorder.-7z/Nanodesktop%20Recorder.zip",
+      "published_at": "2008-01-01",
+      "size": 274709,
+      "sha256": "6f650242564efc96f6351d2ed775db136425afb6b0fd7795817d47c170ebe550",
+      "eboot_md5": "418659caf24243ac202146b0c40f7f91"
+    }
+  ],
+  "tags": [
+    "Go!Cam"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nanodesktop-recorder.-7z/RECO00822_00000.jpg"
+    ],
+    "icon": "icons/nanodesktop_recorder.png"
+  }
+}

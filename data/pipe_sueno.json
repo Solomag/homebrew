@@ -1,0 +1,26 @@
+{
+  "name": "Pipe Sueno",
+  "id": "pipe_sueno",
+  "summary": "Homebrew game for PSP.",
+  "author": "Paul Webster",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051110",
+      "url": "https://archive.org/download/pipe-sueno.-7z/Pipe%20Sueno.zip",
+      "published_at": "2005-11-10",
+      "size": 586746,
+      "sha256": "10d3f4d886881ad95c0d01dbc139affd1f0ff46e37a0ade52d44413caa257eda",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pipe-sueno.-7z/LUAP01126_00000.png"
+    ],
+    "icon": "icons/pipe_sueno.png"
+  }
+}

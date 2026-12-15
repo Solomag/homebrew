@@ -1,0 +1,28 @@
+{
+  "name": "Ripples",
+  "id": "ripples",
+  "summary": "Visual novel ported to PSP.",
+  "author": "sakevisual",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130712",
+      "url": "https://archive.org/download/ripples-v2.7z/ripples-v2.zip",
+      "published_at": "2013-07-12",
+      "size": 41843950,
+      "sha256": "c8358b9cdde41259f2c7273efdb06f3fc70dfd68cdf665f02065cdfea987d3d0",
+      "eboot_md5": "ddb1ea86cc2e82ad19fa1fcae3dbd76d"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ripples-v2.7z/RIPP00980_00000.jpg"
+    ],
+    "icon": "icons/ripples.png"
+  }
+}

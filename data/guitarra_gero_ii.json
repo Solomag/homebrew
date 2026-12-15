@@ -1,0 +1,28 @@
+{
+  "name": "Guitarra Gero II",
+  "id": "guitarra_gero_ii",
+  "summary": "Homebrew game for PSP. Won first place at the Scenery Beta 2009 coding competition.",
+  "author": "P22 Creations",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090825",
+      "url": "https://archive.org/download/guitarra-gero-ii.-7z/Guitarra%20Gero%20II.zip",
+      "published_at": "2009-08-25",
+      "size": 7655270,
+      "sha256": "116482e6e31159a5f7d12680cf036a084288d47e8a88a3386a322516f92ca3d9",
+      "eboot_md5": "79c07c10ecb6d0be9a3dd6a7b1b99d25"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/guitarra-gero-ii.-7z/GUIT01438_00001.jpg"
+    ],
+    "icon": "icons/guitarra_gero_ii.png"
+  }
+}

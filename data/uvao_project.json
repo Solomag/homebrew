@@ -1,0 +1,28 @@
+{
+  "name": "Uvao Project",
+  "id": "uvao_project",
+  "summary": "Fan-made game based on the visual novel Endless Summer (\u0411\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u043e\u0435 \u041b\u0435\u0442\u043e).",
+  "author": "Erogame Project",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140101",
+      "url": "https://archive.org/download/uvao_project/uvao_project.zip",
+      "published_at": "2014-01-01",
+      "size": 33295760,
+      "sha256": "7cbcf3dd16a646318affbd8750a5604569b83c32dc1094a0168e74980b6e38fa",
+      "eboot_md5": "ddb1ea86cc2e82ad19fa1fcae3dbd76d"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/uvao_project/RENP00683_00000.png"
+    ],
+    "icon": "icons/uvao_project.png"
+  }
+}

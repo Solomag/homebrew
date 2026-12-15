@@ -1,0 +1,26 @@
+{
+  "name": "PSP Golden Goal",
+  "id": "psp_golden_goal",
+  "summary": "Quiz game for PSP.",
+  "author": "Ulind, Churristian 8",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080507",
+      "url": "https://archive.org/download/psp-g.-g.-7z/PSP%20G.G.zip",
+      "published_at": "2008-05-07",
+      "size": 2644027,
+      "sha256": "88f377bd1ebcc3b7de496ba102212962f040c972da5d081e021d739bd3f71d59",
+      "eboot_md5": "fefe300cb7a3a530d18625b19e4707eb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-g.-g.-7z/pic_0001.png"
+    ],
+    "icon": "icons/psp_golden_goal.png"
+  }
+}

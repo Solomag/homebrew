@@ -1,0 +1,26 @@
+{
+  "name": "Color Studio",
+  "id": "color_studio",
+  "summary": "Homebrew app for PSP.",
+  "author": "andyauff",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070613",
+      "url": "https://archive.org/download/color-studio.-7z/Color_Studio.zip",
+      "published_at": "2007-06-13",
+      "size": 1385637,
+      "sha256": "c74e12e5af03d38c392ab9a4dc214d8e18a3441b2eeb5f777a2e29935c5cb87f",
+      "eboot_md5": "e231a7b4f62994cfcecfd0d119731551"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/color-studio.-7z/COLO01238_00000.jpg"
+    ],
+    "icon": "icons/color_studio.png"
+  }
+}

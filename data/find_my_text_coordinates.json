@@ -1,0 +1,26 @@
+{
+  "name": "Find My Text Coordinates",
+  "id": "find_my_text_coordinates",
+  "summary": "Utility tool for PSP Lua programmers to easily find and export exact screen X and Y coordinates for text placement.",
+  "author": "R. Yonaba",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080321",
+      "url": "https://archive.org/download/find-my-text-coordinates.-7z/Find%20My%20Text%20Coordinates.zip",
+      "published_at": "2008-03-21",
+      "size": 823689,
+      "sha256": "487939142c2097aa4e4de239c222b8129fbffe1eb16272467b12fc6d05cdf51b",
+      "eboot_md5": "323b863bd13b1337a8dfd955b1f50540"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/find-my-text-coordinates.-7z/FIND02247_00000.jpg"
+    ],
+    "icon": "icons/find_my_text_coordinates.png"
+  }
+}

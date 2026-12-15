@@ -1,0 +1,26 @@
+{
+  "name": "NDS-Killer",
+  "id": "nds-killer",
+  "summary": "Simple game for PSP.",
+  "author": "luLy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061203",
+      "url": "https://archive.org/download/nds-killer-en.-7z/NDS-KillerEN.zip",
+      "published_at": "2006-12-03",
+      "size": 9478030,
+      "sha256": "f5985722f3bafddd4361a17051b8f334084c15bb13d9ecec026a177815459897",
+      "eboot_md5": "11fe4f816cb73b3caf6cfc571ca4fb7d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nds-killer-en.-7z/__SC01631_00000.jpg"
+    ],
+    "icon": "icons/nds-killer.png"
+  }
+}

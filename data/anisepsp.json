@@ -1,0 +1,29 @@
+{
+  "name": "AnisePSP",
+  "id": "anisepsp",
+  "summary": "Port of the Anise visual novel engine, allowing classic Japanese bishoujo/dating-sim games (such as Doukyuusei) to run on the PSP. Requires game files. Recompiled from source in 2026.",
+  "author": "AmesianX",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140129",
+      "url": "https://archive.org/download/anisepsp/anisePSP.zip",
+      "published_at": "2014-01-29",
+      "size": 1813894,
+      "sha256": "fe61eca825c31362ff61e5b00392ba644181c9faa72db111c0db1b4ae484f481",
+      "eboot_md5": "6c7b8e7fe43028475b06e0d30e3fbe70"
+    }
+  ],
+  "tags": [
+    "game data required",
+    "visual novel engine"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/anisepsp/ANIS00771_00000.png"
+    ],
+    "icon": "icons/anisepsp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Pegs",
+  "id": "pegs",
+  "summary": "Homebrew game for PSP.",
+  "author": "Judas",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071014",
+      "url": "https://archive.org/download/pegs.-7z/Pegs.zip",
+      "published_at": "2007-10-14",
+      "size": 610312,
+      "sha256": "0af00cd35ad00023c87db21a42caca89c73c87177ce33243f4d67878d50fa539",
+      "eboot_md5": "1c27c7ee94c67ba89cf07f37baeb3d4d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pegs.-7z/PEGS00399_00000.jpg"
+    ],
+    "icon": "icons/pegs.png"
+  }
+}

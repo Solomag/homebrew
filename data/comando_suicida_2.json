@@ -1,0 +1,26 @@
+{
+  "name": "Comando Suicida 2",
+  "id": "comando_suicida_2",
+  "summary": "Shoot the enemies to keep them from reaching the base.",
+  "author": "Eskema",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080927",
+      "url": "https://archive.org/download/comando-suicida-2-en.-7z/ComandoSuicida2EN.zip",
+      "published_at": "2008-09-27",
+      "size": 1275426,
+      "sha256": "d72f1951706f6b06d20746a3b5692db524283f55b2c4953568110426e0781200",
+      "eboot_md5": "ec1648cda38b07d93f0bb52f0fe6e489"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/comando-suicida-2-en.-7z/COMA01608_00000.png"
+    ],
+    "icon": "icons/comando_suicida_2.png"
+  }
+}

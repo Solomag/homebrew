@@ -1,0 +1,28 @@
+{
+  "name": "Cowboy Coder John",
+  "id": "cowboy_coder_john",
+  "summary": "Jump into the live of cowboy coder John, who's the new hire fixing pesky bugs!",
+  "author": "Bastiaan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221021",
+      "url": "https://archive.org/download/CCJohn/CCJohn.zip",
+      "published_at": "2022-10-21",
+      "size": 195499,
+      "sha256": "9573a64747fd4aa0d2ae8299cf05485d7044091eccb2e38c0fd10da0c6885cc7",
+      "eboot_md5": "2467bad00a634266bca65f5e9b98512f"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/CCJohn/CCJO00533_00001.png"
+    ],
+    "icon": "icons/cowboy_coder_john.png"
+  }
+}

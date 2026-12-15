@@ -1,0 +1,26 @@
+{
+  "name": "KETM - Iron Man Edition",
+  "id": "ketm_-_iron_man_edition",
+  "summary": "Mod of the homebrew game KETM.",
+  "author": "DM Productions",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/ketm-iron-man-edition.-7z/KETM%20-%20Iron%20Man%20Edition.zip",
+      "published_at": "2007-01-01",
+      "size": 6535264,
+      "sha256": "5de77b1429e98752457579b2eba3e35bb15fb3dab93d6ea69c14e7d4bb6208bf",
+      "eboot_md5": "c54096a88f6674f07358f14ad9dc9fcc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ketm-iron-man-edition.-7z/KETM01886_00000.jpg"
+    ],
+    "icon": "icons/ketm_-_iron_man_edition.png"
+  }
+}

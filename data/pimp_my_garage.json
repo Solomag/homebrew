@@ -1,0 +1,26 @@
+{
+  "name": "Pimp My Garage",
+  "id": "pimp_my_garage",
+  "summary": "Vehicle editor for the game Liberty City Stories.",
+  "author": "ADePSP",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/pmgp.7z/pmgp.zip",
+      "published_at": "2006-01-01",
+      "size": 4191471,
+      "sha256": "5387c1f61a0d3ff41b5bdce39b169dbc4c8ef179e327c26828ea69d3237f3b24",
+      "eboot_md5": "f1c3d31fe517ca17f31ee5f333e5c027"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pmgp.7z/__SC00923_00000.jpg"
+    ],
+    "icon": "icons/pimp_my_garage.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Mario Pong",
+  "id": "mario_pong",
+  "summary": "Pong with Mario characters.",
+  "author": "Shadow-Aleth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080910",
+      "url": "https://archive.org/download/mario-po-ng.-7z/Mario__PoNG.zip",
+      "published_at": "2008-09-10",
+      "size": 1849061,
+      "sha256": "a0b4b673c42cd2bde42c6b19e429751ec6d906e1fd95b9b5d13a0a1d1f25a90d",
+      "eboot_md5": "692aa0fb6765ddf2b0b085b853b103e8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mario-po-ng.-7z/MARI01034_00001.png"
+    ],
+    "icon": "icons/mario_pong.png"
+  }
+}

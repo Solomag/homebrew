@@ -1,0 +1,26 @@
+{
+  "name": "Busway PSP",
+  "id": "busway_psp",
+  "summary": "Homebrew recreation of Subway Surfers.",
+  "author": "Mahmoud1205",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20260622",
+      "url": "https://archive.org/download/busway-psp/BuswayPSP.zip",
+      "published_at": "2026-06-22",
+      "size": 3231644,
+      "sha256": "b2bf311d9e93545d3a6ad3724b921b3701dfdef454e810c7235cda28a02b11da",
+      "eboot_md5": "7d4571b44fa991ad4725f357926b72aa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/busway-psp/BUSW00878_00000.png"
+    ],
+    "icon": "icons/busway_psp.png"
+  }
+}

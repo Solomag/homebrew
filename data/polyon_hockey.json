@@ -1,0 +1,28 @@
+{
+  "name": "Polyon Hockey",
+  "id": "polyon_hockey",
+  "summary": "Air Hockey on PSP.",
+  "author": "Team Zenyth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130330",
+      "url": "https://archive.org/download/polyon-hockey.-7z/Polyon%20Hockey.zip",
+      "published_at": "2013-03-30",
+      "size": 933083,
+      "sha256": "f9cadbf906babb436809100023fac91b17a402650adcc6fd714ea54c252eb37f",
+      "eboot_md5": "3336c315a99f4e0890a87c1d22c6145a"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/polyon-hockey.-7z/POLY01284_00000.png"
+    ],
+    "icon": "icons/polyon_hockey.png"
+  }
+}

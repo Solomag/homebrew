@@ -1,0 +1,26 @@
+{
+  "name": "Balls Panic",
+  "id": "balls_panic",
+  "summary": "Homebrew game for PSP.",
+  "author": "gorglucks",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100307",
+      "url": "https://archive.org/download/balls-panic.-7z/BallsPanic.zip",
+      "published_at": "2010-03-07",
+      "size": 3280441,
+      "sha256": "dcf31a102ad097fbf3983d21709c9731f0da645cd38a92f5b6696f8a09159a91",
+      "eboot_md5": "795dfb9af905410a442b79d06939a08f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/balls-panic.-7z/BALL00985_00000.jpg"
+    ],
+    "icon": "icons/balls_panic.png"
+  }
+}

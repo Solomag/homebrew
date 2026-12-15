@@ -1,0 +1,28 @@
+{
+  "name": "Digger PSP",
+  "id": "digger_psp",
+  "summary": "PSP version of the arcade game.",
+  "author": "Sektor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20151229",
+      "url": "https://archive.org/download/6785-digger-psp-neoflash-edition.-7z/diggerPSP.zip",
+      "published_at": "2015-12-29",
+      "size": 441848,
+      "sha256": "e516c6d4daeda1cf3eac885dce874a3ea9574b109f86eec388c3ee7bfebac084",
+      "eboot_md5": "3a1b5142517b165c7a648860ab9e1ebe"
+    }
+  ],
+  "tags": [
+    "NEO 2009 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/6785-digger-psp-neoflash-edition.-7z/678502728_00000.jpg"
+    ],
+    "icon": "icons/digger_psp.png"
+  }
+}

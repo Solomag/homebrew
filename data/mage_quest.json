@@ -1,0 +1,26 @@
+{
+  "name": "Mage Quest",
+  "id": "mage_quest",
+  "summary": "Demo for an unfinished game.",
+  "author": "Soulless",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080227",
+      "url": "https://archive.org/download/mage-quest-0.04.7z/MageQuest0.04.zip",
+      "published_at": "2008-02-27",
+      "size": 1221382,
+      "sha256": "4a37b96505e562895e37d87587f9c85190d6756e80546a45f4d978cbb358dd10",
+      "eboot_md5": "7f8e6348e23eb223c2571a5a7a1c751a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mage-quest-0.04.7z/LUAP01292_00000.png"
+    ],
+    "icon": "icons/mage_quest.png"
+  }
+}

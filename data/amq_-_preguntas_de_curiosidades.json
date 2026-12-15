@@ -1,0 +1,26 @@
+{
+  "name": "AMQ - Preguntas de Curiosidades",
+  "id": "amq_-_preguntas_de_curiosidades",
+  "summary": "Quiz game for PSP.",
+  "author": "Jorge_97",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111205",
+      "url": "https://archive.org/download/amq.-7z/AMQ.zip",
+      "published_at": "2011-12-05",
+      "size": 1932419,
+      "sha256": "aff7c821edeb57ff928759b06ff574dc08bfa53d872f7ff525829804db63e254",
+      "eboot_md5": "6c586f688112970400d8544d6acaa0b6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/amq.-7z/AMQH00223_00000.jpg"
+    ],
+    "icon": "icons/amq_-_preguntas_de_curiosidades.png"
+  }
+}

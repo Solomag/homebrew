@@ -1,0 +1,26 @@
+{
+  "name": "School English",
+  "id": "school_english",
+  "summary": "Language learning app for PSP.",
+  "author": "Neo_Ace",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070924",
+      "url": "https://archive.org/download/school-english.-7z/SchoolEnglish.zip",
+      "published_at": "2007-09-24",
+      "size": 1076980,
+      "sha256": "ca4df13f95b19ba05abb178ab4c2fc5659345eb5eee48b43f99c138804b9b132",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/school-english.-7z/SCHO01330_00000.jpg"
+    ],
+    "icon": "icons/school_english.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "GTA Driving Forward",
+  "id": "gta_driving_forward",
+  "summary": "Dodging game for PSP.",
+  "author": "Maxime",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060710",
+      "url": "https://archive.org/download/gta-driving-forward.-7z/Old%20Versions/GTA%20Driving%20Forward.zip",
+      "published_at": "2006-07-10",
+      "size": 625297,
+      "sha256": "43d60a7dfca4f1fed12f534b3c9c5e4d21882e058e15d837d7e95a6b98c744ca",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gta-driving-forward.-7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/gta_driving_forward.png"
+  }
+}

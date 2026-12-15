@@ -1,0 +1,28 @@
+{
+  "name": "Summer Run",
+  "id": "summer_run",
+  "summary": "Homebrew game for PSP.",
+  "author": "Rubenelportero",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/summerunv-0.3-cfplus-esp.-7z/Summerunv0.3CFPlusESP.zip",
+      "published_at": "2009-01-01",
+      "size": 2127717,
+      "sha256": "dfa57b751a07c90410b7d24361ac67df9567a4209c93f1abecf5f4185224d487",
+      "eboot_md5": "128bd414e6bcc9657da508474203d770"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/summerunv-0.3-cfplus-esp.-7z/SUMM01912_00000.jpg"
+    ],
+    "icon": "icons/summer_run.png"
+  }
+}

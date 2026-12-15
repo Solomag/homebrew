@@ -1,0 +1,26 @@
+{
+  "name": "PSPolice",
+  "id": "pspolice",
+  "summary": "Homebrew app for PSP.",
+  "author": "EEWGames",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20111229",
+      "url": "https://archive.org/download/pspolice.-7z/PSPolice.zip",
+      "published_at": "2011-12-29",
+      "size": 8040940,
+      "sha256": "535aa6d64fdb94ec7c72e65e48469975151f15b504c77640e6354128bb5ceea2",
+      "eboot_md5": "1965abea14fa9347c5d46e5409426ee6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspolice.-7z/20210712183929.png"
+    ],
+    "icon": "icons/pspolice.png"
+  }
+}

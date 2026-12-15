@@ -1,0 +1,28 @@
+{
+  "name": "Chuck Norris Facts PSP",
+  "id": "chuck_norris_facts_psp",
+  "summary": "The 2000's idea of internet humor, finally back on your PSP.",
+  "author": "Sektor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060414",
+      "url": "https://archive.org/download/chuck-facts-psp.-7z/ChuckFactsPSP.zip",
+      "published_at": "2006-04-14",
+      "size": 804220,
+      "sha256": "123667baf1e8bdddbf34e8cc10dea2305fbc842eb0e90118c63a1779e994e740",
+      "eboot_md5": "e4a0e98d880bdd325c7b89037e213332"
+    }
+  ],
+  "tags": [
+    "NEO Spring 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/chuck-facts-psp.-7z/20211231024841.png"
+    ],
+    "icon": "icons/chuck_norris_facts_psp.png"
+  }
+}

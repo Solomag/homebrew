@@ -1,0 +1,26 @@
+{
+  "name": "PSP-290 GPS Test",
+  "id": "psp-290_gps_test",
+  "summary": "Homebrew app for PSP.",
+  "author": "Denis Televnyy (Deniska)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070115",
+      "url": "https://archive.org/download/psp-290-test.-7z/PSP290TEST.zip",
+      "published_at": "2007-01-15",
+      "size": 53604,
+      "sha256": "5620823ce838e2290952df3aa284c6b7c2fdcc3e4d11113aeb46e2222c6c680e",
+      "eboot_md5": "25f23f98d4b9783be4beb84a327dd918"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-290-test.-7z/GPS_00899_00000.png"
+    ],
+    "icon": "icons/psp-290_gps_test.png"
+  }
+}

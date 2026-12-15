@@ -1,0 +1,26 @@
+{
+  "name": "Connect 4",
+  "id": "connect_4",
+  "summary": "Version of the game for PSP.",
+  "author": "adamusadonis",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/c4.7z/c4.zip",
+      "published_at": "2006-01-01",
+      "size": 1086322,
+      "sha256": "e91fd1f7e9da28b3a0602bc165c31b45ae36c9383d2cb4b96808c73eb4cb605e",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/c4.7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/connect_4.png"
+  }
+}

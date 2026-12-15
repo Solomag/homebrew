@@ -1,0 +1,28 @@
+{
+  "name": "Cow Tips",
+  "id": "cow_tips",
+  "summary": "Fact viewer app for PSP.",
+  "author": "Sektor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070416",
+      "url": "https://archive.org/download/cowtips.7z/cowtips.zip",
+      "published_at": "2007-04-16",
+      "size": 748788,
+      "sha256": "c7b7901070ff2054fad0415dc0e905b09c0e08c3a2ae70dbb56fba83e0b4df98",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [
+    "NEO Spring Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cowtips.7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/cow_tips.png"
+  }
+}

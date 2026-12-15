@@ -1,0 +1,26 @@
+{
+  "name": "Anime Wars",
+  "id": "anime_wars",
+  "summary": "Homebrew game for PSP.",
+  "author": "Sp3ct0r",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/anime-wars.-7z/Anime%20Wars.zip",
+      "published_at": "2007-01-01",
+      "size": 19358278,
+      "sha256": "6913684299c868d4f552e87030928fd6c85534aad635d319248fc503dfa2446d",
+      "eboot_md5": "7635e7a0b670ecccf23d1ee4fdb5e651"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/anime-wars.-7z/ANIM00935_00000.jpg"
+    ],
+    "icon": "icons/anime_wars.png"
+  }
+}

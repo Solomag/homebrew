@@ -1,0 +1,26 @@
+{
+  "name": "\u5929\u6c17\u4e88\u60f3",
+  "id": "\u5929\u6c17\u4e88\u60f3",
+  "summary": "Weather app for PSP.",
+  "author": "\u305f\u3082 (Tamoblo)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20100107",
+      "url": "https://archive.org/download/hmbw-00004.7z/HMBW00004.zip",
+      "published_at": "2010-01-07",
+      "size": 1099678,
+      "sha256": "3d32821f2fbdcc70b73c339d65fe13ab0fdb714c17466ae82d01562146f2eb80",
+      "eboot_md5": "a3b51a34f193fb4604245c66b07b1ef6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hmbw-00004.7z/20210528191231.png"
+    ],
+    "icon": "icons/\u5929\u6c17\u4e88\u60f3.png"
+  }
+}

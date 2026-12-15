@@ -1,0 +1,26 @@
+{
+  "name": "PSP Sock and Awe",
+  "id": "psp_sock_and_awe",
+  "summary": "Hit President Bush with a shoe.",
+  "author": "Miles",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090104",
+      "url": "https://archive.org/download/pspsockandawe.-7z/PSPsockandawe.zip",
+      "published_at": "2009-01-04",
+      "size": 1206573,
+      "sha256": "77df9db9df811b13f7bd67c45fa5d0cdc83bc884e0db8affc5f79c8adf1983ae",
+      "eboot_md5": "6e80936f903be85317173292b438f6d7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspsockandawe.-7z/PSPS01299_00001.jpg"
+    ],
+    "icon": "icons/psp_sock_and_awe.png"
+  }
+}

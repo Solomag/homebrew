@@ -1,0 +1,26 @@
+{
+  "name": "\u0414\u0430\u043b\u044c\u043d\u0438\u0439 \u0420\u0435\u0439\u0441",
+  "id": "\u0434\u0430\u043b\u044c\u043d\u0438\u0439_\u0440\u0435\u0439\u0441",
+  "summary": "Homebrew game for PSP.",
+  "author": "magrer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20261028",
+      "url": "https://archive.org/download/psp-homebrew-2/PSP_DALNOBOYSHIKI-main.zip",
+      "published_at": "2026-10-28",
+      "size": 1179814,
+      "sha256": "370f53c2de7033fb18a766743487730294cdc677b9a3de369445d8d8cebd9dab",
+      "eboot_md5": "dc84cc038a967924dc17383d8e9c2888"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-homebrew-2/PSP_01780_00001.png"
+    ],
+    "icon": "icons/\u0434\u0430\u043b\u044c\u043d\u0438\u0439_\u0440\u0435\u0439\u0441.png"
+  }
+}

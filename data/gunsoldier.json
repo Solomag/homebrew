@@ -1,0 +1,26 @@
+{
+  "name": "Gunsoldier",
+  "id": "gunsoldier",
+  "summary": "Target-shooting game.",
+  "author": "Barney77",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110703",
+      "url": "https://archive.org/download/gunsoldier.-7z/Gunsoldier.zip",
+      "published_at": "2011-07-03",
+      "size": 1000069,
+      "sha256": "5ebd87e2e5c73acf335dbbb4fbb6a1fba071aec6a3626b81af2213d3de8fde5f",
+      "eboot_md5": "45f579cf6dab5b843270b36450fc311e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gunsoldier.-7z/GUNS01052_00000.jpg"
+    ],
+    "icon": "icons/gunsoldier.png"
+  }
+}

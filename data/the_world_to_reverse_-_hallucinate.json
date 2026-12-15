@@ -1,0 +1,28 @@
+{
+  "name": "The World To Reverse - Hallucinate",
+  "id": "the_world_to_reverse_-_hallucinate",
+  "summary": "Hallucinate, the world within: a spite-filled girl, a cruel white room, an unspeakable crime. Flanca, the world without: the boy backstage, the forgotten bouquet, the man in black, the painter. A pair of powerful, uncompromising, and unconventional short stories.",
+  "author": "17",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/the-world-to-reverse-hallucinate-psp.-7z/the%20world%20to%20reverse%20-%20hallucinate%20psp.zip",
+      "published_at": "2009-01-01",
+      "size": 3751833,
+      "sha256": "abb785daa5be233e8f046660fbf0c463cc3de03d6601e0e881494fec90de1684",
+      "eboot_md5": "42d5daf0b6296f3db763381e2f996332"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-world-to-reverse-hallucinate-psp.-7z/THE%2003602_00003.png"
+    ],
+    "icon": "icons/the_world_to_reverse_-_hallucinate.png"
+  }
+}

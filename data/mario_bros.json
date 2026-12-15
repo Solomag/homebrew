@@ -1,0 +1,26 @@
+{
+  "name": "Mario Bros",
+  "id": "mario_bros",
+  "summary": "Fan game for PSP.",
+  "author": "dan369",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110119",
+      "url": "https://archive.org/download/mario-bros.-7z/Mario%20Bros.zip",
+      "published_at": "2011-01-19",
+      "size": 5869228,
+      "sha256": "2b67c6650ffd66214cfa6dcdf7cf824e44be08ea87230d21089dcbedaa67d39e",
+      "eboot_md5": "1811fd9fb2232fe218bd920dd1b5cb91"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mario-bros.-7z/MARI00942_00000.jpg"
+    ],
+    "icon": "icons/mario_bros.png"
+  }
+}

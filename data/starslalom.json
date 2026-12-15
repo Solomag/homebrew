@@ -1,0 +1,26 @@
+{
+  "name": "StarSlalom",
+  "id": "starslalom",
+  "summary": "Homebrew game for PSP.",
+  "author": "Nielkie",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080910",
+      "url": "https://archive.org/download/star-slalom-.-7z/StarSlalom-.zip",
+      "published_at": "2008-09-10",
+      "size": 979010,
+      "sha256": "5ffd638bb67d40e7af22a789a4410933a5f396543ce562990e5e48a17b9d8e55",
+      "eboot_md5": "042132c600a35899e50df4aabf94e551"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/star-slalom-.-7z/STAR01071_00000.jpg"
+    ],
+    "icon": "icons/starslalom.png"
+  }
+}

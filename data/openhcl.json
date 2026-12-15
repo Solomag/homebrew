@@ -1,0 +1,26 @@
+{
+  "name": "OpenHCL",
+  "id": "openhcl",
+  "summary": "A fanmade port of E. (Buster) Hashimoto's Hydra Castle Labyrinth.",
+  "author": "JeffRuLz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20201027",
+      "url": "https://archive.org/download/open-hcl.-7z/OpenHCL.zip",
+      "published_at": "2020-10-27",
+      "size": 9742455,
+      "sha256": "a414c8e827ed53a984d48816ed2f9015fbd630d98adefa2293c3e504a8612bc8",
+      "eboot_md5": "96856bfade332ed4b002eaf2986c857b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/open-hcl.-7z/OPEN00617_00000.jpg"
+    ],
+    "icon": "icons/openhcl.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Solitaire Mahjongg",
+  "id": "solitaire_mahjongg",
+  "summary": "Mahjong solitaire homebrew for PSP.",
+  "author": "Sjur Kristiansen",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051206",
+      "url": "https://archive.org/download/solitaire_mahjongg_v1.0.7z/solitaire_mahjongg_v1.0.zip",
+      "published_at": "2005-12-06",
+      "size": 786393,
+      "sha256": "9793c4004f0ca9424b372011489624f6e1a1c27de903acaddbdbe4916298e1a8",
+      "eboot_md5": "19c4a064f0d06ed2a4ed5502cdcc4b67"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/solitaire_mahjongg_v1.0.7z/SOLI02266_00000.png"
+    ],
+    "icon": "icons/solitaire_mahjongg.png"
+  }
+}

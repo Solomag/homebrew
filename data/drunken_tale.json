@@ -1,0 +1,26 @@
+{
+  "name": "Drunken Tale",
+  "id": "drunken_tale",
+  "summary": "Homebrew game for PSP.",
+  "author": "Eskema",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/drunken-psp-v-1.7z/DrunkenPSP_v1.zip",
+      "published_at": "2009-01-01",
+      "size": 2444484,
+      "sha256": "8da17ca7bb6cc398f8649e16ca962acd3433e82faf0cbab0ddbe4b1e5120c23d",
+      "eboot_md5": "9e1e51ef3f3fbc5e3ee8de472a6b4a4b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/drunken-psp-v-1.7z/DRUN01232_00000.jpg"
+    ],
+    "icon": "icons/drunken_tale.png"
+  }
+}

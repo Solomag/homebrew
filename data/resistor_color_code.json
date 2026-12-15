@@ -1,0 +1,26 @@
+{
+  "name": "Resistor Color Code",
+  "id": "resistor_color_code",
+  "summary": "Utility app for PSP.",
+  "author": "MOoToO",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20071113",
+      "url": "https://archive.org/download/rezi.-7z/REZI.zip",
+      "published_at": "2007-11-13",
+      "size": 321729,
+      "sha256": "dc7603dd5653e20dd746ebf2aed49c5823a16307f3b635f225f1227615fce7c8",
+      "eboot_md5": "e9ea789d2facfbbfeee2391fd5c53e05"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rezi.-7z/REZI00314_00000.png"
+    ],
+    "icon": "icons/resistor_color_code.png"
+  }
+}

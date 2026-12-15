@@ -1,0 +1,26 @@
+{
+  "name": "Super Mario Milestone 2",
+  "id": "super_mario_milestone_2",
+  "summary": "Homebrew game for PSP.",
+  "author": "Alienware",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060310",
+      "url": "https://archive.org/download/smm-2.7z/SMM2.zip",
+      "published_at": "2006-03-10",
+      "size": 15395299,
+      "sha256": "4e3d679a36766c501bfb7585663d3340e14b23ef821f7a41655cbc9ca3ba4575",
+      "eboot_md5": "d489feb867e7b836315067f020cc8c5e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smm-2.7z/20210725024338.png"
+    ],
+    "icon": "icons/super_mario_milestone_2.png"
+  }
+}

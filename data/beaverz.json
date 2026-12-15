@@ -1,0 +1,26 @@
+{
+  "name": "Beaverz",
+  "id": "beaverz",
+  "summary": "Save the beavers by bouncing them away from the spikes.",
+  "author": "Kenny",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/beaverz.-7z/Beaverz.zip",
+      "published_at": "2008-01-01",
+      "size": 1086332,
+      "sha256": "fb57dbddc36bad549b962808a8b1881eeb95e6a71cdc25f1b2e1f2bd0883f35b",
+      "eboot_md5": "34c47028f24e064e886ba00f2ef3c464"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/beaverz.-7z/20210723012619.png"
+    ],
+    "icon": "icons/beaverz.png"
+  }
+}

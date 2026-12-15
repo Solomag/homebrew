@@ -1,0 +1,26 @@
+{
+  "name": "Green Ball",
+  "id": "green_ball",
+  "summary": "Homebrew game for PSP.",
+  "author": "Retribution Team",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100409",
+      "url": "https://archive.org/download/green-ball.-7z/GreenBall.zip",
+      "published_at": "2010-04-09",
+      "size": 4144512,
+      "sha256": "d1f963b99cc4edcd1b691aa9749b12b1e251c264a75b0e764878c69b5f6abdba",
+      "eboot_md5": "182aaa50662728bfa432e9c7e0fb174b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/green-ball.-7z/GREE00876_00000.png"
+    ],
+    "icon": "icons/green_ball.png"
+  }
+}

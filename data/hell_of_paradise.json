@@ -1,0 +1,26 @@
+{
+  "name": "Hell of Paradise",
+  "id": "hell_of_paradise",
+  "summary": "Homebrew game for PSP.",
+  "author": "ALexFRenCH, AhAzUra, Alexandre Rimbot (KiNoW)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20091215",
+      "url": "https://archive.org/download/hell-of-paradise.-7z/Hell%20Of%20Paradise.zip",
+      "published_at": "2009-12-15",
+      "size": 3884814,
+      "sha256": "463d5e1452167c31a4ac052b195e3b1d8fc9dde58f9798a45b71293c24e74013",
+      "eboot_md5": "862ff877413a67c67bd767d67880e897"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hell-of-paradise.-7z/HELL01443_00000.jpg"
+    ],
+    "icon": "icons/hell_of_paradise.png"
+  }
+}

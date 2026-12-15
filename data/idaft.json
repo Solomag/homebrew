@@ -1,0 +1,26 @@
+{
+  "name": "iDaft",
+  "id": "idaft",
+  "summary": "Homebrew app for PSP.",
+  "author": "Matias Najle, Miles",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20091029",
+      "url": "https://archive.org/download/idaft.7z/idaft.zip",
+      "published_at": "2009-10-29",
+      "size": 6558608,
+      "sha256": "34c6f11b158b4cd2d9ad74d04444336572cb67ae0825b1a2f9a7fd621298b062",
+      "eboot_md5": "326ea0a8517bd294d5a9c5f13e922987"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/idaft.7z/IDAF00520_00000.png"
+    ],
+    "icon": "icons/idaft.png"
+  }
+}

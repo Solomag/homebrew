@@ -1,0 +1,26 @@
+{
+  "name": "MonsterMind",
+  "id": "monstermind",
+  "summary": "Homebrew game for PSP.",
+  "author": "GorristeR Games",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100417",
+      "url": "https://archive.org/download/monstermind.7z/monstermind.zip",
+      "published_at": "2010-04-17",
+      "size": 14601970,
+      "sha256": "b3dfce0170439dd92f20eedb7bcfebe774865d31c6def814f362dd6274b19de0",
+      "eboot_md5": "c0db3917357e281174d58874245b6a5b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/monstermind.7z/MONS01200_00000.jpg"
+    ],
+    "icon": "icons/monstermind.png"
+  }
+}

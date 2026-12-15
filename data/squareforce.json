@@ -1,0 +1,29 @@
+{
+  "name": "SquareForce",
+  "id": "squareforce",
+  "summary": "Homebrew game for PSP.",
+  "author": "Akabane87",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110530",
+      "url": "https://archive.org/download/square-force.-7z/SquareForce.zip",
+      "published_at": "2011-05-30",
+      "size": 22804467,
+      "sha256": "c96ea8f9abbb4e4ad3dc9c9748eb9d74997dc68e5e628dcfb882bd707f81de71",
+      "eboot_md5": "43f376e05b966c20fbeec4f41101d8f8"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011",
+    "XtreamContest Winter 2010/2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/square-force.-7z/SQUA01120_00001.png"
+    ],
+    "icon": "icons/squareforce.png"
+  }
+}

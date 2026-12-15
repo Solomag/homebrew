@@ -1,0 +1,26 @@
+{
+  "name": "PsPuissance 4",
+  "id": "pspuissance_4",
+  "summary": "Homebrew version of Connect Four for PSP.",
+  "author": "Antoine Letouzey",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070330",
+      "url": "https://archive.org/download/psp-connect-4-main/PSP_connect_4-main.zip",
+      "published_at": "2007-03-30",
+      "size": 715785,
+      "sha256": "ebe3ed99f9b13764bd567ab423d00f2790c335c71c2b04fe70332924cd825975",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-connect-4-main/PSP_01697_00000.png"
+    ],
+    "icon": "icons/pspuissance_4.png"
+  }
+}

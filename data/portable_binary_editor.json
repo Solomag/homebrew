@@ -1,0 +1,26 @@
+{
+  "name": "Portable Binary Editor",
+  "id": "portable_binary_editor",
+  "summary": "Homebrew app for PSP.",
+  "author": "Takeshi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080423",
+      "url": "https://archive.org/download/pbe.-7z/PBE.zip",
+      "published_at": "2008-04-23",
+      "size": 119429,
+      "sha256": "c0a9a73a695f08e6b8106f64078945c92dec7ae08eeeb8f6477fc0c585734909",
+      "eboot_md5": "9772997fb3971b21bcfcf622d8e4a46a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pbe.-7z/PBEH00215_00000.jpg"
+    ],
+    "icon": "icons/portable_binary_editor.png"
+  }
+}

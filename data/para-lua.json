@@ -1,0 +1,26 @@
+{
+  "name": "Para-lua",
+  "id": "para-lua",
+  "summary": "Homebrew game for PSP.",
+  "author": "yoyomacy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060606",
+      "url": "https://archive.org/download/para-lua.-7z/Para-lua.zip",
+      "published_at": "2006-06-06",
+      "size": 2058225,
+      "sha256": "6c40423ea0c0a30223cf041b678528327dd4aaa34c864785b3ccb9e885a3c015",
+      "eboot_md5": "7f8e6348e23eb223c2571a5a7a1c751a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/para-lua.-7z/LUAP01292_00000.png"
+    ],
+    "icon": "icons/para-lua.png"
+  }
+}

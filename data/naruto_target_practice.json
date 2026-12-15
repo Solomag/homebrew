@@ -1,0 +1,26 @@
+{
+  "name": "Naruto Target Practice",
+  "id": "naruto_target_practice",
+  "summary": "Homebrew game for PSP.",
+  "author": "Dark_Wolf",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090620",
+      "url": "https://archive.org/download/naruto-target-practice-demo.-7z/Naruto%20Target%20Practice%20Demo.zip",
+      "published_at": "2009-06-20",
+      "size": 2060298,
+      "sha256": "3403c39a420ed236844236920ab4790cc98a8af6d2acc3ff2b0315e1d9a48407",
+      "eboot_md5": "b8f33faccdb5d27a8d2a47f20839482c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/naruto-target-practice-demo.-7z/NARU02544_00004.png"
+    ],
+    "icon": "icons/naruto_target_practice.png"
+  }
+}

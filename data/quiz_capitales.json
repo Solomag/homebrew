@@ -1,0 +1,26 @@
+{
+  "name": "Quiz Capitales",
+  "id": "quiz_capitales",
+  "summary": "Quiz game for PSP.",
+  "author": "hector, haha669",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080410",
+      "url": "https://archive.org/download/quiz-capitales.-7z/Quiz%20Capitales.zip",
+      "published_at": "2008-04-10",
+      "size": 2035212,
+      "sha256": "375115990bcc47d1d5966dbcb80a97728a006bb86dbce29856051840b566ca89",
+      "eboot_md5": "99f5dd5e2c325be0033d8d70f519898a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quiz-capitales.-7z/QUIZ01375_00001.jpg"
+    ],
+    "icon": "icons/quiz_capitales.png"
+  }
+}

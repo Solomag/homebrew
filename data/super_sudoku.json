@@ -1,0 +1,26 @@
+{
+  "name": "Super Sudoku",
+  "id": "super_sudoku",
+  "summary": "Sudoku for PSP.",
+  "author": "Jorge_97",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120112",
+      "url": "https://archive.org/download/super-sudoku-v-1.7z/Super%20Sudoku%20v1.zip",
+      "published_at": "2012-01-12",
+      "size": 1197845,
+      "sha256": "aa4ba87432fa5b911842488d781addfc23401238de7690737bf8f79cd073f5dd",
+      "eboot_md5": "761514f5a427e02c180da52b0dba1030"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/super-sudoku-v-1.7z/pic_0000.jpg"
+    ],
+    "icon": "icons/super_sudoku.png"
+  }
+}

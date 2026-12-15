@@ -1,0 +1,28 @@
+{
+  "name": "Trigonometry Wars",
+  "id": "trigonometry_wars",
+  "summary": "Homebrew game for PSP, inspired by Geometry Wars.",
+  "author": "71M",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060820",
+      "url": "https://archive.org/download/trig-wars.-7z/titan-PSPtrigwars.zip",
+      "published_at": "2006-08-20",
+      "size": 981701,
+      "sha256": "8b0b3239359eabdacfb2de8c6a24984ff18f95fec5391c8192c4abc68e964edd",
+      "eboot_md5": "695879c2889f89f15a207c7a48ba5b1c"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/trig-wars.-7z/EBOO00649_00002.png"
+    ],
+    "icon": "icons/trigonometry_wars.png"
+  }
+}

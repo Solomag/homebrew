@@ -1,0 +1,26 @@
+{
+  "name": "Quake 4 PSP",
+  "id": "quake_4_psp",
+  "summary": "Mod for DoomPSP.",
+  "author": "michalt441",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080303",
+      "url": "https://archive.org/download/quake-4-psphomebrewgamewaddoom.-7z/QUAKE4PSPhomebrewgamewaddoom.zip",
+      "published_at": "2008-03-03",
+      "size": 6632456,
+      "sha256": "41e93573b428747bcc4ab7eb09ea0a459c661d14bf02cc85fd0e6814c1587ffd",
+      "eboot_md5": "9c384f4f99a88ef84283e813e50013ba"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quake-4-psphomebrewgamewaddoom.-7z/QUAK00427_00000.jpg"
+    ],
+    "icon": "icons/quake_4_psp.png"
+  }
+}

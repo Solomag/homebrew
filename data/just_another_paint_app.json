@@ -1,0 +1,26 @@
+{
+  "name": "Just Another Paint App",
+  "id": "just_another_paint_app",
+  "summary": "Paint app for PSP.",
+  "author": "ro0kie42",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060107",
+      "url": "https://archive.org/download/justanotherpaintapp.7z/justanotherpaintapp.zip",
+      "published_at": "2006-01-07",
+      "size": 575212,
+      "sha256": "aea08f1d0a8fc726b80c6a6de6081c724d1019c5aa2e96aaf97abeb3f8ab46e1",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/justanotherpaintapp.7z/JUST02068_00000.png"
+    ],
+    "icon": "icons/just_another_paint_app.png"
+  }
+}

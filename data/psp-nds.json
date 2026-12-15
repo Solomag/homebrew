@@ -1,0 +1,26 @@
+{
+  "name": "PSP-NDS",
+  "id": "psp-nds",
+  "summary": "Nintendo DS emulator for PSP.",
+  "author": "Camxpspx123",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20260825",
+      "url": "https://archive.org/download/psp-nds/PSP-NDS.zip",
+      "published_at": "2026-08-25",
+      "size": 359175,
+      "sha256": "6d4105f3932a77b4a55970c3ff472b7ea71ebcdc9373448556c795d7837da9bb",
+      "eboot_md5": "94a73bcb13fe1e2a402873b40fa2cf49"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-nds/PSP-00517_00000.png"
+    ],
+    "icon": "icons/psp-nds.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "iPong",
+  "id": "ipong",
+  "summary": "Pong for PSP.",
+  "author": "Tanos",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080516",
+      "url": "https://archive.org/download/ipong.7z/ipong.zip",
+      "published_at": "2008-05-16",
+      "size": 2278247,
+      "sha256": "dee37ebab3e9506f60fd486da4ddba938e5c4afb0b3a05d7c764bc0b444bd245",
+      "eboot_md5": "8a432312d67e10889c58a136aa6f67a5"
+    }
+  ],
+  "tags": [
+    "NEO 2008 Summer Compo",
+    "Scenery Beta 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ipong.7z/129001152_00000.jpg"
+    ],
+    "icon": "icons/ipong.png"
+  }
+}

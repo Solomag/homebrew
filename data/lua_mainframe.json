@@ -1,0 +1,26 @@
+{
+  "name": "Lua Mainframe",
+  "id": "lua_mainframe",
+  "summary": "Homebrew app for PSP.",
+  "author": "Glynnder",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060721",
+      "url": "https://archive.org/download/lua-mainframe.-7z/LuaMainframe.zip",
+      "published_at": "2006-07-21",
+      "size": 702122,
+      "sha256": "57f5f501d5bdf3001685e10ff261aaea9df179f87ee63d4067ad08bec31f3344",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lua-mainframe.-7z/LUAP01126_00001.png"
+    ],
+    "icon": "icons/lua_mainframe.png"
+  }
+}

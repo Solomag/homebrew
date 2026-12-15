@@ -1,0 +1,26 @@
+{
+  "name": "Hellraiser",
+  "id": "hellraiser",
+  "summary": "Doom mod for PSP.",
+  "author": "michalt441",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080302",
+      "url": "https://archive.org/download/hellraiserpsp.-7z/HELLRAISERPSP.zip",
+      "published_at": "2008-03-02",
+      "size": 7735102,
+      "sha256": "8504dfbc600fed41a8b3f495b1747b45d01fe1ef36fddd7af8e0e2675d517e46",
+      "eboot_md5": "9c384f4f99a88ef84283e813e50013ba"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hellraiserpsp.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/hellraiser.png"
+  }
+}

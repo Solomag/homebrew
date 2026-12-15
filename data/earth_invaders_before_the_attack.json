@@ -1,0 +1,28 @@
+{
+  "name": "Earth Invaders Before the Attack",
+  "id": "earth_invaders_before_the_attack",
+  "summary": "Homebrew game for PSP.",
+  "author": "smealum",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/earth-invaders-beforethe-attack.-7z/Old%20Versions/EarthInvadersBeforetheAttack.zip",
+      "published_at": "2006-01-01",
+      "size": 385477,
+      "sha256": "26b804915471cfcc5a70f9e1cc446bc986f67e59ed24af9fa671f5fe30ad77a2",
+      "eboot_md5": "a3bbb709a6698811cd32a94ee23dd1d9"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/earth-invaders-beforethe-attack.-7z/TEST00320_00000.jpg"
+    ],
+    "icon": "icons/earth_invaders_before_the_attack.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "\u0423\u0442\u0438\u043d\u0430\u044f \u043e\u0445\u043e\u0442\u0430",
+  "id": "\u0443\u0442\u0438\u043d\u0430\u044f_\u043e\u0445\u043e\u0442\u0430",
+  "summary": "Doom/Duck Hunt fan game.",
+  "author": "Ilsor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120801",
+      "url": "https://archive.org/download/psp_duckhunt.7z/psp_duckhunt.zip",
+      "published_at": "2012-08-01",
+      "size": 2334101,
+      "sha256": "6d19c263a24fc0dd1c85dff7b92d5fe03a873f3ed01e5ca80f2b582d6e75aac8",
+      "eboot_md5": "5c052ac61d6674ce555a5084d4f0909a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp_duckhunt.7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/\u0443\u0442\u0438\u043d\u0430\u044f_\u043e\u0445\u043e\u0442\u0430.png"
+  }
+}

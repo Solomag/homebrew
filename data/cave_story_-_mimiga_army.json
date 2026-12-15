@@ -1,0 +1,26 @@
+{
+  "name": "Cave Story - Mimiga Army",
+  "id": "cave_story_-_mimiga_army",
+  "summary": "PSP port of a Cave Story mod.",
+  "author": "Andwhy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100727",
+      "url": "https://archive.org/download/mimigaarmypsp_r2.7z/mimigaarmypsp_r2.zip",
+      "published_at": "2010-07-27",
+      "size": 1939810,
+      "sha256": "c71fa3c05e00b8c2d134ccd54d940c6a2c4ecf3ffd0a2183808ae69275fd3284",
+      "eboot_md5": "647fbb60ee44475b5868726592f79255"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mimigaarmypsp_r2.7z/MIMI01667_00000.jpg"
+    ],
+    "icon": "icons/cave_story_-_mimiga_army.png"
+  }
+}

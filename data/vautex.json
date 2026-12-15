@@ -1,0 +1,28 @@
+{
+  "name": "Vautex",
+  "id": "vautex",
+  "summary": "UI shell for PSP.",
+  "author": "PopcOrn DeVil",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20061010",
+      "url": "https://archive.org/download/vautex.-7z/Vautex.zip",
+      "published_at": "2006-10-10",
+      "size": 9602677,
+      "sha256": "91d1f649adc1fd54bbb234cf27c31cdf1ce63817e72638b29b1d8f924e044db3",
+      "eboot_md5": "a7845fbe9a9fc61c4eab11f0674fdd15"
+    }
+  ],
+  "tags": [
+    "PSP3D.com Homebrew Contest (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vautex.-7z/VAUT00637_00001.png"
+    ],
+    "icon": "icons/vautex.png"
+  }
+}

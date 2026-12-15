@@ -1,0 +1,26 @@
+{
+  "name": "Portable Dice",
+  "id": "portable_dice",
+  "summary": "Homebrew app for PSP.",
+  "author": "Arag7make",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20051002",
+      "url": "https://archive.org/download/portable-dice.-7z/PortableDice.zip",
+      "published_at": "2005-10-02",
+      "size": 540985,
+      "sha256": "b07d178db8850dbb67b837daabcd026f17eca1ca3e165bf78d72f4b8cde6b2bf",
+      "eboot_md5": "2d51d3c99a8067dd9a5cc5c11e221b08"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/portable-dice.-7z/DICE00373_00000.png"
+    ],
+    "icon": "icons/portable_dice.png"
+  }
+}

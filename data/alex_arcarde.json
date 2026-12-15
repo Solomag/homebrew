@@ -1,0 +1,26 @@
+{
+  "name": "Alex Arcarde",
+  "id": "alex_arcarde",
+  "summary": "Homebrew game for PSP.",
+  "author": "Tim2001",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120110",
+      "url": "https://archive.org/download/ms-de-alex-arcarde.-7z/MS-DE_ALEX-Arcarde.zip",
+      "published_at": "2012-01-10",
+      "size": 2229722,
+      "sha256": "c89401e7922793ff3be76809b332be8db5d8588e1e7b38b175e63f529ac4b948",
+      "eboot_md5": "cca45638e98955cbab11e365605caaf6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ms-de-alex-arcarde.-7z/MS-DE_00000.png"
+    ],
+    "icon": "icons/alex_arcarde.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Kart Racer Ultra",
+  "id": "kart_racer_ultra",
+  "summary": "3D racing game for PSP.",
+  "author": "David Simonsson",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060821",
+      "url": "https://archive.org/download/kart-racer-ultra.-7z/KartRacerUltra.zip",
+      "published_at": "2006-08-21",
+      "size": 897471,
+      "sha256": "5d4308b36625a2aad8f4427ece69ad0a3b80eb66c714219538a72495c5443606",
+      "eboot_md5": "02e2285aa1bd77804a8d60e2b5970b1d"
+    }
+  ],
+  "tags": [
+    "QJ.NET and Lik-sang Summer Homebrew Competition (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kart-racer-ultra.-7z/snap.png"
+    ],
+    "icon": "icons/kart_racer_ultra.png"
+  }
+}

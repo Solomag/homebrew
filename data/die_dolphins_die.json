@@ -1,0 +1,26 @@
+{
+  "name": "Die Dolphins Die",
+  "id": "die_dolphins_die",
+  "summary": "Arcade-style game where you play as a mental patient driving a boat to hunt dolphins and Shamu for points. Killing Shamu yields the highest score but damages your boat.",
+  "author": "JEM",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061124",
+      "url": "https://archive.org/download/die-dolphins-die.-7z/DieDolphinsDie.zip",
+      "published_at": "2006-11-24",
+      "size": 533633,
+      "sha256": "53d5c1e375d0844d5bbfbe6de9678806072b4a288bc20086f861a08b90c6f4f2",
+      "eboot_md5": "e82ab21bb88015c78128a6428dc4fbca"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/die-dolphins-die.-7z/DIED01381_00001.jpg"
+    ],
+    "icon": "icons/die_dolphins_die.png"
+  }
+}

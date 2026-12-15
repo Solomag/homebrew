@@ -1,0 +1,26 @@
+{
+  "name": "Space Rocks 2",
+  "id": "space_rocks_2",
+  "summary": "Homebrew game for PSP.",
+  "author": "Greg Tourville (XiGency)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051113",
+      "url": "https://archive.org/download/space-rocks.-7z/SpaceRocks.zip",
+      "published_at": "2005-11-13",
+      "size": 2482391,
+      "sha256": "58e1c883f849be5a76a0c5d852c60c129bc16130437106c2887158dca3730dea",
+      "eboot_md5": "6ff723c2dff1230ba78e541587d363ce"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/space-rocks.-7z/SPAC01006_00000.jpg"
+    ],
+    "icon": "icons/space_rocks_2.png"
+  }
+}

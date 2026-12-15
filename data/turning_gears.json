@@ -1,0 +1,28 @@
+{
+  "name": "Turning Gears",
+  "id": "turning_gears",
+  "summary": "~Synopsis~ La Divina Commedia: A Divine Comedy massacre red cat decaying corpses saw injection cord festival clapping hands acclamation cat's arm bakery boy fate gears gears gears gears gears gears Now----La Divina Commedia begins [from the translation project page ]",
+  "author": "ZIGZAG",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080823",
+      "url": "https://archive.org/download/turning-gears.-7z/Turning%20Gears.zip",
+      "published_at": "2008-08-23",
+      "size": 22415220,
+      "sha256": "666f1710138c6d943d81d513ea9d38b146f53b09e33f6f8f19571d948a266c58",
+      "eboot_md5": "73b0db48c10204e423e46e3ade0bfef2"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/turning-gears.-7z/TURN01273_00002.png"
+    ],
+    "icon": "icons/turning_gears.png"
+  }
+}

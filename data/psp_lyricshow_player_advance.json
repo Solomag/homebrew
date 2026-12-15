@@ -1,0 +1,26 @@
+{
+  "name": "PSP LyricShow Player Advance",
+  "id": "psp_lyricshow_player_advance",
+  "summary": "Homebrew app for PSP.",
+  "author": "gadget2k, Sylwer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20120509",
+      "url": "https://archive.org/download/psplyric-show-player-advance-1.11-fr.-7z/Old%20Versions/PSPLyricShowPlayerAdvance1.11-FR.zip",
+      "published_at": "2012-05-09",
+      "size": 2817780,
+      "sha256": "ea808a20e4fe0dffb92bb3472c6ce0dcde412043360ea6dbb13192266b061f91",
+      "eboot_md5": "ebbb3b3b19a35251280a17015c5e3a7a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psplyric-show-player-advance-1.11-fr.-7z/20221009204516.png"
+    ],
+    "icon": "icons/psp_lyricshow_player_advance.png"
+  }
+}

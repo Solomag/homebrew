@@ -1,0 +1,26 @@
+{
+  "name": "Asteroids",
+  "id": "asteroids",
+  "summary": "Version of the game for PSP.",
+  "author": "Elad_THC",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060831",
+      "url": "https://archive.org/download/asteroids.-7z_202103/Asteroids.zip",
+      "published_at": "2006-08-31",
+      "size": 184600,
+      "sha256": "59561c70945edc3c485586728f06b0b3f7ebe23fe4955b16cbdc56987df745ee",
+      "eboot_md5": "c7dc087f746f6df6ad1e960400598681"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/asteroids.-7z_202103/ASTE00942_00000.jpg"
+    ],
+    "icon": "icons/asteroids.png"
+  }
+}

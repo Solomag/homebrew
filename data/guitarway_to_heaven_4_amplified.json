@@ -1,0 +1,26 @@
+{
+  "name": "Guitarway To Heaven 4: Amplified",
+  "id": "guitarway_to_heaven_4_amplified",
+  "summary": "Mod of PSP Revolution, the homebrew rhythm game for PSP. Songs not included.",
+  "author": "Benjamin",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/psp.-game.-guitarway-to-heaven-amplified.-english.-7z/PSP.Game.GuitarwayToHeavenAmplified.English.zip",
+      "published_at": "2008-01-01",
+      "size": 60159879,
+      "sha256": "379ab893f62b6a6e44d328d8ca35388fe6cbc3983e8fb132e6ca1079a07486ac",
+      "eboot_md5": "1f9c12997451a2d7f004e2de4f535057"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp.-game.-guitarway-to-heaven-amplified.-english.-7z/PSP.04131_00000.jpg"
+    ],
+    "icon": "icons/guitarway_to_heaven_4_amplified.png"
+  }
+}

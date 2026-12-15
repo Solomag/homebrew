@@ -1,0 +1,26 @@
+{
+  "name": "Iconaute",
+  "id": "iconaute",
+  "summary": "Homebrew app to add icons to your Memory Stick / PSP.",
+  "author": "Applelo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20150101",
+      "url": "https://archive.org/download/iconaute-master/Iconaute-master.zip",
+      "published_at": "2015-01-01",
+      "size": 2116227,
+      "sha256": "95d9949e7215a64ffe85f470d3ea3bf082e999576962c5d68d646af879245c4b",
+      "eboot_md5": "80f0925bc30b8574822799d6afb84bb6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/iconaute-master/ICON01521_00000.png"
+    ],
+    "icon": "icons/iconaute.png"
+  }
+}

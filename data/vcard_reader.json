@@ -1,0 +1,26 @@
+{
+  "name": "vCard Reader",
+  "id": "vcard_reader",
+  "summary": "Simple vCard reader application for the PSP.",
+  "author": "Christopher Bowron",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20050708",
+      "url": "https://archive.org/download/vCardReader.7z/vCardReader.zip",
+      "published_at": "2005-07-08",
+      "size": 52426,
+      "sha256": "df664bfe0f0218fcf5713ee8a8a3b35b999443e0db7e137723ace7c8932d364c",
+      "eboot_md5": "7354a5e64555c4e4e12a6b9a25a7b42d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vCardReader.7z/VCAR01091_00000.jpg"
+    ],
+    "icon": "icons/vcard_reader.png"
+  }
+}

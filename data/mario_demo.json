@@ -1,0 +1,26 @@
+{
+  "name": "Mario Demo",
+  "id": "mario_demo",
+  "summary": "Playable demo for a 3D Mario game.",
+  "author": "Sanik",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070211",
+      "url": "https://archive.org/download/smario-demo.-7z/SMarioDemo.zip",
+      "published_at": "2007-02-11",
+      "size": 435270,
+      "sha256": "3520fa1ce210dc16d2ae642979b8fdc436d33ba427d8c4912c76fd39f1da9886",
+      "eboot_md5": "637bf528c59953fec76d08f013fd97b7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smario-demo.-7z/snap.png"
+    ],
+    "icon": "icons/mario_demo.png"
+  }
+}

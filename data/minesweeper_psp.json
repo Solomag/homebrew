@@ -1,0 +1,26 @@
+{
+  "name": "Minesweeper PSP",
+  "id": "minesweeper_psp",
+  "summary": "Homebrew game for PSP.",
+  "author": "Pierre Laupr\u00eatre (5pilow)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20160101",
+      "url": "https://archive.org/download/minesweeper-psp-master/minesweeper-psp-master.zip",
+      "published_at": "2016-01-01",
+      "size": 669656,
+      "sha256": "bf51f08a06c6dac8d4d7fe778bdafb75088eeb635ad11d41d62a6ace4f6ab870",
+      "eboot_md5": "b14286ae28b9678e21e8583774973ed0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/minesweeper-psp-master/MINE02269_00001.png"
+    ],
+    "icon": "icons/minesweeper_psp.png"
+  }
+}

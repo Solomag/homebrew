@@ -1,0 +1,26 @@
+{
+  "name": "Jumping Rectangle",
+  "id": "jumping_rectangle",
+  "summary": "Platformer for PSP.",
+  "author": "Total_Noob",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111126",
+      "url": "https://archive.org/download/jumpingrectangle.7z/jumpingrectangle.zip",
+      "published_at": "2011-11-26",
+      "size": 32874492,
+      "sha256": "e8ed4367331268d7ff5d88d5df476a2a9be0736b0b0a40aa2278185589979f61",
+      "eboot_md5": "2e617df684fb9bf0733fa5a6efdfdae3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jumpingrectangle.7z/JUMP01711_00000.png"
+    ],
+    "icon": "icons/jumping_rectangle.png"
+  }
+}

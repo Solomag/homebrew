@@ -1,0 +1,26 @@
+{
+  "name": "PSP Guitarrizer",
+  "id": "psp_guitarrizer",
+  "summary": "Homebrew game for PSP.",
+  "author": "Arkanist",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090413",
+      "url": "https://archive.org/download/psp-guitarrizer.-7z/PSP%20Guitarrizer.zip",
+      "published_at": "2009-04-13",
+      "size": 1103832,
+      "sha256": "37e722c801d03a0c6100db2274ba502f0aebd7061a751eed5a1cebb833c77a1a",
+      "eboot_md5": "f70eb668acafeb67b94a846eff0babf2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-guitarrizer.-7z/PSP%2001451_00000.jpg"
+    ],
+    "icon": "icons/psp_guitarrizer.png"
+  }
+}

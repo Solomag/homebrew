@@ -1,0 +1,26 @@
+{
+  "name": "A Utopia",
+  "id": "a_utopia",
+  "summary": "Demo of a city-building homebrew game.",
+  "author": "Giuliano",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051006",
+      "url": "https://archive.org/download/a-utopia.-7z/A%20Utopia.zip",
+      "published_at": "2005-10-06",
+      "size": 637605,
+      "sha256": "a9ea4005ff0c7ceba2086d49e94acb8817472e737d6057ac84042ab288e0d545",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/a-utopia.-7z/20220429191620.png"
+    ],
+    "icon": "icons/a_utopia.png"
+  }
+}

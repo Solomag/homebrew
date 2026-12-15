@@ -1,0 +1,26 @@
+{
+  "name": "CrazyPush",
+  "id": "crazypush",
+  "summary": "Button-mashing game.",
+  "author": "Team Esp",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111126",
+      "url": "https://archive.org/download/crazy-push.-7z/CrazyPush.zip",
+      "published_at": "2011-11-26",
+      "size": 1563854,
+      "sha256": "8243b17d920a0cd94db7d3961eac76dac280b540cd730253360cc3c337a296a5",
+      "eboot_md5": "7312a1e15828fd3a2180b485ea92bb80"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/crazy-push.-7z/CRAZ00937_00000.jpg"
+    ],
+    "icon": "icons/crazypush.png"
+  }
+}

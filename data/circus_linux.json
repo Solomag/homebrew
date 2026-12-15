@@ -1,0 +1,26 @@
+{
+  "name": "Circus Linux",
+  "id": "circus_linux",
+  "summary": "PSP version of the Linux game.",
+  "author": "Denis Televnyy (Deniska)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051228",
+      "url": "https://archive.org/download/circuslynux.7z/circuslynux.zip",
+      "published_at": "2005-12-28",
+      "size": 2253744,
+      "sha256": "f4ba74fde39bcebc3cc616aba174fee968b6c6e690aecdc96764609d81487256",
+      "eboot_md5": "f04622f41fe3751c926b0b6072316408"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/circuslynux.7z/CIRC01225_00000.jpg"
+    ],
+    "icon": "icons/circus_linux.png"
+  }
+}

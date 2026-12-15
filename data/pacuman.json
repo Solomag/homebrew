@@ -1,0 +1,26 @@
+{
+  "name": "Pacuman",
+  "id": "pacuman",
+  "summary": "Version of Pac-Man for PSP.",
+  "author": "JoseRC87",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/pacuman.7z/pacuman.zip",
+      "published_at": "2009-01-01",
+      "size": 2216671,
+      "sha256": "d6f6178461d6bc7fd033b8c58918a4f54dbc09fae556090602ab6726d89a85f5",
+      "eboot_md5": "c83f0fd96bf3e53cd9a8ab1c84e78c47"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pacuman.7z/PACU00741_00000.png"
+    ],
+    "icon": "icons/pacuman.png"
+  }
+}

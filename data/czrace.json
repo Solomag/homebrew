@@ -1,0 +1,26 @@
+{
+  "name": "CzRace",
+  "id": "czrace",
+  "summary": "Dodge incoming cars.",
+  "author": "Ondra Nil3E Rehacek",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080804",
+      "url": "https://archive.org/download/czrace.-7z/CZRACE.zip",
+      "published_at": "2008-08-04",
+      "size": 14253609,
+      "sha256": "718de6410ffed6b6e6977e92ae81de9633a79458172624530ce3c8729ef3dd53",
+      "eboot_md5": "2ff321b21c5752655bd98c6cb7958563"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/czrace.-7z/CZRA00440_00000.jpg"
+    ],
+    "icon": "icons/czrace.png"
+  }
+}

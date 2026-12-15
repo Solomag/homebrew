@@ -1,0 +1,26 @@
+{
+  "name": "NyanCat Mod",
+  "id": "nyancat_mod",
+  "summary": "NyanCat Mod of Platform Portable.",
+  "author": "Igor Gorev",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130120",
+      "url": "https://archive.org/download/nyancat-mod-by-igor-gorev.-7z/Nyancat%20mod%20by%20IgorGorev.zip",
+      "published_at": "2013-01-20",
+      "size": 840364,
+      "sha256": "15abb236215475a6b4ec1ac2bc0442303908e7c03c15006c43944eac34f411a4",
+      "eboot_md5": "8c82380ad68e2e37bb02c9ef5bc959b9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nyancat-mod-by-igor-gorev.-7z/NYAN02269_00000.png"
+    ],
+    "icon": "icons/nyancat_mod.png"
+  }
+}

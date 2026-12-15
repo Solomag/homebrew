@@ -1,0 +1,28 @@
+{
+  "name": "PSP Golden Quiz",
+  "id": "psp_golden_quiz",
+  "summary": "Quiz game for PSP.",
+  "author": "Ulid, Churristian8",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/pspgq.-7z/PSPGQ.zip",
+      "published_at": "2008-01-01",
+      "size": 7758071,
+      "sha256": "51b1376a2eb3243060a9bb76d06ceb0cc08a0ca1cb2ec3fad5abec43f86c8c73",
+      "eboot_md5": "752c300c437ad6a61ec4ec90a958d66b"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspgq.-7z/PSPG00395_00000.jpg"
+    ],
+    "icon": "icons/psp_golden_quiz.png"
+  }
+}

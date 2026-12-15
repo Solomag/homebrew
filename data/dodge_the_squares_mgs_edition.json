@@ -1,0 +1,26 @@
+{
+  "name": "Dodge the Squares: MGS Edition",
+  "id": "dodge_the_squares_mgs_edition",
+  "summary": "Homebrew game for PSP.",
+  "author": "xXChromeXx",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080928",
+      "url": "https://archive.org/download/dts-mgs-edition.-7z/DTS%20MGS%20Edition.zip",
+      "published_at": "2008-09-28",
+      "size": 998077,
+      "sha256": "0b3c9143d37d86e230ad675347bb12e482d4ac058ca071575c541c31934b92f3",
+      "eboot_md5": "0182948a72dd6a3691f8b61c223399fd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dts-mgs-edition.-7z/DTS%2001246_00002.jpg"
+    ],
+    "icon": "icons/dodge_the_squares_mgs_edition.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Ozone",
+  "id": "ozone",
+  "summary": "Homebrew game for PSP. Won first place at the NEO Summer 2007 coding competition, and second at the GBAX 2007 Coding Competition.",
+  "author": "Nacho S\u00e1nchez, C\u00e9sar Sampedro, David Garc\u00eda (Geardome)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/ozone.7z/ozone.zip",
+      "published_at": "2007-01-01",
+      "size": 38460822,
+      "sha256": "b5efc9944024802ae61909bc33d5212a8bdec99c8ddd40a52aa079826ee49800",
+      "eboot_md5": "3c46a63a1d28c371d52eb457a52093a6"
+    }
+  ],
+  "tags": [
+    "GBAX 2007 Coding Competition",
+    "NEO Summer Coding Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ozone.7z/OZON00555_00001.png"
+    ],
+    "icon": "icons/ozone.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Fast Cube 3",
+  "id": "fast_cube_3",
+  "summary": "Dodging game for PSP.",
+  "author": "THC HaCk",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110822",
+      "url": "https://archive.org/download/fast-cube-3.7z/Fast%20Cube%203.zip",
+      "published_at": "2011-08-22",
+      "size": 2277690,
+      "sha256": "3d9043ae0d663694ff213cd399b45b7612ac23f3395337a294968c85d7e97b4f",
+      "eboot_md5": "84fc70f81003e953206df30820b7305d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fast-cube-3.7z/FAST00896_00000.jpg"
+    ],
+    "icon": "icons/fast_cube_3.png"
+  }
+}

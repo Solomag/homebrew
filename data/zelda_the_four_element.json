@@ -1,0 +1,26 @@
+{
+  "name": "Zelda The Four Element",
+  "id": "zelda_the_four_element",
+  "summary": "Fan game for PSP.",
+  "author": "Emeric Baveux (Emeric0101), Nicovideo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080222",
+      "url": "https://archive.org/download/zelda.7z/zelda.zip",
+      "published_at": "2008-02-22",
+      "size": 1352339,
+      "sha256": "1cd9c6cc585410a2f7daaabb37f4abfcf034832b33193d1f6f37b6059bb3a9bb",
+      "eboot_md5": "81fdec78accfc21e0959b8cfb1e0ee21"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/zelda.7z/ZELD00528_00000.jpg"
+    ],
+    "icon": "icons/zelda_the_four_element.png"
+  }
+}

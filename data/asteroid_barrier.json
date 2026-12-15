@@ -1,0 +1,28 @@
+{
+  "name": "Asteroid Barrier",
+  "id": "asteroid_barrier",
+  "summary": "Homebrew game for PSP.",
+  "author": "Pipagerardo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080311",
+      "url": "https://archive.org/download/asteroid-barrier.-7z/Asteroid-Barrier.zip",
+      "published_at": "2008-03-11",
+      "size": 11676044,
+      "sha256": "ff1c6ccb914db36249a48359fc08deb0e22ab60f18d3720df37bee06d168ced8",
+      "eboot_md5": "4234e2065b422eb6486f33c33063b0da"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/asteroid-barrier.-7z/ASTE01583_00000.jpg"
+    ],
+    "icon": "icons/asteroid_barrier.png"
+  }
+}

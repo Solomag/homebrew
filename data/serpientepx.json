@@ -1,0 +1,29 @@
+{
+  "name": "SerpientePX",
+  "id": "serpientepx",
+  "summary": "Version of Snake for PSP.",
+  "author": "Klozz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110524",
+      "url": "https://archive.org/download/serpiente-px.-7z/SerpientePX.zip",
+      "published_at": "2011-05-24",
+      "size": 10129343,
+      "sha256": "8b979b1333753dae23c7766ebd47871eedc782725d9a3019c58a2e067ba3715a",
+      "eboot_md5": "50d2eb4e1bcc4d30848413c2e6d8f590"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011",
+    "Scenery Beta 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/serpiente-px.-7z/SERP01111_00000.jpg"
+    ],
+    "icon": "icons/serpientepx.png"
+  }
+}

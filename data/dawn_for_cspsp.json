@@ -1,0 +1,26 @@
+{
+  "name": "Dawn for CSPSP",
+  "id": "dawn_for_cspsp",
+  "summary": "2D shooter game for PSP.",
+  "author": "Spartan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090818",
+      "url": "https://archive.org/download/dawn-mod-4-cspsp-v-1.0.7z/Dawn%20mod%204%20CSPSP%20v1.0.zip",
+      "published_at": "2009-08-18",
+      "size": 10960029,
+      "sha256": "134d0422f4aa060f22a19065b2ff43ac8bd05e68fd2256f8d944e558cfa62528",
+      "eboot_md5": "505ee4c472ae497904f2565c2448fb21"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dawn-mod-4-cspsp-v-1.0.7z/DAWN01548_00000.jpg"
+    ],
+    "icon": "icons/dawn_for_cspsp.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Janua+ Portal Edition",
+  "id": "janua+_portal_edition",
+  "summary": "Homebrew game for PSP.",
+  "author": "Cau'XPROD",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070928",
+      "url": "https://archive.org/download/janua-pe.-7z/Janua%2BPE.zip",
+      "published_at": "2007-09-28",
+      "size": 4360384,
+      "sha256": "4497e768e6d773dd96b9165aceb2dcfb287a0916da30f5cc17548a1881be2755",
+      "eboot_md5": "43db40b1f1e0de62bfd355c0f5f5d381"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/janua-pe.-7z/JANU00687_00000.jpg"
+    ],
+    "icon": "icons/janua+_portal_edition.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Minicraft Optimized",
+  "id": "minicraft_optimized",
+  "summary": "Top-down action game ported and optimized to feature new achievements, biomes, torches, and save functionality.",
+  "author": "Konchunas, Koutsie",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20260607",
+      "url": "https://archive.org/download/minicraft-optimized/MinicraftOptimized.zip",
+      "published_at": "2026-06-07",
+      "size": 13098143,
+      "sha256": "e3fe088410626c16c786ed340efd51d0b59a83fd0e7af5c452bfd76dc639f0eb",
+      "eboot_md5": "c0d1b9f23c9b24157269fa8ae0373745"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/minicraft-optimized/MINI01874_00000.png"
+    ],
+    "icon": "icons/minicraft_optimized.png"
+  }
+}

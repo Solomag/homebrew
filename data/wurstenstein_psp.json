@@ -1,0 +1,26 @@
+{
+  "name": "Wurstenstein PSP",
+  "id": "wurstenstein_psp",
+  "summary": "3D shooter where you blast enemies, dodge bullets, and grab powerups to survive a two-minute onslaught.",
+  "author": "Michal Proch\u00e1zka",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20260623",
+      "url": "https://archive.org/download/wurstenstein-psp/wurstenstein-psp.zip",
+      "published_at": "2026-06-23",
+      "size": 1634298,
+      "sha256": "47aa31f236147c7da51775f3b89a4e487862f7401a117588cfe404a74a0d8b56",
+      "eboot_md5": "39adf50fc80788090990ae44f18be905"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wurstenstein-psp/WURS01723_00001.png"
+    ],
+    "icon": "icons/wurstenstein_psp.png"
+  }
+}

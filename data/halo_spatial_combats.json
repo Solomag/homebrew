@@ -1,0 +1,26 @@
+{
+  "name": "HALO: Spatial combatS",
+  "id": "halo_spatial_combats",
+  "summary": "Homebrew game for PSP.",
+  "author": "Seb117",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060710",
+      "url": "https://archive.org/download/fthalo.-7z/FTHalo.zip",
+      "published_at": "2006-07-10",
+      "size": 4272811,
+      "sha256": "4b6ea83a162678c4489b758c9b4d7da224a94ee37ec39ee6cb75d2b5a8cd2506",
+      "eboot_md5": "717e619a65fd40ec4ad31091f021a66d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fthalo.-7z/FTHA00542_00001.jpg"
+    ],
+    "icon": "icons/halo_spatial_combats.png"
+  }
+}

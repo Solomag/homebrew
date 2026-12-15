@@ -1,0 +1,26 @@
+{
+  "name": "Boxhead: PSP Style",
+  "id": "boxhead_psp_style",
+  "summary": "Zombie survival game for PSP.",
+  "author": "Jordan Rehn (SG57)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/boxhead.-7z/Old%20Versions/BOXHEAD_20080604.zip",
+      "published_at": "2008-01-01",
+      "size": 6037524,
+      "sha256": "78d27cc801410f68ba6028b2a7104f08f5c9ee38cae50359f6040d59984bdabc",
+      "eboot_md5": "ff7e49b98609ff652aa74d69d36a38e6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/boxhead.-7z/BOXH00507_00001.jpg"
+    ],
+    "icon": "icons/boxhead_psp_style.png"
+  }
+}

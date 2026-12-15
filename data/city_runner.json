@@ -1,0 +1,26 @@
+{
+  "name": "City Runner",
+  "id": "city_runner",
+  "summary": "Homebrew game for PSP.",
+  "author": "ninuzzomagno",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20230824",
+      "url": "https://archive.org/download/city-runner/CityRunner.zip",
+      "published_at": "2023-08-24",
+      "size": 1045096,
+      "sha256": "0a745e11eb5ce7dfee505d07390a7e2aabdb841379169c61394453cf02b95572",
+      "eboot_md5": "e93f91561a856a9bf7b2e7584ff5e3f9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/city-runner/CITY01043_00000.png"
+    ],
+    "icon": "icons/city_runner.png"
+  }
+}

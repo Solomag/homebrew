@@ -1,0 +1,26 @@
+{
+  "name": "Chromatica 2025",
+  "id": "chromatica_2025",
+  "summary": "Chromatic instrument tuning application for the PSP-3000 microphone. Requires audio input hardware.",
+  "author": "Brek Martin (Art)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20250903",
+      "url": "https://archive.org/download/chromatica-2025/Chromatica-2025.zip",
+      "published_at": "2025-09-03",
+      "size": 241514,
+      "sha256": "f0f0cfe9645bcdafeb6efa6e0f0a63d561b462ed7a7eae062ac37f3e41e9041b",
+      "eboot_md5": "cdb8bdea765f4113ddfe85c1ec94ecd5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/chromatica-2025/CHRO01265_00000.png"
+    ],
+    "icon": "icons/chromatica_2025.png"
+  }
+}

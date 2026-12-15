@@ -1,0 +1,26 @@
+{
+  "name": "Mario Gold Rush",
+  "id": "mario_gold_rush",
+  "summary": "Coin-collecting game.",
+  "author": "SafariAl",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080709",
+      "url": "https://archive.org/download/mario-gold-rush.-7z/Mario%20Gold%20Rush.zip",
+      "published_at": "2008-07-09",
+      "size": 4285217,
+      "sha256": "c96d569938ddf72e0a20d39d6272c333ca1cc515a9595cbb8145d8a99ad7509b",
+      "eboot_md5": "943180e268a0d90fd8a66dec389bc4fe"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mario-gold-rush.-7z/MARI01376_00003.png"
+    ],
+    "icon": "icons/mario_gold_rush.png"
+  }
+}

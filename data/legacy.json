@@ -1,0 +1,28 @@
+{
+  "name": "Legacy",
+  "id": "legacy",
+  "summary": "Homebrew game for PSP.",
+  "author": "Jono",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070321",
+      "url": "https://archive.org/download/legacy_rpg_engine_psp.7z/legacy_rpg_engine_psp.zip",
+      "published_at": "2007-03-21",
+      "size": 3746419,
+      "sha256": "8901fa18e67aaeeace9298d1d9e10cecf25c34283e873a0cd8ff1618596adf15",
+      "eboot_md5": "d63d7b13dc9f747de2591222887f0235"
+    }
+  ],
+  "tags": [
+    "NEO Spring Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/legacy_rpg_engine_psp.7z/TEST00320_00000.jpg"
+    ],
+    "icon": "icons/legacy.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "4\u00b2 - Four-Squared",
+  "id": "4\u00b2_-_four-squared",
+  "summary": "Simple tennis game for PSP.",
+  "author": "coolguy5678",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/4-2-h-00196-00000/Old%20Versions/4%5E2.zip",
+      "published_at": "2008-01-01",
+      "size": 3653560,
+      "sha256": "00e839c22766a42deeb98b805eafda80899a0c21473624b569229196c8532265",
+      "eboot_md5": "7a554443c3d49968c2e8fba39b0509c7"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/4-2-h-00196-00000/4%5E2V00364_00000.jpg"
+    ],
+    "icon": "icons/4\u00b2_-_four-squared.png"
+  }
+}

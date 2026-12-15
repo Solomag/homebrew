@@ -1,0 +1,26 @@
+{
+  "name": "Fall Presents",
+  "id": "fall_presents",
+  "summary": "Christmas-themed game for PSP.",
+  "author": "ThePspTester",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/fall-presents.-7z/FallPresents.zip",
+      "published_at": "2009-01-01",
+      "size": 5281584,
+      "sha256": "e09f7a06ba2d7e622ac50e0dab012fc912280d8fd5b9e76ebadd0e0521e0cf68",
+      "eboot_md5": "79a2a87550ca424234eaa2b31ae6ee29"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fall-presents.-7z/FALL01235_00000.jpg"
+    ],
+    "icon": "icons/fall_presents.png"
+  }
+}

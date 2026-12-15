@@ -1,0 +1,28 @@
+{
+  "name": "The Letter",
+  "id": "the_letter",
+  "summary": "Takahiro Watanabe comes home to the countryside a young college student. He leaves a different person altogether. [From Insani ]",
+  "author": "P.o.l.c.",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081129",
+      "url": "https://archive.org/download/the-letter.-7z/the%20letter.zip",
+      "published_at": "2008-11-29",
+      "size": 39506985,
+      "sha256": "528b9fee0ef544e82c99fe3c060ae2c69bac5d9fd1f4344c3b36dc3481945c90",
+      "eboot_md5": "bec669648cf47b517c6a2cbb75a70b6e"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-letter.-7z/the%20letter.jpg"
+    ],
+    "icon": "icons/the_letter.png"
+  }
+}

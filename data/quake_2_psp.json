@@ -1,0 +1,26 @@
+{
+  "name": "Quake 2 PSP",
+  "id": "quake_2_psp",
+  "summary": "Mod for DoomPSP.",
+  "author": "michalt441",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080303",
+      "url": "https://archive.org/download/quake-2-psphomebrewgamewaddoom.-7z/QUAKE2PSPhomebrewgamewaddoom.zip",
+      "published_at": "2008-03-03",
+      "size": 8509776,
+      "sha256": "3d546db002dae820b22de4faadaa0a720e35b62cd21d5c588db897524342d25e",
+      "eboot_md5": "9c384f4f99a88ef84283e813e50013ba"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quake-2-psphomebrewgamewaddoom.-7z/QUAK00425_00001.jpg"
+    ],
+    "icon": "icons/quake_2_psp.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Tsukihime Fools Errand",
+  "id": "tsukihime_fools_errand",
+  "summary": "First officially released as Tsukihime 2 on April 1st (;-)). Plot description: A few months after the end of Tsukihime, life at the Tohno mansion has more or less returned to normal. Akiha is busy with school and managing the Tohno estate, Ciel gives Shiki regular after-school lessons to help him catch up on everything he missed, Hisui is ever happy to await Shiki-sama at the front door, Kohaku is as cheerful and crazy as ever and Arcueid has finally gotten firmly in touch with her feline side. Surely, this can't go on like this for long... [From Mirror-moon]",
+  "author": "Mirror Moon",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090401",
+      "url": "https://archive.org/download/tsukihime-fools-errand.-7z/tsukihime%20fools%20errand.zip",
+      "published_at": "2009-04-01",
+      "size": 33466673,
+      "sha256": "7560971f8431a58a6bfd2ac2103faeae02807234b0e4e47ad6b1360c0f7162ed",
+      "eboot_md5": "eddddc6d2f9a8b0c061612b40964b425"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tsukihime-fools-errand.-7z/TSUK02226_00000.png"
+    ],
+    "icon": "icons/tsukihime_fools_errand.png"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Divi-Dead",
+  "id": "divi-dead",
+  "summary": "PSP port of the Japanese game for PC. Data files from the original games are required, and are not included here.",
+  "author": "soywiz (Tales Translations)",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081022",
+      "url": "https://archive.org/download/dividead.7z/dividead.zip",
+      "published_at": "2008-10-22",
+      "size": 25268770,
+      "sha256": "2f206a25b31495b77edcb071986a7ed2d4dfd00d3afc2db048677a0ea14d05a3",
+      "eboot_md5": "e10a2bbdbb9191d6cffbd0c6ffce567a"
+    }
+  ],
+  "tags": [
+    "game data required",
+    "visual novel",
+    "NSFW"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dividead.7z/DIVI00826_00001.png"
+    ],
+    "icon": "icons/divi-dead.png"
+  }
+}

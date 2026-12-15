@@ -1,0 +1,26 @@
+{
+  "name": "PSP Pong",
+  "id": "psp_pong",
+  "summary": "Pong for PSP.",
+  "author": "Wonderman",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061106",
+      "url": "https://archive.org/download/psp-pong.-7z/PSP%20Pong.zip",
+      "published_at": "2006-11-06",
+      "size": 1108526,
+      "sha256": "eff28b38a8b55d88b815eeb1c0177124d3b5e37beefdfbb4f241fada2500bbc3",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-pong.-7z/LUAP01126_00000.jpg"
+    ],
+    "icon": "icons/psp_pong.png"
+  }
+}

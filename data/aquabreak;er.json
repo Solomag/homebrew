@@ -1,0 +1,26 @@
+{
+  "name": "Aquabreak;er",
+  "id": "aquabreak;er",
+  "summary": "Bubble-shooting game for PSP.",
+  "author": "NextMont",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120415",
+      "url": "https://archive.org/download/aquabreaker.-7z/Aquabreak%3Ber.zip",
+      "published_at": "2012-04-15",
+      "size": 3876205,
+      "sha256": "5ccce7694c714d907fc93946093ab0839b93bf5ffb91eb804b77790352468945",
+      "eboot_md5": "b89e60d8cb99c6dc4ba91ea22b70f87e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/aquabreaker.-7z/snap.png"
+    ],
+    "icon": "icons/aquabreak;er.png"
+  }
+}

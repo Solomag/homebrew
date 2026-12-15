@@ -1,0 +1,26 @@
+{
+  "name": "Mac 10",
+  "id": "mac_10",
+  "summary": "Homebrew game for PSP.",
+  "author": "MrX256",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090605",
+      "url": "https://archive.org/download/mac-10.7z/MAC10.zip",
+      "published_at": "2009-06-05",
+      "size": 801996,
+      "sha256": "5863f0bae656294ba375d6dc03fc0b5f7bb173706559f15eeb8374403ce8a2f0",
+      "eboot_md5": "5e26d747f72d707b00e93f21528364b1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mac-10.7z/MAC100306_00000.jpg"
+    ],
+    "icon": "icons/mac_10.png"
+  }
+}

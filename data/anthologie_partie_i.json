@@ -1,0 +1,26 @@
+{
+  "name": "Anthologie Partie I",
+  "id": "anthologie_partie_i",
+  "summary": "Homebrew game for PSP.",
+  "author": "Blaster's Death",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130316",
+      "url": "https://archive.org/download/anthologie.-7z/Anthologie.zip",
+      "published_at": "2013-03-16",
+      "size": 34427262,
+      "sha256": "df998d7475e5c45c3a3fc26c368b104fc697d892f636e8bee3a5d40962790d85",
+      "eboot_md5": "d75eae6dbf9d3ba71de726a8dfe6166a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/anthologie.-7z/ANTH01034_00001.jpg"
+    ],
+    "icon": "icons/anthologie_partie_i.png"
+  }
+}

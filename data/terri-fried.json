@@ -1,0 +1,26 @@
+{
+  "name": "Terri-Fried",
+  "id": "terri-fried",
+  "summary": "Homebrew game for PSP.",
+  "author": "PolyMars",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20200509",
+      "url": "https://archive.org/download/terri-fried_202201/Terri-Fried.zip",
+      "published_at": "2020-05-09",
+      "size": 3050765,
+      "sha256": "9e20ff1e1ceab11f6636ea9465fd1644e9655c365f991d8329317e6f41154ec8",
+      "eboot_md5": "311718b076acb1bd7d9917738c38cc25"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/terri-fried_202201/TERR01053_00002.png"
+    ],
+    "icon": "icons/terri-fried.png"
+  }
+}

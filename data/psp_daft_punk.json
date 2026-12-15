@@ -1,0 +1,26 @@
+{
+  "name": "PSP Daft Punk",
+  "id": "psp_daft_punk",
+  "summary": "Soundbox app for PSP.",
+  "author": "Miles",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090408",
+      "url": "https://archive.org/download/pspdaftpunk.7z/pspdaftpunk.zip",
+      "published_at": "2009-04-08",
+      "size": 2552551,
+      "sha256": "bea4e894411ec363d2c6aa81cd9638bf8b1be484d8bbdc9a2e5c6e8001226ddd",
+      "eboot_md5": "f7c818416bfdc72132d8307bdec768d2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspdaftpunk.7z/PSPD01200_00000.jpg"
+    ],
+    "icon": "icons/psp_daft_punk.png"
+  }
+}

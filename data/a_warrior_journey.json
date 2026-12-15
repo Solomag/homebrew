@@ -1,0 +1,28 @@
+{
+  "name": "A Warrior Journey",
+  "id": "a_warrior_journey",
+  "summary": "Homebrew game for PSP.",
+  "author": "Leviadragon",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/awj.-7z/AWJ.zip",
+      "published_at": "2008-01-01",
+      "size": 4474389,
+      "sha256": "5141680a3017d0ab4370b2d40ae0125e4a1407d17141419fddf6e08720d20bd5",
+      "eboot_md5": "94e1ae5d0bc4366b589665c8587e6f95"
+    }
+  ],
+  "tags": [
+    "NEO 2008 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/awj.-7z/AWJH00226_00002.jpg"
+    ],
+    "icon": "icons/a_warrior_journey.png"
+  }
+}

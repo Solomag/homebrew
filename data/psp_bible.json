@@ -1,0 +1,26 @@
+{
+  "name": "PSP Bible",
+  "id": "psp_bible",
+  "summary": "Homebrew application for PSP.",
+  "author": "coolkehon",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090303",
+      "url": "https://archive.org/download/psp-bible.-7z/PSP%20Bible.zip",
+      "published_at": "2009-03-03",
+      "size": 870260,
+      "sha256": "790bcd8f33cf0711000e32da3a941ec8cbf9d7fa04581d63ec4a0c9338ed238a",
+      "eboot_md5": "be06e11f846e83ac25322fa9e86f39e0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-bible.-7z/PSPX00753_00000.png"
+    ],
+    "icon": "icons/psp_bible.png"
+  }
+}

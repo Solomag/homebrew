@@ -1,0 +1,28 @@
+{
+  "name": "PSP-SimpleGame",
+  "id": "psp-simplegame",
+  "summary": "Homebrew game for PSP.",
+  "author": "Julien Coron",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221009",
+      "url": "https://archive.org/download/psp-simple-game-main/PSP-SimpleGame-221009.zip",
+      "published_at": "2022-10-09",
+      "size": 13088357,
+      "sha256": "dc67454054e7854fd58cba042993959e7bf85e43accefdce43e5eec083fef6f1",
+      "eboot_md5": "e2e59530b0f81c49b5d07de86071d2e4"
+    }
+  ],
+  "tags": [
+    "python"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-simple-game-main/PSP-01750_00000.png"
+    ],
+    "icon": "icons/psp-simplegame.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Anthologie Partie II",
+  "id": "anthologie_partie_ii",
+  "summary": "Homebrew game for PSP.",
+  "author": "Blaster's Death",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130707",
+      "url": "https://archive.org/download/anthologie-ii.-7z/Anthologie%20II.zip",
+      "published_at": "2013-07-07",
+      "size": 18663079,
+      "sha256": "94428a87fdf71c56f63361790fd1d689e22fb66323d0644507e6865f72591bb8",
+      "eboot_md5": "4126b11496ae34dd958c3f5c8be3a00b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/anthologie-ii.-7z/ANTH01212_00004.jpg"
+    ],
+    "icon": "icons/anthologie_partie_ii.png"
+  }
+}

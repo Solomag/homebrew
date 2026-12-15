@@ -1,0 +1,26 @@
+{
+  "name": "Crimson Knights: The Fall of Xenon",
+  "id": "crimson_knights_the_fall_of_xenon",
+  "summary": "Homebrew game for PSP.",
+  "author": "Richard Sparrow, David Smith",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/ckfox.-7z/CKFOX.zip",
+      "published_at": "2008-01-01",
+      "size": 10068423,
+      "sha256": "fdd391a331dfd89832eb1e65a781dcfbb729fd50ba10cb10889cf26087f744f8",
+      "eboot_md5": "dc932e1aa2470c11bd7aa4f2ad9a3769"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ckfox.-7z/20210620104722.png"
+    ],
+    "icon": "icons/crimson_knights_the_fall_of_xenon.png"
+  }
+}

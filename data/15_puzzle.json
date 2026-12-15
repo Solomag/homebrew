@@ -1,0 +1,26 @@
+{
+  "name": "15 Puzzle",
+  "id": "15_puzzle",
+  "summary": "Puzzle game; PSP homebrew.",
+  "author": "OZ Game",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090617",
+      "url": "https://archive.org/download/15-puzzle.-7z/15Puzzle.zip",
+      "published_at": "2009-06-17",
+      "size": 770006,
+      "sha256": "8c0260918918e6f7a919ca9359b0d83878fbf62faca680ef4de08f9a05b58cf9",
+      "eboot_md5": "96569e36de0e732f7919c9eea5c4a2d7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/15-puzzle.-7z/20210722215229.png"
+    ],
+    "icon": "icons/15_puzzle.png"
+  }
+}

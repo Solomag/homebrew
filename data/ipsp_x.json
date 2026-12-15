@@ -1,0 +1,26 @@
+{
+  "name": "iPSP X",
+  "id": "ipsp_x",
+  "summary": "UI shell for PSP.",
+  "author": "Ioannes Carolus",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20100711",
+      "url": "https://archive.org/download/i-psp-x.-7z/iPSP%20X.zip",
+      "published_at": "2010-07-11",
+      "size": 4320697,
+      "sha256": "fce98a97bdb2552ae45441bca03066425ceaaedb1e7641ac93febabc9efcb869",
+      "eboot_md5": "d97bd2fe07d230681f715b0c3eb6d05c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/i-psp-x.-7z/IPSP00468_00000.jpg"
+    ],
+    "icon": "icons/ipsp_x.png"
+  }
+}

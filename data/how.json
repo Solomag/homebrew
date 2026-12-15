@@ -1,0 +1,26 @@
+{
+  "name": "How",
+  "id": "how",
+  "summary": "PSP port of the game created by Mike Inel.",
+  "author": "Pro X",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/how.-7z/How.zip",
+      "published_at": "2011-01-01",
+      "size": 5589928,
+      "sha256": "3fdcff6e877fdb19a3df8196a4d09b853f7375258745e810b7666644907e3ec9",
+      "eboot_md5": "cd9186ad38aeb7d14a10604304f878b9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/how.-7z/HOWH00302_00002.png"
+    ],
+    "icon": "icons/how.png"
+  }
+}

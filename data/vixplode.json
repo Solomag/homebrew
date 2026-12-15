@@ -1,0 +1,26 @@
+{
+  "name": "Vixplode",
+  "id": "vixplode",
+  "summary": "Homebrew game for PSP.",
+  "author": "Joseph Sciascia",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20131217",
+      "url": "https://archive.org/download/vixplode.-7z/VIXPLODE.zip",
+      "published_at": "2013-12-17",
+      "size": 160895,
+      "sha256": "efbd80a31d2190816692fb6ff634c4f4f3e5867cfa688aef9587f9ee33dc9228",
+      "eboot_md5": "ad907bb20ff182af58e86400d2ccb8d5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vixplode.-7z/VIXP00619_00000.jpg"
+    ],
+    "icon": "icons/vixplode.png"
+  }
+}

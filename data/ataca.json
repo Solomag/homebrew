@@ -1,0 +1,28 @@
+{
+  "name": "aTaca",
+  "id": "ataca",
+  "summary": "Homebrew game for PSP.",
+  "author": "Bastian Pflieger (wbb)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/ataca.7z/ataca.zip",
+      "published_at": "2007-01-01",
+      "size": 2827564,
+      "sha256": "a5201565ac47281468cbbe605c640f02ad28834ffacddd33cbf4b8e147a78a56",
+      "eboot_md5": "f80e2dcd314a62de9d9b71268b58a0db"
+    }
+  ],
+  "tags": [
+    "PSPSource Summer Coding Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ataca.7z/ATAC00506_00000.jpg"
+    ],
+    "icon": "icons/ataca.png"
+  }
+}

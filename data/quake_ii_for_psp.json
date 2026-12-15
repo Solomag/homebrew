@@ -1,0 +1,26 @@
+{
+  "name": "Quake II for PSP",
+  "id": "quake_ii_for_psp",
+  "summary": "PSP port of Quake II. The demo version of the game is included.",
+  "author": "Sergey Galushko (Crow_bar)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100502",
+      "url": "https://archive.org/download/pspquake-ii.-7z/PSPQuakeII.zip",
+      "published_at": "2010-05-02",
+      "size": 35919852,
+      "sha256": "00a7025f506bfbf62465e1e16c931861615636332acb1e3842a54bc034fb6fe5",
+      "eboot_md5": "2378e6f33774a4387a319427a4decee6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspquake-ii.-7z/pic_0001.png"
+    ],
+    "icon": "icons/quake_ii_for_psp.png"
+  }
+}

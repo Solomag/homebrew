@@ -1,0 +1,26 @@
+{
+  "name": "Factorunner",
+  "id": "factorunner",
+  "summary": "Homebrew game for PSP.",
+  "author": "xSlendiX",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20220726",
+      "url": "https://archive.org/download/factorunner_psp/factorunner_psp.zip",
+      "published_at": "2022-07-26",
+      "size": 324784,
+      "sha256": "8c86441aad445106653b4956949c93601c9bfe5a90a51bbb6c09941086c033e2",
+      "eboot_md5": "d7665f9775885b00ac365ca5422cd5ee"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/factorunner_psp/FACT01625_00000.png"
+    ],
+    "icon": "icons/factorunner.png"
+  }
+}

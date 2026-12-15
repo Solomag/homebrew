@@ -1,0 +1,26 @@
+{
+  "name": "Platform Shooter",
+  "id": "platform_shooter",
+  "summary": "Platform game with six levels.",
+  "author": "jmgamer1199",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20261017",
+      "url": "https://archive.org/download/platform-shooter/platform-shooter.zip",
+      "published_at": "2026-10-17",
+      "size": 586753,
+      "sha256": "8e7c59b2546aa822d3c18b5f38434d0ba7931a132b73f0ba7fa5fe84875fcbbd",
+      "eboot_md5": "d3b621a2adc815b1a0bb5f063ffa2941"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/platform-shooter/PLAT01686_00000.png"
+    ],
+    "icon": "icons/platform_shooter.png"
+  }
+}

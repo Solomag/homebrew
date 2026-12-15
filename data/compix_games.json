@@ -1,0 +1,26 @@
+{
+  "name": "Compix Games",
+  "id": "compix_games",
+  "summary": "Minigame compilation for PSP.",
+  "author": "Benja135",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090607",
+      "url": "https://archive.org/download/compix-games.-7z/Compix%20Games.zip",
+      "published_at": "2009-06-07",
+      "size": 4276077,
+      "sha256": "dde60539ec185b652af59db26cb9a12fd61c51d97a313e727b1e6722d48c4d8c",
+      "eboot_md5": "8e495ef9f7ad26fc3a78fdf5d08aac6a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/compix-games.-7z/COMP01149_00000.png"
+    ],
+    "icon": "icons/compix_games.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Globble",
+  "id": "globble",
+  "summary": "You're a blob. Eat smaller blobs to collect points and grow. Don't get eaten by the big blobs. Contains two\u00a0 three-minute game modes. Share your best scores in the comments. Let me know if you beat\u00a01239 in classic, or\u00a0227 in survival. Runs well in ppsspp and on real hardware. All game-specific code and assets were made from scratch for the jam. Built with an engine/toolset I've been making for the PSP.\u00a0Maybe look forward to that in the future?",
+  "author": "cg8516",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20230801",
+      "url": "https://archive.org/download/globble/globble.zip",
+      "published_at": "2023-08-01",
+      "size": 11696757,
+      "sha256": "193c6454ee3572b5610bee36e76f445170ad73d440eb024f21064990bd906fe5",
+      "eboot_md5": "b327f56e299ed9a3f471decc99b1eb20"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/globble/globble.jpg"
+    ],
+    "icon": "icons/globble.png"
+  }
+}

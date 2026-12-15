@@ -1,0 +1,26 @@
+{
+  "name": "Target Competition",
+  "id": "target_competition",
+  "summary": "Homebrew game for PSP.",
+  "author": "Jorge_97",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110913",
+      "url": "https://archive.org/download/target-competitionv-1.1.7z/TargetCompetitionv1.1.zip",
+      "published_at": "2011-09-13",
+      "size": 1078945,
+      "sha256": "055315488d5645b5eebad3b20b1099ad772c542f4255ce019db84e08b6f78737",
+      "eboot_md5": "ae338755a45a4bf787e093c23138b900"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/target-competitionv-1.1.7z/TARG02040_00001.jpg"
+    ],
+    "icon": "icons/target_competition.png"
+  }
+}

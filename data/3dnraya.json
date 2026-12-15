@@ -1,0 +1,26 @@
+{
+  "name": "3DnRaya",
+  "id": "3dnraya",
+  "summary": "Homebrew game for PSP.",
+  "author": "xerpi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110709",
+      "url": "https://archive.org/download/3-dn-raya.-7z/3DnRaya.zip",
+      "published_at": "2011-07-09",
+      "size": 1066000,
+      "sha256": "6074f7a9538707bd8b5aa55f68596c432448632b3ba6f312e14438dfd0e225ca",
+      "eboot_md5": "f2cb7d269990edb7e4c0ce8b1e8322af"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/3-dn-raya.-7z/3DNR00626_00001.png"
+    ],
+    "icon": "icons/3dnraya.png"
+  }
+}

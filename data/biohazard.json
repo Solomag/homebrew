@@ -1,0 +1,26 @@
+{
+  "name": "Biohazard",
+  "id": "biohazard",
+  "summary": "Homebrew game for PSP.",
+  "author": "Eskema",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/biohazard-psp-en.-7z/BiohazardPSP-EN.zip",
+      "published_at": "2006-01-01",
+      "size": 4368477,
+      "sha256": "d3543e8feff35207b5b5e0f151f6693a4b368c970c52d4d3c740c2658555384d",
+      "eboot_md5": "7bf312af3697475aa1452ae4f5c29524"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/biohazard-psp-en.-7z/BIOH00660_00000.jpg"
+    ],
+    "icon": "icons/biohazard.png"
+  }
+}

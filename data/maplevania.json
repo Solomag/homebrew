@@ -1,0 +1,28 @@
+{
+  "name": "Maplevania",
+  "id": "maplevania",
+  "summary": "OpenBOR beat 'em up mod combining Maplestory sprites with Castlevania themes.",
+  "author": "Nick Pizanias",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090825",
+      "url": "https://archive.org/download/maplevania.-7z/Maplevania.zip",
+      "published_at": "2009-08-25",
+      "size": 28426998,
+      "sha256": "fa3103c47ef6d298aa0d00b03258b34d6e201008af555ddb654bd144a93ed2af",
+      "eboot_md5": "24074a00d21bfc0a3057cd49ff29d2c1"
+    }
+  ],
+  "tags": [
+    "openBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/maplevania.-7z/MAPL01152_00000.jpg"
+    ],
+    "icon": "icons/maplevania.png"
+  }
+}

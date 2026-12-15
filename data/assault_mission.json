@@ -1,0 +1,26 @@
+{
+  "name": "Assault Mission",
+  "id": "assault_mission",
+  "summary": "Homebrew game for PSP.",
+  "author": "DimensionT",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051121",
+      "url": "https://archive.org/download/assault-mission.-7z_202103/Assault%20Mission.zip",
+      "published_at": "2005-11-21",
+      "size": 4849031,
+      "sha256": "be10d61f5b283c6fece6cb13c03a972e0be3f0f7497607142d57f3dd58fe49ee",
+      "eboot_md5": "e9fbc4404c2465218edeab9db316df1a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/assault-mission.-7z_202103/ASSA01503_00000.jpg"
+    ],
+    "icon": "icons/assault_mission.png"
+  }
+}

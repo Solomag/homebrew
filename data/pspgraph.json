@@ -1,0 +1,26 @@
+{
+  "name": "PSPgraph",
+  "id": "pspgraph",
+  "summary": "Lua-based utility that plots two adjustable points on a 2D coordinate plane and draws a line between them.",
+  "author": "Waywardson",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070918",
+      "url": "https://archive.org/download/pspgraph.7z/pspgraph.zip",
+      "published_at": "2007-09-18",
+      "size": 652764,
+      "sha256": "f80a6f244610e1b899383fa3c60bd48553f8fc74c69bc6db1d07732002eba642",
+      "eboot_md5": "3e3cd5bc47467fa7e9711363be392bb4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspgraph.7z/pic_0001.png"
+    ],
+    "icon": "icons/pspgraph.png"
+  }
+}

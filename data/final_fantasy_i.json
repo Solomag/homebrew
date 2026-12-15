@@ -1,0 +1,28 @@
+{
+  "name": "Final Fantasy I",
+  "id": "final_fantasy_i",
+  "summary": "Fan game for PSP.",
+  "author": "Nick Pizanias",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090303",
+      "url": "https://archive.org/download/final-fantasy-idemo.-7z/FinalFantasyIdemo.zip",
+      "published_at": "2009-03-03",
+      "size": 17521290,
+      "sha256": "8bdfd7316642289f98f636abedaac29bac73d12eb2b193290ccf6e0d9167660f",
+      "eboot_md5": "6b295f926f465c27c2aedae9e331cd91"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/final-fantasy-idemo.-7z/FINA01710_00000.jpg"
+    ],
+    "icon": "icons/final_fantasy_i.png"
+  }
+}

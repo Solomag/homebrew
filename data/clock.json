@@ -1,0 +1,26 @@
+{
+  "name": "Clock",
+  "id": "clock",
+  "summary": "Homebrew app for PSP.",
+  "author": "Leviathan2040",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20050920",
+      "url": "https://archive.org/download/clock_202201/Clock.zip",
+      "published_at": "2005-09-20",
+      "size": 909130,
+      "sha256": "621403c05c2868a8268519673af142291592a75085773ad56d84a8c047bc95e5",
+      "eboot_md5": "0b53083f970da65374364b98e4f0d4cf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/clock_202201/CLOC00492_00003.png"
+    ],
+    "icon": "icons/clock.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Portable HangMan",
+  "id": "portable_hangman",
+  "summary": "PSP version of the hangman game.",
+  "author": "kennethdm",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/hangman.7z/hangman.zip",
+      "published_at": "2006-01-01",
+      "size": 446159,
+      "sha256": "62f544720c55806b961c64aaa84dde9092a7ba094ece7e09cf6cb35062200eb2",
+      "eboot_md5": "921c5cc0ad5b4ff7447b933cd89920a0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hangman.7z/HANG00730_00000.jpg"
+    ],
+    "icon": "icons/portable_hangman.png"
+  }
+}

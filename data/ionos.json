@@ -1,0 +1,28 @@
+{
+  "name": "Ionos",
+  "id": "ionos",
+  "summary": "Homebrew game for PSP.",
+  "author": "DeViaNTe",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/ionos.-7z/Ionos.zip",
+      "published_at": "2010-01-01",
+      "size": 9214752,
+      "sha256": "19d9701a91df1ee53dc81eeb903f791a68bc5e0dcfbe05ee2548d243623c5d77",
+      "eboot_md5": "09a32129bc9ae2b674821ef1fc3d01ba"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2010"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ionos.-7z/pic_0001.png"
+    ],
+    "icon": "icons/ionos.png"
+  }
+}

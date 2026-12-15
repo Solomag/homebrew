@@ -1,0 +1,28 @@
+{
+  "name": "Slide and Live - Ultimate Attack",
+  "id": "slide_and_live_-_ultimate_attack",
+  "summary": "Homebrew game for PSP.",
+  "author": "mcidclan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/sal_ua.7z/salua.zip",
+      "published_at": "2011-01-01",
+      "size": 1263033,
+      "sha256": "006438126caf933dabec8ef62b3db4bfd6288dcf174419073717bb14c4d5300f",
+      "eboot_md5": "2b70bd215767a85ebfd64901feb6f422"
+    }
+  ],
+  "tags": [
+    "Go!Cam"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sal_ua.7z/20210724111645.png"
+    ],
+    "icon": "icons/slide_and_live_-_ultimate_attack.png"
+  }
+}

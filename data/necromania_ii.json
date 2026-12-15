@@ -1,0 +1,26 @@
+{
+  "name": "Necromania II",
+  "id": "necromania_ii",
+  "summary": "Homebrew game for PSP.",
+  "author": "Alo Marc, E\u00f6n",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080412",
+      "url": "https://archive.org/download/necromania-v-2.7z/NecromaniaV2.zip",
+      "published_at": "2008-04-12",
+      "size": 1958488,
+      "sha256": "05ea4ca888b4472f63ed54aef0a4fc2869e78261ee77377966b9206b6ebd11fa",
+      "eboot_md5": "37e7eee8f8555256630e8668fdddb497"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/necromania-v-2.7z/NECR01770_00001.jpg"
+    ],
+    "icon": "icons/necromania_ii.png"
+  }
+}

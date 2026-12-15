@@ -1,0 +1,28 @@
+{
+  "name": "Adagio",
+  "id": "adagio",
+  "summary": "A young composer passes by an auditorium and chances upon a dancing performance that changes his very life ... [From insani ]",
+  "author": "17",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20091012",
+      "url": "https://archive.org/download/adagio.7z_202102/adagio.zip",
+      "published_at": "2009-10-12",
+      "size": 6601741,
+      "sha256": "5e57c92fe2efc6ae7055b7422abc9133a60ee1e4a18c6dcbd6a872d0d3b94fd7",
+      "eboot_md5": "0247e2dafc37f6947b3812fa30cd3f06"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/adagio.7z_202102/ADAG00613_00000.jpg"
+    ],
+    "icon": "icons/adagio.png"
+  }
+}

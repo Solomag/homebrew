@@ -1,0 +1,26 @@
+{
+  "name": "The Chronicles of Dragon and Weed",
+  "id": "the_chronicles_of_dragon_and_weed",
+  "summary": "2D shooter game for PSP.",
+  "author": "Makioto, Axelthers",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081016",
+      "url": "https://archive.org/download/da-w-bgo-demo.-7z/DaW-BGO%20demo.zip",
+      "published_at": "2008-10-16",
+      "size": 5709657,
+      "sha256": "9e1740588e672830054e369b385d4bd43af1ebad2d2a83da6a9f9cdada7bf10e",
+      "eboot_md5": "964435fa9637617fc42718b75f717baf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/da-w-bgo-demo.-7z/20210623205952.png"
+    ],
+    "icon": "icons/the_chronicles_of_dragon_and_weed.png"
+  }
+}

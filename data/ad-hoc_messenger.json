@@ -1,0 +1,28 @@
+{
+  "name": "Ad-hoc Messenger",
+  "id": "ad-hoc_messenger",
+  "summary": "App to exchange messages over the ad-hoc network.",
+  "author": "F@T3oYCG",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080417",
+      "url": "https://archive.org/download/adhoc-messenger.7z/adhoc-messenger.zip",
+      "published_at": "2008-04-17",
+      "size": 895098,
+      "sha256": "cd9108b16200d14c5b5340cbd215818c53c0fab89f593860555f43e6c5a85eae",
+      "eboot_md5": "afb2d449fc056c02f5107b2d94bb75df"
+    }
+  ],
+  "tags": [
+    "ad-hoc support"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/adhoc-messenger.7z/pic_0001.jpg"
+    ],
+    "icon": "icons/ad-hoc_messenger.png"
+  }
+}

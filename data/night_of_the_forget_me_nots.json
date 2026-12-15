@@ -1,0 +1,28 @@
+{
+  "name": "Night Of The Forget Me Nots",
+  "id": "night_of_the_forget_me_nots",
+  "summary": "Makoto is on her way to the drama club\u2019s spring retreat when she gets lost in the woods, so she\u2019s pretty glad to meet up with another lost kid. Taking him under her wing, she heads for the old school where the retreat is going to take place, blissfully unaware of what lies in wait... [From Eien Ni Hen ]",
+  "author": "Jewel Box",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060819",
+      "url": "https://archive.org/download/night-of-the-forget-me-nots.-7z/night%20of%20the%20forget-me-nots.zip",
+      "published_at": "2006-08-19",
+      "size": 4685352,
+      "sha256": "eff5eebf0079446866580e5336b90247a6fd23e6580739ac9d01eb0a3c40b2aa",
+      "eboot_md5": "f4e265beaf2b6e6d9648ced2a8b5d89e"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/night-of-the-forget-me-nots.-7z/NIGH02567_00000.jpg"
+    ],
+    "icon": "icons/night_of_the_forget_me_nots.png"
+  }
+}

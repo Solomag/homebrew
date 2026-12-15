@@ -1,0 +1,26 @@
+{
+  "name": "Christmas Pac-Man",
+  "id": "christmas_pac-man",
+  "summary": "Simple Christmas-themed Pac-Man clone.",
+  "author": "Luke Spalding",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071016",
+      "url": "https://archive.org/download/christmas-pacman.-7z/ChristmasPACMAN.zip",
+      "published_at": "2007-10-16",
+      "size": 615986,
+      "sha256": "a373a388e827b24b2d0a791e96e5a5e70ada7a702ae248ac73a9b21b33a4cf11",
+      "eboot_md5": "2a28c25d38fe3b7e11bbcab08f3b88cf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/christmas-pacman.-7z/CHRI01374_00001.png"
+    ],
+    "icon": "icons/christmas_pac-man.png"
+  }
+}

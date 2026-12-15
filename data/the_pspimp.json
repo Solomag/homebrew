@@ -1,0 +1,26 @@
+{
+  "name": "The PSPIMP",
+  "id": "the_pspimp",
+  "summary": "PSP Image Manipulation Program. A utility to create, draw and edit images.",
+  "author": "Psgarsenal",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20121118",
+      "url": "https://archive.org/download/the-pspimp.-7z/The%20PSPIMP.zip",
+      "published_at": "2012-11-18",
+      "size": 1118386,
+      "sha256": "466e8702209f1bf348a1f25b60d4c4829d9316e762640866b189324872577239",
+      "eboot_md5": "4316038d1decafc79c08bdc70b22909b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-pspimp.-7z/THE%2000794_00000.png"
+    ],
+    "icon": "icons/the_pspimp.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Navesound",
+  "id": "navesound",
+  "summary": "Arcade game where you dodge and shoot falling fragments. Catching red pieces restores health, green pieces grant ammo, and blue pieces are hazardous. Survive across 5 levels by managing your anti-radioactive ammo reserves.",
+  "author": "Kiketoreador",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090830",
+      "url": "https://archive.org/download/navesound.-7z/Navesound.zip",
+      "published_at": "2009-08-30",
+      "size": 6834892,
+      "sha256": "557b705f640f88d64b4648c44d32b5e346cabdbcb55522b97101bc790d08096b",
+      "eboot_md5": "5c23c270fcc272b770bc93743e3f22d2"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/navesound.-7z/NAVE00947_00000.jpg"
+    ],
+    "icon": "icons/navesound.png"
+  }
+}

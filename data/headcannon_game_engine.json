@@ -1,0 +1,26 @@
+{
+  "name": "Headcannon Game Engine",
+  "id": "headcannon_game_engine",
+  "summary": "Multiplatform homebrew game engine.",
+  "author": "Stealth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20140616",
+      "url": "https://archive.org/download/hcgepsp.-7z/HCGEpsp.zip",
+      "published_at": "2014-06-16",
+      "size": 716709,
+      "sha256": "7ef53f37b5b85f8e7cf68ce5c5b2739d7b166e4068b36003afcdd4bc67c0e188",
+      "eboot_md5": "5f14050ad36d3e0b4bf6ac7fc5173ea5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hcgepsp.-7z/HCGE00618_00000.jpg"
+    ],
+    "icon": "icons/headcannon_game_engine.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Balloon Pop Challenge",
+  "id": "balloon_pop_challenge",
+  "summary": "Homebrew game for PSP.",
+  "author": "Luke Ryan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070514",
+      "url": "https://archive.org/download/balloon-pop-challenge.-7z/BalloonPopChallenge.zip",
+      "published_at": "2007-05-14",
+      "size": 866753,
+      "sha256": "50756f3fcd8ac0b8887db315202b95fb4398df109f7237be3d69b49bd4fc6a96",
+      "eboot_md5": "d4c9a51db7fa440ac1f0279ab9ea3bd9"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/balloon-pop-challenge.-7z/BALL01913_00001.jpg"
+    ],
+    "icon": "icons/balloon_pop_challenge.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Jennifer",
+  "id": "jennifer",
+  "summary": "Horror-themed beat 'em up game for PSP.",
+  "author": "MasterDerico",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100831",
+      "url": "https://archive.org/download/30671-jennifer-psp.-7z/30671-Jennifer_PSP.zip",
+      "published_at": "2010-08-31",
+      "size": 254557997,
+      "sha256": "bd06b424b14ff9956673d3aa896856c23c763931642b7e425859f430dfce6769",
+      "eboot_md5": "13e2210af0b105c8c1559f63cecbca6a"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/30671-jennifer-psp.-7z/306701457_00000.jpg"
+    ],
+    "icon": "icons/jennifer.png"
+  }
+}

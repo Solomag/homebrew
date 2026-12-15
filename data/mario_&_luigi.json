@@ -1,0 +1,28 @@
+{
+  "name": "Mario & Luigi",
+  "id": "mario_&_luigi",
+  "summary": "DOSBox repack of the 1994 PC fan game.",
+  "author": "Wiering Software",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080302",
+      "url": "https://archive.org/download/mario.-7z/Mario.zip",
+      "published_at": "2008-03-02",
+      "size": 807336,
+      "sha256": "c20cf2d150af388e177f05eb523007ee10c29d794b9ecedd50926554698b273b",
+      "eboot_md5": "ce459dec84c3483850d0dd177ae3ffd9"
+    }
+  ],
+  "tags": [
+    "dosbox"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mario.-7z/MARI00504_00000.jpg"
+    ],
+    "icon": "icons/mario_&_luigi.png"
+  }
+}

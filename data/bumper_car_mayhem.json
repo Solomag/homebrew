@@ -1,0 +1,28 @@
+{
+  "name": "Bumper Car Mayhem",
+  "id": "bumper_car_mayhem",
+  "summary": "Homebrew game for PSP.",
+  "author": "Fuzzie 360",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070319",
+      "url": "https://archive.org/download/bumper.7z/bumper.zip",
+      "published_at": "2007-03-19",
+      "size": 1603548,
+      "sha256": "0747c2a651bf1fa86f1310bbd20a02b953e88184c03cb1ddf339a0a9ae3574a4",
+      "eboot_md5": "ffa6e18be3f2c8e8594b84fc7c7b8c5f"
+    }
+  ],
+  "tags": [
+    "NEO Spring Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bumper.7z/BUMP00651_00000.jpg"
+    ],
+    "icon": "icons/bumper_car_mayhem.png"
+  }
+}

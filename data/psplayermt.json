@@ -1,0 +1,26 @@
+{
+  "name": "PSPlayerMT",
+  "id": "psplayermt",
+  "summary": "FFMPEG-based media player for the PSP capable of playing a wide variety of video and audio formats, such as AVI, MKV, MP4, and MP3, at full 480x272 resolution. It overclocks the PSP to 333MHz and utilizes VFPU optimizations and custom buffering to handle high-bitrate playback.",
+  "author": "kkman (nugi2222)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060411",
+      "url": "https://archive.org/download/psplayer-mt-for-psp.-7z/PSPlayerMT-20060411.zip",
+      "published_at": "2006-04-11",
+      "size": 2372085,
+      "sha256": "306653f1a7c6d96705258effdab05d53e0e2a2ad75834e10ac04b3e89a83f4a4",
+      "eboot_md5": "677c00b60727aff0477b081e0265c8e6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psplayer-mt-for-psp.-7z/PSPL01673_00001.jpg"
+    ],
+    "icon": "icons/psplayermt.png"
+  }
+}

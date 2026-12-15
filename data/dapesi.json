@@ -1,0 +1,28 @@
+{
+  "name": "DAPESi",
+  "id": "dapesi",
+  "summary": "Paint-like app for PSP.",
+  "author": "Shaolan, Elesthor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090321",
+      "url": "https://archive.org/download/dapesi.-7z/Old%20Versions/DAPES.zip",
+      "published_at": "2009-03-21",
+      "size": 2143267,
+      "sha256": "a291d932555772b6ecfa1c76f6ec64dfbd037b80aa988c0681be08c589f16dad",
+      "eboot_md5": "ccc517cf0e54e28813be0f34f4c0946e"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dapesi.-7z/DAPE00470_00000.jpg"
+    ],
+    "icon": "icons/dapesi.png"
+  }
+}

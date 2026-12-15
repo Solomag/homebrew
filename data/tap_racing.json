@@ -1,0 +1,26 @@
+{
+  "name": "Tap Racing",
+  "id": "tap_racing",
+  "summary": "Button-pressing game.",
+  "author": "Sandroron",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140101",
+      "url": "https://archive.org/download/tap-racing.-7z/Tap%20Racing.zip",
+      "published_at": "2014-01-01",
+      "size": 3947482,
+      "sha256": "c252e51d5d74879aa9239eecaec8da5e47405cc47abc751b49e1a0a966238bc6",
+      "eboot_md5": "a9fab33549bfd0dad7d8fdf223351e87"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tap-racing.-7z/TAP%2000921_00000.jpg"
+    ],
+    "icon": "icons/tap_racing.png"
+  }
+}

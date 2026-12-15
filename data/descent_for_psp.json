@@ -1,0 +1,28 @@
+{
+  "name": "Descent for PSP",
+  "id": "descent_for_psp",
+  "summary": "Port of Parallax Software's Descent to PSP. Files from the original game are required, and are not included in this release.",
+  "author": "magiK",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060429",
+      "url": "https://archive.org/download/descent-psp.-7z/Descent.zip",
+      "published_at": "2006-04-29",
+      "size": 1354518,
+      "sha256": "c04b063b969b5c7ae10750290d77d9a7f3bcb49111afdc107a105c7d3dc498c3",
+      "eboot_md5": "f293ea5034efb063d1d5a142eee25e0d"
+    }
+  ],
+  "tags": [
+    "game data required"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/descent-psp.-7z/DESC00710_00002.png"
+    ],
+    "icon": "icons/descent_for_psp.png"
+  }
+}

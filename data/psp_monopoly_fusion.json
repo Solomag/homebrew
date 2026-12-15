@@ -1,0 +1,26 @@
+{
+  "name": "PSP Monopoly Fusion",
+  "id": "psp_monopoly_fusion",
+  "summary": "Homebrew game for PSP.",
+  "author": "Bumuckl",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070827",
+      "url": "https://archive.org/download/psp_monopoly_fusion_ger.7z/psp_monopoly_fusion_ger.zip",
+      "published_at": "2007-08-27",
+      "size": 5286327,
+      "sha256": "fac9bb0019e52e4fd73c86ad2ac85ade7168a915e942d6d0320cf69cb3a9336e",
+      "eboot_md5": "27aff23c364e5ed57dfd874bdd46d82c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp_monopoly_fusion_ger.7z/PSP_02495_00001.jpg"
+    ],
+    "icon": "icons/psp_monopoly_fusion.png"
+  }
+}

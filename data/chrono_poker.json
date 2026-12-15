@@ -1,0 +1,26 @@
+{
+  "name": "Chrono Poker",
+  "id": "chrono_poker",
+  "summary": "Timer app for playing poker.",
+  "author": "St christophe production",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/chrono-poker.-7z/chrono%20poker.zip",
+      "published_at": "2008-01-01",
+      "size": 3073409,
+      "sha256": "3283bf1884194b59cd560785616e7e046d9530ad5025360547b6e8b4513c7909",
+      "eboot_md5": "6822193ef01ba299559f10d460223264"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/chrono-poker.-7z/CHRO01226_00000.jpg"
+    ],
+    "icon": "icons/chrono_poker.png"
+  }
+}

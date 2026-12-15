@@ -1,0 +1,28 @@
+{
+  "name": "PeriodicPSP",
+  "id": "periodicpsp",
+  "summary": "Periodic table app for PSP.",
+  "author": "James",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/periodicpsp.7z/periodicpsp.zip",
+      "published_at": "2009-01-01",
+      "size": 1769411,
+      "sha256": "67832fe23e0ee743f2a4d43a996d12cb9584d41c28359e0eb74c53e8a5eeb908",
+      "eboot_md5": "4141aa92e7d689e164a32da56ea98198"
+    }
+  ],
+  "tags": [
+    "NEO 2009 Summer Compo"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/periodicpsp.7z/PERI01186_00001.jpg"
+    ],
+    "icon": "icons/periodicpsp.png"
+  }
+}

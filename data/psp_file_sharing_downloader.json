@@ -1,0 +1,28 @@
+{
+  "name": "PSP File Sharing Downloader",
+  "id": "psp_file_sharing_downloader",
+  "summary": "Downloader app for long-defunct websites, like Rapidshare.",
+  "author": "Ruj",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080910",
+      "url": "https://archive.org/download/pspfsdita.-7z/PSPFSDita.zip",
+      "published_at": "2008-09-10",
+      "size": 672633,
+      "sha256": "a20bbe1c722fc21ddc0beb54576cfd6fdbce107c7a71142ca0723acd1bc3b9c6",
+      "eboot_md5": "abf9901d8204f11558a32f17fa0e6728"
+    }
+  ],
+  "tags": [
+    "PSPUpdates Summer Homebrew Contest (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspfsdita.-7z/20210613203159.png"
+    ],
+    "icon": "icons/psp_file_sharing_downloader.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Megaman - Net Navi.exe",
+  "id": "megaman_-_net_navi.exe",
+  "summary": "Fan game for PSP.",
+  "author": "double-B",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111227",
+      "url": "https://archive.org/download/megaman-net-navi.exe.-7z/Megaman%20-%20NetNavi.exe.zip",
+      "published_at": "2011-12-27",
+      "size": 2741953,
+      "sha256": "64643ad0b9a148dfd2e9bdf36ff92b6bf7484c94b88731916d7cd6aedfcaac3d",
+      "eboot_md5": "7949acf19424ec6e3e046624b19a71e4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/megaman-net-navi.exe.-7z/MEGA01864_00000.jpg"
+    ],
+    "icon": "icons/megaman_-_net_navi.exe.png"
+  }
+}

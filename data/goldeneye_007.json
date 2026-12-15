@@ -1,0 +1,26 @@
+{
+  "name": "GoldenEye 007",
+  "id": "goldeneye_007",
+  "summary": "GoldenEye mod for DoomPSP.",
+  "author": "michalt441",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080302",
+      "url": "https://archive.org/download/goldeneye.-7z/Goldeneye.zip",
+      "published_at": "2008-03-02",
+      "size": 6340397,
+      "sha256": "602f4b79aaa51b55713b1600fb25ea394144bdddadf7ab40dead162689a5d013",
+      "eboot_md5": "9c384f4f99a88ef84283e813e50013ba"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/goldeneye.-7z/EBOO00649_00001.jpg"
+    ],
+    "icon": "icons/goldeneye_007.png"
+  }
+}

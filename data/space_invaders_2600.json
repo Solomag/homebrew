@@ -1,0 +1,28 @@
+{
+  "name": "Space Invaders 2600",
+  "id": "space_invaders_2600",
+  "summary": "Homebrew game for PSP.",
+  "author": "Bastian Pflieger",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061215",
+      "url": "https://archive.org/download/si2600_final.7z/si2600_final.zip",
+      "published_at": "2006-12-15",
+      "size": 1521948,
+      "sha256": "74ef38743a45f97da5f28ff597e6d28e97449677443b44b9e429148b3a6a4b68",
+      "eboot_md5": "8628853da17ed76a9c556f49dc3a20ae"
+    }
+  ],
+  "tags": [
+    "PSPSource.de LUA Coding Competition 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/si2600_final.7z/SI2600420_00000.jpg"
+    ],
+    "icon": "icons/space_invaders_2600.png"
+  }
+}

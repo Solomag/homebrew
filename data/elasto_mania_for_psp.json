@@ -1,0 +1,26 @@
+{
+  "name": "Elasto Mania for PSP",
+  "id": "elasto_mania_for_psp",
+  "summary": "Port of Elasto Mania (2000), based on the official open-source release. Includes the shareware version of the game.",
+  "author": "bosshunter",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20261020",
+      "url": "https://archive.org/download/elasto-mania-for-psp/elma-psp.zip",
+      "published_at": "2026-10-20",
+      "size": 1426011,
+      "sha256": "9747243eda576a15425def7a3be65f39c8ba363ee8319b0b78d1d9c8810ec8f1",
+      "eboot_md5": "792fa2e459294580cecc426dbe0eae15"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/elasto-mania-for-psp/ELMA00799_00000.png"
+    ],
+    "icon": "icons/elasto_mania_for_psp.png"
+  }
+}

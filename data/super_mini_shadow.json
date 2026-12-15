@@ -1,0 +1,26 @@
+{
+  "name": "Super Mini Shadow",
+  "id": "super_mini_shadow",
+  "summary": "Super Mini Mario mod.",
+  "author": "Maxime",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060331",
+      "url": "https://archive.org/download/smm.-7z_202103/SMM.zip",
+      "published_at": "2006-03-31",
+      "size": 1788753,
+      "sha256": "8aac7518ffbf33612759eca80a6874c1a13039634825c3700752be1a66af0886",
+      "eboot_md5": "ba2d2406348d01131b7b44523db87ea4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smm.-7z_202103/SMMH00237_00000.jpg"
+    ],
+    "icon": "icons/super_mini_shadow.png"
+  }
+}

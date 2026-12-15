@@ -1,0 +1,26 @@
+{
+  "name": "Portable Wario Ware",
+  "id": "portable_wario_ware",
+  "summary": "Fan game for PSP.",
+  "author": "All Team",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/wario-ware.-7z/Wario%20ware.zip",
+      "published_at": "2009-01-01",
+      "size": 7114971,
+      "sha256": "ea8bc3071d7bba99744112ec2e310d74536ab82b8298884fb249ef85fb5d0106",
+      "eboot_md5": "cccf1d2edb38078d57c69fb195526862"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wario-ware.-7z/WARI00977_00001.png"
+    ],
+    "icon": "icons/portable_wario_ware.png"
+  }
+}

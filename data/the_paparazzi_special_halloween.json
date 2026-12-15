@@ -1,0 +1,26 @@
+{
+  "name": "The Paparazzi: Special Halloween",
+  "id": "the_paparazzi_special_halloween",
+  "summary": "Homebrew game for PSP.",
+  "author": "Nicovideo, Cloos",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071031",
+      "url": "https://archive.org/download/the-paparazzi-special-halloween.-7z/The_Paparazzi_Special_Halloween.zip",
+      "published_at": "2007-10-31",
+      "size": 1922748,
+      "sha256": "a0f4211b8b23dfbbbfc4e2bdc1aaa33d6023cdf7203db33ba1fcedddabb2cf83",
+      "eboot_md5": "76af9750c203719c077ec5a0e949c772"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-paparazzi-special-halloween.-7z/THE_03152_00001.png"
+    ],
+    "icon": "icons/the_paparazzi_special_halloween.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "DivX Player",
+  "id": "divx_player",
+  "summary": "Video player app for PSP.",
+  "author": "Tim2001",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110508",
+      "url": "https://archive.org/download/div-x-fw-1.5-tim-2001.7z/Div-X%20FW1.5%2B%20Tim2001.zip",
+      "published_at": "2011-05-08",
+      "size": 2071817,
+      "sha256": "b55e62842d5ec48670b406bbc8a8aff923d3a0e6bf3ebf4256c12e678453ab61",
+      "eboot_md5": "e55d38d5b962eaa6b9de3ba7530ecc61"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/div-x-fw-1.5-tim-2001.7z/DIV-01329_00000.jpg"
+    ],
+    "icon": "icons/divx_player.png"
+  }
+}

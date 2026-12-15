@@ -1,0 +1,28 @@
+{
+  "name": "Dragons of Rage EX",
+  "id": "dragons_of_rage_ex",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "Nick Pizanias, Kingherb",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090904",
+      "url": "https://archive.org/download/dragons-of-rage-ex.-7z/Dragons%20of%20Rage%20EX.zip",
+      "published_at": "2009-09-04",
+      "size": 56579600,
+      "sha256": "96a5ca1ee1f19546fe2ee0b6f18596271575b4b06064fa767d445b7ecf2f84fa",
+      "eboot_md5": "6b295f926f465c27c2aedae9e331cd91"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dragons-of-rage-ex.-7z/OPEN00629_00001.jpg"
+    ],
+    "icon": "icons/dragons_of_rage_ex.png"
+  }
+}

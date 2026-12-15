@@ -1,0 +1,26 @@
+{
+  "name": "Hustlaz Shell Music Player",
+  "id": "hustlaz_shell_music_player",
+  "summary": "Homebrew app for PSP.",
+  "author": "2.6CRACKED!, Rikardo_92, PSP-KID",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070120",
+      "url": "https://archive.org/download/hustlaz-shell-music.-7z/HustlazShellMusic.zip",
+      "published_at": "2007-01-20",
+      "size": 827125,
+      "sha256": "0cb529bf1ac396d25cfbf05a005f9c0c135d13fe3d780156559dd468e29279e0",
+      "eboot_md5": "b96f7535fefbaf748d1fb861b994fa30"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hustlaz-shell-music.-7z/20210627171827.png"
+    ],
+    "icon": "icons/hustlaz_shell_music_player.png"
+  }
+}

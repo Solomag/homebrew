@@ -1,0 +1,26 @@
+{
+  "name": "The Cheap Game Show Block",
+  "id": "the_cheap_game_show_block",
+  "summary": "Version of Breakout for PSP.",
+  "author": "\u3075\u307f\u3075\u307f\u30ad\u30c3\u30af (FumiFumiKICK)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061014",
+      "url": "https://archive.org/download/tcgs_block_psp_bin_061014.7z/tcgs_block_psp_bin_061014.zip",
+      "published_at": "2006-10-14",
+      "size": 5747698,
+      "sha256": "96d598a2a86b012f43d94bc3bd56399232c89b289907b74312a565eb8db5fe2c",
+      "eboot_md5": "d49deeab54e925086aaf71382f80a4a8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tcgs_block_psp_bin_061014.7z/TCGS02288_00000.png"
+    ],
+    "icon": "icons/the_cheap_game_show_block.png"
+  }
+}

@@ -54,8 +54,7 @@ def create_doc_list_from_data(data: dict):
     date = doc_dict["date"]
     if not doc_dict.get("version"):
       print(f"Could not get version for {title}")
-      version = date.split("T")[0].replace('-', '')
-      continue
+      doc_dict["version"] = date.split("T")[0].replace('-', '')
     version = doc_dict["version"]
 
     docs.append(

@@ -1,0 +1,26 @@
+{
+  "name": "Le portail de la fin: La Mati\u00e8re",
+  "id": "le_portail_de_la_fin_la_mati\u00e8re",
+  "summary": "Second episode in the 'Dimension X' series.",
+  "author": "Mcidclan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/dxmatter-fev2021.7z/dxmatter-fev2021.zip",
+      "published_at": "2008-01-01",
+      "size": 175034,
+      "sha256": "fc747a85d65e533d5d11485f6dc0fd2b2a4e5260dd5feb516d079f57fb0233ce",
+      "eboot_md5": "5614872f91523a49d57399bcec2edcd2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dxmatter-fev2021.7z/pic_0002.png"
+    ],
+    "icon": "icons/le_portail_de_la_fin_la_mati\u00e8re.png"
+  }
+}

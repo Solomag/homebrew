@@ -1,0 +1,26 @@
+{
+  "name": "Space Combat",
+  "id": "space_combat",
+  "summary": "2D shooter for PSP.",
+  "author": "Jairo David",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120531",
+      "url": "https://archive.org/download/space-combat.-7z/Space%20Combat.zip",
+      "published_at": "2012-05-31",
+      "size": 5229762,
+      "sha256": "580c196888e13d8f8f4e81f3893a12d925284837749dd13929ca81dce22dced3",
+      "eboot_md5": "0fa2d721cd56ee16ee6d80b98ef03345"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/space-combat.-7z/SPAC01122_00002.png"
+    ],
+    "icon": "icons/space_combat.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Stickman Jump",
+  "id": "stickman_jump",
+  "summary": "Homebrew game for PSP.",
+  "author": "Team Zenyth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130103",
+      "url": "https://archive.org/download/stickman-jump.-7z/Stickman%20Jump.zip",
+      "published_at": "2013-01-03",
+      "size": 2912979,
+      "sha256": "1400df761c2b022db5a2f52de7abce9f465d149c52dab78622966a73b2221c3b",
+      "eboot_md5": "98828b17aea783c7d7823e13c765c760"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/stickman-jump.-7z/STIC01270_00002.png"
+    ],
+    "icon": "icons/stickman_jump.png"
+  }
+}

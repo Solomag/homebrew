@@ -1,0 +1,26 @@
+{
+  "name": "VortexPSP",
+  "id": "vortexpsp",
+  "summary": "Top-down space game where you pilot a ship with inertia-based controls to retrieve rescue pods and return them to a teleport before time runs out. Features randomized levelpacks and Amiga-style module music.",
+  "author": "Mach One",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060213",
+      "url": "https://archive.org/download/vortexpsp.7z/vortexpsp_fw20.zip",
+      "published_at": "2006-02-13",
+      "size": 576071,
+      "sha256": "565c5ab188f74d35a769a5033afce85237acc93da66f2e858b142114c2d4500f",
+      "eboot_md5": "5fba0c23456f7d6947e37b5f0a8b82b4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vortexpsp.7z/VORT01433_00001.png"
+    ],
+    "icon": "icons/vortexpsp.png"
+  }
+}

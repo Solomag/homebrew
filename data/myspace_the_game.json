@@ -1,0 +1,26 @@
+{
+  "name": "Myspace: The Game",
+  "id": "myspace_the_game",
+  "summary": "Homebrew game for PSP.",
+  "author": "JEMdev",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070604",
+      "url": "https://archive.org/download/myspace-thegame.-7z/Myspace-%20THEGAME%21%21%21.zip",
+      "published_at": "2007-06-04",
+      "size": 1777289,
+      "sha256": "730982c3939eca9b9d2a3de6a90be029d47a50f0de0f0a3617ff528348d10eae",
+      "eboot_md5": "e531733abd1dacc9589840cf163a61c1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/myspace-thegame.-7z/MYSP01405_00002.png"
+    ],
+    "icon": "icons/myspace_the_game.png"
+  }
+}

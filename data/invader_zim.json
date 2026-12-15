@@ -1,0 +1,26 @@
+{
+  "name": "Invader Zim",
+  "id": "invader_zim",
+  "summary": "Homebrew game for PSP.",
+  "author": "Shockzone Games",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080126",
+      "url": "https://archive.org/download/invader-zim.-7z/Invader_Zim.zip",
+      "published_at": "2008-01-26",
+      "size": 3947167,
+      "sha256": "36331e75be06df11f98a999e8de7f954501736e30e661a0490713e1393fa1b48",
+      "eboot_md5": "26407f4a0063b8dbb07f9567b6b6ae89"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/invader-zim.-7z/INVA01112_00001.png"
+    ],
+    "icon": "icons/invader_zim.png"
+  }
+}

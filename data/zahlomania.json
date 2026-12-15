@@ -1,0 +1,26 @@
+{
+  "name": "ZahloMania",
+  "id": "zahlomania",
+  "summary": "Numerology app for PSP.",
+  "author": "justforfunny",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20100730",
+      "url": "https://archive.org/download/zahlo-mania.-7z/ZahloMania.zip",
+      "published_at": "2010-07-30",
+      "size": 1056458,
+      "sha256": "89be8feb24b301921c6057bd7581797e15ee2b08d493d0320aaa22330d79cc90",
+      "eboot_md5": "07f32a911b2dbfdfd4d7a3dc0084be05"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/zahlo-mania.-7z/ZAHL00996_00001.jpg"
+    ],
+    "icon": "icons/zahlomania.png"
+  }
+}

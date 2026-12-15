@@ -1,0 +1,26 @@
+{
+  "name": "Mp3 Player",
+  "id": "mp3_player",
+  "summary": "Homebrew app for PSP.",
+  "author": "Distrex",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060628",
+      "url": "https://archive.org/download/mp3.7z_202107/mp3.zip",
+      "published_at": "2006-06-28",
+      "size": 551900,
+      "sha256": "a0cb6058a924f0201474ed6a9b5b5faffbcde3d0043f4933a17dc46a874292c8",
+      "eboot_md5": "7b5927f93b0224f79adb56082c1c5143"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mp3.7z_202107/MP3H00272_00000.png"
+    ],
+    "icon": "icons/mp3_player.png"
+  }
+}

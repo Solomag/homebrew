@@ -1,0 +1,26 @@
+{
+  "name": "NetConfigBackup",
+  "id": "netconfigbackup",
+  "summary": "Utility that backs up and restores PSP network configurations to a text file on the memory stick.",
+  "author": "Noobz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20061213",
+      "url": "https://archive.org/download/netc-01491-00000/NetConfigBackup.zip",
+      "published_at": "2006-12-13",
+      "size": 60392,
+      "sha256": "3ba9925a44d2d5c815f021fdeec9da8f63955b88f4d7a089690c540dc6c261b7",
+      "eboot_md5": "01fac032877af10319b8cad13d43f20e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/netc-01491-00000/NETC01491_00000.jpg"
+    ],
+    "icon": "icons/netconfigbackup.png"
+  }
+}

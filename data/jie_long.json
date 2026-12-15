@@ -1,0 +1,26 @@
+{
+  "name": "Jie Long",
+  "id": "jie_long",
+  "summary": "Chinese-language card game for PSP.",
+  "author": "Viva",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090529",
+      "url": "https://archive.org/download/jie-long.-7z/JieLong.zip",
+      "published_at": "2009-05-29",
+      "size": 1288476,
+      "sha256": "34e788f2e228d88ff41899f83b6c70ee7102cdc5d7caa4f466f7295ce0203c8c",
+      "eboot_md5": "947234e34d8eb36952afaf2612edbf47"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jie-long.-7z/JIEL00680_00000.jpg"
+    ],
+    "icon": "icons/jie_long.png"
+  }
+}

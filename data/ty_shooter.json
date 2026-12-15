@@ -1,0 +1,26 @@
+{
+  "name": "Ty Shooter",
+  "id": "ty_shooter",
+  "summary": "Homebrew game for PSP.",
+  "author": "Tychom",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20050516",
+      "url": "https://archive.org/download/eboo-00649-00000_202102/TYSHOOTER.zip",
+      "published_at": "2005-05-16",
+      "size": 71058,
+      "sha256": "30068ac478450599ed5d4b60814ef50d3c3f4471526b30d1ac54d7785d7f58c1",
+      "eboot_md5": "ca0d7f29a18f86f52cf6663bf4702bd7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/eboo-00649-00000_202102/TYSH00721_00001.jpg"
+    ],
+    "icon": "icons/ty_shooter.png"
+  }
+}

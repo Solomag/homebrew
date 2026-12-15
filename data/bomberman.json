@@ -1,0 +1,26 @@
+{
+  "name": "Bomberman",
+  "id": "bomberman",
+  "summary": "Homebrew game for PSP.",
+  "author": "LuMo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051016",
+      "url": "https://archive.org/download/bomberman-beta-by-lumo.-7z/Bomberman_BETA_by_lumo.zip",
+      "published_at": "2005-10-16",
+      "size": 4192403,
+      "sha256": "107951c71aabe190522e078a8cf72b33a4b892d7eefe62488016087512d99ff9",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bomberman-beta-by-lumo.-7z/LUAP01126_00000.jpg"
+    ],
+    "icon": "icons/bomberman.png"
+  }
+}

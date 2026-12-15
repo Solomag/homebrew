@@ -1,0 +1,26 @@
+{
+  "name": "Squares",
+  "id": "squares",
+  "summary": "Homebrew game for PSP.",
+  "author": "Xerpi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120314",
+      "url": "https://archive.org/download/squares.-7z/Squares.zip",
+      "published_at": "2012-03-14",
+      "size": 316054,
+      "sha256": "cdfbcf70cc3634decdbdb89c3c6becff3a301e705953f3f8f102460cd506505d",
+      "eboot_md5": "ba3066f7bc8f42144bded8755df1709d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/squares.-7z/pic_0002.png"
+    ],
+    "icon": "icons/squares.png"
+  }
+}

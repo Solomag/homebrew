@@ -1,0 +1,26 @@
+{
+  "name": "Rock Station",
+  "id": "rock_station",
+  "summary": "Music application for PSP.",
+  "author": "Blade_punk/Xsjado",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20081223",
+      "url": "https://archive.org/download/rock-station.-7z/Rock_Station.zip",
+      "published_at": "2008-12-23",
+      "size": 14136574,
+      "sha256": "e31937583fa88b298932642aba6e91e0042d81f419dba2cadda0c5af0f42c750",
+      "eboot_md5": "703ba16082e729383857078a2e465b59"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rock-station.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/rock_station.png"
+  }
+}

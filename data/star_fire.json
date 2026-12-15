@@ -1,0 +1,26 @@
+{
+  "name": "Star Fire",
+  "id": "star_fire",
+  "summary": "Homebrew game for PSP.",
+  "author": "Led",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070704",
+      "url": "https://archive.org/download/star_fire_demo_OE.7z/star_fire_demo_OE.zip",
+      "published_at": "2007-07-04",
+      "size": 2508821,
+      "sha256": "ea90c267090d9abb3eb2950674425168f2806348fe0751201015c2d5a4dd152b",
+      "eboot_md5": "d38531883088a7aab3d9f943d518c75f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/star_fire_demo_OE.7z/snap.png"
+    ],
+    "icon": "icons/star_fire.png"
+  }
+}

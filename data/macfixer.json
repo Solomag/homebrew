@@ -1,0 +1,26 @@
+{
+  "name": "MacFixer",
+  "id": "macfixer",
+  "summary": "Utility to change the MAC address back to the correct value.",
+  "author": "Noobz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070925",
+      "url": "https://archive.org/download/pic_0001_202102/MacFixer.zip",
+      "published_at": "2007-09-25",
+      "size": 67843,
+      "sha256": "d5875a80876db7f4372a11764b7f67e608c4ba4f6c1e046faae60aa3ef2a0b5b",
+      "eboot_md5": "e1f3ea6fe14aeb6e3a15ba3578604318"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pic_0001_202102/pic_0001.png"
+    ],
+    "icon": "icons/macfixer.png"
+  }
+}

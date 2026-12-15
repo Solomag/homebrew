@@ -1,0 +1,26 @@
+{
+  "name": "2ch\u30d6\u30e9\u30a6\u30b6",
+  "id": "2ch\u30d6\u30e9\u30a6\u30b6",
+  "summary": "2ch browser for PSP.",
+  "author": "44 \u25c6nP3zf2EeqY",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20100906",
+      "url": "https://archive.org/download/2ch_20221009/Old%20Versions/100110.zip",
+      "published_at": "2010-09-06",
+      "size": 789241,
+      "sha256": "e003a8de6cfea118f89fa6eb84fc63e44e4b3a240dfc46eb2bbcc44991c65c43",
+      "eboot_md5": "7dcc5d0e0f59bde54836b0bacc774f59"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/2ch_20221009/EBOO00649_00001.png"
+    ],
+    "icon": "icons/2ch\u30d6\u30e9\u30a6\u30b6.png"
+  }
+}

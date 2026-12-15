@@ -1,0 +1,26 @@
+{
+  "name": "Dizzy",
+  "id": "dizzy",
+  "summary": "Homebrew game for PSP.",
+  "author": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0422\u0440\u0443\u043d\u043e\u0432 (Da-nie)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20211219",
+      "url": "https://archive.org/download/dizzy-psp-game/Dizzy-PSP-Game.zip",
+      "published_at": "2021-12-19",
+      "size": 987517,
+      "sha256": "60a726362c915c327fa83ee87c94b87f195404214cfaf6591fdcee896edd1637",
+      "eboot_md5": "13df9deb822720f7bd195b2f0b93904b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dizzy-psp-game/RESO00840_00003.png"
+    ],
+    "icon": "icons/dizzy.png"
+  }
+}

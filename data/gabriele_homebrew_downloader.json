@@ -1,0 +1,26 @@
+{
+  "name": "Gabriele HomeBrew Downloader",
+  "id": "gabriele_homebrew_downloader",
+  "summary": "Homebrew app for PSP.",
+  "author": "toBsucht",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20130714",
+      "url": "https://archive.org/download/g-hb-d.-7z/Old%20Versions/G-hb-D.zip",
+      "published_at": "2013-07-14",
+      "size": 5153068,
+      "sha256": "dbfd27c7694e55fd3a6ebd7cdcd4921311fb56076d4e8582015b4d4ae8cca362",
+      "eboot_md5": "72b2f900b98d9bb0b00b5e42a7d3697c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/g-hb-d.-7z/G-HB00431_00000.jpg"
+    ],
+    "icon": "icons/gabriele_homebrew_downloader.png"
+  }
+}

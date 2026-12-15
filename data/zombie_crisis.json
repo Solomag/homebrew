@@ -1,0 +1,26 @@
+{
+  "name": "Zombie Crisis",
+  "id": "zombie_crisis",
+  "summary": "Shooter game for PSP.",
+  "author": "Shotspark Studios",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/30321-zcrisis-v-1.7z/30321-ZCrisisV1.zip",
+      "published_at": "2008-01-01",
+      "size": 4886495,
+      "sha256": "48aad8c979ea4eec2a61378d4b240e2b1a12d56891d200bfc1424780373310ab",
+      "eboot_md5": "ae12bd67680384c46c4f732c27eb5d79"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/30321-zcrisis-v-1.7z/ZCRI00711_00000.jpg"
+    ],
+    "icon": "icons/zombie_crisis.png"
+  }
+}

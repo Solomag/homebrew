@@ -1,0 +1,26 @@
+{
+  "name": "FrenchToTuga",
+  "id": "frenchtotuga",
+  "summary": "French-to-Portuguese dictionary app for PSP.",
+  "author": "Portugal508",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110122",
+      "url": "https://archive.org/download/frech-to-tuga.-7z/FrechToTUga.zip",
+      "published_at": "2011-01-22",
+      "size": 7101456,
+      "sha256": "963777105ad96111e88a400e2f65a92bdee27bd34de24b04316a9acbff1a525d",
+      "eboot_md5": "81c2b18ee8a1f04398a9d4c1c5b1eeb0"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/frech-to-tuga.-7z/20210723230257.png"
+    ],
+    "icon": "icons/frenchtotuga.png"
+  }
+}

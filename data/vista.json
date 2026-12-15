@@ -1,0 +1,26 @@
+{
+  "name": "Vista",
+  "id": "vista",
+  "summary": "UI shell for PSP.",
+  "author": "fou2psp",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080621",
+      "url": "https://archive.org/download/vvista.7z/vvista.zip",
+      "published_at": "2008-06-21",
+      "size": 1897467,
+      "sha256": "61400152f002c64228bdd02b1911c3919d7b0279c033d5eab0383ffdd49e2013",
+      "eboot_md5": "5c42e6c8bb66df122e769d52359a98ee"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vvista.7z/VVIS00669_00000.jpg"
+    ],
+    "icon": "icons/vista.png"
+  }
+}

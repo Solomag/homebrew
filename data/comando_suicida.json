@@ -1,0 +1,26 @@
+{
+  "name": "Comando Suicida",
+  "id": "comando_suicida",
+  "summary": "Homebrew game for PSP.",
+  "author": "Eskema",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060630",
+      "url": "https://archive.org/download/comandos-1.5.7z/Comandos_1.5.zip",
+      "published_at": "2006-06-30",
+      "size": 6178446,
+      "sha256": "c49a3b48cdbc34802a58e0cdd88784662217abd63e2dfeb0e73815c4d92e1e7c",
+      "eboot_md5": "e892afb38701d72fb7ecddc21b54361f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/comandos-1.5.7z/COMA01063_00000.jpg"
+    ],
+    "icon": "icons/comando_suicida.png"
+  }
+}

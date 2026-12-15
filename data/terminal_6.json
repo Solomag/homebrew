@@ -1,0 +1,26 @@
+{
+  "name": "Terminal 6",
+  "id": "terminal_6",
+  "summary": "Homebrew game for PSP.",
+  "author": "Blaster's Death, Daminor26",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120303",
+      "url": "https://archive.org/download/terminal-6.7z/Terminal%206.zip",
+      "published_at": "2012-03-03",
+      "size": 12429951,
+      "sha256": "365268e81b01146784ce52565a2a6ee5adf7cac8e4d0bc9ef31ae8917df73175",
+      "eboot_md5": "4ce3ae5eda67ad9c75f53745faf32165"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/terminal-6.7z/pic_0004.png"
+    ],
+    "icon": "icons/terminal_6.png"
+  }
+}

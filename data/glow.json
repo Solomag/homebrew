@@ -1,0 +1,26 @@
+{
+  "name": "Glow",
+  "id": "glow",
+  "summary": "Homebrew game for PSP.",
+  "author": "AndrewYY",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20091129",
+      "url": "https://archive.org/download/glow.-7z/Glow.zip",
+      "published_at": "2009-11-29",
+      "size": 6236630,
+      "sha256": "4ddf0c238b90ae8c9aed3b4c1a361c7927f4ff53184cf49c271543c43857ce8d",
+      "eboot_md5": "b2c3d663a4f908d137490e6c28788a38"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/glow.-7z/GLOW00409_00000.jpg"
+    ],
+    "icon": "icons/glow.png"
+  }
+}

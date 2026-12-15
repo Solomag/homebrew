@@ -1,0 +1,26 @@
+{
+  "name": "N2Dragon Ball",
+  "id": "n2dragon_ball",
+  "summary": "Collection of reskinned Lua games.",
+  "author": "N2, Neo_Ace",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071113",
+      "url": "https://archive.org/download/n-2-dragon.-7z/N2Dragon.zip",
+      "published_at": "2007-11-13",
+      "size": 3462665,
+      "sha256": "87bc59a761c92cce444379e0d95b832e0beb3f29a93dd6a0eedb0c8b50442fc9",
+      "eboot_md5": "7ad13717f231e87f409fa6d6d73439cb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/n-2-dragon.-7z/N2DR00731_00000.jpg"
+    ],
+    "icon": "icons/n2dragon_ball.png"
+  }
+}

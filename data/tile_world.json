@@ -1,0 +1,26 @@
+{
+  "name": "Tile World",
+  "id": "tile_world",
+  "summary": "Homebrew game for PSP.",
+  "author": "thepixelatedpoo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060316",
+      "url": "https://archive.org/download/tworld1.7z/tworld1.zip",
+      "published_at": "2006-03-16",
+      "size": 1298747,
+      "sha256": "d9f68d018b9199a40cc2c40b081c592196c49681ecb8f92894026e27b249e8be",
+      "eboot_md5": "c2544a163363efbbd2a95ca666435072"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tworld1.7z/TWOR00717_00000.png"
+    ],
+    "icon": "icons/tile_world.png"
+  }
+}

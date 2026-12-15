@@ -1,0 +1,26 @@
+{
+  "name": "Newton Voyage",
+  "id": "newton_voyage",
+  "summary": "Homebrew game for PSP.",
+  "author": "Sebastian Mihai",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140101",
+      "url": "https://archive.org/download/newton_1p5_firmware.7z/newton_1p5_firmware.zip",
+      "published_at": "2014-01-01",
+      "size": 103991,
+      "sha256": "9dce22127cf555221878ae9e197fce194ba709a96eeda48c355d7b8b47aa3dbb",
+      "eboot_md5": "1f266c322a725303bee75a71e32b6395"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/newton_1p5_firmware.7z/20211230235749.png"
+    ],
+    "icon": "icons/newton_voyage.png"
+  }
+}

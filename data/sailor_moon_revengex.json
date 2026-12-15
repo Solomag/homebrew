@@ -1,0 +1,26 @@
+{
+  "name": "Sailor Moon RevengeX",
+  "id": "sailor_moon_revengex",
+  "summary": "Homebrew game for PSP.",
+  "author": "Nova32 Animation Studios",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20220120",
+      "url": "https://archive.org/download/SAILORM/SAILORM.zip",
+      "published_at": "2022-01-20",
+      "size": 4904351,
+      "sha256": "bcf17913a80a9c5f299e0c2a46b83983120820dfa9eb2eab1e28ec415666379d",
+      "eboot_md5": "d6c068789e36306fa8e93be42bcc190e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/SAILORM/SAIL00535_00000.png"
+    ],
+    "icon": "icons/sailor_moon_revengex.png"
+  }
+}

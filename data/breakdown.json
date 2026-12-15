@@ -1,0 +1,26 @@
+{
+  "name": "Breakdown",
+  "id": "breakdown",
+  "summary": "Drive a car with no brakes to the end of the level.",
+  "author": "Wouter Wijsman (sharkwouter)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/breakdown_202201/Breakdown.zip",
+      "published_at": "2010-01-01",
+      "size": 890027,
+      "sha256": "f0cc979ec9f88648b0c2b5b0fe3cebee30152dc89bca89cd8514202f2d955e59",
+      "eboot_md5": "5ecf973e7a8a6b705fbd5ed6bf12a19f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/breakdown_202201/BREA00925_00001.png"
+    ],
+    "icon": "icons/breakdown.png"
+  }
+}

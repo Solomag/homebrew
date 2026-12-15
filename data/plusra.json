@@ -1,0 +1,26 @@
+{
+  "name": "Plusra",
+  "id": "plusra",
+  "summary": "Homebrew game for PSP.",
+  "author": "Kcazer",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20091104",
+      "url": "https://archive.org/download/plusra-psp.-7z/PlusraPSP.zip",
+      "published_at": "2009-11-04",
+      "size": 11278160,
+      "sha256": "ed8a8bec67bae777b756cbaaba4bd6b2c2e999322d85e051437e7866d3aaae1c",
+      "eboot_md5": "a126ca65410475ae1df4326fbbaaddd4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/plusra-psp.-7z/PLUS00874_00000.jpg"
+    ],
+    "icon": "icons/plusra.png"
+  }
+}

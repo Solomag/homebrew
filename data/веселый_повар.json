@@ -1,0 +1,26 @@
+{
+  "name": "\u0412\u0435\u0441\u0435\u043b\u044b\u0439 \u043f\u043e\u0432\u0430\u0440",
+  "id": "\u0432\u0435\u0441\u0435\u043b\u044b\u0439_\u043f\u043e\u0432\u0430\u0440",
+  "summary": "Simulator of the handheld digital games once common in the USSR.",
+  "author": "DSN",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100124",
+      "url": "https://archive.org/download/im-04.7z/IM04.zip",
+      "published_at": "2010-01-24",
+      "size": 1456701,
+      "sha256": "143fac7c514a7589d754153ea6783b44b2c1eb218569f1d9365c26edf5715277",
+      "eboot_md5": "252b98e77c5420933ad60ca4c42911ee"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/im-04.7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/\u0432\u0435\u0441\u0435\u043b\u044b\u0439_\u043f\u043e\u0432\u0430\u0440.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Vote Table",
+  "id": "vote_table",
+  "summary": "Utility for drawing vote/ballot results on the PSP.",
+  "author": "Kenny Lindahl (HaxxBlaster)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060731",
+      "url": "https://archive.org/download/vote-tabel.-7z/Vote%20tabel.zip",
+      "published_at": "2006-07-31",
+      "size": 1299910,
+      "sha256": "898d6ca1edde06485d67452f5ee492f4e91474ccfbdd19f96fa656cfc5a6f39c",
+      "eboot_md5": "c4bb779091ce988204e7494fe2d4ee1f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vote-tabel.-7z/VOTE00966_00000.png"
+    ],
+    "icon": "icons/vote_table.png"
+  }
+}

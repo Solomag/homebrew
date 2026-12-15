@@ -1,0 +1,28 @@
+{
+  "name": "Flood of Tears",
+  "id": "flood_of_tears",
+  "summary": "An annoying protagonist, an ordinary school life, a few friends here and there. This is the story of a young man who falls in love willingly, and perhaps of a couple young women who fall in love somewhat less willingly. [From insani ]",
+  "author": "TMS",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060519",
+      "url": "https://archive.org/download/flood-of-tears.-7z/flood-of-tears.zip",
+      "published_at": "2006-05-19",
+      "size": 34154713,
+      "sha256": "27e8d806869083a3b6866c2e3a54b9387f55b8750f4bffa25acc510def0b809f",
+      "eboot_md5": "f529882b86db0759ca1ef17cc0a07310"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/flood-of-tears.-7z/FLOO00968_00000.png"
+    ],
+    "icon": "icons/flood_of_tears.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Super Mini Sonic",
+  "id": "super_mini_sonic",
+  "summary": "Platformer for PSP.",
+  "author": "Maxime",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060325",
+      "url": "https://archive.org/download/smm.-7z/SMM.zip",
+      "published_at": "2006-03-25",
+      "size": 1779557,
+      "sha256": "bd281c2f2c1de744351e2d6ec93e2d6c3f574a8a0bfa5929bbc8a3006320ec7f",
+      "eboot_md5": "82f084634277f471ffcca4e894d12fa4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smm.-7z/pic_1000.png"
+    ],
+    "icon": "icons/super_mini_sonic.png"
+  }
+}

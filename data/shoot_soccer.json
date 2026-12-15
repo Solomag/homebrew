@@ -1,0 +1,26 @@
+{
+  "name": "Shoot Soccer",
+  "id": "shoot_soccer",
+  "summary": "Simple homebrew game of football.",
+  "author": "NauTiluS1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110525",
+      "url": "https://archive.org/download/shoot-soccer.-7z/ShootSoccer.zip",
+      "published_at": "2011-05-25",
+      "size": 1184672,
+      "sha256": "6460d88178f10c7ca0fef5f97526de8fc5e02825c7a4f9b45a0e0c8156ed2f06",
+      "eboot_md5": "cf84e4f78addbc666307069590717890"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/shoot-soccer.-7z/SHOO01132_00002.png"
+    ],
+    "icon": "icons/shoot_soccer.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Rana PX",
+  "id": "rana_px",
+  "summary": "Homebrew game for PSP.",
+  "author": "Sting18",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20101204",
+      "url": "https://archive.org/download/ranapx.7z/ranapx.zip",
+      "published_at": "2010-12-04",
+      "size": 2764380,
+      "sha256": "f3435bf6c3334e1c7bfc96d03aaa3db48df66f44d214dbf3ffb0fa3e8439de84",
+      "eboot_md5": "b2d7b03e9cd57e4dbad6bb91afbfe90f"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ranapx.7z/RANA00650_00000.jpg"
+    ],
+    "icon": "icons/rana_px.png"
+  }
+}

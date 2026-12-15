@@ -1,0 +1,28 @@
+{
+  "name": "The World To Reverse - Flanca",
+  "id": "the_world_to_reverse_-_flanca",
+  "summary": "Hallucinate, the world within: a spite-filled girl, a cruel white room, an unspeakable crime. Flanca, the world without: the boy backstage, the forgotten bouquet, the man in black, the painter. A pair of powerful, uncompromising, and unconventional short stories.",
+  "author": "17",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060819",
+      "url": "https://archive.org/download/the-world-to-reverse-flanca-psp.-7z/the%20world%20to%20reverse%20-%20Flanca%20PSP.zip",
+      "published_at": "2006-08-19",
+      "size": 3406861,
+      "sha256": "55c933d70c503189814ec91008fb5829dcb6d52ff0eba7a4436cf631e85154de",
+      "eboot_md5": "6c744d139a95b2f4277a56bca0c5c650"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-world-to-reverse-flanca-psp.-7z/THE%2002925_00001.png"
+    ],
+    "icon": "icons/the_world_to_reverse_-_flanca.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Bermuda Syndrome",
+  "id": "bermuda_syndrome",
+  "summary": "Port of the 1995 DOS side-scrolling action-adventure game, placing players in the role of a WWII pilot who crash-lands in a strange world of dinosaurs and humans. The pack includes the demo version.",
+  "author": "Denis Televnyy (Deniska)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080509",
+      "url": "https://archive.org/download/bermuda-syndrome.-7z/BermudaSyndrome.zip",
+      "published_at": "2008-05-09",
+      "size": 26061012,
+      "sha256": "6f6a379724c778ce215d38cfe213f7f797f4687658402def737a574314599e66",
+      "eboot_md5": "18ff00f35271c6802d635c3910abd15d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bermuda-syndrome.-7z/BERM01553_00000.jpg"
+    ],
+    "icon": "icons/bermuda_syndrome.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Kill den Bill",
+  "id": "kill_den_bill",
+  "summary": "Homebrew game for PSP.",
+  "author": "Portable-Player",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/kill-den-bill-v-2-bloodmode-rev-c.-7z/Kill%20den%20Bill%20v2%20-%20BLOODMODE%20rev-c%27.zip",
+      "published_at": "2007-01-01",
+      "size": 2879403,
+      "sha256": "d98e517dadf5e78e244af1d8be4790230a9956eb7a4b8120d960ab307082488d",
+      "eboot_md5": "ac714f568cbc1104ac4ed0b36ac55d91"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kill-den-bill-v-2-bloodmode-rev-c.-7z/KILL02676_00001.jpg"
+    ],
+    "icon": "icons/kill_den_bill.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Lode PSP",
+  "id": "lode_psp",
+  "summary": "Homebrew game for PSP.",
+  "author": "N.I",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070102",
+      "url": "https://archive.org/download/lode_20221109/Lode.zip",
+      "published_at": "2007-01-02",
+      "size": 115141,
+      "sha256": "a29d193e8114866f6ab679b7247740652a7720775ae5b152e36468d88d24ac5f",
+      "eboot_md5": "b997a8959fcacd2efda5d495e27cd5d4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lode_20221109/20110101001747.png"
+    ],
+    "icon": "icons/lode_psp.png"
+  }
+}

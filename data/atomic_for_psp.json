@@ -1,0 +1,26 @@
+{
+  "name": "Atomic for PSP",
+  "id": "atomic_for_psp",
+  "summary": "PSP version of the open source game, WAtomic. All the assets of the PSP port were lost to link rot, and had to be converted anew from the originals.",
+  "author": "SiGi, Frank Bu\u00df (Shine)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051204",
+      "url": "https://archive.org/download/atomic-for-psp/atomic.zip",
+      "published_at": "2005-12-04",
+      "size": 662455,
+      "sha256": "8526f5c7bb9a19abdaaec63b50bf83bdb3f967473ef1ec56cfb07cbe560a78ab",
+      "eboot_md5": "1be72ff9316085c1959f7ede11a4c14e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/atomic-for-psp/ATOM00637_00002.png"
+    ],
+    "icon": "icons/atomic_for_psp.png"
+  }
+}

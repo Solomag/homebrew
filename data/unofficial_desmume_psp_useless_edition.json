@@ -1,0 +1,26 @@
+{
+  "name": "Unofficial DeSmuME PSP Useless Edition",
+  "id": "unofficial_desmume_psp_useless_edition",
+  "summary": "Nintendo DS emulator for PSP.",
+  "author": "Sektor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20070813",
+      "url": "https://archive.org/download/de-smu-me-psp-useless-edition.-7z/DeSmuME_PSP_Useless_Edition.zip",
+      "published_at": "2007-08-13",
+      "size": 1263645,
+      "sha256": "64019da964b818590596973c6c658a19704e74664fce1cee65b413fcc46d640b",
+      "eboot_md5": "a6fdd2ba442382d649b1ac8d9997bb0c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/de-smu-me-psp-useless-edition.-7z/DESM02608_00000.png"
+    ],
+    "icon": "icons/unofficial_desmume_psp_useless_edition.png"
+  }
+}

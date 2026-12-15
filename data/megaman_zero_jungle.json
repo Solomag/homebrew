@@ -1,0 +1,26 @@
+{
+  "name": "Megaman Zero: Jungle",
+  "id": "megaman_zero_jungle",
+  "summary": "Fan game for PSP.",
+  "author": "NauTiluS1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110608",
+      "url": "https://archive.org/download/megaman.-7z/Megaman.zip",
+      "published_at": "2011-06-08",
+      "size": 2981282,
+      "sha256": "804dac57ef554d96f064b2dc76769b83d8230be6f03639c4b46d106853257a41",
+      "eboot_md5": "3ba19a98650d1204b0eaf37ecd3e6899"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/megaman.-7z/MEGA00694_00000.jpg"
+    ],
+    "icon": "icons/megaman_zero_jungle.png"
+  }
+}

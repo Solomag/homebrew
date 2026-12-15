@@ -1,0 +1,28 @@
+{
+  "name": "Awaker",
+  "id": "awaker",
+  "summary": "Homebrew game for PSP.",
+  "author": "Vinais Maxime, Genevois, Alexel",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080206",
+      "url": "https://archive.org/download/awaker.-7z/Awaker.zip",
+      "published_at": "2008-02-06",
+      "size": 12946438,
+      "sha256": "d5b01bf30c119d2d8667e831ef7e47fbb231c6fbf750829c43a96f59f65ba8ef",
+      "eboot_md5": "1421688a5c2f86be2dc26c64e655ff8c"
+    }
+  ],
+  "tags": [
+    "Gx-mod/XtreamLua 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/awaker.-7z/AWAK00603_00000.png"
+    ],
+    "icon": "icons/awaker.png"
+  }
+}

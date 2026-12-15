@@ -1,0 +1,26 @@
+{
+  "name": "Color Blocks",
+  "id": "color_blocks",
+  "summary": "Puzzle game for PSP.",
+  "author": "Dragula96",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060605",
+      "url": "https://archive.org/download/color-blocks.-7z/Color%20Blocks.zip",
+      "published_at": "2006-06-05",
+      "size": 1356245,
+      "sha256": "f1d0428108692c7d9f392946a0d5852d157ac31b78db7b292d3832c73a688073",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/color-blocks.-7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/color_blocks.png"
+  }
+}

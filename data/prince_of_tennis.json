@@ -1,0 +1,26 @@
+{
+  "name": "Prince of Tennis",
+  "id": "prince_of_tennis",
+  "summary": "Version on Pong for PSP.",
+  "author": "Naruto93",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070508",
+      "url": "https://archive.org/download/naruto-93-s-pong.-7z/Naruto93%27%20s%20Pong.zip",
+      "published_at": "2007-05-08",
+      "size": 2746677,
+      "sha256": "d1b9e4ca91249513c1b5ff3416cefaf360ac8948b71c70374c1b626b04c7136c",
+      "eboot_md5": "9fcaa4292a5ffb03447846535b05de4a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/naruto-93-s-pong.-7z/NARU01363_00000.jpg"
+    ],
+    "icon": "icons/prince_of_tennis.png"
+  }
+}

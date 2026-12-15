@@ -1,0 +1,26 @@
+{
+  "name": "Culture Clash",
+  "id": "culture_clash",
+  "summary": "Fighting homebrew game for PSP, created by the Kalog Dev Team.",
+  "author": "Mario Vallo Jr, Joelito Permejo, Zechariah Lev Jabines",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071102",
+      "url": "https://archive.org/download/culture-clash.-7z/Culture%20Clash.zip",
+      "published_at": "2007-11-02",
+      "size": 17364251,
+      "sha256": "557e478daa80742bb8c14c0a834c087174d48732817cace14a33b469b031b3fd",
+      "eboot_md5": "c7730088283926bbe650ac3f4bc437ad"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/culture-clash.-7z/CULT01263_00004.jpg"
+    ],
+    "icon": "icons/culture_clash.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "3D Sphere",
+  "id": "3d_sphere",
+  "summary": "360\u00b0 image viewer for PSP.",
+  "author": "Chimecho's Productions",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090405",
+      "url": "https://archive.org/download/3-d-sphere.-7z/3D%20Sphere.zip",
+      "published_at": "2009-04-05",
+      "size": 16927080,
+      "sha256": "0d475e8b596dc295d66314fd0ff5fb603a517928ee2ed6f0e1b1b63a11e96dac",
+      "eboot_md5": "3a12166d35b6a6247e62395453db8c4f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/3-d-sphere.-7z/pic_0000.jpg"
+    ],
+    "icon": "icons/3d_sphere.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Joy Destroyer",
+  "id": "joy_destroyer",
+  "summary": "Button-mashing game.",
+  "author": "Dioni0396",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/joy-destroyer.-7z/Joy%20Destroyer.zip",
+      "published_at": "2011-01-01",
+      "size": 968531,
+      "sha256": "2092fb07b78cdfc797513fd0bc6e844752833eeecb474d6fd2326fdbaef75fbd",
+      "eboot_md5": "a24cdf56ef99476979772873c3f89bd2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/joy-destroyer.-7z/JOY%2001299_00001.jpg"
+    ],
+    "icon": "icons/joy_destroyer.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Button Mashing Advanced",
+  "id": "button_mashing_advanced",
+  "summary": "Homebrew game for PSP.",
+  "author": "Spiritbeast",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060706",
+      "url": "https://archive.org/download/bm-advanced.-7z/BM%20Advanced.zip",
+      "published_at": "2006-07-06",
+      "size": 3114327,
+      "sha256": "df4c92f424739c655fc3a2a853e4f39f788a1479d13ffa4485143b345fc3baf5",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bm-advanced.-7z/LUAP01126_00001.jpg"
+    ],
+    "icon": "icons/button_mashing_advanced.png"
+  }
+}

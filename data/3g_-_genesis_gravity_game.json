@@ -1,0 +1,28 @@
+{
+  "name": "3G - Genesis Gravity Game",
+  "id": "3g_-_genesis_gravity_game",
+  "summary": "Puzzle game for PSP.",
+  "author": "Chocodino",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/3-g.-7z/3G.zip",
+      "published_at": "2011-01-01",
+      "size": 1195728,
+      "sha256": "b88ae4759d680b677357d92cb50dc85a7fa146a3f8e1898577ff6927b8ac1cf2",
+      "eboot_md5": "a2025c0f42ca59a1bdb42fefc6b14ce0"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/3-g.-7z/3GHO00122_00004.png"
+    ],
+    "icon": "icons/3g_-_genesis_gravity_game.png"
+  }
+}

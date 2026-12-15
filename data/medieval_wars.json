@@ -1,0 +1,28 @@
+{
+  "name": "Medieval Wars",
+  "id": "medieval_wars",
+  "summary": "Homebrew game for PSP inspired by the online game Tribal Wars.",
+  "author": "Jorge_97",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130101",
+      "url": "https://archive.org/download/medieval-wars.-7z/Medieval%20Wars.zip",
+      "published_at": "2013-01-01",
+      "size": 1567946,
+      "sha256": "bc2f8062efcadd591a1d4f14ab04bddf8d49c3d2c8ef0be9702d594e8df26477",
+      "eboot_md5": "6ae3788b4aefa6294f7f3c6b488b30d5"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/medieval-wars.-7z/MEDI01252_00000.jpg"
+    ],
+    "icon": "icons/medieval_wars.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "The Crazy Ball",
+  "id": "the_crazy_ball",
+  "summary": "Homebrew game for PSP.",
+  "author": "fede94boss",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120208",
+      "url": "https://archive.org/download/the-crazy-ball.-7z/The_Crazy_Ball.zip",
+      "published_at": "2012-02-08",
+      "size": 8859877,
+      "sha256": "dbc798bf64b626b4c86684fbc6eec6574a9569864707f67dd3cb939ebfdb55bf",
+      "eboot_md5": "ab354b17581c857e24e3dcd299dee57a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-crazy-ball.-7z/THE_01379_00000.jpg"
+    ],
+    "icon": "icons/the_crazy_ball.png"
+  }
+}

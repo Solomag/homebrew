@@ -1,0 +1,28 @@
+{
+  "name": "Square Invaders",
+  "id": "square_invaders",
+  "summary": "Homebrew game for PSP.",
+  "author": "gdljjrod",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/square-invaders.-7z/Square%20Invaders.zip",
+      "published_at": "2011-01-01",
+      "size": 370634,
+      "sha256": "d3ae310234c0573f322538cd02768eb0bccadc41431b8f82b33f57fce4de80d8",
+      "eboot_md5": "e0a14176932360884bb3d80f7a2843d2"
+    }
+  ],
+  "tags": [
+    "XtreamContest Winter 2010/2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/square-invaders.-7z/pic_0000.png"
+    ],
+    "icon": "icons/square_invaders.png"
+  }
+}

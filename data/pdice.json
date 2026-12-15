@@ -1,0 +1,26 @@
+{
+  "name": "Pdice",
+  "id": "pdice",
+  "summary": "Homebrew app for PSP.",
+  "author": "Dragonxtamer650",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20121021",
+      "url": "https://archive.org/download/pdice.7z/pdice.zip",
+      "published_at": "2012-10-21",
+      "size": 988058,
+      "sha256": "2160b5fdff80c6140837e91b9eaf2a82868025203c40a3831857eaf6e6c3c230",
+      "eboot_md5": "84936a4f70727b6a9de86e345a4bd90c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pdice.7z/20210717093253.png"
+    ],
+    "icon": "icons/pdice.png"
+  }
+}

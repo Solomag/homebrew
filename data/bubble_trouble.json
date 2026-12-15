@@ -1,0 +1,26 @@
+{
+  "name": "Bubble Trouble",
+  "id": "bubble_trouble",
+  "summary": "Homebrew game for PSP.",
+  "author": "PSPHax0r9",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061202",
+      "url": "https://archive.org/download/bbtr.7z/bbtr.zip",
+      "published_at": "2006-12-02",
+      "size": 3962107,
+      "sha256": "c42ddfe365b37773acf9da2a0f209d1aa4a465e2ceac9a7810e7a835c5ed7c49",
+      "eboot_md5": "784dd33d1d005a24812903b40915c6b1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bbtr.7z/BBTR00426_00000.png"
+    ],
+    "icon": "icons/bubble_trouble.png"
+  }
+}

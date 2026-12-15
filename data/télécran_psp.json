@@ -1,0 +1,26 @@
+{
+  "name": "T\u00e9l\u00e9cran PSP",
+  "id": "t\u00e9l\u00e9cran_psp",
+  "summary": "Drawing application inspired by the classic Etch A Sketch (t\u00e9l\u00e9cran) toy, allowing users to sketch using the D-pad and control brush speed with face buttons. Lacks a save function.",
+  "author": "kosinus",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20050524",
+      "url": "https://archive.org/download/telecran-psp.-7z/TelecranPSP.zip",
+      "published_at": "2005-05-24",
+      "size": 70016,
+      "sha256": "d1d51e2de92802ed4ba4ffb336f4d68a363f8d5a751d514010e480657f731bc0",
+      "eboot_md5": "a02ebdae2f6a4c22c248c78a001a7849"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/telecran-psp.-7z/TELE01057_00000.jpg"
+    ],
+    "icon": "icons/t\u00e9l\u00e9cran_psp.png"
+  }
+}

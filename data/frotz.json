@@ -1,0 +1,26 @@
+{
+  "name": "Frotz",
+  "id": "frotz",
+  "summary": "Z-Machine interpreter for PSP.",
+  "author": "Norman B. Lancaster",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20091208",
+      "url": "https://archive.org/download/frotz-psp.7z/frotz-psp.zip",
+      "published_at": "2009-12-08",
+      "size": 459524,
+      "sha256": "5d1b072ae46144198c583fbe23a3f3fb31b1dc327df99367335a3beed64133c8",
+      "eboot_md5": "88501dcd6607bdd740be919e00c71971"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/frotz-psp.7z/FROT00949_00001.jpg"
+    ],
+    "icon": "icons/frotz.png"
+  }
+}

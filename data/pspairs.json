@@ -1,0 +1,26 @@
+{
+  "name": "PSPairs",
+  "id": "pspairs",
+  "summary": "Card-matching game where players must spot pairs and call Snap to score. The goal is to get 5 matches before a 30-second timer runs out.",
+  "author": "Kozine",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070924",
+      "url": "https://archive.org/download/pspairs.-7z/PSPairs.zip",
+      "published_at": "2007-09-24",
+      "size": 782627,
+      "sha256": "a5a5bf3247ebb3f0ccb05705383942196720859415a7f868e656f41dad25ce83",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspairs.-7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/pspairs.png"
+  }
+}

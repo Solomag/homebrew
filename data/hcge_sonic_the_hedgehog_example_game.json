@@ -1,0 +1,26 @@
+{
+  "name": "HCGE Sonic the Hedgehog Example Game",
+  "id": "hcge_sonic_the_hedgehog_example_game",
+  "summary": "Demo game created on the Headcannon Game Engine.",
+  "author": "Stealth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140616",
+      "url": "https://archive.org/download/hcgepsp.-7z_20210320/HCGEpsp.zip",
+      "published_at": "2014-06-16",
+      "size": 19539204,
+      "sha256": "ab90f3506b90f5672464e7e47df95208dfb20ce5933120d19723c0b3fd9efd69",
+      "eboot_md5": "5f14050ad36d3e0b4bf6ac7fc5173ea5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hcgepsp.-7z_20210320/HCGE00618_00000.jpg"
+    ],
+    "icon": "icons/hcge_sonic_the_hedgehog_example_game.png"
+  }
+}

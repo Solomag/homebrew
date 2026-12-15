@@ -1,0 +1,26 @@
+{
+  "name": "Circles",
+  "id": "circles",
+  "summary": "Homebrew game for PSP.",
+  "author": "modsyn",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20050910",
+      "url": "https://archive.org/download/psp-circles.-7z/PSP_circles.zip",
+      "published_at": "2005-09-10",
+      "size": 414233,
+      "sha256": "ea421c4da0327932e00cfff2ee3a5c95884c12eba652de43f9085a4c68ac4262",
+      "eboot_md5": "e0ba427909b4748283099bad0ad49eee"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-circles.-7z/PSP_01079_00000.jpg"
+    ],
+    "icon": "icons/circles.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Key Test",
+  "id": "key_test",
+  "summary": "Button tester app for PSP.",
+  "author": "\u732b\u5c71\u732b\u5b97 (Nekomune)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20081017",
+      "url": "https://archive.org/download/key-test.-7z/KEY_test.zip",
+      "published_at": "2008-10-17",
+      "size": 154031,
+      "sha256": "d4af7c8bdaa465b9438535905718fce11d05c136b6eccb7bcfc8d7bb7d16b465",
+      "eboot_md5": "ddcbd7719049ff8bd873cd4d7bf35126"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/key-test.-7z/KEY_00776_00000.jpg"
+    ],
+    "icon": "icons/key_test.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "New Alchemy",
+  "id": "new_alchemy",
+  "summary": "Combine the four elements to create new ones.",
+  "author": "Sandroron's Game Inc",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140101",
+      "url": "https://archive.org/download/new-alchemy.-7z/NewAlchemy.zip",
+      "published_at": "2014-01-01",
+      "size": 9171896,
+      "sha256": "b29628f10ccc40278353331edbbdec52e9cd5d9bec43530cbd6105efb7cc5562",
+      "eboot_md5": "db2232b3f1313562bb22678c93bf001b"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/new-alchemy.-7z/NEWA01005_00000.png"
+    ],
+    "icon": "icons/new_alchemy.png"
+  }
+}

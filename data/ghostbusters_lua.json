@@ -1,0 +1,26 @@
+{
+  "name": "Ghostbusters Lua",
+  "id": "ghostbusters_lua",
+  "summary": "Homebrew game for PSP.",
+  "author": "T_Master",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061127",
+      "url": "https://archive.org/download/ghost.7z/ghost.zip",
+      "published_at": "2006-11-27",
+      "size": 2108595,
+      "sha256": "78ef627bc214b01c77126e5de5db943d49fb0fb1c3a3d65220304a3c27f0143e",
+      "eboot_md5": "7e9bfe82907faa5e83b4672187e9cb6b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ghost.7z/GHOS00549_00002.jpg"
+    ],
+    "icon": "icons/ghostbusters_lua.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Lua Blackjack",
+  "id": "lua_blackjack",
+  "summary": "Card game for PSP.",
+  "author": "Jigga05",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061030",
+      "url": "https://archive.org/download/luablackjack-v-1.0.7z/LUABlackjack%20v1.0.zip",
+      "published_at": "2006-10-30",
+      "size": 624773,
+      "sha256": "2c3a8ac4931ad92c197f32e2b054613eed1c1d89892aa18021ed4fe1b3c8f2ca",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/luablackjack-v-1.0.7z/LUAB01405_00000.png"
+    ],
+    "icon": "icons/lua_blackjack.png"
+  }
+}

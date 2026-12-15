@@ -1,0 +1,28 @@
+{
+  "name": "PSP Redneck",
+  "id": "psp_redneck",
+  "summary": "Displays a list of \"redneck\" jokes and facts on the PSP screen. Users can cycle through them sequentially or view them at random.",
+  "author": "Sektor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/pspRedneck.7z/pspRedneck.zip",
+      "published_at": "2006-01-01",
+      "size": 1710804,
+      "sha256": "3b2be93461a67e7fc68d40627481a1e6ed67c3b8978c9a4d69b70b25f58dae8a",
+      "eboot_md5": "26a2595e05ecab354977c39d292ee83e"
+    }
+  ],
+  "tags": [
+    "QJ.NET and Lik-sang Summer Homebrew Competition (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspRedneck.7z/EBOO00649_00001.jpg"
+    ],
+    "icon": "icons/psp_redneck.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Hokuto No Doom",
+  "id": "hokuto_no_doom",
+  "summary": "Doom mod for PSP.",
+  "author": "iceman57",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/hnd_psp3xx.7z/hnd_psp3xx.zip",
+      "published_at": "2008-01-01",
+      "size": 7064536,
+      "sha256": "4669a18f794ab04de2de65d8431c3d88849364458f40536a6c68e2502dcb8444",
+      "eboot_md5": "52d7b0bd461c3378808f8a5e433b6b0c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hnd_psp3xx.7z/HND_01039_00000.jpg"
+    ],
+    "icon": "icons/hokuto_no_doom.png"
+  }
+}

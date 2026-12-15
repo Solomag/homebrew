@@ -1,0 +1,26 @@
+{
+  "name": "Squarez Puzzle",
+  "id": "squarez_puzzle",
+  "summary": "Puzzle game.",
+  "author": "Socals",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081118",
+      "url": "https://archive.org/download/squarez-puzzle.-7z/SquarezPuzzle.zip",
+      "published_at": "2008-11-18",
+      "size": 262558,
+      "sha256": "1dee5dcf2a8ccb0274df47a9c486b0a8b6b4526f19c6985720eb1c6cc3b5aec5",
+      "eboot_md5": "44880065d2e02489ca1449a556ac3d3f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/squarez-puzzle.-7z/SQUA01397_00000.jpg"
+    ],
+    "icon": "icons/squarez_puzzle.png"
+  }
+}

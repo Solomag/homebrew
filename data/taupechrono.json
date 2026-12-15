@@ -1,0 +1,26 @@
+{
+  "name": "Taupechrono",
+  "id": "taupechrono",
+  "summary": "Whack-a-mole for PSP.",
+  "author": "Pleaser",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100701",
+      "url": "https://archive.org/download/taupechrono.7z/taupechrono.zip",
+      "published_at": "2010-07-01",
+      "size": 2238155,
+      "sha256": "770fa66502e044f9a0d0f869486e95971844af3fdbf6f180000a71b0b35329db",
+      "eboot_md5": "f4ef626e0933042ef691864ff23928b4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/taupechrono.7z/TAUP01192_00000.jpg"
+    ],
+    "icon": "icons/taupechrono.png"
+  }
+}

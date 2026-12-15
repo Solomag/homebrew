@@ -1,0 +1,26 @@
+{
+  "name": "PSP Dump",
+  "id": "psp_dump",
+  "summary": "Memory viewer for PSP. It can access (but not edit) the flash memory as well.",
+  "author": "Saturn Expedition Committee, nem (\u7b97\u8b5c\u8077\u4eba)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20050509",
+      "url": "https://archive.org/download/pspdump/pspdump00.zip",
+      "published_at": "2005-05-09",
+      "size": 55049,
+      "sha256": "58e8b73e4d93012d646fc465682e729f8be5f722b5c8a59d530009fe3fd6ffa4",
+      "eboot_md5": "24b1079efdffd3aa87983de3251bbf09"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspdump/PSPD00873_00001.jpg"
+    ],
+    "icon": "icons/psp_dump.png"
+  }
+}

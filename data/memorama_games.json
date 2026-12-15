@@ -1,0 +1,26 @@
+{
+  "name": "Memorama Games",
+  "id": "memorama_games",
+  "summary": "Memory game for PSP.",
+  "author": "Chus",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20121112",
+      "url": "https://archive.org/download/memorama-games.-7z/Memorama%20Games.zip",
+      "published_at": "2012-11-12",
+      "size": 21893015,
+      "sha256": "93a7f9e7fb1257c6cdcae50e6e6f98ac64356b7d9bc8160ec98f06043f89e484",
+      "eboot_md5": "436cff252f45ad3c8e0ee4d3f4f87dcc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/memorama-games.-7z/MEMO01340_00000.jpg"
+    ],
+    "icon": "icons/memorama_games.png"
+  }
+}

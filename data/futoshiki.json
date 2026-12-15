@@ -1,0 +1,26 @@
+{
+  "name": "Futoshiki",
+  "id": "futoshiki",
+  "summary": "Puzzle game for PSP.",
+  "author": "apg4u",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081126",
+      "url": "https://archive.org/download/futoshiki.7z/futoshiki.zip",
+      "published_at": "2008-11-26",
+      "size": 793873,
+      "sha256": "d24ac5c9fee53256fe7fe3ba980e0abb921dbe498199707ffa8220828bdf0801",
+      "eboot_md5": "84988db8e4fff7adffc930351ec6789a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/futoshiki.7z/FUTO00982_00000.jpg"
+    ],
+    "icon": "icons/futoshiki.png"
+  }
+}

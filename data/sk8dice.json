@@ -1,0 +1,26 @@
+{
+  "name": "Sk8dice",
+  "id": "sk8dice",
+  "summary": "Dice app for PSP.",
+  "author": "exogan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090526",
+      "url": "https://archive.org/download/sk8dice.7z/sk8dice.zip",
+      "published_at": "2009-05-26",
+      "size": 313816,
+      "sha256": "326b249dd12cace69dc4bfe8ebf260126a5b5468d4fcf37d85190fa6ae96308e",
+      "eboot_md5": "ca351701961863f40f9ea67de68ba082"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sk8dice.7z/SK8D00683_00000.jpg"
+    ],
+    "icon": "icons/sk8dice.png"
+  }
+}

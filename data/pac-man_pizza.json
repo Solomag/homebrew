@@ -1,0 +1,26 @@
+{
+  "name": "Pac-Man Pizza",
+  "id": "pac-man_pizza",
+  "summary": "Homebrew game for PSP.",
+  "author": "jfig111",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071002",
+      "url": "https://archive.org/download/pac-man-pizza.-7z/Pac-Man%20Pizza%21.zip",
+      "published_at": "2007-10-02",
+      "size": 1156039,
+      "sha256": "6669c434437a902b767d12037ad84b1b90823c3bc249a0ebdc53eb0594823160",
+      "eboot_md5": "a1b11693180aa64ed9a1baf994b1d7c7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pac-man-pizza.-7z/PAC-01196_00000.jpg"
+    ],
+    "icon": "icons/pac-man_pizza.png"
+  }
+}

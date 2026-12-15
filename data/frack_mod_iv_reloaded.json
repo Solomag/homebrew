@@ -1,0 +1,26 @@
+{
+  "name": "Frack Mod IV Reloaded",
+  "id": "frack_mod_iv_reloaded",
+  "summary": "Mod of Dungeons 3D.",
+  "author": "Frack",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/frackmodiv.-7z/Old%20Versions/frack_mod_2.zip",
+      "published_at": "2007-01-01",
+      "size": 21665334,
+      "sha256": "beec0bc87121c496816e337dbce8cb68b63db36a26802f2287408826264e69c8",
+      "eboot_md5": "a293d63bbc5b483b95fbdfa1fb7f3e3b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/frackmodiv.-7z/FRAC00742_00000.jpg"
+    ],
+    "icon": "icons/frack_mod_iv_reloaded.png"
+  }
+}

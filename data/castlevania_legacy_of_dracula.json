@@ -1,0 +1,28 @@
+{
+  "name": "Castlevania: Legacy of Dracula",
+  "id": "castlevania_legacy_of_dracula",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "Pierwolf",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130801",
+      "url": "https://archive.org/download/cv-lod.-7z/CV_LOD.zip",
+      "published_at": "2013-08-01",
+      "size": 40415841,
+      "sha256": "f46879ad2840231dea365b99881e750f20abb4b11a0cf564017346b1a84402a1",
+      "eboot_md5": "b6901d5936ec5cd09f0442655a6f725a"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cv-lod.-7z/CV_L00471_00000.jpg"
+    ],
+    "icon": "icons/castlevania_legacy_of_dracula.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "BIXI EL",
+  "id": "bixi_el",
+  "summary": "Image editor for PSP.",
+  "author": "Pront0",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080108",
+      "url": "https://archive.org/download/bixielversion-cfde/BIXIELVersionCFDe.zip",
+      "published_at": "2008-01-08",
+      "size": 10183150,
+      "sha256": "4602b5c20d9b4bc3613952dbc743ab1ac148bb88e36e4669b7420bc52695f4cf",
+      "eboot_md5": "854059ba9029a845c04ad481dc2f975d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bixielversion-cfde/BIXI01493_00000.png"
+    ],
+    "icon": "icons/bixi_el.png"
+  }
+}

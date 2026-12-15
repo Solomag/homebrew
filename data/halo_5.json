@@ -1,0 +1,26 @@
+{
+  "name": "Halo 5",
+  "id": "halo_5",
+  "summary": "3D shooter homebrew for PSP.",
+  "author": "Alan Kabal",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/halo-5/HALO%205.zip",
+      "published_at": "2012-01-01",
+      "size": 173293344,
+      "sha256": "e929a6094b7ccbabc6a3e08a86683ca5a95cfe6c5124a950c0a30b32f05d3803",
+      "eboot_md5": "cb468778138f2b65b4b581bc9aab4b65"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/halo-5/HALO00377_00003.png"
+    ],
+    "icon": "icons/halo_5.png"
+  }
+}

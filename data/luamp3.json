@@ -1,0 +1,26 @@
+{
+  "name": "LuaMP3",
+  "id": "luamp3",
+  "summary": "Music player for PSP.",
+  "author": "AC-Portugal",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20091115",
+      "url": "https://archive.org/download/lua-mp-3.7z/LuaMP3.zip",
+      "published_at": "2009-11-15",
+      "size": 954929,
+      "sha256": "c1d8beebca128f1499bc84ad2e8f10a701957f566284e5ec0b2474cc202bd56e",
+      "eboot_md5": "0eca58c448729e7771396beecbe9f46c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lua-mp-3.7z/LUAM00498_00000.jpg"
+    ],
+    "icon": "icons/luamp3.png"
+  }
+}

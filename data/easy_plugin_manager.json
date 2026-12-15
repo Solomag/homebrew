@@ -1,0 +1,26 @@
+{
+  "name": "Easy Plugin Manager",
+  "id": "easy_plugin_manager",
+  "summary": "Homebrew app for PSP.",
+  "author": "Rinnegatamante",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20101229",
+      "url": "https://archive.org/download/easy-plugin-manager.-7z/Easy%20Plugin%20Manager.zip",
+      "published_at": "2010-12-29",
+      "size": 1374353,
+      "sha256": "1c392f3b0f95da3777b5c5e2593d05963c045ae25ad0cf65ad401add3ff5f35f",
+      "eboot_md5": "965c9d7db12a5931f3e028b4f4469545"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/easy-plugin-manager.-7z/EASY02572_00001.jpg"
+    ],
+    "icon": "icons/easy_plugin_manager.png"
+  }
+}

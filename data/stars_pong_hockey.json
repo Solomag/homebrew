@@ -1,0 +1,26 @@
+{
+  "name": "Stars Pong Hockey",
+  "id": "stars_pong_hockey",
+  "summary": "Homebrew game for PSP.",
+  "author": "Team Memories",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110508",
+      "url": "https://archive.org/download/stars-pong-hockey.-7z/Stars%20Pong%20Hockey.zip",
+      "published_at": "2011-05-08",
+      "size": 14838196,
+      "sha256": "e5e1fe1d0ace9542d700f9f01d2950ab3e234706e6e7c47dbfc753ee9fc3abb7",
+      "eboot_md5": "d17998764f13a6cef2f909d2f3731cfe"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/stars-pong-hockey.-7z/STAR01604_00000.jpg"
+    ],
+    "icon": "icons/stars_pong_hockey.png"
+  }
+}

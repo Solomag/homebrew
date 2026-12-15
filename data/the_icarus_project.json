@@ -1,0 +1,26 @@
+{
+  "name": "The Icarus Project",
+  "id": "the_icarus_project",
+  "summary": "Homebrew game for PSP.",
+  "author": "chaosmachine",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051112",
+      "url": "https://archive.org/download/the_icarus_project_rel1_luaplayer.7z/icarus.zip",
+      "published_at": "2005-11-12",
+      "size": 1942658,
+      "sha256": "3398f803ebd93fdbaa83b25848203d1c7db6eb4e70d909fef2bb93b8089b1d75",
+      "eboot_md5": "df32e6bbbcd679d7718781706e02aed5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the_icarus_project_rel1_luaplayer.7z/ICAR00647_00000.png"
+    ],
+    "icon": "icons/the_icarus_project.png"
+  }
+}

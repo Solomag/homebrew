@@ -1,0 +1,28 @@
+{
+  "name": "Diluvium",
+  "id": "diluvium",
+  "summary": "Homebrew game for PSP.",
+  "author": "L\u00e9o",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111215",
+      "url": "https://archive.org/download/diluvium.-7z/Diluvium.zip",
+      "published_at": "2011-12-15",
+      "size": 2557373,
+      "sha256": "17bdbc1bd485b21c18f02263a8e3969019ab69c94391b86b8a6d80fe7a0b9b7a",
+      "eboot_md5": "18d78b0cdfd9997d2b2f7639ee0b0d8b"
+    }
+  ],
+  "tags": [
+    "XTreamContest Summer 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/diluvium.-7z/DILU00847_00001.png"
+    ],
+    "icon": "icons/diluvium.png"
+  }
+}

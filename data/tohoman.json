@@ -1,0 +1,26 @@
+{
+  "name": "Tohoman",
+  "id": "tohoman",
+  "summary": "Touhou-themed Bomberman clone for the PSP. It supports ad-hoc multiplayer.",
+  "author": "\u6771\u65b9\u3068\u304b\u3068\u304b (TOHO Etcetra)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/tohoman.7z/tohoman.zip",
+      "published_at": "2008-01-01",
+      "size": 4979395,
+      "sha256": "8fa2d70f8d4691faa4c3b11e2281399c07974a343c468e2323c06016e6cb98c5",
+      "eboot_md5": "d7b213b26803488caf9250612fa9d2fd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tohoman.7z/20220124202700.png"
+    ],
+    "icon": "icons/tohoman.png"
+  }
+}

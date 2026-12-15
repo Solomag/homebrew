@@ -1,0 +1,26 @@
+{
+  "name": "\u6771\u65b9\u6a21\u5023\u98a8 \uff5e Imitation Style \u6f22\u5316\u7248",
+  "id": "\u6771\u65b9\u6a21\u5023\u98a8_\uff5e_imitation_style_\u6f22\u5316\u7248",
+  "summary": "Chinese-language version of the Touhou fan game.",
+  "author": "bbs.gzmoe.org",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/touhou-cht/Touhou%20cht.zip",
+      "published_at": "2009-01-01",
+      "size": 34393355,
+      "sha256": "64e7e6fe13da3b1c55c9cb7bd0a325353231d60743c58bf48bbca1e93c94634b",
+      "eboot_md5": "d83cc421437e4d33c4ed98c097df7414"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/touhou-cht/TOUH00995_00001.png"
+    ],
+    "icon": "icons/\u6771\u65b9\u6a21\u5023\u98a8_\uff5e_imitation_style_\u6f22\u5316\u7248.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Zion OSK",
+  "id": "zion_osk",
+  "summary": "Homebrew app for PSP.",
+  "author": "Zion",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20071116",
+      "url": "https://archive.org/download/zion-osk-v-1.1-beta.-7z/ZionOSK_V1.1Beta.zip",
+      "published_at": "2007-11-16",
+      "size": 1432239,
+      "sha256": "a21b3b509ec520f5d389eb2dc2e51088d91605e78152d5078ed0d1e750bcb811",
+      "eboot_md5": "840e1ac9977aaf0990332ec55374d7d2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/zion-osk-v-1.1-beta.-7z/ZION01358_00000.png"
+    ],
+    "icon": "icons/zion_osk.png"
+  }
+}

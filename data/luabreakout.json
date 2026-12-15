@@ -1,0 +1,28 @@
+{
+  "name": "LuaBreakout",
+  "id": "luabreakout",
+  "summary": "Homebrew game for PSP.",
+  "author": "Marc Weisser (mc99)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070906",
+      "url": "https://archive.org/download/breakout.7z_202107/breakout.zip",
+      "published_at": "2007-09-06",
+      "size": 1056080,
+      "sha256": "d0a03f982150dcc1ef9e16fc0f3c660f0401f17d13feee64ea990556194fa167",
+      "eboot_md5": "f1fb577b50cbe1ea9303701f04904801"
+    }
+  ],
+  "tags": [
+    "PSPSource Summer Coding Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/breakout.7z_202107/LUAP01292_00000.png"
+    ],
+    "icon": "icons/luabreakout.png"
+  }
+}

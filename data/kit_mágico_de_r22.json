@@ -1,0 +1,28 @@
+{
+  "name": "Kit M\u00e1gico de R22",
+  "id": "kit_m\u00e1gico_de_r22",
+  "summary": "Collection of minigames for PSP.",
+  "author": "Robione22",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/kmr-22.7z/KMR22.zip",
+      "published_at": "2010-01-01",
+      "size": 1525533,
+      "sha256": "706aabfba98e068669dc00e30364445c7bfb4d4d89bef7f8712ef9fa6f9bb8d9",
+      "eboot_md5": "a85c95d4e9e722e40d872fc58f737b65"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2010"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kmr-22.7z/KMR200334_00000.jpg"
+    ],
+    "icon": "icons/kit_m\u00e1gico_de_r22.png"
+  }
+}

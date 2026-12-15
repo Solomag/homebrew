@@ -1,0 +1,26 @@
+{
+  "name": "Hsv",
+  "id": "hsv",
+  "summary": "Homebrew app for PSP.",
+  "author": "ema",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20051206",
+      "url": "https://archive.org/download/hsv_20220104/hsv.zip",
+      "published_at": "2005-12-06",
+      "size": 576304,
+      "sha256": "d6ce5ff6292ae628db2b158ba072691b95c7e51e5db3ab75501803a87302086b",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hsv_20220104/BENC00512_00001.png"
+    ],
+    "icon": "icons/hsv.png"
+  }
+}

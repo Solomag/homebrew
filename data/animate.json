@@ -1,0 +1,26 @@
+{
+  "name": "AniMate",
+  "id": "animate",
+  "summary": "Virtual pet for PSP.",
+  "author": "Dave Perry",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060826",
+      "url": "https://archive.org/download/ani-mate.-7z/AniMate.zip",
+      "published_at": "2006-08-26",
+      "size": 1724202,
+      "sha256": "0ea30290958f5adab4419780f410edb4a590907ab8b912bcb8bed73e83c6b580",
+      "eboot_md5": "017862012e865025c102f27df057a208"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ani-mate.-7z/__SC01270_00001.jpg"
+    ],
+    "icon": "icons/animate.png"
+  }
+}

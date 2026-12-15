@@ -1,0 +1,26 @@
+{
+  "name": "Star Wars Rocks",
+  "id": "star_wars_rocks",
+  "summary": "Homebrew game for PSP.",
+  "author": "Greg Tourville (XiGency), dragula96",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051113",
+      "url": "https://archive.org/download/swrocks102.7z/swrocks102.zip",
+      "published_at": "2005-11-13",
+      "size": 2296250,
+      "sha256": "07740ef728c6b785d488e2aa352c5e21729fd5bee1b35575b190a979a0da9ab4",
+      "eboot_md5": "c11d786b5981b23b85573831c39c5289"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/swrocks102.7z/SWSP01176_00000.jpg"
+    ],
+    "icon": "icons/star_wars_rocks.png"
+  }
+}

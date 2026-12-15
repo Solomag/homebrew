@@ -1,0 +1,26 @@
+{
+  "name": "FlipIt",
+  "id": "flipit",
+  "summary": "Puzzle game for PSP.",
+  "author": "xerpi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110421",
+      "url": "https://archive.org/download/flip-it.-7z/FlipIt.zip",
+      "published_at": "2011-04-21",
+      "size": 876013,
+      "sha256": "925433c5a74d8eaa4743173831659e3a2a12a62c35ac85f59f5a37aefbfb3d4f",
+      "eboot_md5": "cdb1afe9c806f5798eea98c67e3028ad"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/flip-it.-7z/FLIP00584_00000.jpg"
+    ],
+    "icon": "icons/flipit.png"
+  }
+}

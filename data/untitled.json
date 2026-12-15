@@ -1,0 +1,28 @@
+{
+  "name": "Untitled",
+  "id": "untitled",
+  "summary": "You can move around in a 2D plane and you can also see you point of view. The catch is that not all walls are solid, some are glitched and you can walk through them.",
+  "author": "KorigamiK",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221021",
+      "url": "https://archive.org/download/untitled_20221023/dist.zip",
+      "published_at": "2022-10-21",
+      "size": 1717791,
+      "sha256": "7add0bb0bdcb9303709e9b4e0b42f6e540caf9088a911971d18f5daf2d5062a8",
+      "eboot_md5": "5bbb735f5e840ec9b05b2e99d1fe3622"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/untitled_20221023/UNTI01257_00000.png"
+    ],
+    "icon": "icons/untitled.png"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Toy Wars",
+  "id": "toy_wars",
+  "summary": "3D homebrew game for PSP. The game won first place at the Scenery Beta 2010 coding competition, second place at the NEO Retro coding competition 2010.",
+  "author": "David Guillen Fandos, Montse Gallego Compte, Andreu Gallego Ruiz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110530",
+      "url": "https://archive.org/download/toywars_genesis_v2.7z/toywars_genesis_v2.zip",
+      "published_at": "2011-05-30",
+      "size": 27348151,
+      "sha256": "e8a544df8f491acecb028d4b42eb1ab8b98fd637bd68cf3652c5c168b8b6a8fe",
+      "eboot_md5": "1d2219936797723ade118a3bd933fd7c"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011",
+    "Scenery Beta 2010",
+    "NEO Retro Coding Compo 2010"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/toywars_genesis_v2.7z/20210802002314.png"
+    ],
+    "icon": "icons/toy_wars.png"
+  }
+}

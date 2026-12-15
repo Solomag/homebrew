@@ -1,0 +1,26 @@
+{
+  "name": "PowerBALL Pick",
+  "id": "powerball_pick",
+  "summary": "Homebrew app for PSP.",
+  "author": "the undead",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20061201",
+      "url": "https://archive.org/download/lottery-pick-v-0.4-.-7z/Lottery_Pick_V_0.4_.zip",
+      "published_at": "2006-12-01",
+      "size": 936536,
+      "sha256": "89615e5a2ee049da74ac78f73dcc87c75651cbd9ee15b58335b3c54d203e2cd5",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lottery-pick-v-0.4-.-7z/LUAP01126_00000.png"
+    ],
+    "icon": "icons/powerball_pick.png"
+  }
+}

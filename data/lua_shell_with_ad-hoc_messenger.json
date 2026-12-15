@@ -1,0 +1,28 @@
+{
+  "name": "LUA Shell with Ad-hoc Messenger",
+  "id": "lua_shell_with_ad-hoc_messenger",
+  "summary": "Homebrew app for PSP.",
+  "author": "Aldo Vargas (aldostools), F@T3oYCG",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080428",
+      "url": "https://archive.org/download/lua-shell-with-ad-hoc-messenger.-7z/LUA%20Shell%20with%20Ad-hoc%20Messenger.zip",
+      "published_at": "2008-04-28",
+      "size": 948101,
+      "sha256": "8ff2356b8c70460c59019966617195532f87b3d9efe9e7d79ab32ace84866947",
+      "eboot_md5": "2050ff1b55f75c6466f3d373aab0ed7f"
+    }
+  ],
+  "tags": [
+    "ad-hoc support"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lua-shell-with-ad-hoc-messenger.-7z/LUA%2000945_00000.jpg"
+    ],
+    "icon": "icons/lua_shell_with_ad-hoc_messenger.png"
+  }
+}

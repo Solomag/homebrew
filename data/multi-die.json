@@ -1,0 +1,26 @@
+{
+  "name": "Multi-Die",
+  "id": "multi-die",
+  "summary": "Die-throwing app for PSP.",
+  "author": "Crait",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110118",
+      "url": "https://archive.org/download/multi.-7z/MULTI.zip",
+      "published_at": "2011-01-18",
+      "size": 5586454,
+      "sha256": "8c3a15dfc31135f09efbd1e6783d1246818c4b4ecfd7dadecd974314cd0838aa",
+      "eboot_md5": "1f61ee51553b7c237c3c9a1aa90a5d4a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/multi.-7z/MULT00395_00000.jpg"
+    ],
+    "icon": "icons/multi-die.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Alpha Team Six",
+  "id": "alpha_team_six",
+  "summary": "3D shooter for PSP.",
+  "author": "F.A.N.G.S",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130414",
+      "url": "https://archive.org/download/alpha-team-six.-7z/Alpha%20Team%20Six.zip",
+      "published_at": "2013-04-14",
+      "size": 33535242,
+      "sha256": "4b48417b03ac5914f89b8e55b533d97906112d324b985be5c7858e8c1db9249b",
+      "eboot_md5": "aee2f611117f2cf3a1d5fa792b7378d4"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/alpha-team-six.-7z/ALPH01249_00000.jpg"
+    ],
+    "icon": "icons/alpha_team_six.png"
+  }
+}

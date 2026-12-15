@@ -1,0 +1,28 @@
+{
+  "name": "40 Days And 40 Nights Of Rain",
+  "id": "40_days_and_40_nights_of_rain",
+  "summary": "In 40 Days and 40 Nights of Rain, two people met. This is the tale of the girl with sky-blue eyes and the tin plate soldier. [From Deja Vu ]",
+  "author": "ZIGZAG",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070401",
+      "url": "https://archive.org/download/40-days-and-40-nights-of-rain.-7z/40-days-and-40-nights-of-rain.zip",
+      "published_at": "2007-04-01",
+      "size": 16285784,
+      "sha256": "d374d1284f2b179bc148698f126207508041842f1ac02012c0f5199df98ba99b",
+      "eboot_md5": "7fad08882f2d08e4115d3372ff7bc03c"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/40-days-and-40-nights-of-rain.-7z/40%20D02328_00001.jpg"
+    ],
+    "icon": "icons/40_days_and_40_nights_of_rain.png"
+  }
+}

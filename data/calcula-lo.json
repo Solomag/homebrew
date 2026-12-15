@@ -1,0 +1,28 @@
+{
+  "name": "Calcula-Lo",
+  "id": "calcula-lo",
+  "summary": "Homebrew calc game for PSP.",
+  "author": "Francisco Mu\u00f1oz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/calcula-lo-vi.7z/calcula-lo-vi.zip",
+      "published_at": "2009-01-01",
+      "size": 6279303,
+      "sha256": "005fe0ec341d000ecb0b51acf72725e5a14d49be6c5518aa38c43251ef1433a5",
+      "eboot_md5": "94a60a7bccad6b58750cd2a8132c52d6"
+    }
+  ],
+  "tags": [
+    "Scenery Beta 2009"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/calcula-lo-vi.7z/CALC01257_00000.png"
+    ],
+    "icon": "icons/calcula-lo.png"
+  }
+}

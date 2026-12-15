@@ -1,0 +1,26 @@
+{
+  "name": "SP - Spelunker Like",
+  "id": "sp_-_spelunker_like",
+  "summary": "Homebrew game for PSP.",
+  "author": "N.I.",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061229",
+      "url": "https://archive.org/download/sp_20221109/SP.zip",
+      "published_at": "2006-12-29",
+      "size": 134042,
+      "sha256": "74675837244a7f81e2e024d5961f6be8d8f226f162536829cba5ec1b96f2b4ca",
+      "eboot_md5": "09eb816627e524d67ddfed600690b039"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sp_20221109/20110101002955.png"
+    ],
+    "icon": "icons/sp_-_spelunker_like.png"
+  }
+}

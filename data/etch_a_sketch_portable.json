@@ -1,0 +1,26 @@
+{
+  "name": "Etch A Sketch Portable",
+  "id": "etch_a_sketch_portable",
+  "summary": "PSP version of the drawing toy.",
+  "author": "zeroXorXdieXskater",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20090328",
+      "url": "https://archive.org/download/etch-a-sketch.-7z/Etch%20A%20Sketch.zip",
+      "published_at": "2009-03-28",
+      "size": 713420,
+      "sha256": "38cf333ae580571935adfb1969a3d72ac947da0a89d083ef7f66d4861039a0c1",
+      "eboot_md5": "cc98ced73b82b9f450f949ba177ff3bc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/etch-a-sketch.-7z/ETCH01127_00000.jpg"
+    ],
+    "icon": "icons/etch_a_sketch_portable.png"
+  }
+}

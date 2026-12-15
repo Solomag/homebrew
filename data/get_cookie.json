@@ -1,0 +1,28 @@
+{
+  "name": "Get Cookie",
+  "id": "get_cookie",
+  "summary": "Guide the cat to the cookies.",
+  "author": "Leviadragon, Peoplechamp",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130821",
+      "url": "https://archive.org/download/get-cookie.-7z/GetCookie.zip",
+      "published_at": "2013-08-21",
+      "size": 4200128,
+      "sha256": "aaecf9478c2d85a19f28452fc095a47f3443a750aac993d40bb884c5492e91dd",
+      "eboot_md5": "3b6d78a5be42e1eb26fc983fb3d0ca0a"
+    }
+  ],
+  "tags": [
+    "NEO Retro Coding Compo 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/get-cookie.-7z/GETC00890_00001.jpg"
+    ],
+    "icon": "icons/get_cookie.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PSPSkate Or Dice",
+  "id": "pspskate_or_dice",
+  "summary": "App that brings the \"Skate or Dice\" game to the PSP, randomly generating skateboarding trick combinations.",
+  "author": "Miguel Useche",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20150621",
+      "url": "https://archive.org/download/pspskate-or-dice-master/PSPSkateOrDice-master.zip",
+      "published_at": "2015-06-21",
+      "size": 921367,
+      "sha256": "a37a5a2c56cda1e2f16353efc693e528cb50fc040c345cddb695bd90d0ed4496",
+      "eboot_md5": "b09f8337a04be2ce1cccb1dda8f8a31f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspskate-or-dice-master/EBOO00649_00011.png"
+    ],
+    "icon": "icons/pspskate_or_dice.png"
+  }
+}

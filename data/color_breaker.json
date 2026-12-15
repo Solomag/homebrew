@@ -1,0 +1,26 @@
+{
+  "name": "Color Breaker",
+  "id": "color_breaker",
+  "summary": "Puzzle game for PSP.",
+  "author": "Shaolan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080608",
+      "url": "https://archive.org/download/color-breaker.-7z/ColorBreaker.zip",
+      "published_at": "2008-06-08",
+      "size": 9756620,
+      "sha256": "e68bda31b042602c0cec6f1ad44e2e66c1e8e9cea2d8b4a968c636b0915fc547",
+      "eboot_md5": "ad61076112ea3989ca35589a2bebabab"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/color-breaker.-7z/COLO01211_00000.jpg"
+    ],
+    "icon": "icons/color_breaker.png"
+  }
+}

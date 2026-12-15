@@ -1,0 +1,26 @@
+{
+  "name": "Deal or No Deal",
+  "id": "deal_or_no_deal",
+  "summary": "PSP version of the game.",
+  "author": "AdePSP",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060824",
+      "url": "https://archive.org/download/scedealnodeal.-7z/SCEdealnodeal.zip",
+      "published_at": "2006-08-24",
+      "size": 6971045,
+      "sha256": "a47fca484566a416df92b70c772a90438e490934930ef40fdd199fa09235ed87",
+      "eboot_md5": "22fb4a1866ae548c07dc63670482b865"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/scedealnodeal.-7z/SCED01252_00000.jpg"
+    ],
+    "icon": "icons/deal_or_no_deal.png"
+  }
+}

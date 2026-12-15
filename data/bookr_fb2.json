@@ -1,0 +1,26 @@
+{
+  "name": "Bookr FB2",
+  "id": "bookr_fb2",
+  "summary": "Version of the document reader for PSP with support for the fb2 file format.",
+  "author": "ilye",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/book-reader-fb-2/BOOK_READER_FB2.zip",
+      "published_at": "2007-01-01",
+      "size": 2336254,
+      "sha256": "1f09be96281110b34031b85cc07c7383d0dfc5edf40130c01c444c6c613f7777",
+      "eboot_md5": "f5161874302555ed35cb4d7ce3c389dd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/book-reader-fb-2/BOOK01110_00002.png"
+    ],
+    "icon": "icons/bookr_fb2.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Mega Drops 2",
+  "id": "mega_drops_2",
+  "summary": "Puzzle game for PSP.",
+  "author": "Kern David (daaa)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/mega-drops-2.7z/Mega%20Drops%202.zip",
+      "published_at": "2008-01-01",
+      "size": 58506799,
+      "sha256": "0b9f811ad69ec6d9c895c0c632befdcd78cb1f002cfc299ad7eb005d3defe1d8",
+      "eboot_md5": "69449a4ba79ec3e9b528a95a9f600353"
+    }
+  ],
+  "tags": [
+    "PSPUpdates Summer Homebrew Contest (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mega-drops-2.7z/MEGA01012_00000.png"
+    ],
+    "icon": "icons/mega_drops_2.png"
+  }
+}

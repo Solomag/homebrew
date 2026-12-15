@@ -1,0 +1,26 @@
+{
+  "name": "Nicky Boum PSP",
+  "id": "nicky_boum_psp",
+  "summary": "PSP port of the game.",
+  "author": "Denis Televnyy (Deniska)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080508",
+      "url": "https://archive.org/download/nicky1_PSP.7z/nicky1_PSP.zip",
+      "published_at": "2008-05-08",
+      "size": 1560637,
+      "sha256": "2cb14cd6ecca9960b1f6dcfc99bc7b067ae9e278e70ff00dcd9750e2cd3b9952",
+      "eboot_md5": "80d023ec1975b6ebdaafc683a75e447f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nicky1_PSP.7z/NICK00929_00001.jpg"
+    ],
+    "icon": "icons/nicky_boum_psp.png"
+  }
+}

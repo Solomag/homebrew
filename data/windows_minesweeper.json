@@ -1,0 +1,26 @@
+{
+  "name": "Windows Minesweeper",
+  "id": "windows_minesweeper",
+  "summary": "Homebrew game for PSP.",
+  "author": "SiGi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051018",
+      "url": "https://archive.org/download/win-minesweeper-psp.-7z/WinMinesweeperPSP.zip",
+      "published_at": "2005-10-18",
+      "size": 601022,
+      "sha256": "e07484b825d23ffb05a6fc5fdcdec28e97ec1c176df155ce60a864df0ae8ca36",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/win-minesweeper-psp.-7z/WINM01701_00000.png"
+    ],
+    "icon": "icons/windows_minesweeper.png"
+  }
+}

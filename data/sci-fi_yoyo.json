@@ -1,0 +1,26 @@
+{
+  "name": "Sci-Fi Yoyo",
+  "id": "sci-fi_yoyo",
+  "summary": "Puzzle game for PSP.",
+  "author": "snowymydog",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060929",
+      "url": "https://archive.org/download/scifiyoyo-henc.-7z/SCIFIYOYO_HENC.zip",
+      "published_at": "2006-09-29",
+      "size": 2476435,
+      "sha256": "cf1ea59e2c027a463f153aba1145984a6b1d78a363d32e66e67e596e323360d3",
+      "eboot_md5": "27b621a25ea861de8d648a250606adc1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/scifiyoyo-henc.-7z/20220107073353.png"
+    ],
+    "icon": "icons/sci-fi_yoyo.png"
+  }
+}

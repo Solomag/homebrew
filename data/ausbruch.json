@@ -1,0 +1,26 @@
+{
+  "name": "Ausbruch",
+  "id": "ausbruch",
+  "summary": "Breakout for PSP; homebrew game.",
+  "author": "Durka Durka Mahn",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080426",
+      "url": "https://archive.org/download/ausbruch.-7z/Ausbruch.zip",
+      "published_at": "2008-04-26",
+      "size": 284263,
+      "sha256": "194a4e0bfaddc6425818a3fa965532498b29fd2da07df2fe3afef3bef3246a15",
+      "eboot_md5": "7ca6479a237cdfe147a7053b65fb23ef"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ausbruch.-7z/20210809001259.png"
+    ],
+    "icon": "icons/ausbruch.png"
+  }
+}

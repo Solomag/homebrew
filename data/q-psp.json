@@ -1,0 +1,26 @@
+{
+  "name": "Q-PSP",
+  "id": "q-psp",
+  "summary": "Quiz game for PSP.",
+  "author": "Calabato64",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/q-psp.-7z/Q-PSP.zip",
+      "published_at": "2009-01-01",
+      "size": 1503839,
+      "sha256": "454139341cf94ddf723507007db9f7bce2bd5da6ebf31dd92cb9a5867fc44814",
+      "eboot_md5": "33c94924757f05d1b2ac9f080da7779a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/q-psp.-7z/Q-PS00369_00000.jpg"
+    ],
+    "icon": "icons/q-psp.png"
+  }
+}

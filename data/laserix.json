@@ -1,0 +1,28 @@
+{
+  "name": "Laserix",
+  "id": "laserix",
+  "summary": "Homebrew puzzle game for PSP.",
+  "author": "Jason Storhed",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20050925",
+      "url": "https://archive.org/download/laserix.-7z/Laserix.zip",
+      "published_at": "2005-09-25",
+      "size": 941334,
+      "sha256": "163b3d975498e6d2aa19fa850886d9a5c810a29bdd4d5057585dc19b1def2800",
+      "eboot_md5": "e0ba427909b4748283099bad0ad49eee"
+    }
+  ],
+  "tags": [
+    "eLoader required"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/laserix.-7z/LASE00728_00000.jpg"
+    ],
+    "icon": "icons/laserix.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "C\u00e1l\u00eb",
+  "id": "c\u00e1l\u00eb",
+  "summary": "Homebrew game for PSP.",
+  "author": "DTK Creation",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/cale.-7z/cale.zip",
+      "published_at": "2011-01-01",
+      "size": 2948166,
+      "sha256": "f529a71a14ca479889e443e9c40ae65eb89189f8805daf6cf41d32949f84ee1d",
+      "eboot_md5": "f3c773dee4e38c15ee0e89caf7ac1488"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/cale.-7z/CALE00405_00000.png"
+    ],
+    "icon": "icons/c\u00e1l\u00eb.png"
+  }
+}

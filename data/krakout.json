@@ -1,0 +1,26 @@
+{
+  "name": "KrakOut",
+  "id": "krakout",
+  "summary": "Homebrew game for PSP.",
+  "author": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0422\u0440\u0443\u043d\u043e\u0432 (Da-nie)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080823",
+      "url": "https://archive.org/download/krakout.-7z/psp_krakout.zip",
+      "published_at": "2008-08-23",
+      "size": 1738407,
+      "sha256": "e23eb3db743ca0a1313eada034bbaf6d4ff1b7a03d97a6c673191b0a185d7b60",
+      "eboot_md5": "bbbfb7c9bf9e5aeb9b20c330397b9aad"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/krakout.-7z/KRAK00737_00002.png"
+    ],
+    "icon": "icons/krakout.png"
+  }
+}

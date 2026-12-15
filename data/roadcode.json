@@ -1,0 +1,26 @@
+{
+  "name": "RoadCode",
+  "id": "roadcode",
+  "summary": "Homebrew app for PSP.",
+  "author": "zbouznik, Marc6310",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080426",
+      "url": "https://archive.org/download/road-code.-7z/RoadCode.zip",
+      "published_at": "2008-04-26",
+      "size": 7060817,
+      "sha256": "fba488f62280b81863cdc5fdff3dbb55f3ab995e9432c65d7a7458db972b8786",
+      "eboot_md5": "6da89435cfbc49e4692326c126c81bcf"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/road-code.-7z/ROAD00769_00002.jpg"
+    ],
+    "icon": "icons/roadcode.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Stick Figure Badminton 2",
+  "id": "stick_figure_badminton_2",
+  "summary": "Homebrew port of the Flash game.",
+  "author": "Sumo1311",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20261111",
+      "url": "https://archive.org/download/stick-figure-badminton-2/Badminton2_PSP-1.0.18.zip",
+      "published_at": "2026-11-11",
+      "size": 31698511,
+      "sha256": "894a5207183e8d1d3814de57a539084227fb7a817ee6f082480acbb75533fdd8",
+      "eboot_md5": "2e5c5d9c70762cfdddf363aa697c1f1e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/stick-figure-badminton-2/BADM01651_00002.png"
+    ],
+    "icon": "icons/stick_figure_badminton_2.png"
+  }
+}

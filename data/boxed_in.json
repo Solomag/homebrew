@@ -1,0 +1,28 @@
+{
+  "name": "Boxed In",
+  "id": "boxed_in",
+  "summary": "Homebrew game for PSP.",
+  "author": "mathfacts",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/boxedin.7z/boxedin.zip",
+      "published_at": "2006-01-01",
+      "size": 1565545,
+      "sha256": "621cb721dc1fd44c55d837db31c82facf3caafe83fb4d8cb96424419274abaf5",
+      "eboot_md5": "4a34080773eed10c49ca99dd212aebe9"
+    }
+  ],
+  "tags": [
+    "QJ.NET and Lik-sang Summer Homebrew Competition (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/boxedin.7z/BOXE00745_00000.jpg"
+    ],
+    "icon": "icons/boxed_in.png"
+  }
+}

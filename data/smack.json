@@ -1,0 +1,26 @@
+{
+  "name": "Smack",
+  "id": "smack",
+  "summary": "Homebrew game for PSP.",
+  "author": "Yoyomacy, Xodiac, MaDsouL",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080501",
+      "url": "https://archive.org/download/smack.-7z/Smack.zip",
+      "published_at": "2008-05-01",
+      "size": 6067642,
+      "sha256": "cc6b59593abe9635a6d979bdd2f391123e8691654213d1aba5620fea049a61dc",
+      "eboot_md5": "1caba577f5d6753db4cde683a95d560c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smack.-7z/SMAC00495_00000.jpg"
+    ],
+    "icon": "icons/smack.png"
+  }
+}

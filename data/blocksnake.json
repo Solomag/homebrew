@@ -1,0 +1,26 @@
+{
+  "name": "BlockSnake",
+  "id": "blocksnake",
+  "summary": "Snake for PSP.",
+  "author": "JaSo PSP",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070719",
+      "url": "https://archive.org/download/snake.-7z/Snake.zip",
+      "published_at": "2007-07-19",
+      "size": 305136,
+      "sha256": "1d5124a572bf824671679dee23b1d2d909feea0b27c60fe78e297e1333d054d1",
+      "eboot_md5": "86a18c3f4f9f3283cb16084da67ecb97"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/snake.-7z/SNAK00498_00000.jpg"
+    ],
+    "icon": "icons/blocksnake.png"
+  }
+}

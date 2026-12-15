@@ -1,0 +1,28 @@
+{
+  "name": "Kira Snowdrop",
+  "id": "kira_snowdrop",
+  "summary": "A town covered in snow, a man, a mysterious little girl, and their entanglement.",
+  "author": "Tinsmith",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/kirasnowdrop.7z/kirasnowdrop.zip",
+      "published_at": "2009-01-01",
+      "size": 22342623,
+      "sha256": "9ebb56ebcabd3d509adaf8acd5c3d8c6422c716d9f605ee5a8d6657a23e1987b",
+      "eboot_md5": "e3317252596468c5449cdc5b8b02a8d4"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kirasnowdrop.7z/KIRA01315_00000.png"
+    ],
+    "icon": "icons/kira_snowdrop.png"
+  }
+}

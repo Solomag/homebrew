@@ -1,0 +1,26 @@
+{
+  "name": "Mad Block",
+  "id": "mad_block",
+  "summary": "mad block how to install: simply extract the folder and then place it inside your game folder on your hacked psp. objective: you are the green block, kill all other blocks. controls: shoot: x,square, triangle, circle. move: arrows keys. pause: start. gold coins are points. green coins are multiplier. I know the music isnt that. thats why you can stop it at any time by pressing select. credits: the people that made oslib. the people that made oslib mod. the people that made rythym core alpha for the dsi.",
+  "author": "G33",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120914",
+      "url": "https://archive.org/download/mad-block.7z/mad-block.zip",
+      "published_at": "2012-09-14",
+      "size": 270185,
+      "sha256": "737bcb1541914867a173cccde6be106fe9117c75828eeafae9d8bd17e552d9d9",
+      "eboot_md5": "a85e531b2563dce681b5a788f8cf01dd"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mad-block.7z/mad-block.jpg"
+    ],
+    "icon": "icons/mad_block.png"
+  }
+}

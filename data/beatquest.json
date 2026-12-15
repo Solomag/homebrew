@@ -1,0 +1,26 @@
+{
+  "name": "BeatQuest",
+  "id": "beatquest",
+  "summary": "Homebrew game for PSP.",
+  "author": "PSPdemon, Zion",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/beat-quest.-7z/BeatQuest.zip",
+      "published_at": "2006-01-01",
+      "size": 5632829,
+      "sha256": "f7c7ef6f175406196412db5af80c80575ec899090158291b9b5be8fd973e6151",
+      "eboot_md5": "bed7fe8d4d6f3a816be9d241d1187d86"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/beat-quest.-7z/BEAT00910_00001.jpg"
+    ],
+    "icon": "icons/beatquest.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Code Name: Sailor V",
+  "id": "code_name_sailor_v",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "Tommy Watson (Kungpow)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090101",
+      "url": "https://archive.org/download/code-name-sailor-v-psp.-7z/CodeNameSailorV_PSP.zip",
+      "published_at": "2009-01-01",
+      "size": 80069053,
+      "sha256": "753e052d8de7457ce9e435b5aa7fa3b51636ab6932dae25b16eec603df9cd1ec",
+      "eboot_md5": "3d18b41e850b6e81f3fe45b3e87d8553"
+    }
+  ],
+  "tags": [
+    "OpenBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/code-name-sailor-v-psp.-7z/pic_0003.png"
+    ],
+    "icon": "icons/code_name_sailor_v.png"
+  }
+}

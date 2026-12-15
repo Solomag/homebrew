@@ -1,0 +1,28 @@
+{
+  "name": "PSP Claw Explorer",
+  "id": "psp_claw_explorer",
+  "summary": "File manager for PSP.",
+  "author": "cam-maker",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/psp-claw-explorer.-7z/PSP%20Claw%20Explorer.zip",
+      "published_at": "2011-01-01",
+      "size": 2813406,
+      "sha256": "01dbd90ea416eb5d0d8bb443dd1abeea8d73e3c5632ea11be1fa6fef75f43e43",
+      "eboot_md5": "c27b7752e69ce9feeea94a42b232dd4a"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-claw-explorer.-7z/PSP%2001547_00000.png"
+    ],
+    "icon": "icons/psp_claw_explorer.png"
+  }
+}

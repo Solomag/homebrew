@@ -1,0 +1,26 @@
+{
+  "name": "iZ80TVGame",
+  "id": "iz80tvgame",
+  "summary": "PSP emulator for the Z80 TV Game.",
+  "author": "taka-tuos",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20170816",
+      "url": "https://archive.org/download/iz80tvgame/iZ80TVGame-master.zip",
+      "published_at": "2017-08-16",
+      "size": 307296,
+      "sha256": "1c406f8fd0ca556ff82c2c4438dd9f116d6e8dbf5b3c9b8829ad6960b28da9f8",
+      "eboot_md5": "cd607bde0e9d80afa46c1b0f6b9eb1f3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/iz80tvgame/IZ8001544_00000.png"
+    ],
+    "icon": "icons/iz80tvgame.png"
+  }
+}

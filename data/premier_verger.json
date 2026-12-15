@@ -1,0 +1,26 @@
+{
+  "name": "Premier Verger",
+  "id": "premier_verger",
+  "summary": "Homebrew game for PSP.",
+  "author": "Zouzzz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140608",
+      "url": "https://archive.org/download/verger.-7z/Verger.zip",
+      "published_at": "2014-06-08",
+      "size": 10757761,
+      "sha256": "d8a0fe35482f30c17f03991339756eb255f6c1d28364bab58e0a40f6acdae4e8",
+      "eboot_md5": "22ceec6341cb46ada0eadaa050bc9936"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/verger.-7z/VERG00619_00000.jpg"
+    ],
+    "icon": "icons/premier_verger.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Wario Mastermind",
+  "id": "wario_mastermind",
+  "summary": "Puzzle game for PSP.",
+  "author": "N64Francois",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/wario-mastermind.-7z/Wario_Mastermind.zip",
+      "published_at": "2006-01-01",
+      "size": 1428815,
+      "sha256": "80be499149e15e721bc978b636b69555e5f9e1d1b8ea0ddb005453e7034c9d91",
+      "eboot_md5": "a420fdce80bb8c48a31ac35cf5993cf3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wario-mastermind.-7z/WARI01299_00000.jpg"
+    ],
+    "icon": "icons/wario_mastermind.png"
+  }
+}

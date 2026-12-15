@@ -1,0 +1,26 @@
+{
+  "name": "Homer Soundboard",
+  "id": "homer_soundboard",
+  "summary": "Sound board app for PSP.",
+  "author": "eat",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/homer-soundboard.-7z/homer%20soundboard.zip",
+      "published_at": "2006-01-01",
+      "size": 824353,
+      "sha256": "978a25f6467e69b2b1ee2d553f0dd50b93c0e1a05b4c6b3b59a1719c9c345d14",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/homer-soundboard.-7z/LUAP01126_00000.png"
+    ],
+    "icon": "icons/homer_soundboard.png"
+  }
+}

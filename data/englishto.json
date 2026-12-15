@@ -1,0 +1,26 @@
+{
+  "name": "EnglishTo",
+  "id": "englishto",
+  "summary": "Language learning app for PSP.",
+  "author": "DZD",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/dzd-psp/Dzd_Psp.zip",
+      "published_at": "2008-01-01",
+      "size": 15613503,
+      "sha256": "b03775a9de813d5578c993695f8221750dd7dfe7df32e09257ceb8c865667281",
+      "eboot_md5": "7fb098922578df1dfa938d524e10d0a8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dzd-psp/DZD_00692_00000.png"
+    ],
+    "icon": "icons/englishto.png"
+  }
+}

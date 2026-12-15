@@ -1,0 +1,26 @@
+{
+  "name": "Shivers",
+  "id": "shivers",
+  "summary": "Homebrew game for PSP. Some data files are damaged.",
+  "author": "Mic",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051020",
+      "url": "https://archive.org/download/shivers.-7z/Shivers.zip",
+      "published_at": "2005-10-20",
+      "size": 5124512,
+      "sha256": "e97cf6203473c339c6ed177455af3f31d7164b98e236480fa204af1bce55eed9",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/shivers.-7z/SHIV00740_00000.png"
+    ],
+    "icon": "icons/shivers.png"
+  }
+}

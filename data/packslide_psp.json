@@ -1,0 +1,26 @@
+{
+  "name": "Packslide PSP",
+  "id": "packslide_psp",
+  "summary": "Falling-block puzzle game.",
+  "author": "taka-tuos",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20170816",
+      "url": "https://archive.org/download/packslide-psp/packslide-psp-master.zip",
+      "published_at": "2017-08-16",
+      "size": 14430351,
+      "sha256": "d412722745658830b276b28490bf7aaf0beda89aaf95b3ce0e7585d53ea830f7",
+      "eboot_md5": "5cc68f88bc70188664401c07f37d43fa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/packslide-psp/PACK02025_00000.png"
+    ],
+    "icon": "icons/packslide_psp.png"
+  }
+}

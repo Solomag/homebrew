@@ -1,0 +1,26 @@
+{
+  "name": "Muv-It",
+  "id": "muv-it",
+  "summary": "Homebrew game for PSP.",
+  "author": "Xerpi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100101",
+      "url": "https://archive.org/download/muv-it.-7z/MuvIT.zip",
+      "published_at": "2010-01-01",
+      "size": 899652,
+      "sha256": "acd0a5b0af08725dbc24c0103185f756bf222b723e6e499a92f0ce1fb3ac90bc",
+      "eboot_md5": "5f175c9ac38f652f72b883c9fc5b1906"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/muv-it.-7z/pic_0002.png"
+    ],
+    "icon": "icons/muv-it.png"
+  }
+}

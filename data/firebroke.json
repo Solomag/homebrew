@@ -1,0 +1,26 @@
+{
+  "name": "FireBroke",
+  "id": "firebroke",
+  "summary": "Homebrew game for PSP.",
+  "author": "W95PSP",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100127",
+      "url": "https://archive.org/download/fire-broke-lite.-7z/FireBrokeLite.zip",
+      "published_at": "2010-01-27",
+      "size": 1032813,
+      "sha256": "0e8e1884af5caf67abbe2177cc55e8fd7f43c72123deeaa1d1e6b1367cc73a51",
+      "eboot_md5": "e1c0b1b245047771cc6620d9635dcfed"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fire-broke-lite.-7z/FIRE01287_00000.jpg"
+    ],
+    "icon": "icons/firebroke.png"
+  }
+}

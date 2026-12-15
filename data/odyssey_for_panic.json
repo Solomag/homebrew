@@ -1,0 +1,26 @@
+{
+  "name": "Odyssey For Panic",
+  "id": "odyssey_for_panic",
+  "summary": "Homebrew game for PSP.",
+  "author": "240-185",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20180404",
+      "url": "https://archive.org/download/odyssey-for-panic.-7z/OdysseyForPanic.zip",
+      "published_at": "2018-04-04",
+      "size": 2742938,
+      "sha256": "c04b14450e36a53e2e77a89e74fcb972e9606ae19750d383d336f633b21d663e",
+      "eboot_md5": "02b075f3a10e92217986411b9df6198f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/odyssey-for-panic.-7z/pic_0000.jpg"
+    ],
+    "icon": "icons/odyssey_for_panic.png"
+  }
+}

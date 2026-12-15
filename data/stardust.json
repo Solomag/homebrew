@@ -1,0 +1,26 @@
+{
+  "name": "Stardust",
+  "id": "stardust",
+  "summary": "Homebrew game for PSP.",
+  "author": "gozy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051004",
+      "url": "https://archive.org/download/sdust.7z/sdust.zip",
+      "published_at": "2005-10-04",
+      "size": 78786,
+      "sha256": "c86d37f8616a3456faf1f02e2d32ed4e608a3f7bd100fa8e53cbc135b3ee21af",
+      "eboot_md5": "db57eb101e7900fc874c8469ff0cab43"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sdust.7z/SDUS00563_00001.jpg"
+    ],
+    "icon": "icons/stardust.png"
+  }
+}

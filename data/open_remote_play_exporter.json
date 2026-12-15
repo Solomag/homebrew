@@ -1,0 +1,26 @@
+{
+  "name": "Open Remote Play Exporter",
+  "id": "open_remote_play_exporter",
+  "summary": "Remote Play client for PC. Runs PS3 Remote Play from a computer (Windows/Mac/Linux) using an exported key file from a PSP, with SIXAXIS/DualShock 3 and keyboard/mouse support.",
+  "author": "dashhacker242",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/orp-exporter.-7z/ORP_Exporter.zip",
+      "published_at": "2012-01-01",
+      "size": 1893968,
+      "sha256": "541ca0b85e8ff8b6d19e376e96dd628de5f01df3c11cd5ddc28703d33de6ee29",
+      "eboot_md5": "d80d95decda8bf5ef1e0aa97702e7a31"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/orp-exporter.-7z/ORP_01193_00000.png"
+    ],
+    "icon": "icons/open_remote_play_exporter.png"
+  }
+}

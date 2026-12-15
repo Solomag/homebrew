@@ -1,0 +1,26 @@
+{
+  "name": "2Run",
+  "id": "2run",
+  "summary": "Homebrew game for PSP.",
+  "author": "Arthur42asse",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110904",
+      "url": "https://archive.org/download/2-run.-7z/2Run%21.zip",
+      "published_at": "2011-09-04",
+      "size": 1701191,
+      "sha256": "06f6b16d1ba14fe080b1513df9201079abc37f2a96724e5eaf98d5d185fcc749",
+      "eboot_md5": "a5e4e7edf163f1e14c6087dabab929fa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/2-run.-7z/2RUN00392_00000.jpg"
+    ],
+    "icon": "icons/2run.png"
+  }
+}

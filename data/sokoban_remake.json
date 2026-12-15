@@ -1,0 +1,28 @@
+{
+  "name": "Sokoban Remake",
+  "id": "sokoban_remake",
+  "summary": "Homebrew game for PSP.",
+  "author": "BuciMaci88",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/sokobanRemake.7z/sokobanRemake.zip",
+      "published_at": "2011-01-01",
+      "size": 986628,
+      "sha256": "8fa5cf18cd0318f97d2554a4fa1310ea6be61bd2ce4313d595b690a30224d4ff",
+      "eboot_md5": "9575e2522361a455fd3afaf1f5a73d2b"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sokobanRemake.7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/sokoban_remake.png"
+  }
+}

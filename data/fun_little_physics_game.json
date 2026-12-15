@@ -1,0 +1,26 @@
+{
+  "name": "Fun Little Physics Game",
+  "id": "fun_little_physics_game",
+  "summary": "Homebrew game for PSP.",
+  "author": "Jordan Rehn (SG57)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080212",
+      "url": "https://archive.org/download/small-game.-7z/SmallGame.zip",
+      "published_at": "2008-02-12",
+      "size": 163480,
+      "sha256": "5170a1ae4ba16247ff6659d1380dc77ae295fb42874641e0d7d7bafb185f0813",
+      "eboot_md5": "4870eecfc7f0faf7ac34522adcf605a5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/small-game.-7z/SMAL00883_00001.jpg"
+    ],
+    "icon": "icons/fun_little_physics_game.png"
+  }
+}

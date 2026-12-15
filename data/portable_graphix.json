@@ -1,0 +1,26 @@
+{
+  "name": "Portable Graphix",
+  "id": "portable_graphix",
+  "summary": "Graphing calculator app for PSP.",
+  "author": "JDourlens, XpRz",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080330",
+      "url": "https://archive.org/download/portablegraphix.7z/portablegraphix.zip",
+      "published_at": "2008-03-30",
+      "size": 987732,
+      "sha256": "efe8ea2b58824800d81d4f97a262b0ea76a7346876416c6e78f5479515dc3244",
+      "eboot_md5": "a1b11693180aa64ed9a1baf994b1d7c7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/portablegraphix.7z/PORT01612_00000.jpg"
+    ],
+    "icon": "icons/portable_graphix.png"
+  }
+}

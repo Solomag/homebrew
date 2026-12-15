@@ -1,0 +1,28 @@
+{
+  "name": "Glitch TV",
+  "id": "glitch_tv",
+  "summary": "You are playing pong on an old TV that constantly glitches and has to be slapped.",
+  "author": "gremlinsoftware",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221021",
+      "url": "https://archive.org/download/glitchtv/glitchtv.zip",
+      "published_at": "2022-10-21",
+      "size": 1150772,
+      "sha256": "8a59790f4f8ee4cb46020d18ad5af5c50bbf317b0eadea11b3b259814dedc628",
+      "eboot_md5": "c03117fd69caae05f1d3ec85e1c06dd6"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/glitchtv/GLIT00869_00000.png"
+    ],
+    "icon": "icons/glitch_tv.png"
+  }
+}

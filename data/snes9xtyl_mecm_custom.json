@@ -1,0 +1,26 @@
+{
+  "name": "Snes9xTYL mecm Custom",
+  "id": "snes9xtyl_mecm_custom",
+  "summary": "Modified version of the SNES emulator for PSP.",
+  "author": "\u6c41\u30c0\u30fc\u30af (SeerouxDark)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "emulator",
+  "releases": [
+    {
+      "tag": "20140222",
+      "url": "https://archive.org/download/s9xTYLmecm_custom/s9xTYLmecm_custom.zip",
+      "published_at": "2014-02-22",
+      "size": 3070819,
+      "sha256": "2e7af0668549639154d300009c26d0e4dc570d72d39dc4780b466ecb207ac747",
+      "eboot_md5": "475acc6e8e3bb21aa394c3b1dbdb7b53"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/s9xTYLmecm_custom/20221021002253.png"
+    ],
+    "icon": "icons/snes9xtyl_mecm_custom.png"
+  }
+}

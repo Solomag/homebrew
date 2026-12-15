@@ -273,12 +273,27 @@ def configure_logger():
     logger.setLevel(logging.INFO)
 
 
+def validate_homebrew_list(homebrew_list: list[Homebrew]) -> None:
+    homebrew_to_remove = []
+    for homebrew in homebrew_list:
+        if not homebrew.icon:
+            logging.info(f"Homebrew {DATA_DIR}/{homebrew.id}.json has no icon, skipping")
+            homebrew_to_remove.append(homebrew)
+
+    if homebrew_to_remove:
+        logging.info(f"Skipping following homebrew because of missing icon: '{DATA_DIR}/{f'.json\' \'{DATA_DIR}/'.join([h.id for h in homebrew_to_remove])}.json'")
+        for homebrew in homebrew_to_remove:
+            os.remove(f"{DATA_DIR}/{homebrew.id}.json")
+            homebrew_list.remove(homebrew)
+
+
 def main() -> None:
     configure_logger()
 
     create_dist_dir()
 
     homebrew_list = get_homebrew_list(data_dir=DATA_DIR)
+    validate_homebrew_list(homebrew_list=homebrew_list)
     create_pages(homebrew_list=homebrew_list)
     copy_json_files()
     create_json_catalog(homebrew_list=homebrew_list)

@@ -1,0 +1,26 @@
+{
+  "name": "Nick Invaders",
+  "id": "nick_invaders",
+  "summary": "Homebrew game for PSP.",
+  "author": "Nick Barth",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060319",
+      "url": "https://archive.org/download/nick-invaders.-7z/Nick%20Invaders.zip",
+      "published_at": "2006-03-19",
+      "size": 665167,
+      "sha256": "18d01eca2b99be9eb1df9cb93eb69cc37fdd975f39be3d3d4b9202669384fe23",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nick-invaders.-7z/LUAP01126_00001.png"
+    ],
+    "icon": "icons/nick_invaders.png"
+  }
+}

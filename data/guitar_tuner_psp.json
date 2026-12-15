@@ -1,0 +1,28 @@
+{
+  "name": "Guitar Tuner PSP",
+  "id": "guitar_tuner_psp",
+  "summary": "Guitar tuning app for PSP.",
+  "author": "Zion, PSPDemon",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/guitar-tuner-psp.-7z/Guitar-Tuner_PSP.zip",
+      "published_at": "2006-01-01",
+      "size": 5902145,
+      "sha256": "2426b9e013c58d5a0c2196e56ae4750a2f2106670b180be013ad2f3dc523d5af",
+      "eboot_md5": "ebe1d546fe203f786e52266bdaa369f8"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/guitar-tuner-psp.-7z/GTPS00398_00000.jpg"
+    ],
+    "icon": "icons/guitar_tuner_psp.png"
+  }
+}

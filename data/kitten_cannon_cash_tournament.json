@@ -1,0 +1,28 @@
+{
+  "name": "Kitten Cannon Cash Tournament",
+  "id": "kitten_cannon_cash_tournament",
+  "summary": "Shoot the kitten out of the cannon.",
+  "author": "Jordan Rehn (SG57)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090723",
+      "url": "https://archive.org/download/kitten-cannon-cash-tournament.-7z/Old%20Versions/Kitten%20Cannon.zip",
+      "published_at": "2009-07-23",
+      "size": 4609666,
+      "sha256": "119208ad7840b3f8a5762d99c0d12f2148dfa2c2160e73bbadc5a2af79b6769c",
+      "eboot_md5": "84d78cb3dcd51eddabc020781237b78a"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kitten-cannon-cash-tournament.-7z/20210721202318.png"
+    ],
+    "icon": "icons/kitten_cannon_cash_tournament.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "pspMastermind",
+  "id": "pspmastermind",
+  "summary": "Homebrew game for PSP.",
+  "author": "Chicky",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081217",
+      "url": "https://archive.org/download/pspMastermind.7z/pspMastermind.zip",
+      "published_at": "2008-12-17",
+      "size": 1462189,
+      "sha256": "671e5a573149d2f9a502525059285e4e689e0c9e267d25d2a03ece62521f0dde",
+      "eboot_md5": "1edf4da0f9def8811248bcb87c2247d1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspMastermind.7z/PSPM01383_00000.jpg"
+    ],
+    "icon": "icons/pspmastermind.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PSPKing Spammer Game",
+  "id": "pspking_spammer_game",
+  "summary": "Homebrew game for PSP.",
+  "author": "Noir",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110511",
+      "url": "https://archive.org/download/pspking-spammer-game.-7z/PSPKing_Spammer_Game.zip",
+      "published_at": "2011-05-11",
+      "size": 7122309,
+      "sha256": "9f397f95e250250eb354976050b0f2fc41faaa5324135c5d044df989e855d0b9",
+      "eboot_md5": "d01abf9e63910599e621dd7a6cde546f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspking-spammer-game.-7z/PSPK01929_00000.jpg"
+    ],
+    "icon": "icons/pspking_spammer_game.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Simon Remix",
+  "id": "simon_remix",
+  "summary": "Homebrew game for PSP.",
+  "author": "J@ricanese",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/simon.-7z/Simon.zip",
+      "published_at": "2007-01-01",
+      "size": 3522204,
+      "sha256": "cd15a5089ef14b53934e130b1ef781a1d856e7eabaa995b29fd1938dc7482995",
+      "eboot_md5": "44e57ce62ffb7c9cfbb98b91368fd950"
+    }
+  ],
+  "tags": [
+    "PSP-Hacks Homebrew Competition (2007)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/simon.-7z/SIMO00518_00000.jpg"
+    ],
+    "icon": "icons/simon_remix.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Kanji Flashcards",
+  "id": "kanji_flashcards",
+  "summary": "Homebrew app for PSP.",
+  "author": "karurosu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20051027",
+      "url": "https://archive.org/download/kanji-flashcards/Kanji%20Flashcards.zip",
+      "published_at": "2005-10-27",
+      "size": 16812132,
+      "sha256": "9ca0e58fc055eef6cdac526685f08efc0ba22438b6a5185d8e4d8ffe714ea664",
+      "eboot_md5": "0f3923339b785b5fd0cdf58559dbaeb1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kanji-flashcards/KANJ01544_00000.png"
+    ],
+    "icon": "icons/kanji_flashcards.png"
+  }
+}

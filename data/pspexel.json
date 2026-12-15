@@ -1,0 +1,26 @@
+{
+  "name": "PSPExel",
+  "id": "pspexel",
+  "summary": "Spreadsheet app for PSP.",
+  "author": "Kandibu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070531",
+      "url": "https://archive.org/download/pspexel-v-1-0-by-kandibu.-7z/PSPExel_v1_0_by_Kandibu.zip",
+      "published_at": "2007-05-31",
+      "size": 864617,
+      "sha256": "66d5542b7f4920fe6f7d413ce15d81bbb5c1128627d08067287a131fab7f7af8",
+      "eboot_md5": "9f964db2e09fb51039c14aff38a4134f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspexel-v-1-0-by-kandibu.-7z/LUAP01292_00000.png"
+    ],
+    "icon": "icons/pspexel.png"
+  }
+}

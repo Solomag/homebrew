@@ -1,0 +1,28 @@
+{
+  "name": "Impact",
+  "id": "impact",
+  "summary": "Puzzle game where you control two objects simultaneously, one with standard controls and the other inverted. You must navigate both around walls and speed-altering tiles, with a mapmaker included for custom levels.",
+  "author": "Slicer4ever",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080315",
+      "url": "https://archive.org/download/impact.-7z/IMPACT.zip",
+      "published_at": "2008-03-15",
+      "size": 858835,
+      "sha256": "f4fc273e72162cdec181c162b3d4954530a851c44838ce0510405725e1cc24fa",
+      "eboot_md5": "31f9b8ff77bf237bed635f6171c70c16"
+    }
+  ],
+  "tags": [
+    "NEO Spring Coding Compo 2008"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/impact.-7z/IMPA00446_00000.jpg"
+    ],
+    "icon": "icons/impact.png"
+  }
+}

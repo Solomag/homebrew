@@ -1,0 +1,26 @@
+{
+  "name": "Smell Sttoping",
+  "id": "smell_sttoping",
+  "summary": "Homebrew game for PSP.",
+  "author": "Barney77",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110719",
+      "url": "https://archive.org/download/smell-stopping.-7z/SmellStopping.zip",
+      "published_at": "2011-07-19",
+      "size": 753262,
+      "sha256": "7479237bf3926cf60e1b55ae9e2545d86863dd316a30158732c1adfe5e1a29f5",
+      "eboot_md5": "a28d41c3c727d62b907ca062c7f763c3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/smell-stopping.-7z/SMEL01361_00000.png"
+    ],
+    "icon": "icons/smell_sttoping.png"
+  }
+}

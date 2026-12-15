@@ -1,0 +1,28 @@
+{
+  "name": "Descent",
+  "id": "descent",
+  "summary": "Homebrew 2D platform game for PSP.",
+  "author": "markus-psp",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20200101",
+      "url": "https://archive.org/download/descent_psp.7z/descent_psp.zip",
+      "published_at": "2020-01-01",
+      "size": 25495093,
+      "sha256": "b390a17db088aea36a33da29e80a4bb519edb668cddfe4ad8242367997592501",
+      "eboot_md5": "6d5d62bc0bbf859059b8956bbe0c1b8a"
+    }
+  ],
+  "tags": [
+    "PSP Awakening Game Jam 2020"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/descent_psp.7z/DESC01176_00000.png"
+    ],
+    "icon": "icons/descent.png"
+  }
+}

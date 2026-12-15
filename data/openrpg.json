@@ -1,0 +1,28 @@
+{
+  "name": "OpenRPG",
+  "id": "openrpg",
+  "summary": "Homebrew game for PSP.",
+  "author": "musky44",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/oRPG.7z/oRPG.zip",
+      "published_at": "2012-01-01",
+      "size": 1289223,
+      "sha256": "330d107cb395e2f157f73304bf98bb76802d8333c35515c35f69fdb2bf427e7e",
+      "eboot_md5": "08efb5cbfc2da6d9ffd5aec1a2ad40b0"
+    }
+  ],
+  "tags": [
+    "NEO Retro Coding Compo 2012"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/oRPG.7z/ORPG00344_00000.jpg"
+    ],
+    "icon": "icons/openrpg.png"
+  }
+}

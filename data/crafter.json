@@ -1,0 +1,26 @@
+{
+  "name": "Crafter",
+  "id": "crafter",
+  "summary": "Terraria fan game for PSP.",
+  "author": "Zharikov Vitaliy (Vittach)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/crafter-psp/CRAFTER.zip",
+      "published_at": "2012-01-01",
+      "size": 5569480,
+      "sha256": "accb481ca11a002acec962b4434d09b89f9296919b270b78642811f2e3332780",
+      "eboot_md5": "8e28fc25b023527cb90d0168539babc7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/crafter-psp/CRAF00519_00001.png"
+    ],
+    "icon": "icons/crafter.png"
+  }
+}

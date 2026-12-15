@@ -1,0 +1,28 @@
+{
+  "name": "Dragon Ball Z Melee",
+  "id": "dragon_ball_z_melee",
+  "summary": "Homebrew fighting game for PSP.",
+  "author": "Zixed, Toinou94",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/sDbzMelee.7z/sDbzMelee.zip",
+      "published_at": "2007-01-01",
+      "size": 11816134,
+      "sha256": "2c09d92a00d593de83e985323d5faf35f463679fbfa6d6ab98260ed08c0edc09",
+      "eboot_md5": "cc07a8d9a941703b80750c36dd8c6db5"
+    }
+  ],
+  "tags": [
+    "Gx-mod/XtreamLua 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sDbzMelee.7z/pic_0001.png"
+    ],
+    "icon": "icons/dragon_ball_z_melee.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Mario Bros. Classic",
+  "id": "mario_bros._classic",
+  "summary": "Fan game for PSP.",
+  "author": "Sp3ct0r",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070520",
+      "url": "https://archive.org/download/mario-bros.-7z_202104/MarioBros.zip",
+      "published_at": "2007-05-20",
+      "size": 2638102,
+      "sha256": "40c9fedeb5930083669cf05089e421f5af3f1e4b005b36cff650b2c4527d94b6",
+      "eboot_md5": "b13dcfd318c2f96221fb6d7b25866aed"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mario-bros.-7z_202104/MARI00910_00000.jpg"
+    ],
+    "icon": "icons/mario_bros._classic.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Neverball",
+  "id": "neverball",
+  "summary": "PSP version of the game. Font rendering does not work.",
+  "author": "Cl\u00e9ment Gu\u00e9rin (Geecko)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/neverball-svn.7z/neverball-svn.zip",
+      "published_at": "2012-01-01",
+      "size": 54869707,
+      "sha256": "b021857ab75d76b8e363eed578a6ef56fbe5dc5e25df0b4f7a3bbead4e0121d5",
+      "eboot_md5": "b2de51c7a85eb68bbe944966c4edec47"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/neverball-svn.7z/NEVE01343_00000.jpg"
+    ],
+    "icon": "icons/neverball.png"
+  }
+}

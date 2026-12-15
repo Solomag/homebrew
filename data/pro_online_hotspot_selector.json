@@ -1,0 +1,26 @@
+{
+  "name": "Pro Online Hotspot Selector",
+  "id": "pro_online_hotspot_selector",
+  "summary": "Homebrew app for PSP.",
+  "author": "cryo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20120622",
+      "url": "https://archive.org/download/prohot.7z/prohot.zip",
+      "published_at": "2012-06-22",
+      "size": 157502,
+      "sha256": "ad322716374e217708feee2db5770d4b6d75c4809c1db5e453f3c88592f1cf09",
+      "eboot_md5": "7d8b5fcac2efc975fc059b7df2185a2b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/prohot.7z/20210718192147.png"
+    ],
+    "icon": "icons/pro_online_hotspot_selector.png"
+  }
+}

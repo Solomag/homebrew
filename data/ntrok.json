@@ -1,0 +1,26 @@
+{
+  "name": "Ntrok",
+  "id": "ntrok",
+  "summary": "Tron-style game modified from the KDE game KTron. Players control two squares simultaneously - one with the D-pad and one with the face buttons - attempting to avoid collisions without moving backward.",
+  "author": "Mike Ravenelle",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060303",
+      "url": "https://archive.org/download/ntrok.-7z/Ntrok.zip",
+      "published_at": "2006-03-03",
+      "size": 1141331,
+      "sha256": "8ea8bbdd1d34ded7125bc9807dd7a51c3755f4a593e64e99fc820723854e76b7",
+      "eboot_md5": "08a32e1f4a154c300a4fc1f960d91a8d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ntrok.-7z/NTRO00526_00001.jpg"
+    ],
+    "icon": "icons/ntrok.png"
+  }
+}

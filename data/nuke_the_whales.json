@@ -1,0 +1,26 @@
+{
+  "name": "Nuke The Whales",
+  "id": "nuke_the_whales",
+  "summary": "Homebrew game for PSP.",
+  "author": "MR.X 256",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080408",
+      "url": "https://archive.org/download/nukewhales.-7z/NUKEWHALES.zip",
+      "published_at": "2008-04-08",
+      "size": 3221869,
+      "sha256": "34bf260e7f27b10cbb0d406333ef7b59585adc87852fd5a48a12c7b5a10918fa",
+      "eboot_md5": "6d7cb94d4fbf04ebf76801ebdb4e53d7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nukewhales.-7z/NUKE00759_00000.png"
+    ],
+    "icon": "icons/nuke_the_whales.png"
+  }
+}

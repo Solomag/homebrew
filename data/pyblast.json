@@ -1,0 +1,28 @@
+{
+  "name": "PyBlast",
+  "id": "pyblast",
+  "summary": "Homebrew game for PSP.",
+  "author": "trevis",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071216",
+      "url": "https://archive.org/download/pyblast.7z/pyblast.zip",
+      "published_at": "2007-12-16",
+      "size": 1406684,
+      "sha256": "66793d6129e0367d58367164fc7e0d1e07bfc7cfb6dd5095f615df5e9e451104",
+      "eboot_md5": "c6ed4d8569da179569a5c14715406e48"
+    }
+  ],
+  "tags": [
+    "python"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pyblast.7z/snap.png"
+    ],
+    "icon": "icons/pyblast.png"
+  }
+}

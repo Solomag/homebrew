@@ -1,0 +1,26 @@
+{
+  "name": "Target Moon",
+  "id": "target_moon",
+  "summary": "Dodging game for PSP.",
+  "author": "Blaster's Death",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130101",
+      "url": "https://archive.org/download/target_moon.7z/target_moon.zip",
+      "published_at": "2013-01-01",
+      "size": 8328245,
+      "sha256": "dcc5c37598bd1d423051f93327bf28ad5f4345abeed69199366a9193b8caf48c",
+      "eboot_md5": "671b19b1d9b47cbef89afcc1a92e9120"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/target_moon.7z/20220428235529.png"
+    ],
+    "icon": "icons/target_moon.png"
+  }
+}

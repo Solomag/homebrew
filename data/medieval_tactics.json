@@ -1,0 +1,28 @@
+{
+  "name": "Medieval Tactics",
+  "id": "medieval_tactics",
+  "summary": "Isometric turn-based strategy game.",
+  "author": "psjuan97",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221022",
+      "url": "https://archive.org/download/medieval-tactics/MedievalTactics.zip",
+      "published_at": "2022-10-22",
+      "size": 2119012,
+      "sha256": "27c6024dde53e325ce14ede2d64a3fc2914b795d8f4b151dc65f1c47561f0f31",
+      "eboot_md5": "9df36f53e05cd901ea4b2f7c48f9a038"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/medieval-tactics/MEDI01522_00000.png"
+    ],
+    "icon": "icons/medieval_tactics.png"
+  }
+}

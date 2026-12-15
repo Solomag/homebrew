@@ -1,0 +1,26 @@
+{
+  "name": "Mayhem in Monsterland",
+  "id": "mayhem_in_monsterland",
+  "summary": "Homebrew platformer for PSP.",
+  "author": "Jamie Fuller",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070627",
+      "url": "https://archive.org/download/mayhem.7z/mayhem.zip",
+      "published_at": "2007-06-27",
+      "size": 6408375,
+      "sha256": "bcff353a8667cba346b9779bb7f627e5e47574fe5be24858816066880ad577ac",
+      "eboot_md5": "1a40f0df89267324dd8741db45ca2645"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mayhem.7z/MAYH00641_00001.png"
+    ],
+    "icon": "icons/mayhem_in_monsterland.png"
+  }
+}

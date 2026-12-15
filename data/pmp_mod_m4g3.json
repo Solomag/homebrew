@@ -1,0 +1,26 @@
+{
+  "name": "PMP Mod M4g3",
+  "id": "pmp_mod_m4g3",
+  "summary": "Version of the media player for PSP.",
+  "author": "David Voswinkel (optixx)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060225",
+      "url": "https://archive.org/download/pmp_mod_bin_20060225/pmp_mod_bin_20060225.zip",
+      "published_at": "2006-02-25",
+      "size": 2139387,
+      "sha256": "ce63e7e01c4b19117461a145b560f91c8ba60de266509cf4faeee8c545a9eeb9",
+      "eboot_md5": "6c03d3dc896d3b8d4f5e64fdceed48bc"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pmp_mod_bin_20060225/EBOO00649_00000.png"
+    ],
+    "icon": "icons/pmp_mod_m4g3.png"
+  }
+}

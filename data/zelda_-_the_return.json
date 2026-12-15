@@ -1,0 +1,26 @@
+{
+  "name": "Zelda - The Return",
+  "id": "zelda_-_the_return",
+  "summary": "Homebrew game for PSP.",
+  "author": "Dark Sidious",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081227",
+      "url": "https://archive.org/download/zelda.-7z/ZELDA.zip",
+      "published_at": "2008-12-27",
+      "size": 1980767,
+      "sha256": "383d4618cd5f5e259de9e20c283e7f6bf6bd6c7d711ab46f65fba78cddc22570",
+      "eboot_md5": "85e25e8c3164fc349494b1b3b8e2412e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/zelda.-7z/ZELD00368_00000.jpg"
+    ],
+    "icon": "icons/zelda_-_the_return.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Top Classic Plaigarized",
+  "id": "top_classic_plaigarized",
+  "summary": "Homebrew game for PSP.",
+  "author": "Noel Rojas Oliveras (aionmagan), Ken (elpichonart), Gabriel Guihurt (GGuihurt)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20230713",
+      "url": "https://archive.org/download/top-classic-plaigarized/TopClassicPlaigarized.zip",
+      "published_at": "2023-07-13",
+      "size": 896935,
+      "sha256": "d83586553d7326fa65ee924afb53de9fea25dd551c145cb25e0cfbf38e862d3f",
+      "eboot_md5": "cf7d55ee59bc5096c9a01205c16462bb"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/top-classic-plaigarized/TOPC02145_00000.png"
+    ],
+    "icon": "icons/top_classic_plaigarized.png"
+  }
+}

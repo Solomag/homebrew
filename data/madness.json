@@ -1,0 +1,26 @@
+{
+  "name": "MaDnEsS",
+  "id": "madness",
+  "summary": "Homebrew game for PSP.",
+  "author": "Kozine",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070924",
+      "url": "https://archive.org/download/ma-dn-es-s.-7z/MaDnEsS.zip",
+      "published_at": "2007-09-24",
+      "size": 3618613,
+      "sha256": "9df951d58d562faac9d113ba171b1190ae5e3226ceefcd0cc56a0622c81375e2",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/ma-dn-es-s.-7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/madness.png"
+  }
+}

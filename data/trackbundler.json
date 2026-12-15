@@ -1,0 +1,26 @@
+{
+  "name": "TrackBundler",
+  "id": "trackbundler",
+  "summary": "Tool that unpacks and repacks GripShift track files (.GST) into and out of the game's SAVEDATA format.",
+  "author": "NovaCaine",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/track-bundler-v-103.7z/TrackBundler_v103.zip",
+      "published_at": "2006-01-01",
+      "size": 402271,
+      "sha256": "8638c446de6acc4a1841034416b1292f9815334b5356acc6561b8c9edcf99ab2",
+      "eboot_md5": "47ad2a8ef3372d9d71344bfd48310535"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/track-bundler-v-103.7z/TRAC01578_00000.png"
+    ],
+    "icon": "icons/trackbundler.png"
+  }
+}

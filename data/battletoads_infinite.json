@@ -1,0 +1,26 @@
+{
+  "name": "Battletoads Infinite",
+  "id": "battletoads_infinite",
+  "summary": "Homebrew game for PSP.",
+  "author": "Robotksr",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130101",
+      "url": "https://archive.org/download/battletoads-infinite.-7z/battletoads%20infinite.zip",
+      "published_at": "2013-01-01",
+      "size": 30645518,
+      "sha256": "2d1aef06c23f6b7120a32e4ec609fb449758988fcf4515d793fb392c7a70a268",
+      "eboot_md5": "50d990780244c2e60361d5efbc4dc085"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/battletoads-infinite.-7z/BATT02061_00000.jpg"
+    ],
+    "icon": "icons/battletoads_infinite.png"
+  }
+}

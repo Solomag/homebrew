@@ -1,0 +1,26 @@
+{
+  "name": "Kill All Gnomes",
+  "id": "kill_all_gnomes",
+  "summary": "Homebrew game for PSP.",
+  "author": "MrX256",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090220",
+      "url": "https://archive.org/download/gnome.-7z/GNOME.zip",
+      "published_at": "2009-02-20",
+      "size": 3446014,
+      "sha256": "5f3bbbc19a9daf0886b7d6a678cada1f4234a6a770ea01c612c79325a8f4ffca",
+      "eboot_md5": "67d2945b210af2ee3772329f2cc037b3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gnome.-7z/pic_0001.png"
+    ],
+    "icon": "icons/kill_all_gnomes.png"
+  }
+}

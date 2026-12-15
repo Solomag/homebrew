@@ -1,0 +1,26 @@
+{
+  "name": "War and Warriors",
+  "id": "war_and_warriors",
+  "summary": "Action game where you must deliver supplies to the front line before time runs out.",
+  "author": "Eskema",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/war-and-warriors.-7z/War_and_Warriors.zip",
+      "published_at": "2008-01-01",
+      "size": 6959053,
+      "sha256": "ad09b002343eb865e826a9ba8df1b7cd79dd73f6f8e1b3c696f5ae03c98a8dfe",
+      "eboot_md5": "6d21b3b701940e4b5bbf5d74cdd476a8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/war-and-warriors.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/war_and_warriors.png"
+  }
+}

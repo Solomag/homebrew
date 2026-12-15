@@ -1,0 +1,26 @@
+{
+  "name": "Virtual Escape",
+  "id": "virtual_escape",
+  "summary": "Point-and-click homebrew game for PSP.",
+  "author": "Lancer, Virtue, Campbell_FF",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051101",
+      "url": "https://archive.org/download/vesc.-7z/VEsc.zip",
+      "published_at": "2005-11-01",
+      "size": 756213,
+      "sha256": "9ad9ccac667937cdaa4ea359660e41fafeb02ae9ccc2be0d4f9d92a92f2d6525",
+      "eboot_md5": "b8f13b542e4e3ec95379b225b6648264"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vesc.-7z/VESC00369_00000.jpg"
+    ],
+    "icon": "icons/virtual_escape.png"
+  }
+}

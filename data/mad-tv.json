@@ -1,0 +1,26 @@
+{
+  "name": "MAD-TV",
+  "id": "mad-tv",
+  "summary": "DOSBox repack to play the game (made available by the developer as freeware) on PSP.",
+  "author": "Tim2001",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20131111",
+      "url": "https://archive.org/download/mad-tv-tim-2001.7z/MAD-TV_Tim2001.zip",
+      "published_at": "2013-11-11",
+      "size": 2654567,
+      "sha256": "7b4d88a65f1f2b96d2fc2291f69424bedaebfe0326d12a65f36eb83b1d859154",
+      "eboot_md5": "b5a0d3dd11a65d794d50d51059cc35ed"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mad-tv-tim-2001.7z/MAD-01013_00000.jpg"
+    ],
+    "icon": "icons/mad-tv.png"
+  }
+}

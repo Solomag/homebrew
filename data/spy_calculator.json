@@ -1,0 +1,26 @@
+{
+  "name": "Spy Calculator",
+  "id": "spy_calculator",
+  "summary": "Homebrew app for PSP.",
+  "author": "alexism14",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080515",
+      "url": "https://archive.org/download/spy-calculator.-7z/SpyCalculator.zip",
+      "published_at": "2008-05-15",
+      "size": 2059814,
+      "sha256": "073a441e1fd99041c26555827d56f5b8af0d74dd5c4486bafa16874eb7e94a5d",
+      "eboot_md5": "574f4e2c213572502e1d4a4eba7cf4c2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/spy-calculator.-7z/SPYC01350_00000.jpg"
+    ],
+    "icon": "icons/spy_calculator.png"
+  }
+}

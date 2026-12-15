@@ -1,0 +1,26 @@
+{
+  "name": "Fallspiel",
+  "id": "fallspiel",
+  "summary": "Homebrew game for PSP.",
+  "author": "Lks92",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080528",
+      "url": "https://archive.org/download/fallspiel.-7z/Fallspiel.zip",
+      "published_at": "2008-05-28",
+      "size": 212674,
+      "sha256": "8321f348d9495e284037f2fb91fa62fb8f6de3f740130177fd9edc0c276cbc87",
+      "eboot_md5": "b8a51b7aa3cb95866491031fcb1267f2"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fallspiel.-7z/FALL00924_00001.jpg"
+    ],
+    "icon": "icons/fallspiel.png"
+  }
+}

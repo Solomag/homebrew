@@ -1,0 +1,26 @@
+{
+  "name": "Las Adventuras de Santa Claus",
+  "id": "las_adventuras_de_santa_claus",
+  "summary": "Christmas-themed homebrew game for PSP.",
+  "author": "Sting18",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20121217",
+      "url": "https://archive.org/download/santa-psp.-7z/SantaPSP.zip",
+      "published_at": "2012-12-17",
+      "size": 7735503,
+      "sha256": "a954d13e69b8c8a79dbe5b20f862cc5adc09e8e77fb016ef51c626ffb6744849",
+      "eboot_md5": "5fd799c36028037272ee6ba50cf0cce6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/santa-psp.-7z/SANT00746_00000.jpg"
+    ],
+    "icon": "icons/las_adventuras_de_santa_claus.png"
+  }
+}

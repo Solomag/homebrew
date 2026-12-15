@@ -1,0 +1,28 @@
+{
+  "name": "Quake PSP with IR Keyboard support",
+  "id": "quake_psp_with_ir_keyboard_support",
+  "summary": "Version of the PSP Quake port, modified with support for the PalmOne IR keyboard. Shareware version of the game included.",
+  "author": "rein4ce",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070313",
+      "url": "https://archive.org/download/quake_keyboard/quake_keyboard.zip",
+      "published_at": "2007-03-13",
+      "size": 8991823,
+      "sha256": "33331162d3db148a286f9467c4f2f46e4c9efbedc00ecc7eb679168d90d938b5",
+      "eboot_md5": "84710dd161f9be8a293835d610c9c1fe"
+    }
+  ],
+  "tags": [
+    "IrDA"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/quake_keyboard/QUAK00686_00000.png"
+    ],
+    "icon": "icons/quake_psp_with_ir_keyboard_support.png"
+  }
+}

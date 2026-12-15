@@ -1,0 +1,26 @@
+{
+  "name": "Space Wars",
+  "id": "space_wars",
+  "summary": "Homebrew game for PSP.",
+  "author": "mathfacts",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071119",
+      "url": "https://archive.org/download/spacewars.7z/spacewars.zip",
+      "published_at": "2007-11-19",
+      "size": 1162117,
+      "sha256": "cd3e6b9eeaf02df9fc91de94a0a58186c61ab3a01d57a810220158cf44e3c220",
+      "eboot_md5": "942676fb26b5abd2f43ce9aefc8ee1a8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/spacewars.7z/SPAC00969_00001.jpg"
+    ],
+    "icon": "icons/space_wars.png"
+  }
+}

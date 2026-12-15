@@ -1,0 +1,28 @@
+{
+  "name": "Stop at 1000",
+  "id": "stop_at_1000",
+  "summary": "Homebrew game for PSP.",
+  "author": "Light_AleX",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080909",
+      "url": "https://archive.org/download/stop-at-1000.7z/Stop_at_1000.zip",
+      "published_at": "2008-09-09",
+      "size": 1577055,
+      "sha256": "e253eb9579b4ab884961c679d767ff13cf491de1b818a84e3944774ff50a7c72",
+      "eboot_md5": "a7ad460f0bd0e2bab4269b6c2ec29e05"
+    }
+  ],
+  "tags": [
+    "PSPUpdates Summer Homebrew Contest (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/stop-at-1000.7z/pic_0001.png"
+    ],
+    "icon": "icons/stop_at_1000.png"
+  }
+}

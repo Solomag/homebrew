@@ -1,0 +1,28 @@
+{
+  "name": "Crystalline",
+  "id": "crystalline",
+  "summary": "It's a game where you kill stuff.",
+  "author": "Player1041, Wholesome",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221021",
+      "url": "https://archive.org/download/crystalline_202210/build.zip",
+      "published_at": "2022-10-21",
+      "size": 1252358,
+      "sha256": "9e8c5c17a9ff044b03aaf73b736e4427eac53152d9ec9d6b1ffcb938d388c6cd",
+      "eboot_md5": "878fd26b85ae202ba5f65c2ed39a2227"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/crystalline_202210/BUIL00528_00000.png"
+    ],
+    "icon": "icons/crystalline.png"
+  }
+}

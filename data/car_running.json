@@ -1,0 +1,26 @@
+{
+  "name": "Car Running",
+  "id": "car_running",
+  "summary": "Homebrew game for PSP.",
+  "author": "NautiluS1",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110520",
+      "url": "https://archive.org/download/car-running.-7z/Car%20Running.zip",
+      "published_at": "2011-05-20",
+      "size": 1617858,
+      "sha256": "a382694d9250c1b161fb98547a015238e9a436595e7e340edb709f2f70e82abe",
+      "eboot_md5": "875eec8150e14ea9916d5b9a2ef3931e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/car-running.-7z/CAR%2001047_00000.jpg"
+    ],
+    "icon": "icons/car_running.png"
+  }
+}

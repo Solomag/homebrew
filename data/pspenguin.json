@@ -1,0 +1,26 @@
+{
+  "name": "PSPenguin",
+  "id": "pspenguin",
+  "summary": "Homebrew app for PSP.",
+  "author": "FaT3oYCG",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/pspenguin.-7z/PSPenguin.zip",
+      "published_at": "2007-01-01",
+      "size": 1425059,
+      "sha256": "186d725449cb6d370baaabd2ffc4f7b6075631b4ddb35cf0d6ca5188423f13a9",
+      "eboot_md5": "b7890f9e16ae1beb748d6645c5076fb7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspenguin.-7z/20210613203654.png"
+    ],
+    "icon": "icons/pspenguin.png"
+  }
+}

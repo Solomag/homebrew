@@ -1,0 +1,28 @@
+{
+  "name": "Spooky Maze",
+  "id": "spooky_maze",
+  "summary": "Homebrew game for PSP.",
+  "author": "Vandurol",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20111001",
+      "url": "https://archive.org/download/spooky-maze.-7z/Spooky%20Maze.zip",
+      "published_at": "2011-10-01",
+      "size": 5319121,
+      "sha256": "907ef66f22945e2d074b0cb1867613173d53debfe85d8bcd2c6a8f924be919b0",
+      "eboot_md5": "22aab1f743edfec6d69fc6126f4f72d5"
+    }
+  ],
+  "tags": [
+    "Homebrew Idol 3 (2010)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/spooky-maze.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/spooky_maze.png"
+  }
+}

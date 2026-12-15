@@ -1,0 +1,26 @@
+{
+  "name": "\u6771\u65b9\u6587\u82b1\u5e16\uff5ethe Bullet of Portable",
+  "id": "\u6771\u65b9\u6587\u82b1\u5e16\uff5ethe_bullet_of_portable",
+  "summary": "Touhou Project fan game for PSP.",
+  "author": "A3",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100411",
+      "url": "https://archive.org/download/tbop.7z/tbop.zip",
+      "published_at": "2010-04-11",
+      "size": 1229973,
+      "sha256": "f48128cf3793eecc545de036bbcee421214b6e6d392d1439ea5ea03c7aecf59c",
+      "eboot_md5": "d51c1465b54267b243d3d40ddc317f0f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/tbop.7z/pic_0002.png"
+    ],
+    "icon": "icons/\u6771\u65b9\u6587\u82b1\u5e16\uff5ethe_bullet_of_portable.png"
+  }
+}

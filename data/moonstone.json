@@ -1,0 +1,28 @@
+{
+  "name": "Moonstone",
+  "id": "moonstone",
+  "summary": "OpenBOR mod for PSP.",
+  "author": "bWWd",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100705",
+      "url": "https://archive.org/download/moonstonepcpsp.7z/moonstonepcpsp.zip",
+      "published_at": "2010-07-05",
+      "size": 9760004,
+      "sha256": "87de0e23fb98832c8fab1195db245daffb00453a894d87ffc609c3d973ebdd5d",
+      "eboot_md5": "6bcd61ea6b86fb52e839d575e8455539"
+    }
+  ],
+  "tags": [
+    "openBOR"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/moonstonepcpsp.7z/MOON01544_00000.jpg"
+    ],
+    "icon": "icons/moonstone.png"
+  }
+}

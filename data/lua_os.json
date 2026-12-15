@@ -1,0 +1,26 @@
+{
+  "name": "LUA OS",
+  "id": "lua_os",
+  "summary": "Lua script launcher for PSP.",
+  "author": "Sam (youresam), Chris",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20051226",
+      "url": "https://archive.org/download/lua-os.-7z/LUA%20OS.zip",
+      "published_at": "2005-12-26",
+      "size": 1056592,
+      "sha256": "c5b4819f6be134d18aff840d56208fe80a6512ddbe066e1e0deade6482e48b6a",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lua-os.-7z/LPM300335_00001.jpg"
+    ],
+    "icon": "icons/lua_os.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Invertor",
+  "id": "invertor",
+  "summary": "Homebrew game for PSP.",
+  "author": "miinaturvat",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090602",
+      "url": "https://archive.org/download/invertor.7z/invertor.zip",
+      "published_at": "2009-06-02",
+      "size": 54140,
+      "sha256": "35c8e6bc5f87e8805001598f55862c44dfeb9c8e55b840288105eb328cf97d9c",
+      "eboot_md5": "9d6f599cf0edb46f5db06f2f99b1722c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/invertor.7z/INVE00889_00000.png"
+    ],
+    "icon": "icons/invertor.png"
+  }
+}

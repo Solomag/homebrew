@@ -1,0 +1,28 @@
+{
+  "name": "Janua",
+  "id": "janua",
+  "summary": "Homebrew game for PSP.",
+  "author": "Cau'XPROD",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070529",
+      "url": "https://archive.org/download/janua.7z/janua.zip",
+      "published_at": "2007-05-29",
+      "size": 7910644,
+      "sha256": "594551eca5935bf6f99956b6123ececb5dbba0a2558b68df311c1f3588b38a9f",
+      "eboot_md5": "52a6964c4e6c9ce135e38a39bfd59620"
+    }
+  ],
+  "tags": [
+    "Gx-mod/XtreamLua 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/janua.7z/__SC01126_00000.jpg"
+    ],
+    "icon": "icons/janua.png"
+  }
+}

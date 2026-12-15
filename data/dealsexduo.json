@@ -1,0 +1,28 @@
+{
+  "name": "DealSexDuo",
+  "id": "dealsexduo",
+  "summary": "Adult game for PSP.",
+  "author": "Cau'XPROD",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061208",
+      "url": "https://archive.org/download/deal-sex-duo-english.-7z/DealSexDuo.zip",
+      "published_at": "2006-12-08",
+      "size": 6003597,
+      "sha256": "017b595bf1d5029a887ef3c850757ac74fb67a19b24bfa0e160b8fbd2b1d8cc5",
+      "eboot_md5": "302769cc0156767b12a881296ea606df"
+    }
+  ],
+  "tags": [
+    "NSFW"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/deal-sex-duo-english.-7z/snap.png"
+    ],
+    "icon": "icons/dealsexduo.png"
+  }
+}

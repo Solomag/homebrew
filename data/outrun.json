@@ -1,0 +1,26 @@
+{
+  "name": "Outrun",
+  "id": "outrun",
+  "summary": "Homebrew game for PSP.",
+  "author": "Yoyomacy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070924",
+      "url": "https://archive.org/download/outrun.-7z/Outrun.zip",
+      "published_at": "2007-09-24",
+      "size": 1508408,
+      "sha256": "a1bf365de3ceaa257958835488aba822ed05e420b3d9144fe5955a14929e1d04",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/outrun.-7z/snap.png"
+    ],
+    "icon": "icons/outrun.png"
+  }
+}

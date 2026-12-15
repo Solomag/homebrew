@@ -1,0 +1,26 @@
+{
+  "name": "PSP XManager",
+  "id": "psp_xmanager",
+  "summary": "Homebrew app for PSP.",
+  "author": "Xerpi",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110325",
+      "url": "https://archive.org/download/pspxmanagervbeta.7z/pspxmanagervbeta.zip",
+      "published_at": "2011-03-25",
+      "size": 5811170,
+      "sha256": "fdd51353aceed0a8dcb6804c61d1bdd6ac566a2ae13be6e9648ca87541d3139d",
+      "eboot_md5": "01790d1fb9ee10bdc6afa6707ba41399"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspxmanagervbeta.7z/20210704133524.png"
+    ],
+    "icon": "icons/psp_xmanager.png"
+  }
+}

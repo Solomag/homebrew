@@ -1,0 +1,26 @@
+{
+  "name": "JansBible",
+  "id": "jansbible",
+  "summary": "Electronic Bible reader application providing text in twenty-one different languages.",
+  "author": "Janicious",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20260608",
+      "url": "https://archive.org/download/jans-bible/JansBible.zip",
+      "published_at": "2026-06-08",
+      "size": 87763656,
+      "sha256": "a1480a03f9bc885613ee223db453c81ea10c93a33b2d58cf410a929cc411a538",
+      "eboot_md5": "7fc24229f04dc152a7228b6e9b1e1336"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jans-bible/JANS00874_00000.png"
+    ],
+    "icon": "icons/jansbible.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Alien Hunt",
+  "id": "alien_hunt",
+  "summary": "Homebrew game for PSP, similar to Duck Hunt.",
+  "author": "Agrecords",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051020",
+      "url": "https://archive.org/download/hunt.7z/hunt.zip",
+      "published_at": "2005-10-20",
+      "size": 952054,
+      "sha256": "06113e5d945e9687fe5d9702d116c3652d37a73223ce8a67e2f31fd4931f9954",
+      "eboot_md5": "88cfaee6312575cd18adadc5b9295c1e"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/hunt.7z/HUNT00447_00000.jpg"
+    ],
+    "icon": "icons/alien_hunt.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "LuaChase",
+  "id": "luachase",
+  "summary": "Homebrew game for PSP.",
+  "author": "ScottyBoyNow",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070201",
+      "url": "https://archive.org/download/lua-chase-v-1-a.-7z/LuaChaseV1A.zip",
+      "published_at": "2007-02-01",
+      "size": 1164293,
+      "sha256": "8e54e8788a5df00ee686b0d9480755030224967ec5bb5645c1a3b7f716380dbe",
+      "eboot_md5": "8b6e610a1fad19b3fe08bab457f46486"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lua-chase-v-1-a.-7z/LUAC00974_00000.jpg"
+    ],
+    "icon": "icons/luachase.png"
+  }
+}

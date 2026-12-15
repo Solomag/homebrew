@@ -1,0 +1,28 @@
+{
+  "name": "PSPythagoras",
+  "id": "pspythagoras",
+  "summary": "Homebrew app for PSP.",
+  "author": "JamesC",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110821",
+      "url": "https://archive.org/download/pspythagoras.7z/pspythagoras.zip",
+      "published_at": "2011-08-21",
+      "size": 1260086,
+      "sha256": "4a2e24af657477f9f3adc12e57f098dfb8666ac35cd0e33a8b909c0775eb50bd",
+      "eboot_md5": "2ccc8b87204dd07e16ed5296c2389713"
+    }
+  ],
+  "tags": [
+    "NEO Retro Coding Compo 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pspythagoras.7z/PSPY01317_00000.jpg"
+    ],
+    "icon": "icons/pspythagoras.png"
+  }
+}

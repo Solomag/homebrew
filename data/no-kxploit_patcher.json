@@ -1,0 +1,26 @@
+{
+  "name": "NO-KXploit Patcher",
+  "id": "no-kxploit_patcher",
+  "summary": "Application to patch the firmware 1.50 (in RAM) to allow it to run normal PBPs.",
+  "author": "Moonlight",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060410",
+      "url": "https://archive.org/download/nokxploit.-7z/NOKXPLOIT.zip",
+      "published_at": "2006-04-10",
+      "size": 42168,
+      "sha256": "3c367b9a7ffb24f5b01582227bbd2d88deb064b077fd2b4198f75da7d82b2678",
+      "eboot_md5": "1d55a6921434a057783a7824b0e0c18f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nokxploit.-7z/Unbenannt.PNG"
+    ],
+    "icon": "icons/no-kxploit_patcher.png"
+  }
+}

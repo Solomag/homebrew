@@ -1,0 +1,26 @@
+{
+  "name": "Super Turbo Turkey Puncher 3",
+  "id": "super_turbo_turkey_puncher_3",
+  "summary": "Homebrew game for PSP.",
+  "author": "Dragula96",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20050817",
+      "url": "https://archive.org/download/sttp3.7z/sttp3.zip",
+      "published_at": "2005-08-17",
+      "size": 1257578,
+      "sha256": "4d6716f3f10514768c62ab46ce7f5e11f17c594be61a8e25695dda9d8723058a",
+      "eboot_md5": "d488ba984511e4245895feb94141989b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sttp3.7z/STTP00510_00001.jpg"
+    ],
+    "icon": "icons/super_turbo_turkey_puncher_3.png"
+  }
+}

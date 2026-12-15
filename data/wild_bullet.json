@@ -1,0 +1,26 @@
+{
+  "name": "Wild Bullet",
+  "id": "wild_bullet",
+  "summary": "Homebrew game for PSP.",
+  "author": "PEPO",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20071225",
+      "url": "https://archive.org/download/wild-bullet/Wild_Bullet.zip",
+      "published_at": "2007-12-25",
+      "size": 1030131,
+      "sha256": "347f312663ad55da5f909e79a7cbb4a8b036b8b9f705bbdd1d2cbbb5ab15378e",
+      "eboot_md5": "b9f04d25fb65ad68948db74531abb9d5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wild-bullet/WILD01111_00000.png"
+    ],
+    "icon": "icons/wild_bullet.png"
+  }
+}

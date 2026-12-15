@@ -1,0 +1,28 @@
+{
+  "name": "Connect4",
+  "id": "connect4",
+  "summary": "Simple game of connect four.",
+  "author": "l33th4x0r",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051030",
+      "url": "https://archive.org/download/connect4.7z/connect4.zip",
+      "published_at": "2005-10-30",
+      "size": 423125,
+      "sha256": "99abbbad8e79037e380d90d0d3d5fa23dd1967c871ba022be639d2aa30d5962e",
+      "eboot_md5": "e0ba427909b4748283099bad0ad49eee"
+    }
+  ],
+  "tags": [
+    "PSP NEWS & Lik Sang 30 Day Coding Comp (2005)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/connect4.7z/SUBM01100_00000.jpg"
+    ],
+    "icon": "icons/connect4.png"
+  }
+}

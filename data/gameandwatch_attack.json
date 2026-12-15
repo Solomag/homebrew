@@ -1,0 +1,26 @@
+{
+  "name": "GameAndWatch Attack",
+  "id": "gameandwatch_attack",
+  "summary": "Homebrew game for PSP.",
+  "author": "pspsalv2",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070924",
+      "url": "https://archive.org/download/gameandwatchattack-ver.-1.7z/gameandwatchattack%20ver.1.zip",
+      "published_at": "2007-09-24",
+      "size": 705708,
+      "sha256": "93a78740797a2ebac395e71ad8c7ccc3d6d2fee57fb60469b63aa52f108b09e0",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gameandwatchattack-ver.-1.7z/LPM300335_00001.jpg"
+    ],
+    "icon": "icons/gameandwatch_attack.png"
+  }
+}

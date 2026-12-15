@@ -1,0 +1,26 @@
+{
+  "name": "Ktrix",
+  "id": "ktrix",
+  "summary": "A 4-kilobyte demoscene intro available for both PC and PSP, featuring a 3D version of Tetris.",
+  "author": "Skarab, K-Storm",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051222",
+      "url": "https://archive.org/download/2005-12-22-ktrix.-7z/2005-12-22_ktrix.zip",
+      "published_at": "2005-12-22",
+      "size": 108930,
+      "sha256": "d6fa94946d4f0158924272bd5ef97a6ec6bb5e46f10f8e7c0af9fd50ac568d71",
+      "eboot_md5": "7361a963ff224f3a0491b6fb12432af6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/2005-12-22-ktrix.-7z/snap.png"
+    ],
+    "icon": "icons/ktrix.png"
+  }
+}

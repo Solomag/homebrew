@@ -1,0 +1,26 @@
+{
+  "name": "ESnake",
+  "id": "esnake",
+  "summary": "Lua adaptation of the classic Snake game.",
+  "author": "Pedro Beir\u00e3o",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20211116",
+      "url": "https://archive.org/download/esnake-main/esnake-main.zip",
+      "published_at": "2021-11-16",
+      "size": 969529,
+      "sha256": "5520623f05f2eecf9b012f1def846ccf2fd0fb3e842f8b291566e17e6db920cc",
+      "eboot_md5": "1ad0f22e56643736104ff87aac77309b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/esnake-main/ESNA01097_00000.png"
+    ],
+    "icon": "icons/esnake.png"
+  }
+}

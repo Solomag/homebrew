@@ -1,0 +1,26 @@
+{
+  "name": "Kill the Cat",
+  "id": "kill_the_cat",
+  "summary": "Homebrew game for PSP.",
+  "author": "Team PCT",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100306",
+      "url": "https://archive.org/download/kill-the-cat.-7z/Kill%20the%20cat.zip",
+      "published_at": "2010-03-06",
+      "size": 1079721,
+      "sha256": "1879b227e1edf80ce1714203757e022ebd5b72b2187227467f1dbe061b5e34a3",
+      "eboot_md5": "280de5ffdcb8444313e85b64a452b8e6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/kill-the-cat.-7z/KILL01093_00001.jpg"
+    ],
+    "icon": "icons/kill_the_cat.png"
+  }
+}

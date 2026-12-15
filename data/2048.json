@@ -1,0 +1,26 @@
+{
+  "name": "2048",
+  "id": "2048",
+  "summary": "PSP version of the game.",
+  "author": "Jasper W. D. M. Peters",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20141124",
+      "url": "https://archive.org/download/2048.7z/2048.zip",
+      "published_at": "2014-11-24",
+      "size": 1049162,
+      "sha256": "5a430afab914c3f012f08b7c170a4d461c606c45a4087199af948803da77f9b3",
+      "eboot_md5": "33065d337dc88f69d0f78a94f3773b0a"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/2048.7z/PSP-01992_00000.jpg"
+    ],
+    "icon": "icons/2048.png"
+  }
+}

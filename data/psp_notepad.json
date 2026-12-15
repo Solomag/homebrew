@@ -1,0 +1,28 @@
+{
+  "name": "PSP Notepad",
+  "id": "psp_notepad",
+  "summary": "Homebrew app for PSP. Requires an infrared keyboard to work.",
+  "author": "Yuandong Tian",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20091206",
+      "url": "https://archive.org/download/notepad.7z_202107/notepad.zip",
+      "published_at": "2009-12-06",
+      "size": 1002367,
+      "sha256": "d1b44a65c19a8b996ab1a668b4e3c260f7a60594666417efa1225c77e86acbf3",
+      "eboot_md5": "16005a79ba2095153684c5a03fc6ecd2"
+    }
+  ],
+  "tags": [
+    "IrDA"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/notepad.7z_202107/NOTE00747_00000.png"
+    ],
+    "icon": "icons/psp_notepad.png"
+  }
+}

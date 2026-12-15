@@ -1,0 +1,26 @@
+{
+  "name": "Picture This",
+  "id": "picture_this",
+  "summary": "A timed spot-the-difference puzzle game where players must find and mark 8 discrepancies between two images. It supports the use of user-created image packs.",
+  "author": "Mathfacts",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080715",
+      "url": "https://archive.org/download/picture.7z/picture.zip",
+      "published_at": "2008-07-15",
+      "size": 4846287,
+      "sha256": "06ce6d62a27baca43135fc9f1bdb82b3d48327209060172471e1c8c07f0222ba",
+      "eboot_md5": "bbce18dc9925e5f3559b8cd2683f0dd5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/picture.7z/PICT00764_00000.png"
+    ],
+    "icon": "icons/picture_this.png"
+  }
+}

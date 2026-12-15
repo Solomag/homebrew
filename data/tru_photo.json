@@ -1,0 +1,28 @@
+{
+  "name": "Tru Photo",
+  "id": "tru_photo",
+  "summary": "Homebrew app for PSP.",
+  "author": "Da MerV",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080819",
+      "url": "https://archive.org/download/truphoto.7z/truphoto.zip",
+      "published_at": "2008-08-19",
+      "size": 1915230,
+      "sha256": "1fa8a397b029f70ac240b952e20553ffdfd973884c97607a29a75dfa58d7a8ac",
+      "eboot_md5": "496e2c6446e42e242984d615fdf19a95"
+    }
+  ],
+  "tags": [
+    "PSPUpdates Summer Homebrew Contest (2008)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/truphoto.7z/TRUP00901_00000.png"
+    ],
+    "icon": "icons/tru_photo.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "WireWar",
+  "id": "wirewar",
+  "summary": "Homebrew game for PSP.",
+  "author": "PSPKOR",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080412",
+      "url": "https://archive.org/download/wire-war.-7z/WireWar.zip",
+      "published_at": "2008-04-12",
+      "size": 437782,
+      "sha256": "3b932cba307d1792139ae54df873212efc0cc7806c982c628f24d0a701f20750",
+      "eboot_md5": "161be38b6542e7e76bf9611ae638048d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/wire-war.-7z/WIRE00705_00000.jpg"
+    ],
+    "icon": "icons/wirewar.png"
+  }
+}

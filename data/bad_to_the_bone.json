@@ -1,0 +1,28 @@
+{
+  "name": "Bad To The Bone",
+  "id": "bad_to_the_bone",
+  "summary": "Unfinished homebrew game for PSP.",
+  "author": "thegoodjakeward",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20200101",
+      "url": "https://archive.org/download/bad-to-the-bone_202203/Bad%20to%20the%20Bone.zip",
+      "published_at": "2020-01-01",
+      "size": 724615,
+      "sha256": "a482711602f3463b2733223d843f2ae8da3b9a930da8c8db4fcd57725ebd552b",
+      "eboot_md5": "9758c53b1e1689784988f3ac2b47cfa8"
+    }
+  ],
+  "tags": [
+    "2020 PSP Halloween Game Jam"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bad-to-the-bone_202203/BAD%2001295_00002.png"
+    ],
+    "icon": "icons/bad_to_the_bone.png"
+  }
+}

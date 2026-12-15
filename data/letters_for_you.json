@@ -1,0 +1,28 @@
+{
+  "name": "Letters for You",
+  "id": "letters_for_you",
+  "summary": "Visual novel ported to PSP.",
+  "author": "Patty",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20130712",
+      "url": "https://archive.org/download/nanoreno2012-letters.7z/nanoreno2012-letters.zip",
+      "published_at": "2013-07-12",
+      "size": 49553274,
+      "sha256": "b22c10499bdcc7006809c8f00226455ba6a11c0fa9fa7d1889f57f2b376e3422",
+      "eboot_md5": "ddb1ea86cc2e82ad19fa1fcae3dbd76d"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nanoreno2012-letters.7z/NANO01877_00000.jpg"
+    ],
+    "icon": "icons/letters_for_you.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Dofous",
+  "id": "dofous",
+  "summary": "Homebrew game for PSP.",
+  "author": "Yank2121",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100726",
+      "url": "https://archive.org/download/dofous.-7z/Dofus%20PSP.zip",
+      "published_at": "2010-07-26",
+      "size": 4922920,
+      "sha256": "93702c5cd9a6f51f4ccf2bf6c68c3973e7f17e6ce8160e2e89a864e8a820eb2b",
+      "eboot_md5": "1ff019c7c8b551842d6f9d177b67b30c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dofous.-7z/DOFO00624_00002.jpg"
+    ],
+    "icon": "icons/dofous.png"
+  }
+}

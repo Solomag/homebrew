@@ -1,0 +1,26 @@
+{
+  "name": "Super Mario Kartin",
+  "id": "super_mario_kartin",
+  "summary": "Homebrew game for PSP.",
+  "author": "Saint-Dean",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061009",
+      "url": "https://archive.org/download/super-mario-kartin.-7z/Super%20Mario%20Kartin.zip",
+      "published_at": "2006-10-09",
+      "size": 977556,
+      "sha256": "cc6baee213a6aec7b49e94733fd0547378aca8c6f61bb1e3ae62c2bf71c1e5c0",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/super-mario-kartin.-7z/LUAP01126_00000.jpg"
+    ],
+    "icon": "icons/super_mario_kartin.png"
+  }
+}

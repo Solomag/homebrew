@@ -1,0 +1,26 @@
+{
+  "name": "MathematiX",
+  "id": "mathematix",
+  "summary": "Homebrew game for PSP.",
+  "author": "nicovideo, cloos",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070721",
+      "url": "https://archive.org/download/mathemati-x.-7z/MathematiX.zip",
+      "published_at": "2007-07-21",
+      "size": 2849332,
+      "sha256": "4e7983071041b9adbc080203a8330aac79f248c28009a1709fe4bdf4ac60f787",
+      "eboot_md5": "ab62b42ed6fc0f4eb3717d6c469b62a3"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mathemati-x.-7z/MATH01010_00000.jpg"
+    ],
+    "icon": "icons/mathematix.png"
+  }
+}

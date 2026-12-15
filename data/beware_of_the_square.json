@@ -1,0 +1,28 @@
+{
+  "name": "Beware of the Square",
+  "id": "beware_of_the_square",
+  "summary": "Homebrew game for PSP.",
+  "author": "SolidCakeS",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/beware-of-the-square-signed.-7z/Beware%20of%20the%20Square%20%28signed%29.zip",
+      "published_at": "2011-01-01",
+      "size": 31636739,
+      "sha256": "fd2086b34dc64a3a689c5a4fa446f9418e3211b85a720591962edabcf31bc82e",
+      "eboot_md5": "77131d0db1b146e9f897d7db3cb689a1"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/beware-of-the-square-signed.-7z/BEWA02600_00001.png"
+    ],
+    "icon": "icons/beware_of_the_square.png"
+  }
+}

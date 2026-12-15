@@ -1,0 +1,26 @@
+{
+  "name": "Bumper Harvest - Peggle Mod",
+  "id": "bumper_harvest_-_peggle_mod",
+  "summary": "Puzzle game for PSP.",
+  "author": "ifiwere1337",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/bumper-harvest-pegglemod.-7z/Bumper%20Harvest-pegglemod.zip",
+      "published_at": "2008-01-01",
+      "size": 3456559,
+      "sha256": "e88c48062ff90956b77ad04000746d8257d10088a9aa59851d0754d2877ca189",
+      "eboot_md5": "4ced6b9017ed43d979c0f06fc8d2ecd8"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/bumper-harvest-pegglemod.-7z/BUMP02377_00000.jpg"
+    ],
+    "icon": "icons/bumper_harvest_-_peggle_mod.png"
+  }
+}

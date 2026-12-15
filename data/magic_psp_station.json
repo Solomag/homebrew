@@ -1,0 +1,26 @@
+{
+  "name": "Magic PSP Station",
+  "id": "magic_psp_station",
+  "summary": "Homebrew card game for PSP.",
+  "author": "transce080",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080630",
+      "url": "https://archive.org/download/mps.-7z/MPS.zip",
+      "published_at": "2008-06-30",
+      "size": 85037115,
+      "sha256": "039f66cd6485f3a3657824b4dca960a9071e217a917fa18f06811b948237f3e8",
+      "eboot_md5": "8b945b4d1bc5f6df0bf8a0231cdaee9c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mps.-7z/MPSH00240_00000.jpg"
+    ],
+    "icon": "icons/magic_psp_station.png"
+  }
+}

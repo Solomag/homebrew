@@ -1,0 +1,26 @@
+{
+  "name": "Gastrochirac 1995",
+  "id": "gastrochirac_1995",
+  "summary": "PSP homebrew game created for the AC 2021 Speedcoding event.",
+  "author": "240-185",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20211129",
+      "url": "https://archive.org/download/gastrochirac/gastrochirac.zip",
+      "published_at": "2021-11-29",
+      "size": 4730564,
+      "sha256": "898cca18d4bed08654b6a6420c4c38a4b1c27ecd425b51c44ef5e5494287328e",
+      "eboot_md5": "4ff688c2c5055ba62488fdffeb542655"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/gastrochirac/20221010130500.png"
+    ],
+    "icon": "icons/gastrochirac_1995.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Steins;gate Divergence",
+  "id": "steins;gate_divergence",
+  "summary": "Fan-made visual novel ported to PSP.",
+  "author": "mikuru15",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20140707",
+      "url": "https://archive.org/download/steinsgate-divergence.7z/steinsgate-divergence.zip",
+      "published_at": "2014-07-07",
+      "size": 13955559,
+      "sha256": "06ae1a2b10b8aba0360147199c805729ccb1a1d88f281b999cf77b387f7dc8de",
+      "eboot_md5": "ddb1ea86cc2e82ad19fa1fcae3dbd76d"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/steinsgate-divergence.7z/STEI02176_00000.jpg"
+    ],
+    "icon": "icons/steins;gate_divergence.png"
+  }
+}

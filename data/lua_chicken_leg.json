@@ -1,0 +1,26 @@
+{
+  "name": "Lua Chicken Leg",
+  "id": "lua_chicken_leg",
+  "summary": "Homebrew game for PSP.",
+  "author": "DaRkStAr",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20051016",
+      "url": "https://archive.org/download/chickenlegs.7z/chickenlegs.zip",
+      "published_at": "2005-10-16",
+      "size": 2167774,
+      "sha256": "97d1c55b050285b1c19614108bdaa80dfee372929036f6de9a030c9b25d4f2af",
+      "eboot_md5": "34e98bcf9fbe76309c7796b533a1ca53"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/chickenlegs.7z/CHIC01152_00002.png"
+    ],
+    "icon": "icons/lua_chicken_leg.png"
+  }
+}

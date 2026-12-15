@@ -1,0 +1,26 @@
+{
+  "name": "Super Mario Power Doors",
+  "id": "super_mario_power_doors",
+  "summary": "Homebrew game for PSP.",
+  "author": "Xandu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/super-mario-power-doors-world-1/SuperMarioPowerDoors_World%201.zip",
+      "published_at": "2007-01-01",
+      "size": 7017088,
+      "sha256": "f991fb2604041e634bba6891ee1e0c3528a9c12f0a7464af5e4b82215a0f861b",
+      "eboot_md5": "a40c692dc66375ac390d77f6baf9254f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/super-mario-power-doors-world-1/EBOO00649_00002.png"
+    ],
+    "icon": "icons/super_mario_power_doors.png"
+  }
+}

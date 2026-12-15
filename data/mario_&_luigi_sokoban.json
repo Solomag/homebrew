@@ -1,0 +1,26 @@
+{
+  "name": "Mario & Luigi Sokoban",
+  "id": "mario_&_luigi_sokoban",
+  "summary": "Puzzle game.",
+  "author": "Letiseb62",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080811",
+      "url": "https://archive.org/download/sokoban.-7z/SOKOBAN.zip",
+      "published_at": "2008-08-11",
+      "size": 23675562,
+      "sha256": "a79c5cf0260865e29fb27445c89bd08dea00125ac9de2016973455b6cf468b9c",
+      "eboot_md5": "0c18b029fd8f77153230212217b643e1"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sokoban.-7z/SOKO00525_00000.jpg"
+    ],
+    "icon": "icons/mario_&_luigi_sokoban.png"
+  }
+}

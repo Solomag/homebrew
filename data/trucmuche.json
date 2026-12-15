@@ -1,0 +1,26 @@
+{
+  "name": "Trucmuche",
+  "id": "trucmuche",
+  "summary": "Homebrew game for PSP.",
+  "author": "Cau'XPROD",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080925",
+      "url": "https://archive.org/download/trucmuchepsp.7z/trucmuchepsp.zip",
+      "published_at": "2008-09-25",
+      "size": 12469780,
+      "sha256": "5aac0bc8721abccc0c915654a0c2de8fcfbe02c2392bddd1fd4970baa62aba66",
+      "eboot_md5": "a8c15e16b2eca10f8a94912192c44295"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/trucmuchepsp.7z/TRUC01315_00001.png"
+    ],
+    "icon": "icons/trucmuche.png"
+  }
+}

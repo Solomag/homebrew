@@ -1,0 +1,28 @@
+{
+  "name": "A Happy Valentine",
+  "id": "a_happy_valentine",
+  "summary": "The side story taking place after 40 days and 40 nights of Rain . It's a special day, and Kyrie is trying to celebrate this special day for Yuu. [From V-N.net ]",
+  "author": "ZIGZAG",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080221",
+      "url": "https://archive.org/download/a-happy-valentine.-7z/a-happy-valentine.zip",
+      "published_at": "2008-02-21",
+      "size": 1504911,
+      "sha256": "c15b496372a14f4aa735641fcad4375cd868fc4f2ae472456d54fd4d4be0980a",
+      "eboot_md5": "d241522a515335b6367618e8edb9c564"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/a-happy-valentine.-7z/A%20HA01577_00002.png"
+    ],
+    "icon": "icons/a_happy_valentine.png"
+  }
+}

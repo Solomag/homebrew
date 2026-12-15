@@ -1,0 +1,26 @@
+{
+  "name": "Jexx Ball",
+  "id": "jexx_ball",
+  "summary": "Homebrew game for PSP.",
+  "author": "Secular Studios",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061212",
+      "url": "https://archive.org/download/jexx_ball.7z/jexx_ball.zip",
+      "published_at": "2006-12-12",
+      "size": 408688,
+      "sha256": "02d0ebaeeb83f71f2e251e87f8343a4286299d60cd6538a6f9932f1dddc20af1",
+      "eboot_md5": "30e722da1a4afbdc77a2e83b03de7f95"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/jexx_ball.7z/JEXX00953_00000.jpg"
+    ],
+    "icon": "icons/jexx_ball.png"
+  }
+}

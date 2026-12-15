@@ -1,0 +1,26 @@
+{
+  "name": "LameCraft Superman Mod",
+  "id": "lamecraft_superman_mod",
+  "summary": "Mod of the Minecraft fan game.",
+  "author": "KristisGTR, Me7ix",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/lame-craft-superman-mod/LameCraft%20Superman%20Mod.zip",
+      "published_at": "2011-01-01",
+      "size": 3749700,
+      "sha256": "039eb38b7d2813b719135bb7f1b64f63a4bc8567a216e488d9e7f1c654a8a4bc",
+      "eboot_md5": "058feea79ce231fa56007adc7c9362d4"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/lame-craft-superman-mod/snap.png"
+    ],
+    "icon": "icons/lamecraft_superman_mod.png"
+  }
+}

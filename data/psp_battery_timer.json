@@ -1,0 +1,28 @@
+{
+  "name": "PSP Battery Timer",
+  "id": "psp_battery_timer",
+  "summary": "Utility that measures your PSP's maximum battery life by running a Nyan Cat animation and saving the elapsed time every five minutes until the system dies.",
+  "author": "snailface",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110524",
+      "url": "https://archive.org/download/psp-battery-timer.-7z/PSP_Battery_Timer.zip",
+      "published_at": "2011-05-24",
+      "size": 11097864,
+      "sha256": "b1c7c9ac440f1c23ef54a52c97989ac8af23527bbbd61e96a5b088e06326a535",
+      "eboot_md5": "5aed0958c98f982a7a97185dd9052edd"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-battery-timer.-7z/pic_0000.png"
+    ],
+    "icon": "icons/psp_battery_timer.png"
+  }
+}

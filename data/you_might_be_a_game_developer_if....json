@@ -1,0 +1,28 @@
+{
+  "name": "You might be a game developer if...",
+  "id": "you_might_be_a_game_developer_if...",
+  "summary": "Fact viewer app for PSP.",
+  "author": "Sektor",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060822",
+      "url": "https://archive.org/download/youmightbePSP.7z/youmightbePSP.zip",
+      "published_at": "2006-08-22",
+      "size": 425097,
+      "sha256": "d6754f2f2858fb05af946a7aa871f647c22a465c6ab9547b458a64a851eefd96",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/youmightbePSP.7z/LPM300335_00000.jpg"
+    ],
+    "icon": "icons/you_might_be_a_game_developer_if....png"
+  }
+}

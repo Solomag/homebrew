@@ -1,0 +1,28 @@
+{
+  "name": "EI0 Map Editor",
+  "id": "ei0_map_editor",
+  "summary": "Homebrew app for PSP.",
+  "author": "smealum",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/mapeditor.-7z/MAPeditor.zip",
+      "published_at": "2006-01-01",
+      "size": 874911,
+      "sha256": "b5231e20459cf10e63d0826c1dd938aa99378dcad8a21e138c56c0f728ecc02e",
+      "eboot_md5": "5bda12d142d36909f8595d872b57bd18"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2006"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mapeditor.-7z/MAPH00222_00000.jpg"
+    ],
+    "icon": "icons/ei0_map_editor.png"
+  }
+}

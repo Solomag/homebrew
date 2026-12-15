@@ -1,0 +1,26 @@
+{
+  "name": "Geomath 2008",
+  "id": "geomath_2008",
+  "summary": "Homebrew app for PSP.",
+  "author": "Global Guardians Corp",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080101",
+      "url": "https://archive.org/download/geomath-psp.-7z/Geomath-psp.zip",
+      "published_at": "2008-01-01",
+      "size": 982948,
+      "sha256": "ba41a4454dbf7352441231fc9feac852c715f181129753a82aa9af588794f4c9",
+      "eboot_md5": "f3f2ed1f0ddf567f2f222c0f5a4c1120"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/geomath-psp.-7z/GEOM01093_00000.jpg"
+    ],
+    "icon": "icons/geomath_2008.png"
+  }
+}

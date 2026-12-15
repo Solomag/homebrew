@@ -1,0 +1,26 @@
+{
+  "name": "Catch the Pi",
+  "id": "catch_the_pi",
+  "summary": "Simple homebrew game for PSP.",
+  "author": "Mannymix03, therealnapster84",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060228",
+      "url": "https://archive.org/download/pi_catch.7z/pi_catch.zip",
+      "published_at": "2006-02-28",
+      "size": 438966,
+      "sha256": "b6bf67db9711b94bd6df2ef677b7111a2c24eda89b099d774f0a9749afd84183",
+      "eboot_md5": "05d2b1c9f578439a310ad2142fd9f66b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pi_catch.7z/LPM300335_00001.jpg"
+    ],
+    "icon": "icons/catch_the_pi.png"
+  }
+}

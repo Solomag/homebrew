@@ -1,0 +1,26 @@
+{
+  "name": "Ping Pong",
+  "id": "ping_pong",
+  "summary": "Version of Pong for PSP.",
+  "author": "Chimecho",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100122",
+      "url": "https://archive.org/download/pingpong.-7z/Pingpong.zip",
+      "published_at": "2010-01-22",
+      "size": 1693252,
+      "sha256": "1da07e64a6a3ed10e740c234ef9f95a0cfbce152dfe1e314b205fa03d4cde6c1",
+      "eboot_md5": "752648980e972a5d971c24a4ae7ce7c7"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pingpong.-7z/PING00834_00000.jpg"
+    ],
+    "icon": "icons/ping_pong.png"
+  }
+}

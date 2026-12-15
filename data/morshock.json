@@ -1,0 +1,28 @@
+{
+  "name": "Morshock",
+  "id": "morshock",
+  "summary": "Game of Noughts and Crosses for PSP.",
+  "author": "TheCash, jojodu0010, Marc6310, Maxtor81",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/morshock.7z/morshock.zip",
+      "published_at": "2007-01-01",
+      "size": 3438261,
+      "sha256": "2702640af167a547df9fd32a8fc675c927a549a4e0f300d197b6c7a654678b98",
+      "eboot_md5": "45c81c8e47efff8366042f34647f9512"
+    }
+  ],
+  "tags": [
+    "Gx-mod/XtreamLua 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/morshock.7z/MORS00870_00000.jpg"
+    ],
+    "icon": "icons/morshock.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Pollo Pollo",
+  "id": "pollo_pollo",
+  "summary": "Homebrew puzzle game for PSP, inspired by Puyo Puyo.",
+  "author": "NewOlds",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070331",
+      "url": "https://archive.org/download/pollopollo.-7z/POLLOPOLLO.zip",
+      "published_at": "2007-03-31",
+      "size": 20586782,
+      "sha256": "e6b4f3df031c14a11beb701b4a28dbbf34299bc4c6f27f9730d91f23408816af",
+      "eboot_md5": "950d410a4e0b90509e59ac6b6bd03d52"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pollopollo.-7z/EBOO00649_00000.jpg"
+    ],
+    "icon": "icons/pollo_pollo.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Midsummer Day Resonance",
+  "id": "midsummer_day_resonance",
+  "summary": "A delicate tale of coming-of-age, with cell phones, and friends in far-off places, and the first blush of unrequited love ... [From insani ]",
+  "author": "Saitou Kagura",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090914",
+      "url": "https://archive.org/download/midsummer-day-resonance.-7z/midsummer%20day%20resonance.zip",
+      "published_at": "2009-09-14",
+      "size": 25055737,
+      "sha256": "76236f69773599f3f43e4f05952aca4f00c5084b960decd1b4165c7a45006b06",
+      "eboot_md5": "cc5b64ab56b591f27f2ab1501b262ff8"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/midsummer-day-resonance.-7z/MIDS02319_00001.png"
+    ],
+    "icon": "icons/midsummer_day_resonance.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Catch Me If You Can",
+  "id": "catch_me_if_you_can",
+  "summary": "Two player homebrew game.",
+  "author": "EyeApple",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070101",
+      "url": "https://archive.org/download/catch_me_if_you_can.7z/catch_me_if_you_can.zip",
+      "published_at": "2007-01-01",
+      "size": 914245,
+      "sha256": "c105077eb46474a9b52dac3dd625d6311ba4b9997e15ea730a3bdfa0bc07547b",
+      "eboot_md5": "f414f087f805134c69d1044494bdbdc7"
+    }
+  ],
+  "tags": [
+    "PSPSource Summer Coding Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/catch_me_if_you_can.7z/CATC01967_00000.png"
+    ],
+    "icon": "icons/catch_me_if_you_can.png"
+  }
+}

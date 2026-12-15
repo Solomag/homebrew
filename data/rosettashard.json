@@ -1,0 +1,28 @@
+{
+  "name": "RosettaShard",
+  "id": "rosettashard",
+  "summary": "Language learning app that works with files from Rosetta Stone.",
+  "author": "PoorlyWritten Software",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080605",
+      "url": "https://archive.org/download/rosetta-shard.-7z/RosettaShard.zip",
+      "published_at": "2008-06-05",
+      "size": 2786948,
+      "sha256": "8e40121becbb06e6f7b981b6570cef78af88fb1f73490a762faaa2426eecf3ae",
+      "eboot_md5": "4f3247afa68debb5e88c7b0e98d69c6f"
+    }
+  ],
+  "tags": [
+    "PSP-Hacks Homebrew Competition (2007)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/rosetta-shard.-7z/ROSE01236_00000.jpg"
+    ],
+    "icon": "icons/rosettashard.png"
+  }
+}

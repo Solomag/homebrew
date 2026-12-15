@@ -1,0 +1,26 @@
+{
+  "name": "PSP Filer 6.6 Go",
+  "id": "psp_filer_6.6_go",
+  "summary": "Modified version of Mediumgauge's application, with support for the PSP Go.",
+  "author": "TheZett",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20121111",
+      "url": "https://archive.org/download/psp-filer-6.6-go.-7z/PSP%20Filer%206.6%20Go.zip",
+      "published_at": "2012-11-11",
+      "size": 537494,
+      "sha256": "2634ca5bd31b97808e5976c1c154db231ddbeffcec9894afb548e626aa3e469a",
+      "eboot_md5": "088a9bbc7e4cc8f1daffbb3bc92738db"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/psp-filer-6.6-go.-7z/PSP%2001173_00000.jpg"
+    ],
+    "icon": "icons/psp_filer_6.6_go.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Space Dodger",
+  "id": "space_dodger",
+  "summary": "Homebrew game for PSP.",
+  "author": "Valer, ZiXeD",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070630",
+      "url": "https://archive.org/download/dodger.-7z/Dodger.zip",
+      "published_at": "2007-06-30",
+      "size": 9353376,
+      "sha256": "be4f535a046dc24b52c5ec3d9e3a0fe864d398388a3d1c2d21dc0e43dcb7756d",
+      "eboot_md5": "ae473cc7f34e5b119ea60baad73764de"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/dodger.-7z/DODG00597_00001.jpg"
+    ],
+    "icon": "icons/space_dodger.png"
+  }
+}

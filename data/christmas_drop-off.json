@@ -1,0 +1,26 @@
+{
+  "name": "Christmas Drop-Off",
+  "id": "christmas_drop-off",
+  "summary": "Homebrew game for PSP.",
+  "author": "rich200313",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/christmas-drop-off.-7z/ChristmasDropOff.zip",
+      "published_at": "2006-01-01",
+      "size": 1355173,
+      "sha256": "6fd19510be6d065b9a1ce5386f23430cd3887f2fcdfec4cd4db2e33e2cd04c42",
+      "eboot_md5": "1f7d3a33fcf8c6105bb30971abe3e3fa"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/christmas-drop-off.-7z/CHRI01630_00000.jpg"
+    ],
+    "icon": "icons/christmas_drop-off.png"
+  }
+}

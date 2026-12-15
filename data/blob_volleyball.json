@@ -1,0 +1,29 @@
+{
+  "name": "Blob Volleyball",
+  "id": "blob_volleyball",
+  "summary": "Homebrew game for PSP.",
+  "author": "Slasher",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080818",
+      "url": "https://archive.org/download/blob-vb-1.7z/BlobVB1.zip",
+      "published_at": "2008-08-18",
+      "size": 1953366,
+      "sha256": "dd34bc2bc4794fa048967aea12e1ff0046a56db34d6e6181ea847c3617884753",
+      "eboot_md5": "10dd496a12b26447a97889159e0ef688"
+    }
+  ],
+  "tags": [
+    "NEO 2008 Summer Compo",
+    "Neo Motion Kit"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/blob-vb-1.7z/BLOB00535_00000.jpg"
+    ],
+    "icon": "icons/blob_volleyball.png"
+  }
+}

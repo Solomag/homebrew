@@ -1,0 +1,26 @@
+{
+  "name": "48 Hour Pong",
+  "id": "48_hour_pong",
+  "summary": "3D version of Pong for PSP.",
+  "author": "David Perry (Insomniac197)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061030",
+      "url": "https://archive.org/download/48-hr-pong.-7z/48HrPong.zip",
+      "published_at": "2006-10-30",
+      "size": 1015828,
+      "sha256": "50ad928209d190a9ea508f544801825c7f04ac22fd2063596729e937d5f0a0b7",
+      "eboot_md5": "b8a74b10bf5b1d29d9da32562ed62f18"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/48-hr-pong.-7z/48HR00698_00000.jpg"
+    ],
+    "icon": "icons/48_hour_pong.png"
+  }
+}

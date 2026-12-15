@@ -1,0 +1,26 @@
+{
+  "name": "Turrican Level 1",
+  "id": "turrican_level_1",
+  "summary": "Homebrew game for PSP.",
+  "author": "Juan Antonio Arguelles Rius (Arguru)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060809",
+      "url": "https://archive.org/download/turrican.7z/turrican.zip",
+      "published_at": "2006-08-09",
+      "size": 25942778,
+      "sha256": "ac41e5c9797668b5b52081d928394b5d9380b58e125502366989ea085a681c02",
+      "eboot_md5": "f228e87fd506cf5a34e04a0e39be1d73"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/turrican.7z/TURR00872_00001.jpg"
+    ],
+    "icon": "icons/turrican_level_1.png"
+  }
+}

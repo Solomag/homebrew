@@ -1,0 +1,28 @@
+{
+  "name": "Free Heroes 2",
+  "id": "free_heroes_2",
+  "summary": "Port of the Heroes of Might and Magic II remake for PSP. Requires HEROES2.AGG and HEROES2X.AGG files inside fheroes/data.",
+  "author": "Sergey Galushko (Crow_bar)",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20090424",
+      "url": "https://archive.org/download/fheroes.7z/fheroes.zip",
+      "published_at": "2009-04-24",
+      "size": 26729550,
+      "sha256": "6ceec439e8a86bce9dc63ef8ab40680a4a0109b69d466927219c574bbc43e424",
+      "eboot_md5": "b5d13a737dd649ebfa12cc6e063fe01f"
+    }
+  ],
+  "tags": [
+    "game data required"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fheroes.7z/snap002.png"
+    ],
+    "icon": "icons/free_heroes_2.png"
+  }
+}

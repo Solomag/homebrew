@@ -1,0 +1,28 @@
+{
+  "name": "The Noose",
+  "id": "the_noose",
+  "summary": "My older sister killed me. My younger sister hung me. I killed my older sister. This was... everything her dead brother wrote in his diary. He'd said he'd be right back, but he never returned. Shortly after, they found his bloody hat. [From Deja Vu ]",
+  "author": "ZIGZAG",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070201",
+      "url": "https://archive.org/download/the-noose.-7z/The%20noose.zip",
+      "published_at": "2007-02-01",
+      "size": 25056572,
+      "sha256": "adb115429db76cf7753d23b7d850e771745084a833fffc6f1386e9b5c96e3fe1",
+      "eboot_md5": "303e55b430328b427e32809709f348b1"
+    }
+  ],
+  "tags": [
+    "visual novel"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/the-noose.-7z/THE%2000869_00002.png"
+    ],
+    "icon": "icons/the_noose.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "flAstro",
+  "id": "flastro",
+  "summary": "Precision spaceship landing game where players must safely touch down on colored pads while managing fuel, gravity, and terrain. It features three difficulty settings, wind mechanics on higher levels, and unlockables for skilled play.",
+  "author": "Flatmush, Ryalla",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070708",
+      "url": "https://archive.org/download/flAstroGBAX.7z/flAstroGBAX.zip",
+      "published_at": "2007-07-08",
+      "size": 94333,
+      "sha256": "be1c25b5ca84506b426fbeddde1a6b806d988f80e7694f5b7e2572f8648c36a6",
+      "eboot_md5": "52fe732642c67d4495da587a488a4806"
+    }
+  ],
+  "tags": [
+    "GBAX 2007 Coding Competition"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/flAstroGBAX.7z/FLAS01021_00002.png"
+    ],
+    "icon": "icons/flastro.png"
+  }
+}

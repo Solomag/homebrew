@@ -1,0 +1,26 @@
+{
+  "name": "Luigi Sokoban",
+  "id": "luigi_sokoban",
+  "summary": "Homebrew game for PSP.",
+  "author": "Darkm",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20080512",
+      "url": "https://archive.org/download/luigi-sokoban-v-1.7z/Luigi%20Sokoban%20v1.zip",
+      "published_at": "2008-05-12",
+      "size": 703443,
+      "sha256": "5778cb0c2d85062c81d1ab707e0bb4a067add0dcebe15a69a0f750339b0242d6",
+      "eboot_md5": "2b11d231c658eb8f882103a9e7965a16"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/luigi-sokoban-v-1.7z/LUIG01454_00000.jpg"
+    ],
+    "icon": "icons/luigi_sokoban.png"
+  }
+}

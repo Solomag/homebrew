@@ -1,0 +1,28 @@
+{
+  "name": "GlitchCade",
+  "id": "glitchcade",
+  "summary": "Lua-based homebrew multi-game arcade collection featuring clones of Pong, Asteroids, Space Invaders, and Flappy Bird.",
+  "author": "Caf\u00e9Haine",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20221021",
+      "url": "https://archive.org/download/glitchcade/glitchcade.zip",
+      "published_at": "2022-10-21",
+      "size": 3292718,
+      "sha256": "1f140cf5be49556fa8f0d2d9d2bf76573523c233043d0e893f038d9e9843089e",
+      "eboot_md5": "69ac450f6b36124dfd7dd862a31542cb"
+    }
+  ],
+  "tags": [
+    "RE:Start Game Jam 2022"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/glitchcade/GLIT01032_00000.png"
+    ],
+    "icon": "icons/glitchcade.png"
+  }
+}

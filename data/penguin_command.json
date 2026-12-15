@@ -1,0 +1,28 @@
+{
+  "name": "Penguin Command",
+  "id": "penguin_command",
+  "summary": "Homebrew game for PSP.",
+  "author": "Percival",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/penguin_command.7z/penguin_command.zip",
+      "published_at": "2006-01-01",
+      "size": 1874098,
+      "sha256": "bafcac1fc01721b2f4d037cca50103dff926a013ff62df9dea1aa394a2996ae9",
+      "eboot_md5": "2c19942cbd9a5b847dc5f37e28619070"
+    }
+  ],
+  "tags": [
+    "PSP3D.com Homebrew Contest (2006)"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/penguin_command.7z/PENG01607_00000.jpg"
+    ],
+    "icon": "icons/penguin_command.png"
+  }
+}

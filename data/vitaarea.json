@@ -1,0 +1,26 @@
+{
+  "name": "VitaArea",
+  "id": "vitaarea",
+  "summary": "UI shell for PSP.",
+  "author": "Samir88Nasri, Adula-Kun",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20120101",
+      "url": "https://archive.org/download/vita-area-version-non-go.-7z/VitaArea%20Version%20Non%20Go.zip",
+      "published_at": "2012-01-01",
+      "size": 9742937,
+      "sha256": "a7bce4a7c1aeb2be0355c25fb5dc9fbe2622454b24a2981e27da0407b3f988b0",
+      "eboot_md5": "30822698c7ee8797a87fe751dc379f41"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/vita-area-version-non-go.-7z/VITA00781_00000.jpg"
+    ],
+    "icon": "icons/vitaarea.png"
+  }
+}

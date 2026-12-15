@@ -1,0 +1,26 @@
+{
+  "name": "Mankalah",
+  "id": "mankalah",
+  "summary": "PSP version of the African game.",
+  "author": "thepixelatedpoo",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/mankalah.7z/mankalah.zip",
+      "published_at": "2006-01-01",
+      "size": 566212,
+      "sha256": "4f3d43fddd0266ec6543401ca2c49927fc1c5c80d9bef0f3505685043e91d3e6",
+      "eboot_md5": "e8c76e8af1707afb1fcc4efef109c9d5"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/mankalah.7z/snap.png"
+    ],
+    "icon": "icons/mankalah.png"
+  }
+}

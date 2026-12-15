@@ -1,0 +1,28 @@
+{
+  "name": "No More Sharing",
+  "id": "no_more_sharing",
+  "summary": "This app pretends to delete the flash memory.",
+  "author": "ASKidwai",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/nms.-7z/NMS.zip",
+      "published_at": "2011-01-01",
+      "size": 985392,
+      "sha256": "874764063bb1695315b35554f4cf23271b2f330ff82b4b6cbbe4be521a798845",
+      "eboot_md5": "8d2076f35ab075d2ab65dff4a12d8900"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/nms.-7z/NMSH00238_00000.png"
+    ],
+    "icon": "icons/no_more_sharing.png"
+  }
+}

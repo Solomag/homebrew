@@ -1,0 +1,29 @@
+{
+  "name": "Asalto de los Cuadrados",
+  "id": "asalto_de_los_cuadrados",
+  "summary": "Puzzle game for PSP.",
+  "author": "TheGecko.fr",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/adc-beta.-7z/ADC-BETA.zip",
+      "published_at": "2011-01-01",
+      "size": 3929166,
+      "sha256": "fc0b5c662dec3d1a9dbcf115edbf1e5f1747ae1f6b0d743cade850e0145da4dc",
+      "eboot_md5": "962c9a0cb4ef3a92ac8730f14974a9f8"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011",
+    "XtreamContest Winter 2010/2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/adc-beta.-7z/ADC-00529_00000.jpg"
+    ],
+    "icon": "icons/asalto_de_los_cuadrados.png"
+  }
+}

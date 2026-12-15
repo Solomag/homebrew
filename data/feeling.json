@@ -1,0 +1,28 @@
+{
+  "name": "Feeling",
+  "id": "feeling",
+  "summary": "Puzzle game for PSP.",
+  "author": "Shaolan",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110101",
+      "url": "https://archive.org/download/feeling.-7z/Feeling.zip",
+      "published_at": "2011-01-01",
+      "size": 1640887,
+      "sha256": "7688d61f6a21d6d0e76835dc8f2809dae0197888c6982698afec9385036761e3",
+      "eboot_md5": "309ac83594c586cf903d436b2784c0e8"
+    }
+  ],
+  "tags": [
+    "PSP Genesis Competition 2011"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/feeling.-7z/FEEL00698_00000.png"
+    ],
+    "icon": "icons/feeling.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "fBrowser",
+  "id": "fbrowser",
+  "summary": "Lua file browser for PSP.",
+  "author": "fchaos, yoyomacy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060107",
+      "url": "https://archive.org/download/fBrowser.7z/fBrowser.zip",
+      "published_at": "2006-01-07",
+      "size": 1412454,
+      "sha256": "d6158495e4b6617714f95544cf16f820adc65cd2fdbdb4019e5b0bc1e7c5a785",
+      "eboot_md5": "ade86bd74ea4051e02a53542b83b9272"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/fBrowser.7z/pic_0001.png"
+    ],
+    "icon": "icons/fbrowser.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "SquareForce - Le Prologue",
+  "id": "squareforce_-_le_prologue",
+  "summary": "Homebrew shoot 'em up for PSP.",
+  "author": "Akabane87",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20110319",
+      "url": "https://archive.org/download/square-force-le-prologue.-7z/SquareForce%20-%20Le%20Prologue.zip",
+      "published_at": "2011-03-19",
+      "size": 22070900,
+      "sha256": "b324ff0898e95e445dfebb29f35ca7e9df45b8eb467cc2c40f766342afb62c2a",
+      "eboot_md5": "e8cbc68060484326cb4b5e274eef1c23"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/square-force-le-prologue.-7z/pic_0003.png"
+    ],
+    "icon": "icons/squareforce_-_le_prologue.png"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "infXion",
+  "id": "infxion",
+  "summary": "Homebrew game for PSP.",
+  "author": "CBarox",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20070819",
+      "url": "https://archive.org/download/infXion.7z/infXion.zip",
+      "published_at": "2007-08-19",
+      "size": 1790495,
+      "sha256": "f2dca43ab74f12408997b68f589c7c9910fc200f48b3a6ed5f983b850814505d",
+      "eboot_md5": "51679109e927106989521c8528f80142"
+    }
+  ],
+  "tags": [
+    "NEO Summer Coding Compo 2007"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/infXion.7z/INFX00731_00000.jpg"
+    ],
+    "icon": "icons/infxion.png"
+  }
+}

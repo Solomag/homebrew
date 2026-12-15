@@ -1,0 +1,26 @@
+{
+  "name": "Death Story",
+  "id": "death_story",
+  "summary": "PSP port of a Cave Story mod.",
+  "author": "Andwhy",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100731",
+      "url": "https://archive.org/download/deathstory_r2.7z/deathstory_r2.zip",
+      "published_at": "2010-07-31",
+      "size": 1782205,
+      "sha256": "e83cd688321fd2d0ee5e5c2b1bb04ac54578eefb2eefd14b23e778cd900a9baa",
+      "eboot_md5": "7cd6098771369c2473ae6ac57a61e70f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/deathstory_r2.7z/DEAT01354_00000.jpg"
+    ],
+    "icon": "icons/death_story.png"
+  }
+}

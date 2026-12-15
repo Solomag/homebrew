@@ -1,0 +1,26 @@
+{
+  "name": "Pingo Demake",
+  "id": "pingo_demake",
+  "summary": "Puzzle game for PSP.",
+  "author": "tijesef",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20190101",
+      "url": "https://archive.org/download/pingo-demake.-7z/Pingo%20Demake.zip",
+      "published_at": "2019-01-01",
+      "size": 6851484,
+      "sha256": "e7ab0e5234c1a7486fe484fd4cceb3337e6e454f01f4097ef16a1a65681da5e0",
+      "eboot_md5": "8d65c51df308dc8f15cf7cec66d792ed"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pingo-demake.-7z/NPEZ99991_00000.jpg"
+    ],
+    "icon": "icons/pingo_demake.png"
+  }
+}

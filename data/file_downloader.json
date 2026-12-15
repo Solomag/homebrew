@@ -1,0 +1,26 @@
+{
+  "name": "File Downloader",
+  "id": "file_downloader",
+  "summary": "Homebrew app for PSP.",
+  "author": "Poison",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20070830",
+      "url": "https://archive.org/download/file-downloader.-7z/File%20downloader.zip",
+      "published_at": "2007-08-30",
+      "size": 925118,
+      "sha256": "f0c794d9b52519343dd8cf648fbb9c099573a5744e6dc42900f3c3859cb376ee",
+      "eboot_md5": "b5720eeedced92f83fec4059f9a1167b"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/file-downloader.-7z/pic_0000.png"
+    ],
+    "icon": "icons/file_downloader.png"
+  }
+}

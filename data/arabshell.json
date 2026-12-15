@@ -1,0 +1,26 @@
+{
+  "name": "Arabshell",
+  "id": "arabshell",
+  "summary": "PSP shell in Arabic.",
+  "author": "mrafenne",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20080728",
+      "url": "https://archive.org/download/arabshell/arabshell.zip",
+      "published_at": "2008-07-28",
+      "size": 6533943,
+      "sha256": "9d93ece83547d849812397c51c5b294208cf627dbeb7fc314a8249bebcda9d89",
+      "eboot_md5": "8e2134615dcdc5e3254681d35d4d9404"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/arabshell/ARAB00942_00001.png"
+    ],
+    "icon": "icons/arabshell.png"
+  }
+}

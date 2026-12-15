@@ -1,0 +1,26 @@
+{
+  "name": "Plugins Config Editor",
+  "id": "plugins_config_editor",
+  "summary": "A tool to edit plugin settings in CFW.",
+  "author": "\u305f\u3051\u3057 (takeshi)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20081205",
+      "url": "https://archive.org/download/pce_20221009/pce.zip",
+      "published_at": "2008-12-05",
+      "size": 608612,
+      "sha256": "ccba85ccfc6597f8c39fb25c950105e638af38b00484893bbd42ad7ae9d947e3",
+      "eboot_md5": "dea79061a7dad2c2b7fcf652d9d3cb8f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/pce_20221009/PCEH00312_00001.png"
+    ],
+    "icon": "icons/plugins_config_editor.png"
+  }
+}

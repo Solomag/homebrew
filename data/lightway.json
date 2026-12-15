@@ -1,0 +1,26 @@
+{
+  "name": "LightWay",
+  "id": "lightway",
+  "summary": "Homebrew game for PSP.",
+  "author": "Studio Motion",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20081019",
+      "url": "https://archive.org/download/light-way-psp.-7z/Old%20Versions/D%25E9mo_LightWay_PSP.zip",
+      "published_at": "2008-10-19",
+      "size": 7613968,
+      "sha256": "13e6d6ed714e28a966c18c5b36d4740bc569e1d3da84bb09626d8828cf27a103",
+      "eboot_md5": "4d9418557f8f40a1c4bdaefe63ab409c"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/light-way-psp.-7z/LIGH01084_00000.jpg"
+    ],
+    "icon": "icons/lightway.png"
+  }
+}

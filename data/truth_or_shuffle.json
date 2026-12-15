@@ -1,0 +1,26 @@
+{
+  "name": "Truth or Shuffle",
+  "id": "truth_or_shuffle",
+  "summary": "Homebrew game for PSP.",
+  "author": "Xandu",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20061127",
+      "url": "https://archive.org/download/to-s.-7z/ToS.zip",
+      "published_at": "2006-11-27",
+      "size": 1622727,
+      "sha256": "acd9916bf29c2256ef6c97c5a0e7da462587406f7eadf777e1bb53d9bef61d9d",
+      "eboot_md5": "fc8e25dd35d2ef7f189eda96544c0e2d"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/to-s.-7z/TOSH00278_00000.jpg"
+    ],
+    "icon": "icons/truth_or_shuffle.png"
+  }
+}

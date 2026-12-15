@@ -1,0 +1,28 @@
+{
+  "name": "Breakout",
+  "id": "breakout",
+  "summary": "Breakout for PSP.",
+  "author": "Jairo David",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20120709",
+      "url": "https://archive.org/download/breakout.-7z/Breakout.zip",
+      "published_at": "2012-07-09",
+      "size": 1106481,
+      "sha256": "a8b6a0863cff759312a859f5ef6d922df204c007fd8ef58c2f3c33d7509eaf90",
+      "eboot_md5": "81eb7b70e78aafaf28eec5a9c915aba9"
+    }
+  ],
+  "tags": [
+    "PSP Homebrew Game Competition 2013"
+  ],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/breakout.-7z/20210723013257.png"
+    ],
+    "icon": "icons/breakout.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Super Amazing Blocks of Fun",
+  "id": "super_amazing_blocks_of_fun",
+  "summary": "Tetris for PSP.",
+  "author": "miinaturvat",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20091019",
+      "url": "https://archive.org/download/sabf.-7z/SABF.zip",
+      "published_at": "2009-10-19",
+      "size": 71989,
+      "sha256": "b5697559822621725e872bfb5d2d714325ad1587efaf175f7d30011fcab9cc31",
+      "eboot_md5": "09a29fe38c252b54f15453d9b8a58432"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/sabf.-7z/SABF00284_00000.png"
+    ],
+    "icon": "icons/super_amazing_blocks_of_fun.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Valentines Day",
+  "id": "valentines_day",
+  "summary": "Homebrew game for PSP, created for the PSP Monthly Game jam.",
+  "author": "CG8516 (Clark)",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20230901",
+      "url": "https://archive.org/download/valentines-day_202311/ValentinesDay.zip",
+      "published_at": "2023-09-01",
+      "size": 3876063,
+      "sha256": "b5aaa633aa759f5d669ad599501fd4cad5833b7090592e7fa583a9cb421e0026",
+      "eboot_md5": "316e53ef73f7780b5bc49b46e03b17c6"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/valentines-day_202311/VALE01335_00000.png"
+    ],
+    "icon": "icons/valentines_day.png"
+  }
+}

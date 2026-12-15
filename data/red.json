@@ -1,0 +1,26 @@
+{
+  "name": "Red",
+  "id": "red",
+  "summary": "Maze navigation game.",
+  "author": "Supermagicien",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "20100312",
+      "url": "https://archive.org/download/red.-7z/Red.zip",
+      "published_at": "2010-03-12",
+      "size": 920585,
+      "sha256": "52a6ee825a9220c1a90dc862d80ff9d295ca638591d65376803d1390d6f2f884",
+      "eboot_md5": "a5ac11a607270c949a368c2a1ac7bcab"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/red.-7z/REDH00283_00002.png"
+    ],
+    "icon": "icons/red.png"
+  }
+}

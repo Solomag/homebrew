@@ -1,0 +1,26 @@
+{
+  "name": "Lua Devkit",
+  "id": "lua_devkit",
+  "summary": "Homebrew app for PSP.",
+  "author": "gosugenji",
+  "ai_used": false,
+  "requires_additional_files": false,
+  "category": "application",
+  "releases": [
+    {
+      "tag": "20060101",
+      "url": "https://archive.org/download/luadevkitwith-demonstration.-7z/LUADevkitwithDemonstration.zip",
+      "published_at": "2006-01-01",
+      "size": 1526120,
+      "sha256": "ed1594f16f5e4c72241713c4287e254917c7fbb89c5665088fa8080aef77163c",
+      "eboot_md5": "5d29e833587d12a90e9af65bd517960f"
+    }
+  ],
+  "tags": [],
+  "media": {
+    "screenshots": [
+      "https://archive.org/download/luadevkitwith-demonstration.-7z/LUAD02668_00000.png"
+    ],
+    "icon": "icons/lua_devkit.png"
+  }
+}
