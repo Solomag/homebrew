@@ -1,7 +1,7 @@
 {
   "name": "Moonlight PSP",
+  "id": "moonlight-psp",
   "summary": "Remote game streaming",
-  "description": "Enables gamestreaming from a sunshine pc host to a PSP using this custom moonlight client.",
   "author": "k4idyn",
   "ai_used": false,
   "requires_additional_files": false,
@@ -9,8 +9,11 @@
   "releases": [
     {
       "tag": "v1.5.0",
-      "url": "https://github.com/k4idyn/Moonlight-PSP/releases",
+      "url": "https://github.com/k4idyn/Moonlight-PSP/releases/download/v1.5/EBOOT.PBP",
       "published_at": "2026-10-05",
+      "size": 1817295,
+      "sha256": "c810f6da716f007019938482ffe2c992580fa20ac91d07ddf50d0d0a61995028",
+      "eboot_md5": "9eb90a2169a4e468d90c220fe9f99f7c",
       "changelog": ""
     }
   ],
@@ -18,12 +21,14 @@
     "moonlight",
     "gamestreaming"
   ],
-  "source": "https://github.com/k4idyn/Moonlight-PSP",
-  "license": "GPLv3",
-  "website": "https://github.com/k4idyn/Moonlight-PSP"
   "media": {
     "screenshots": [
       "https://raw.githubusercontent.com/k4idyn/Moonlight-PSP/refs/heads/main/PIC1.PNG"
-    ]
-  }
+    ],
+    "icon": "icons/moonlight-psp.png"
+  },
+  "description": "Enables gamestreaming from a sunshine pc host to a PSP using this custom moonlight client.",
+  "website": "https://github.com/k4idyn/Moonlight-PSP",
+  "source": "https://github.com/k4idyn/Moonlight-PSP",
+  "license": "GPLv3"
 }
