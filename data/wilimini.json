@@ -8,6 +8,14 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v3.12",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.12/WiliMini-v3.12.zip",
+      "published_at": "2026-12-15",
+      "size": 14671163,
+      "sha256": "9503f3b13181d584b35ae4885024393f811d82677f63baca80a3c2a3ddda3546",
+      "eboot_md5": "ff46cade99d0d468b70446c776928ac8"
+    },
+    {
       "tag": "1.2",
       "url": "https://archive.org/download/wilimini/WiliMini-v1.2.zip",
       "published_at": "2026-10-30",
@@ -22,5 +30,7 @@
       "https://archive.org/download/wilimini/WILI00802_00000.png"
     ],
     "icon": "icons/wilimini.png"
-  }
+  },
+  "source": "https://github.com/wilimini/WiliMini",
+  "scan_releases": true
 }
