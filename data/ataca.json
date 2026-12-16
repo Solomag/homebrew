@@ -1,7 +1,7 @@
 {
   "name": "aTaca",
   "id": "ataca",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooting game for PSP, made for a summer coding competition.",
   "author": "Bastian Pflieger (wbb)",
   "ai_used": false,
   "requires_additional_files": false,

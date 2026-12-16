@@ -1,7 +1,7 @@
 {
   "name": "PSP Bot",
   "id": "psp_bot",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the Light-Bot Flash game to PSP.",
   "author": "Cl\u00e9ment Gu\u00e9rin (Geecko)",
   "ai_used": false,
   "requires_additional_files": false,

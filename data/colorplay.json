@@ -1,7 +1,7 @@
 {
   "name": "ColorPlay",
   "id": "colorplay",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Stuck-pixel repair utility that cycles through colors for PSP.",
   "author": "Ben Saraceno (caliFrag)",
   "ai_used": false,
   "requires_additional_files": false,

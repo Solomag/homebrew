@@ -1,7 +1,7 @@
 {
   "name": "Bermuda Syndrome",
   "id": "bermuda_syndrome",
-  "summary": "Port of the 1995 DOS side-scrolling action-adventure game, placing players in the role of a WWII pilot who crash-lands in a strange world of dinosaurs and humans. The pack includes the demo version.",
+  "summary": "Port of a 1995 DOS side-scrolling action-adventure game for PSP.",
   "author": "Denis Televnyy (Deniska)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/bermuda_syndrome.png"
   },
-  "description": "Port of the 1995 DOS action adventure Bermuda Syndrome for PSP. Built on a cross-platform engine recreation by Gregory Montoir, it needs the original game data files."
+  "description": "Port of the 1995 DOS side-scrolling action-adventure game, placing players in the role of a WWII pilot who crash-lands in a strange world of dinosaurs and humans. The pack includes the demo version."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Robots of Kill",
   "id": "robots_of_kill",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small multiplayer real-time strategy game for PSP, unfinished.",
   "author": "Jyri Luukkonen, Jukka Rajaniemi, Oskari Raunio, Ville Helin",
   "ai_used": false,
   "requires_additional_files": false,

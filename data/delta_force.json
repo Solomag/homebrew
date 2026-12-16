@@ -1,7 +1,7 @@
 {
   "name": "Delta Force",
   "id": "delta_force",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Top-down zombie shooter for PSP.",
   "author": "dan369",
   "ai_used": false,
   "requires_additional_files": false,

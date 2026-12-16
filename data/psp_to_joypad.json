@@ -1,7 +1,7 @@
 {
   "name": "PSP to Joypad",
   "id": "psp_to_joypad",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Turns a PSP into a wireless joypad for a computer over Wi-Fi, supporting two PSPs at once.",
   "author": "Stefano Russello",
   "ai_used": false,
   "requires_additional_files": false,

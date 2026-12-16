@@ -1,7 +1,7 @@
 {
   "name": "Marching Band Drill Writer",
   "id": "marching_band_drill_writer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Marching band drill designer for PSP.",
   "author": "andyauff",
   "ai_used": false,
   "requires_additional_files": false,

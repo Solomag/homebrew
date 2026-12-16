@@ -1,7 +1,7 @@
 {
   "name": "Mind Breaker",
   "id": "mind_breaker",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language Mastermind-style code-breaking game for PSP.",
   "author": "Cyril92",
   "ai_used": false,
   "requires_additional_files": false,

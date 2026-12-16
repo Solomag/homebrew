@@ -1,7 +1,7 @@
 {
   "name": "Deer Avenger Mini",
   "id": "deer_avenger_mini",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua clone of the PC and Mac game Deer Avenger for PSP.",
   "author": "Code Red",
   "ai_used": false,
   "requires_additional_files": false,

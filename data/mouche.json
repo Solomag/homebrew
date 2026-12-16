@@ -1,7 +1,7 @@
 {
   "name": "Mouche",
   "id": "mouche",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Minigame for PSP where you play a fly, buzzing to the end of the course.",
   "author": "Supermagicien",
   "ai_used": false,
   "requires_additional_files": false,

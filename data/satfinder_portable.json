@@ -1,7 +1,7 @@
 {
   "name": "SatFinder Portable",
   "id": "satfinder_portable",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Astronomy application for PSP for locating artificial satellites that are visible to the naked eye, centred on the ISS.",
   "author": "Pedro J. Fern\u00e1ndez, Guillermo Fern\u00e1ndez",
   "ai_used": false,
   "requires_additional_files": false,

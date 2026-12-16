@@ -1,7 +1,7 @@
 {
   "name": "Speeder",
   "id": "speeder",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple space game for PSP where you fly and dodge asteroids.",
   "author": "gibbocool",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Platform Portable",
   "id": "platform_portable",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Jump 'n' run platformer for PSP.",
   "author": "Benjamin99",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "PSP Launcher",
   "id": "psp_launcher",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Small file browser and launcher for PSP.",
   "author": "Shazz",
   "ai_used": false,
   "requires_additional_files": false,

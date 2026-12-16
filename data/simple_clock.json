@@ -1,7 +1,7 @@
 {
   "name": "Simple Clock",
   "id": "simple_clock",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Alarm clock for PSP that shows the date and time and can wake you at a set time.",
   "author": "satoshifukusima (Blazing Illusion)",
   "ai_used": false,
   "requires_additional_files": false,

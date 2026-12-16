@@ -1,7 +1,7 @@
 {
   "name": "Space",
   "id": "space",
-  "summary": "Homebrew game for PSP.",
+  "summary": "One-on-one shooter for PSP, made in Lua.",
   "author": "Blimpikel",
   "ai_used": false,
   "requires_additional_files": false,

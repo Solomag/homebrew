@@ -1,7 +1,7 @@
 {
   "name": "SquareForce",
   "id": "squareforce",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D space shooter for PSP in which you build and design your own spaceship from scratch.",
   "author": "Akabane87",
   "ai_used": false,
   "requires_additional_files": false,

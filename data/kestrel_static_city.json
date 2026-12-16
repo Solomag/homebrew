@@ -1,7 +1,7 @@
 {
   "name": "Kestrel: Static City",
   "id": "kestrel_static_city",
-  "summary": "8-bit beat 'em up featuring a 30-level revenge campaign set across a city overrun by gangs. It includes a free-roam hub world and side quests and combo-driven combat with 11 breakable weapons.",
+  "summary": "8-bit beat 'em up with a 30-level campaign for PSP.",
   "author": "Caution Interactive",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/kestrel-static-city/KEST00538_00001.png"
     ],
     "icon": "icons/kestrel_static_city.png"
-  }
+  },
+  "description": "8-bit beat 'em up featuring a 30-level revenge campaign set across a city overrun by gangs. It includes a free-roam hub world and side quests and combo-driven combat with 11 breakable weapons."
 }

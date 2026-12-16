@@ -1,7 +1,7 @@
 {
   "name": "PSP Phone Dialer",
   "id": "psp_phone_dialer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Phone dialer that plays touch-tone sounds for PSP.",
   "author": "dragula96",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Die Dolphins Die",
   "id": "die_dolphins_die",
-  "summary": "Arcade-style game where you play as a mental patient driving a boat to hunt dolphins and Shamu for points. Killing Shamu yields the highest score but damages your boat.",
+  "summary": "Arcade boat game about hunting dolphins for PSP.",
   "author": "JEM",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/die_dolphins_die.png"
   },
-  "description": "Dark-humored boat game for PSP where you score points by hitting dolphins in an ocean world, with bonus points for dolphins with riders and a large whale that damages your boat."
+  "description": "Arcade-style game where you play as a mental patient driving a boat to hunt dolphins and Shamu for points. Killing Shamu yields the highest score but damages your boat."
 }

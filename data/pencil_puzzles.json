@@ -1,7 +1,7 @@
 {
   "name": "Pencil Puzzles",
   "id": "pencil_puzzles",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP written in Lua, based on the pencil puzzles in Tips and Tricks magazine.",
   "author": "ARza, Cools",
   "ai_used": false,
   "requires_additional_files": false,

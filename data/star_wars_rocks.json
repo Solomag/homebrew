@@ -1,7 +1,7 @@
 {
   "name": "Star Wars Rocks",
   "id": "star_wars_rocks",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Mod of Space Rocks for PSP that replaces most of the graphics and adds Star Wars sounds and music.",
   "author": "Greg Tourville (XiGency), dragula96",
   "ai_used": false,
   "requires_additional_files": false,

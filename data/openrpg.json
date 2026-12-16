@@ -1,7 +1,7 @@
 {
   "name": "OpenRPG",
   "id": "openrpg",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Adventure role-playing game for PSP with leveling, monster fights, buying a dog and a house, and character outfit changes.",
   "author": "musky44",
   "ai_used": false,
   "requires_additional_files": false,

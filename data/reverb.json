@@ -1,7 +1,7 @@
 {
   "name": "Reverb",
   "id": "reverb",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP based on the Flash game Compulse.",
   "author": "Chrisp6825",
   "ai_used": false,
   "requires_additional_files": false,

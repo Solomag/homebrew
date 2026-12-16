@@ -1,7 +1,7 @@
 {
   "name": "Bmp Loader",
   "id": "bmp_loader",
-  "summary": "Homebrew app for PSP.",
+  "summary": "BMP image viewer for PSP.",
   "author": "z-rwt",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "PSPrompter",
   "id": "psprompter",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Teleprompter for PSP that scrolls text files, with adjustable speed, text size, color and background.",
   "author": "PSP-Tools",
   "ai_used": false,
   "requires_additional_files": false,

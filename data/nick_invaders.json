@@ -1,7 +1,7 @@
 {
   "name": "Nick Invaders",
   "id": "nick_invaders",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space Invaders clone for PSP, written for LuaPlayer.",
   "author": "Nick Barth",
   "ai_used": false,
   "requires_additional_files": false,

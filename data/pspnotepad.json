@@ -1,7 +1,7 @@
 {
   "name": "PspNotepad",
   "id": "pspnotepad",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Notepad for PSP that runs under LuaPlayer.",
   "author": "MegaSource.tk",
   "ai_used": false,
   "requires_additional_files": false,

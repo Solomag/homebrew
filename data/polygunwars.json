@@ -1,7 +1,7 @@
 {
   "name": "Polygunwars",
   "id": "polygunwars",
-  "summary": "Homebrew game for PSP, inspired by Geometry Wars. Won first place at the 2008 Scenery Beta coding competition, and second at the Neo Summer Coding Competition 2008.",
+  "summary": "Geometry Wars-inspired shooter for PSP.",
   "author": "Ahrimanes",
   "ai_used": false,
   "requires_additional_files": false,
@@ -27,5 +27,5 @@
     ],
     "icon": "icons/polygunwars.png"
   },
-  "description": "Multi-directional shooter for PSP, a clone of Geometry Wars made with C++ and JGE++."
+  "description": "Homebrew game for PSP, inspired by Geometry Wars. Won first place at the 2008 Scenery Beta coding competition, and second at the Neo Summer Coding Competition 2008."
 }

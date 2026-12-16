@@ -1,7 +1,7 @@
 {
   "name": "PSP Magazine Launcher",
   "id": "psp_magazine_launcher",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Magazine reader for PSP with music playback while reading.",
   "author": "Kevin Thomas (dTMSr)",
   "ai_used": false,
   "requires_additional_files": false,

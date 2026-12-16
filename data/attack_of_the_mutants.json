@@ -1,7 +1,7 @@
 {
   "name": "Attack of the Mutants",
   "id": "attack_of_the_mutants",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade-style space shooter for PSP, made for a homebrew contest.",
   "author": "Babak Delkhoon (DeNitro)",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Gaydar",
   "id": "gaydar",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Joke application for PSP that claims to tell you whether a person is gay or straight.",
   "author": "Locofocos",
   "ai_used": false,
   "requires_additional_files": false,

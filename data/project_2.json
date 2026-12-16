@@ -1,7 +1,7 @@
 {
   "name": "Project 2",
   "id": "project_2",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Top-down Tron clone for PSP.",
   "author": "Sonicadvance1",
   "ai_used": false,
   "requires_additional_files": false,

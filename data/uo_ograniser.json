@@ -1,7 +1,7 @@
 {
   "name": "uo_Ograniser",
   "id": "uo_ograniser",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Homebrew organiser for PSP, an unofficial extension of Ogranise.",
   "author": "Hoshizora",
   "ai_used": false,
   "requires_additional_files": false,

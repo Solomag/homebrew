@@ -1,7 +1,7 @@
 {
   "name": "Chase that Pyramid 3D",
   "id": "chase_that_pyramid_3d",
-  "summary": "Homebrew game for PSP.",
+  "summary": "3D chase game for PSP in which you hunt a pyramid that appears at random on a map.",
   "author": "TacticalPenguin",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Wav Hex Opener",
   "id": "wav_hex_opener",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Experimental Lua tool for PSP that reads an uncompressed WAV file, shows its header values and graphs the waveform.",
   "author": "sam (youresam)",
   "ai_used": false,
   "requires_additional_files": false,

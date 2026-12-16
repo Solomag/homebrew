@@ -1,7 +1,7 @@
 {
   "name": "Metroid: Return of the SA-X",
   "id": "metroid_return_of_the_sa-x",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Metroid clone for PSP, written in Lua.",
   "author": "Ninja9393",
   "ai_used": false,
   "requires_additional_files": false,

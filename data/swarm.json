@@ -1,7 +1,7 @@
 {
   "name": "Swarm",
   "id": "swarm",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Fast-paced avoidance game for PSP, made with PGU.",
   "author": "Stinkee2",
   "ai_used": false,
   "requires_additional_files": false,

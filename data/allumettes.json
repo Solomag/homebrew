@@ -1,7 +1,7 @@
 {
   "name": "Allumettes",
   "id": "allumettes",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language two-player matchstick game for PSP.",
   "author": "Arthur42asse",
   "ai_used": false,
   "requires_additional_files": false,

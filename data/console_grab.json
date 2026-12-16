@@ -1,7 +1,7 @@
 {
   "name": "Console Grab",
   "id": "console_grab",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP where you catch game consoles as they fly past.",
   "author": "Anonymous D",
   "ai_used": false,
   "requires_additional_files": false,

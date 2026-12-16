@@ -1,7 +1,7 @@
 {
   "name": "Swarm Rampage",
   "id": "swarm_rampage",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Strategy game demo for PSP based on the Swarm Rampage PC game, made with the Phoenix Game Engine.",
   "author": "James Cutter",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "UMD Region Changer",
   "id": "umd_region_changer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Region-change utility for PSP that lets a UMD from another region be played.",
   "author": "Brennen Murphy (krazynez)",
   "ai_used": false,
   "requires_additional_files": false,

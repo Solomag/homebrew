@@ -1,7 +1,7 @@
 {
   "name": "Neverputt",
   "id": "neverputt",
-  "summary": "PSP version of the game. Font rendering does not work. Neverputt only works if Neverball is also located in the same root folder.",
+  "summary": "Port of Neverputt, the mini golf game from the Neverball project for PSP.",
   "author": "Cl\u00e9ment Gu\u00e9rin (Geecko)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/neverputt-svn.7z/pic_0001.png"
     ],
     "icon": "icons/neverputt.png"
-  }
+  },
+  "description": "PSP version of the game. Font rendering does not work. Neverputt only works if Neverball is also located in the same root folder."
 }

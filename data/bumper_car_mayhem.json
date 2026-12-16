@@ -1,7 +1,7 @@
 {
   "name": "Bumper Car Mayhem",
   "id": "bumper_car_mayhem",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Bumper car racing game for PSP with a fully rotating isometric view.",
   "author": "Fuzzie 360",
   "ai_used": false,
   "requires_additional_files": false,

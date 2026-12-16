@@ -1,7 +1,7 @@
 {
   "name": "PSP Easy Wireless Controller",
   "id": "psp_easy_wireless_controller",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Client and server pair that turns a PSP into a wireless controller for a computer.",
   "author": "r4pha",
   "ai_used": false,
   "requires_additional_files": false,

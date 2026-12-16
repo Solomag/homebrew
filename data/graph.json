@@ -1,7 +1,7 @@
 {
   "name": "Graph",
   "id": "graph",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP similar to Peg Jump, made with OSLib.",
   "author": "MTN",
   "ai_used": false,
   "requires_additional_files": false,

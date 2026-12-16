@@ -1,7 +1,7 @@
 {
   "name": "Mp3 Player",
   "id": "mp3_player",
-  "summary": "Homebrew app for PSP.",
+  "summary": "MP3 player for PSP with a simple interface, written in C.",
   "author": "Distrex",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "WifiHack",
   "id": "wifihack",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for PSP, in Spanish and English, that generates the default password for certain types of routers.",
   "author": "m.rr",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "MazeGen3D",
   "id": "mazegen3d",
-  "summary": "Homebrew game for PSP.",
+  "summary": "First-person 3D maze explorer for PSP.",
   "author": "Highsight",
   "ai_used": false,
   "requires_additional_files": false,

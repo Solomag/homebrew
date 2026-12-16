@@ -1,7 +1,7 @@
 {
   "name": "Rythm Engine",
   "id": "rythm_engine",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Rhythm action shooter with wall jumping for PSP.",
   "author": "Brick",
   "ai_used": false,
   "requires_additional_files": false,

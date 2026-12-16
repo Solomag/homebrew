@@ -1,7 +1,7 @@
 {
   "name": "PSP Blobby",
   "id": "psp_blobby",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Blobby Volley clone for PSP, written in C with OSLib using graphics from the Blobby Volley 2 project.",
   "author": "goebish",
   "ai_used": false,
   "requires_additional_files": false,

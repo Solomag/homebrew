@@ -1,7 +1,7 @@
 {
   "name": "Test Your Might",
   "id": "test_your_might",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Button-mashing game for PSP based on the Mortal Kombat mini game of the same name.",
   "author": "Dragula96",
   "ai_used": false,
   "requires_additional_files": false,

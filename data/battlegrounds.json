@@ -1,7 +1,7 @@
 {
   "name": "Battlegrounds",
   "id": "battlegrounds",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Early deathmatch-style game for PSP.",
   "author": "Alex Wickes (Xfacter)",
   "ai_used": false,
   "requires_additional_files": false,

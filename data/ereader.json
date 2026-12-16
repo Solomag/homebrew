@@ -1,7 +1,7 @@
 {
   "name": "eReader",
   "id": "ereader",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Multimedia reader for PSP with a Chinese interface.",
   "author": "aeolusc",
   "ai_used": false,
   "requires_additional_files": false,

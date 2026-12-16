@@ -1,7 +1,7 @@
 {
   "name": "Space Wars",
   "id": "space_wars",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player space shooter for PSP, playable against the computer or a friend on the same PSP.",
   "author": "mathfacts",
   "ai_used": false,
   "requires_additional_files": false,

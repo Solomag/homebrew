@@ -1,7 +1,7 @@
 {
   "name": "Minesweeper PSP",
   "id": "minesweeper_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple Minesweeper game for PSP, written in Lua.",
   "author": "Pierre Laupr\u00eatre (5pilow)",
   "ai_used": false,
   "requires_additional_files": false,

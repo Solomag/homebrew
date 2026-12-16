@@ -1,7 +1,7 @@
 {
   "name": "PSPALARM!",
   "id": "pspalarm!",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Alarm clock plugin for PSP with sleep mode support.",
   "author": "CoD3r-D",
   "ai_used": false,
   "requires_additional_files": false,

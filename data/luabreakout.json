@@ -1,7 +1,7 @@
 {
   "name": "LuaBreakout",
   "id": "luabreakout",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space Invaders-style shooter for PSP, written in Lua.",
   "author": "Marc Weisser (mc99)",
   "ai_used": false,
   "requires_additional_files": false,

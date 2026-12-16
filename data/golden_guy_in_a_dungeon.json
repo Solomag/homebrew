@@ -1,7 +1,7 @@
 {
   "name": "Golden Guy in a Dungeon",
   "id": "golden_guy_in_a_dungeon",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Unfinished dungeon game for PSP inspired by The Legend of Zelda, made with GameMaker for a game jam.",
   "author": "JabuPL",
   "ai_used": false,
   "requires_additional_files": false,

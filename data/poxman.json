@@ -1,7 +1,7 @@
 {
   "name": "Poxman",
   "id": "poxman",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Multiplayer tag game for PSP with WiFi play, in which you play as Pox, Ragable or another character.",
   "author": "Ragable, Butterballer360, Pox",
   "ai_used": false,
   "requires_additional_files": false,

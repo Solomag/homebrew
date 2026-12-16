@@ -1,7 +1,7 @@
 {
   "name": "Magic Maze",
   "id": "magic_maze",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Adaptation of Ravensburger's Labyrinth board game for PSP, written in Lua.",
   "author": "Etienne B\u00e9gu\u00e9 (Txori)",
   "ai_used": false,
   "requires_additional_files": false,

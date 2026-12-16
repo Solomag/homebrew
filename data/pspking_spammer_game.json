@@ -1,7 +1,7 @@
 {
   "name": "PSPKing Spammer Game",
   "id": "pspking_spammer_game",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooting game for PSP, written in Lua.",
   "author": "Noir",
   "ai_used": false,
   "requires_additional_files": false,

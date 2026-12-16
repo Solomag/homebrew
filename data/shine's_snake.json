@@ -1,7 +1,7 @@
 {
   "name": "Shine's Snake",
   "id": "shine's_snake",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Snake game for PSP, written in Lua.",
   "author": "Frank Bu\u00df (Shine), Gundrosen",
   "ai_used": false,
   "requires_additional_files": false,

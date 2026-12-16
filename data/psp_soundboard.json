@@ -1,7 +1,7 @@
 {
   "name": "PSP Soundboard",
   "id": "psp_soundboard",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Simple soundboard for PSP.",
   "author": "corytheidiot",
   "ai_used": false,
   "requires_additional_files": false,

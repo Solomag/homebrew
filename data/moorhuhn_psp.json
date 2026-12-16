@@ -1,7 +1,7 @@
 {
   "name": "Moorhuhn PSP",
   "id": "moorhuhn_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of the German shoot-em-up Moorhuhn for PSP.",
   "author": "sony psp player",
   "ai_used": false,
   "requires_additional_files": false,

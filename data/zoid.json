@@ -1,7 +1,7 @@
 {
   "name": "ZOID",
   "id": "zoid",
-  "summary": "Media app for PSP. Plays music (MP3, FLAC, WAV incl. 24-bit, M4A/AAC) with gapless playback; H.264 MP4 video via the Media Engine with subtitles; internet radio (Radio Browser, iHeartRadio) and podcasts; and reads .cbz manga/comics. Nine themes with distinct layouts and fonts, plus battery-saving options (screen off on HOLD, 222 MHz mode).",
+  "summary": "Media app for music and H.264 video playback for PSP.",
   "author": "jacobversus",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/zoid.png"
   },
-  "description": "Media app for PSP that plays music, videos, internet radio, podcasts and manga or comics, with nine themes. It needs custom firmware, and Books may run short of memory on a PSP-1000."
+  "description": "Media app for PSP. Plays music (MP3, FLAC, WAV incl. 24-bit, M4A/AAC) with gapless playback; H.264 MP4 video via the Media Engine with subtitles; internet radio (Radio Browser, iHeartRadio) and podcasts; and reads .cbz manga/comics. Nine themes with distinct layouts and fonts, plus battery-saving options (screen off on HOLD, 222 MHz mode)."
 }

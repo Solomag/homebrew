@@ -1,7 +1,7 @@
 {
   "name": "ElmerRun",
   "id": "elmerrun",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platformer for PSP.",
   "author": "Benjamin Feenstra",
   "ai_used": false,
   "requires_additional_files": false,

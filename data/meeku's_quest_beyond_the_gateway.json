@@ -1,7 +1,7 @@
 {
   "name": "Meeku's Quest: Beyond the Gateway",
   "id": "meeku's_quest_beyond_the_gateway",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Demo of an isometric RPG for PSP, which placed third in a game competition.",
   "author": "illfoundedmind",
   "ai_used": false,
   "requires_additional_files": false,

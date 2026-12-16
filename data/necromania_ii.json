@@ -1,7 +1,7 @@
 {
   "name": "Necromania II",
   "id": "necromania_ii",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooter for PSP with a high score table, a pause menu and a main menu, in which you fight monsters.",
   "author": "Alo Marc, E\u00f6n",
   "ai_used": false,
   "requires_additional_files": false,

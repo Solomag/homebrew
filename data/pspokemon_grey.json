@@ -1,7 +1,7 @@
 {
   "name": "PSPokemon Grey",
   "id": "pspokemon_grey",
-  "summary": "Pokemon fan game for PSP, a modified version of PSPokemon White by Bixu and Davmon (itself a mod of PSPokemon by mrfyda and D4NnY).",
+  "summary": "Pokemon fan game modified from PSPokemon White for PSP.",
   "author": "Shaplayer",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/pspokemon_grey.png"
   },
-  "description": "Pokemon-style RPG for PSP, a mod combining PSPokemon Black and White."
+  "description": "Pokemon fan game for PSP, a modified version of PSPokemon White by Bixu and Davmon (itself a mod of PSPokemon by mrfyda and D4NnY)."
 }

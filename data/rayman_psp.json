@@ -1,7 +1,7 @@
 {
   "name": "Rayman PSP",
   "id": "rayman_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D platform game for PSP based on Rayman, written in Lua.",
   "author": "Tryolivier, Psplay",
   "ai_used": false,
   "requires_additional_files": false,

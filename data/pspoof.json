@@ -1,7 +1,7 @@
 {
   "name": "PSPoof",
   "id": "pspoof",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File transfer tool for PSP that sends any file to another PSP through the Photo Sharing feature.",
   "author": "Cleatus of Troy AL, modsyn",
   "ai_used": false,
   "requires_additional_files": false,

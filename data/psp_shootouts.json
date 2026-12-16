@@ -1,7 +1,7 @@
 {
   "name": "PSP Shootouts",
   "id": "psp_shootouts",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Football penalty shootout game for PSP, written in Lua.",
   "author": "PSPMEX",
   "ai_used": false,
   "requires_additional_files": false,

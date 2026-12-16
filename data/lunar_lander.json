@@ -1,7 +1,7 @@
 {
   "name": "Lunar Lander",
   "id": "lunar_lander",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of the Lunar Lander arcade game for PSP.",
   "author": "Thepixelatedpoo",
   "ai_used": false,
   "requires_additional_files": false,

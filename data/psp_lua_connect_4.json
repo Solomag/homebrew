@@ -1,7 +1,7 @@
 {
   "name": "PSP Lua Connect 4",
   "id": "psp_lua_connect_4",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player Connect 4 clone for PSP, written in Lua.",
   "author": "qwikrazor87",
   "ai_used": false,
   "requires_additional_files": false,

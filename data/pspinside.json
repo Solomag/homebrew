@@ -1,7 +1,7 @@
 {
   "name": "PSPInside",
   "id": "pspinside",
-  "summary": "Multipurpose PSP information toolbox. Features: memory viewer, memory disassembler, coprocessor register viewer, syscalls menu, IRQs menu, videoram viewer, patch engine, internal console, profiler, serial console.",
+  "summary": "System information toolbox with memory viewer and disassembler for PSP.",
   "author": "Skywalker, Xor37h, Groepaz",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/pspinside.png"
   },
-  "description": "Hacking and system information tool for PSP, used to inspect the console internals.",
+  "description": "Multipurpose PSP information toolbox. Features: memory viewer, memory disassembler, coprocessor register viewer, syscalls menu, IRQs menu, videoram viewer, patch engine, internal console, profiler, serial console.",
   "website": "http://hitmen.c02.at/html/psp_releases.html"
 }

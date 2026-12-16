@@ -1,7 +1,7 @@
 {
   "name": "Chikei no Kami [\u5730\u5f62\u306e\u795e]",
   "id": "chikei_no_kami_[\u5730\u5f62\u306e\u795e]",
-  "summary": "The browser game Chikei no Kami has been ported to the PSP. Some unpleasant stages and stages that seemed impossible to reproduce were remade. All 24 stages.",
+  "summary": "Port of a browser terrain-puzzle game for PSP.",
   "author": "PEPO",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/tikei-no-kami-win-2/TIKE01682_00000.png"
     ],
     "icon": "icons/chikei_no_kami_[\u5730\u5f62\u306e\u795e].png"
-  }
+  },
+  "description": "The browser game Chikei no Kami has been ported to the PSP. Some unpleasant stages and stages that seemed impossible to reproduce were remade. All 24 stages."
 }

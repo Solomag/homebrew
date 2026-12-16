@@ -1,7 +1,7 @@
 {
   "name": "Stardust",
   "id": "stardust",
-  "summary": "Homebrew game for PSP.",
+  "summary": "3D game for PSP in which you collect cubes that fly in from the background.",
   "author": "gozy",
   "ai_used": false,
   "requires_additional_files": false,

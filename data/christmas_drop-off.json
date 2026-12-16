@@ -1,7 +1,7 @@
 {
   "name": "Christmas Drop-Off",
   "id": "christmas_drop-off",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small Christmas-themed game for PSP, written in Lua.",
   "author": "rich200313",
   "ai_used": false,
   "requires_additional_files": false,

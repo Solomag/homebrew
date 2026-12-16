@@ -1,7 +1,7 @@
 {
   "name": "Hell of Paradise",
   "id": "hell_of_paradise",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Hack-and-slash action RPG for PSP in which you accept one of seven quests from the village chief and complete it.",
   "author": "ALexFRenCH, AhAzUra, Alexandre Rimbot (KiNoW)",
   "ai_used": false,
   "requires_additional_files": false,

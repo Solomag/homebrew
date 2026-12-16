@@ -1,7 +1,7 @@
 {
   "name": "Guitar Helper",
   "id": "guitar_helper",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Guitar aid for PSP with a tuner, chord chart and effects catalogue, written in Lua.",
   "author": "GuitarGod1134, Jem",
   "ai_used": false,
   "requires_additional_files": false,

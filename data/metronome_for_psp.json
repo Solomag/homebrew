@@ -1,7 +1,7 @@
 {
   "name": "Metronome for PSP",
   "id": "metronome_for_psp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Simple metronome application for PSP, written in Lua.",
   "author": "ExxonValdeez",
   "ai_used": false,
   "requires_additional_files": false,

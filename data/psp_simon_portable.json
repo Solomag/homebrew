@@ -1,7 +1,7 @@
 {
   "name": "PSP Simon Portable",
   "id": "psp_simon_portable",
-  "summary": "Version of thememory game Simon. Players repeat generated color patterns using the PSP's face buttons, which are mapped to match the game's traditional colors.",
+  "summary": "Version of the Simon memory game for PSP.",
   "author": "saulotmalo",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,5 @@
     ],
     "icon": "icons/psp_simon_portable.png"
   },
-  "description": "Simon Says memory game for PSP where you repeat the patterns shown."
+  "description": "Version of thememory game Simon. Players repeat generated color patterns using the PSP's face buttons, which are mapped to match the game's traditional colors."
 }

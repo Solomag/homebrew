@@ -1,7 +1,7 @@
 {
   "name": "Navesound",
   "id": "navesound",
-  "summary": "Arcade game where you dodge and shoot falling fragments. Catching red pieces restores health, green pieces grant ammo, and blue pieces are hazardous. Survive across 5 levels by managing your anti-radioactive ammo reserves.",
+  "summary": "Arcade game about dodging and shooting falling fragments for PSP.",
   "author": "Kiketoreador",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,5 @@
     ],
     "icon": "icons/navesound.png"
   },
-  "description": "Space shooter for PSP in the style of Asteroids, in which you pilot a spaceship."
+  "description": "Arcade game where you dodge and shoot falling fragments. Catching red pieces restores health, green pieces grant ammo, and blue pieces are hazardous. Survive across 5 levels by managing your anti-radioactive ammo reserves."
 }

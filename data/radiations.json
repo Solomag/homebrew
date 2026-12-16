@@ -1,7 +1,7 @@
 {
   "name": "Radiations",
   "id": "radiations",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small shooter for PSP, written in Lua.",
   "author": "Napsterk",
   "ai_used": false,
   "requires_additional_files": false,

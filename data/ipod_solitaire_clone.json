@@ -1,7 +1,7 @@
 {
   "name": "iPod Solitaire Clone",
   "id": "ipod_solitaire_clone",
-  "summary": "Solitaire clone mimicking the Windows version, paired with a custom MP3 soundtrack player supporting file browsing and playlist queuing.",
+  "summary": "Windows-style Solitaire clone with an MP3 player for PSP.",
   "author": "Techni",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/ipod_solitaire_clone.png"
   },
-  "description": "Solitaire card game for PSP, ported from a version the author made for an iPod clone. It plays much like the Windows version and supports custom soundtracks.",
+  "description": "Solitaire clone mimicking the Windows version, paired with a custom MP3 soundtrack player supporting file browsing and playlist queuing.",
   "website": "https://web.archive.org/web/20110216081510/http://sites.google.com:80/site/neotechni/Home/programs"
 }

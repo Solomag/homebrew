@@ -1,7 +1,7 @@
 {
   "name": "xDownloader",
   "id": "xdownloader",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Homebrew downloader for PSP in French, similar to Cydia.",
   "author": "J3r3mie",
   "ai_used": false,
   "requires_additional_files": false,

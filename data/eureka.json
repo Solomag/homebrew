@@ -1,7 +1,7 @@
 {
   "name": "Eureka",
   "id": "eureka",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Memory game for PSP in the style of Simon Says, with a French interface.",
   "author": "BafS",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Ultrasound",
   "id": "ultrasound",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Ultrasound tone generator for repelling mosquitoes for PSP.",
   "author": "Hakuryu188",
   "ai_used": false,
   "requires_additional_files": false,

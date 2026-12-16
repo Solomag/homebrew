@@ -1,7 +1,7 @@
 {
   "name": "Loki",
   "id": "loki",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Demo game for PSP written in Lua for a coding competition.",
   "author": "William Eadmeades",
   "ai_used": false,
   "requires_additional_files": false,

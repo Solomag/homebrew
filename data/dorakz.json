@@ -1,7 +1,7 @@
 {
   "name": "DORAKZ",
   "id": "dorakz",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for creating folders and cleaning caches and save data for PSP.",
   "author": "Damian Bevan",
   "ai_used": false,
   "requires_additional_files": false,

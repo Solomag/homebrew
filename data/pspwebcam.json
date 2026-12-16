@@ -1,7 +1,7 @@
 {
   "name": "PSPWebcam",
   "id": "pspwebcam",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Webcam app for PSP that sends camera photos to a PC, with a choice of 4:3 or 16:9 screen output.",
   "author": "X4rr0",
   "ai_used": false,
   "requires_additional_files": false,

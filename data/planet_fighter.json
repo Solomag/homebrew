@@ -1,7 +1,7 @@
 {
   "name": "Planet Fighter",
   "id": "planet_fighter",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling shooter for PSP in the style of Atari's Defender, written in Lua.",
   "author": "Kenny Lindahl (HaxxBlaster)",
   "ai_used": false,
   "requires_additional_files": false,

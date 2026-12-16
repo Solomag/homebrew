@@ -1,7 +1,7 @@
 {
   "name": "PSP Car Control",
   "id": "psp_car_control",
-  "summary": "Lua Player-based homebrew that uses the PSP's Wi-Fi to remotely control a heavily modified 1994 Honda Civic hatchback with an electric motor. Through a networked IP control system, the PSP can command steering, gas, brakes, horn, doors, headlights, blinkers, and audio volume.",
+  "summary": "Lua app for remotely controlling a modified car over Wi-Fi for PSP.",
   "author": "Vince Casale",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/psp_car_control.png"
   },
-  "description": "Experimental Lua program for PSP that acts as a wireless remote control for a modified car, based on a 2006 demonstration. Requires Lua Player 0.15 or newer.",
+  "description": "Lua Player-based homebrew that uses the PSP's Wi-Fi to remotely control a heavily modified 1994 Honda Civic hatchback with an electric motor. Through a networked IP control system, the PSP can command steering, gas, brakes, horn, doors, headlights, blinkers, and audio volume.",
   "website": "https://web.archive.org/web/20080106130031/http://www.waciworld.com/psp_controlled_car/"
 }

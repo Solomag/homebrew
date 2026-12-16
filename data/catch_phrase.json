@@ -1,7 +1,7 @@
 {
   "name": "Catch Phrase",
   "id": "catch_phrase",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of the Catch Phrase word-guessing party game for PSP, with a customisable phrase list.",
   "author": "Evhoria, BowenJ",
   "ai_used": false,
   "requires_additional_files": false,

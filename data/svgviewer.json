@@ -1,7 +1,7 @@
 {
   "name": "SVGViewer",
   "id": "svgviewer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "SVG image viewer for PSP.",
   "author": "Leviathan2040",
   "ai_used": false,
   "requires_additional_files": false,

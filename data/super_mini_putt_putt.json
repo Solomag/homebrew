@@ -1,7 +1,7 @@
 {
   "name": "Super Mini Putt Putt",
   "id": "super_mini_putt_putt",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Mini golf game for PSP, written in Lua.",
   "author": "PspFanatic",
   "ai_used": false,
   "requires_additional_files": false,

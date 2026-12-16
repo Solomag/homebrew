@@ -1,7 +1,7 @@
 {
   "name": "Chase That Cheese",
   "id": "chase_that_cheese",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple game for PSP written in Lua, based on a Flash game.",
   "author": "Eldiablov",
   "ai_used": false,
   "requires_additional_files": false,

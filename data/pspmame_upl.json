@@ -1,7 +1,7 @@
 {
   "name": "PSPMAME Upl",
   "id": "pspmame_upl",
-  "summary": "MAME emulator for PSP, based on MAME 0.97. Claims support for 33 games. A compatibility list for an earlier version is available (in Japanese).",
+  "summary": "MAME 0.97-based emulator for UPL arcade games for PSP.",
   "author": "TMK",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/upl.7z/UPLH00337_00000.jpg"
     ],
     "icon": "icons/pspmame_upl.png"
-  }
+  },
+  "description": "MAME emulator for PSP, based on MAME 0.97. Claims support for 33 games. A compatibility list for an earlier version is available (in Japanese)."
 }

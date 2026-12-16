@@ -1,7 +1,7 @@
 {
   "name": "RIN",
   "id": "rin",
-  "summary": "Game Boy emulator for PSP. The first version (simply called GB EMU) was released on 13 May 2005, making it the first emulator to run on a PSP.",
+  "summary": "Game Boy emulator for PSP.",
   "author": "\u307f\u3089\u304d\u3061 (Mirakichi)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/rin.png"
   },
-  "description": "Game Boy and Game Boy Color emulator for PSP, based on the Windows emulator TGB Dual.",
+  "description": "Game Boy emulator for PSP. The first version (simply called GB EMU) was released on 13 May 2005, making it the first emulator to run on a PSP.",
   "website": "http://mirakichi.karou.jp/software/RIN.html"
 }

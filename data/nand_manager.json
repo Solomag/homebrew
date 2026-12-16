@@ -1,7 +1,7 @@
 {
   "name": "NAND Manager",
   "id": "nand_manager",
-  "summary": "Homebrew app for PSP.",
+  "summary": "NAND backup and restore tool for PSP, run from the XMB on 3.xx-based custom firmware.",
   "author": "Minerva",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Siren Head Dating Sim",
   "id": "siren_head_dating_sim",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the visual novel Siren Head Dating Sim, originally made by Nekosounds, for PSP.",
   "author": "Sergo",
   "ai_used": false,
   "requires_additional_files": false,

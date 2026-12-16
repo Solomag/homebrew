@@ -1,7 +1,7 @@
 {
   "name": "Get The Stars",
   "id": "get_the_stars",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP that uses 3D graphics but is played on a 2D map.",
   "author": "saulotmalo",
   "ai_used": false,
   "requires_additional_files": false,

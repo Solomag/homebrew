@@ -1,7 +1,7 @@
 {
   "name": "Alcohol Engine",
   "id": "alcohol_engine",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Blood alcohol calculator for PSP.",
   "author": "Dark_World",
   "ai_used": false,
   "requires_additional_files": false,

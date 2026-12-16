@@ -1,7 +1,7 @@
 {
   "name": "Freebox Remote",
   "id": "freebox_remote",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Remote control application for PSP that controls a Freebox TV box.",
   "author": "Miles",
   "ai_used": false,
   "requires_additional_files": false,

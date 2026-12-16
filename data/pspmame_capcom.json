@@ -1,7 +1,7 @@
 {
   "name": "PSPMAME Capcom",
   "id": "pspmame_capcom",
-  "summary": "MAME emulator for PSP, based on MAME 0.97. Claims support for 78 games. A compatibility list for an earlier version is available (in Japanese).",
+  "summary": "MAME 0.97-based emulator for Capcom arcade games for PSP.",
   "author": "TMK",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/capcom.7z/CAPC00627_00000.jpg"
     ],
     "icon": "icons/pspmame_capcom.png"
-  }
+  },
+  "description": "MAME emulator for PSP, based on MAME 0.97. Claims support for 78 games. A compatibility list for an earlier version is available (in Japanese)."
 }

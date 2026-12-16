@@ -1,7 +1,7 @@
 {
   "name": "Button Masher Endurance",
   "id": "button_masher_endurance",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player Lua game for PSP.",
   "author": "PopcOrn DeVil, Dillon",
   "ai_used": false,
   "requires_additional_files": false,

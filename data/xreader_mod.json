@@ -1,7 +1,7 @@
 {
   "name": "xReader Mod",
   "id": "xreader_mod",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Modified xReader for PSP, an ebook reader, image viewer and music player.",
   "author": "Suloku",
   "ai_used": false,
   "requires_additional_files": false,

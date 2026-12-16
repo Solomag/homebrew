@@ -1,7 +1,7 @@
 {
   "name": "Slime Volleyball PSP",
   "id": "slime_volleyball_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of Slime Volleyball for PSP, where two blob characters knock a ball back and forth over a net.",
   "author": "mEo",
   "ai_used": false,
   "requires_additional_files": false,

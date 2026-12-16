@@ -1,7 +1,7 @@
 {
   "name": "Mariobombe",
   "id": "mariobombe",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua minigame for PSP in which you avoid obstacles while trying to reach the flags at the end of each course.",
   "author": "Ayoub (pspflashsystem)",
   "ai_used": false,
   "requires_additional_files": false,

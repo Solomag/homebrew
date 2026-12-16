@@ -1,7 +1,7 @@
 {
   "name": "REminiscence for PSP",
   "id": "reminiscence_for_psp",
-  "summary": "Re-implementation of the engine used in the game Flashback: The Quest for Identity made by Delphine Software and released in 1992. The demo version is included. To play the full game, data files from the DOS version of Flashback are required.",
+  "summary": "Re-implementation of the Flashback game engine for PSP.",
   "author": "Sektor, lantus, Marcus R. Brown (mrbrown)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -26,5 +26,5 @@
     ],
     "icon": "icons/reminiscence_for_psp.png"
   },
-  "description": "Port of REminiscence for PSP, a re-implementation of the engine of Flashback: The Quest for Identity, a 2D platformer in the style of Another World. You need the original game data."
+  "description": "Re-implementation of the engine used in the game Flashback: The Quest for Identity made by Delphine Software and released in 1992. The demo version is included. To play the full game, data files from the DOS version of Flashback are required."
 }

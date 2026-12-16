@@ -1,7 +1,7 @@
 {
   "name": "Ivor Dog's Duck Hunt",
   "id": "ivor_dog's_duck_hunt",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Aim-and-shoot duck hunting game for PSP, written in C.",
   "author": "Ivor Dog",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Space Ball",
   "id": "space_ball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of the 1995 game Fuzzy's World of Miniature Space Golf for PSP, with three levels and TV out.",
   "author": "Mills",
   "ai_used": false,
   "requires_additional_files": false,

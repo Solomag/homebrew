@@ -1,7 +1,7 @@
 {
   "name": "A Warrior Journey",
   "id": "a_warrior_journey",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small shoot 'em up for PSP.",
   "author": "Leviadragon",
   "ai_used": false,
   "requires_additional_files": false,

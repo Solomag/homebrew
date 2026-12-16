@@ -1,7 +1,7 @@
 {
   "name": "PMPlayer Advance",
   "id": "pmplayer_advance",
-  "summary": "Media player for PSP. Tested as working on firmware 6.61 LME 2.3 when using an original Memory Stick, though not when using an SD card adapter.",
+  "summary": "Media player for PSP.",
   "author": "Cooleyes",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/pmplayer_advance.png"
   },
-  "description": "Media player for PSP.",
+  "description": "Media player for PSP. Tested as working on firmware 6.61 LME 2.3 when using an original Memory Stick, though not when using an SD card adapter.",
   "website": "https://code.google.com/archive/p/pmplayer-advance/"
 }

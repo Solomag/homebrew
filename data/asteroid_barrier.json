@@ -1,7 +1,7 @@
 {
   "name": "Asteroid Barrier",
   "id": "asteroid_barrier",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Pong variant for PSP, set in space with a shooter element.",
   "author": "Pipagerardo",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Recovery Menu",
   "id": "recovery_menu",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Recovery menu for PSP in EBOOT form, made for HEN and custom firmware.",
   "author": "KaZT.U",
   "ai_used": false,
   "requires_additional_files": false,

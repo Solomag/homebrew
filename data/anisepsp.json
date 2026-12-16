@@ -1,7 +1,7 @@
 {
   "name": "AnisePSP",
   "id": "anisepsp",
-  "summary": "Port of the Anise visual novel engine, allowing classic Japanese bishoujo/dating-sim games (such as Doukyuusei) to run on the PSP. Requires game files. Recompiled from source in 2026.",
+  "summary": "Port of the Anise engine for Japanese visual novels and dating sims for PSP.",
   "author": "AmesianX",
   "ai_used": false,
   "requires_additional_files": true,
@@ -26,5 +26,5 @@
     ],
     "icon": "icons/anisepsp.png"
   },
-  "description": "Emulator for PSP that runs bishoujo dating simulation games originally made for DOS PCs. Development has stopped."
+  "description": "Port of the Anise visual novel engine, allowing classic Japanese bishoujo/dating-sim games (such as Doukyuusei) to run on the PSP. Requires game files. Recompiled from source in 2026."
 }

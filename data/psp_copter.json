@@ -1,7 +1,7 @@
 {
   "name": "PSP Copter",
   "id": "psp_copter",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of the Helicopter game for PSP, made with the Phoenix Game Engine in Lua.",
   "author": "Preyker",
   "ai_used": false,
   "requires_additional_files": false,

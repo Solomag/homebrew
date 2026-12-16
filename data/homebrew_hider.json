@@ -1,7 +1,7 @@
 {
   "name": "Homebrew Hider",
   "id": "homebrew_hider",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for PSP that hides all homebrew in the GAME folder behind a password, so others cannot launch or modify it.",
   "author": "keedier",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "CeeLo PSP",
   "id": "ceelo_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player Cee-lo dice game for PSP.",
   "author": "Dark Killer",
   "ai_used": false,
   "requires_additional_files": false,

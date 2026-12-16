@@ -1,7 +1,7 @@
 {
   "name": "Balloon Invasion",
   "id": "balloon_invasion",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the tower defense game Balloon Invasion for PSP.",
   "author": "Team Cheytac (James Cutter, TH3_H!TCH3R)",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Bomberman Arena",
   "id": "bomberman_arena",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Bomberman reimplementation for PSP, written in C.",
   "author": "Bruno Antunes (ShUr1k3n)",
   "ai_used": false,
   "requires_additional_files": false,

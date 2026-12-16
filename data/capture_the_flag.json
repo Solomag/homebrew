@@ -1,7 +1,7 @@
 {
   "name": "Capture the Flag",
   "id": "capture_the_flag",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Capture the Flag game for PSP, written in Lua.",
   "author": "Freshmilk",
   "ai_used": false,
   "requires_additional_files": false,

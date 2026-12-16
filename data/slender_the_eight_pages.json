@@ -1,7 +1,7 @@
 {
   "name": "Slender: The Eight Pages",
   "id": "slender_the_eight_pages",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the 2012 horror game Slender: The Eight Pages for PSP, with its main gameplay intact.",
   "author": "Nathan Bourgeois (IridescentRose), Janos Harsanyi",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "RPG Developer Portable",
   "id": "rpg_developer_portable",
-  "summary": "Homebrew app for PSP.",
+  "summary": "RPG creation tool for PSP with a French interface.",
   "author": "Akabane87",
   "ai_used": false,
   "requires_additional_files": false,

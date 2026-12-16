@@ -1,7 +1,7 @@
 {
   "name": "Lua Icy Tower",
   "id": "lua_icy_tower",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Icy Tower clone for PSP in which you climb a tower by jumping between platforms, with combos and super jumps.",
   "author": "Freddy",
   "ai_used": false,
   "requires_additional_files": false,

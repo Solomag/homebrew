@@ -1,7 +1,7 @@
 {
   "name": "Phone Repertory",
   "id": "phone_repertory",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Phone directory for PSP that stores up to 10 contacts, each of which can have a personal picture.",
   "author": "Creative Team",
   "ai_used": false,
   "requires_additional_files": false,

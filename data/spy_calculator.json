@@ -1,7 +1,7 @@
 {
   "name": "Spy Calculator",
   "id": "spy_calculator",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Calculator for PSP, written in Lua.",
   "author": "alexism14",
   "ai_used": false,
   "requires_additional_files": false,

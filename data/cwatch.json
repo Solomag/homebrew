@@ -1,7 +1,7 @@
 {
   "name": "cWatch",
   "id": "cwatch",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Speedsolving timer for PSP for Rubik's cube and similar puzzles.",
   "author": "Daniel CJ Cruz Chan",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "SuperCobra",
   "id": "supercobra",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling plane shooter for PSP in the style of SuperCobra, written in Lua.",
   "author": "Spirax",
   "ai_used": false,
   "requires_additional_files": false,

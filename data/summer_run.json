@@ -1,7 +1,7 @@
 {
   "name": "Summer Run",
   "id": "summer_run",
-  "summary": "Homebrew game for PSP.",
+  "summary": "One-button clicker game for PSP, programmed in Lua.",
   "author": "Rubenelportero",
   "ai_used": false,
   "requires_additional_files": false,

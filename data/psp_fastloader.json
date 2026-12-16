@@ -1,7 +1,7 @@
 {
   "name": "PSP Fastloader",
   "id": "psp_fastloader",
-  "summary": "Homebrew app for PSP.",
+  "summary": "ISO loader for PSP that works on firmware 1.50 only.",
   "author": "Humma Kavula",
   "ai_used": false,
   "requires_additional_files": false,

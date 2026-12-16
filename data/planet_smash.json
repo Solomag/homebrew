@@ -1,7 +1,7 @@
 {
   "name": "Planet Smash",
   "id": "planet_smash",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shoot 'em up for PSP with a rotating 360 degree view rather than a fixed scroll direction.",
   "author": "Jamie Fuller",
   "ai_used": false,
   "requires_additional_files": false,

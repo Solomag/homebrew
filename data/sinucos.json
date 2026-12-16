@@ -1,7 +1,7 @@
 {
   "name": "Sinucos",
   "id": "sinucos",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua game for PSP inspired by a mobile phone mini-game, with levels laid out as tile maps.",
   "author": "Nems",
   "ai_used": false,
   "requires_additional_files": false,

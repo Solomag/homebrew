@@ -1,7 +1,7 @@
 {
   "name": "Buggin' Out",
   "id": "buggin'_out",
-  "summary": "Homebrew game for PSP.",
+  "summary": "3D platformer for PSP, made for a game jam.",
   "author": "thegoodjakeward",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Dissidia Clocker",
   "id": "dissidia_clocker",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility that sets the system clock and resets it to midnight for PSP.",
   "author": "suloku",
   "ai_used": false,
   "requires_additional_files": false,

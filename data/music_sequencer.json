@@ -1,7 +1,7 @@
 {
   "name": "Music Sequencer",
   "id": "music_sequencer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Basic music sequencer for PSP, written in Lua and similar in idea to MIDI.",
   "author": "Knifa",
   "ai_used": false,
   "requires_additional_files": false,

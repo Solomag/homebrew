@@ -1,7 +1,7 @@
 {
   "name": "Vixplode",
   "id": "vixplode",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of VixPlode for PSP, a strategy game originally written for the Commodore 64.",
   "author": "Joseph Sciascia",
   "ai_used": false,
   "requires_additional_files": false,

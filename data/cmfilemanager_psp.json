@@ -1,7 +1,7 @@
 {
   "name": "CMFileManager PSP",
   "id": "cmfilemanager_psp",
-  "summary": "A multi-purpose file manager for the PSP, heavily inspired by the CM file manager design. There are two releases: one is for a regular PSPs and other is for PSP Go with an external SD (M2) card.",
+  "summary": "File manager inspired by the CM file manager design for PSP.",
   "author": "Joel16",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/cmfilemanager_psp.png"
   },
-  "description": "File manager for PSP with an interface modelled on the LineageOS/CM file manager, built with the PSPSDK and a modified glib2d. It aims to be stable and modern, and its move function works properly.",
+  "description": "A multi-purpose file manager for the PSP, heavily inspired by the CM file manager design. There are two releases: one is for a regular PSPs and other is for PSP Go with an external SD (M2) card.",
   "source": "https://github.com/joel16/CMFileManager-PSP"
 }

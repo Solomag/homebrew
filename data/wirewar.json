@@ -1,7 +1,7 @@
 {
   "name": "WireWar",
   "id": "wirewar",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Minimalist space shooter for PSP aimed at quick pick-up-and-play sessions, with no external graphics files.",
   "author": "PSPKOR",
   "ai_used": false,
   "requires_additional_files": false,

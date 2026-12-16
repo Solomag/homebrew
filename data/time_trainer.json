@@ -1,7 +1,7 @@
 {
   "name": "Time Trainer",
   "id": "time_trainer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Timing trainer for PSP for speed cubers and cup stacking fans.",
   "author": "Hardhat",
   "ai_used": false,
   "requires_additional_files": false,

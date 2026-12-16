@@ -1,7 +1,7 @@
 {
   "name": "Reaper Valley",
   "id": "reaper_valley",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Survival game for PSP where you fight off waves of monsters and insects.",
   "author": "Phaseditto",
   "ai_used": false,
   "requires_additional_files": false,

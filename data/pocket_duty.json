@@ -1,7 +1,7 @@
 {
   "name": "Pocket Duty",
   "id": "pocket_duty",
-  "summary": "First-person shooter featuring 10-minute Team Deathmatch matches against tactical squad AI across 9 multi-level maps. Built from the procedurally generated browser game Claude of Duty, it requires a PSP-2000 or later to run.",
+  "summary": "First-person shooter with Team Deathmatch matches against AI for PSP.",
   "author": "evan",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/pocket-duty/POCK01815_00001.png"
     ],
     "icon": "icons/pocket_duty.png"
-  }
+  },
+  "description": "First-person shooter featuring 10-minute Team Deathmatch matches against tactical squad AI across 9 multi-level maps. Built from the procedurally generated browser game Claude of Duty, it requires a PSP-2000 or later to run."
 }

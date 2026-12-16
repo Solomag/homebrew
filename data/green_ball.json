@@ -1,7 +1,7 @@
 {
   "name": "Green Ball",
   "id": "green_ball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D ball game and engine for PSP with four small customizable levels.",
   "author": "Retribution Team",
   "ai_used": false,
   "requires_additional_files": false,

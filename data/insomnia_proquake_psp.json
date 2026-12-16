@@ -1,7 +1,7 @@
 {
   "name": "Insomnia ProQuake PSP",
   "id": "insomnia_proquake_psp",
-  "summary": "Port of Quake to the PlayStation Portable. The PAK0.PAK and PAK1.PAK files from the original game are required, and are not included in this release.",
+  "summary": "Port of Quake for PSP.",
   "author": "Dark_Duke",
   "ai_used": false,
   "requires_additional_files": true,
@@ -25,7 +25,7 @@
     ],
     "icon": "icons/insomnia_proquake_psp.png"
   },
-  "description": "Quake engine for PSP, a modification of ProQuake focused on rendering optimization and mod support.",
+  "description": "Port of Quake to the PlayStation Portable. The PAK0.PAK and PAK1.PAK files from the original game are required, and are not included in this release.",
   "source": "https://github.com/darkduke606/Insomnia-ProQuake-Engine",
   "license": "GPL-2.0"
 }

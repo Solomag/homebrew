@@ -1,7 +1,7 @@
 {
   "name": "Smack",
   "id": "smack",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple side-scrolling game for PSP.",
   "author": "Yoyomacy, Xodiac, MaDsouL",
   "ai_used": false,
   "requires_additional_files": false,

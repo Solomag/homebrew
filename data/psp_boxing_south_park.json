@@ -1,7 +1,7 @@
 {
   "name": "PSP Boxing South Park",
   "id": "psp_boxing_south_park",
-  "summary": "Homebrew game for PSP.",
+  "summary": "South Park fan game for PSP, written in Lua.",
   "author": "Miles",
   "ai_used": false,
   "requires_additional_files": false,

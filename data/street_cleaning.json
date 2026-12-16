@@ -1,7 +1,7 @@
 {
   "name": "Street Cleaning",
   "id": "street_cleaning",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple game for PSP in which you drive a truck and collect trash from the street, until it can hold no more.",
   "author": "ValleDalle",
   "ai_used": false,
   "requires_additional_files": false,

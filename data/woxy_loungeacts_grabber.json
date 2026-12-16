@@ -1,7 +1,7 @@
 {
   "name": "Woxy Loungeacts Grabber",
   "id": "woxy_loungeacts_grabber",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Podcast downloader for PSP on firmware 1.0 and 1.5.",
   "author": "ModSyn",
   "ai_used": false,
   "requires_additional_files": false,

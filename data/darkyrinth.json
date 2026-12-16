@@ -1,7 +1,7 @@
 {
   "name": "Darkyrinth",
   "id": "darkyrinth",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language maze game for PSP, written in Lua.",
   "author": "Nicovideo, Cloos",
   "ai_used": false,
   "requires_additional_files": false,

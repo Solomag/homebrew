@@ -1,7 +1,7 @@
 {
   "name": "Super Special Awesome Helicopter Game",
   "id": "super_special_awesome_helicopter_game",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Helicopter Game clone for PSP, a remake of the old classic.",
   "author": "nielkie",
   "ai_used": false,
   "requires_additional_files": false,

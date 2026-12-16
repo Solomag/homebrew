@@ -1,7 +1,7 @@
 {
   "name": "PSP Klappe",
   "id": "psp_klappe",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Film clapperboard application for PSP, with a counter, editable production title, selectable skins and a test pattern.",
   "author": "Lukas Meisterhofer (Fujah)",
   "ai_used": false,
   "requires_additional_files": false,

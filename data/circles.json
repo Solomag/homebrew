@@ -1,7 +1,7 @@
 {
   "name": "Circles",
   "id": "circles",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua shooter for PSP in which you aim a crosshair with the analog stick and use bullets and grenades.",
   "author": "modsyn",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "AntiNibbles",
   "id": "antinibbles",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Reverse Snake game for PSP.",
   "author": "Elad_THC",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Slide and Live - Ultimate Attack",
   "id": "slide_and_live_-_ultimate_attack",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Motion game for PSP that can use the Go!Cam.",
   "author": "mcidclan",
   "ai_used": false,
   "requires_additional_files": false,

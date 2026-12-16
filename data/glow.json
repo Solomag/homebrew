@@ -1,7 +1,7 @@
 {
   "name": "Glow",
   "id": "glow",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Action game for PSP in which glowing creatures fight for light energy.",
   "author": "AndrewYY",
   "ai_used": false,
   "requires_additional_files": false,

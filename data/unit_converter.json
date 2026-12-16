@@ -1,7 +1,7 @@
 {
   "name": "Unit Converter",
   "id": "unit_converter",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Unit converter for PSP.",
   "author": "Access_Denied, Twin891",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Diamond",
   "id": "diamond",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Match-3 puzzle game for PSP similar to Bejeweled, written in Lua.",
   "author": "Illusion",
   "ai_used": false,
   "requires_additional_files": false,

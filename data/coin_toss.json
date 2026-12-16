@@ -1,7 +1,7 @@
 {
   "name": "Coin Toss",
   "id": "coin_toss",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Coin toss simulator for PSP, written in Lua.",
   "author": "The Undead",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Winterbells Portable",
   "id": "winterbells_portable",
-  "summary": "Vertical jumping game where you control a bunny continuously bouncing upward off bells and birds. Bells incrementally increase your score, while birds double it.",
+  "summary": "Vertical jumping game about a bouncing bunny for PSP.",
   "author": "youresam",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/winterbells_portable.png"
   },
-  "description": "Port of the Flash game Winterbells for PSP."
+  "description": "Vertical jumping game where you control a bunny continuously bouncing upward off bells and birds. Bells incrementally increase your score, while birds double it."
 }

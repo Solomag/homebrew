@@ -1,7 +1,7 @@
 {
   "name": "PHYN3D",
   "id": "phyn3d",
-  "summary": "Homebrew game for PSP.",
+  "summary": "3D driving game for PSP with a physics engine.",
   "author": "Walar",
   "ai_used": false,
   "requires_additional_files": false,

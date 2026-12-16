@@ -1,7 +1,7 @@
 {
   "name": "PSP IDPS Dumper",
   "id": "psp_idps_dumper",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Tool that dumps the console IDPS for PSP.",
   "author": "Yoti",
   "ai_used": false,
   "requires_additional_files": false,

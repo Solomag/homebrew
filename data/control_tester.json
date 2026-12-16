@@ -1,7 +1,7 @@
 {
   "name": "Control Tester",
   "id": "control_tester",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Button tester and analog stick calibration tool for PSP.",
   "author": "JohnnyMcKinney",
   "ai_used": false,
   "requires_additional_files": false,

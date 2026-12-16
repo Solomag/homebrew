@@ -1,7 +1,7 @@
 {
   "name": "SmashGpsp",
   "id": "smashgpsp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Beat 'em up for PSP based on Super Smash Bros. for the N64, ported from the GP32 version.",
   "author": "mATkEUpON",
   "ai_used": false,
   "requires_additional_files": false,

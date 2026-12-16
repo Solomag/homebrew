@@ -1,7 +1,7 @@
 {
   "name": "Legend of Hyrule: Linken's Quest",
   "id": "legend_of_hyrule_linken's_quest",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Zelda fan game for PSP, written in Lua.",
   "author": "Zion, PSPdemon",
   "ai_used": false,
   "requires_additional_files": false,

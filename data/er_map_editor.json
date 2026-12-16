@@ -1,7 +1,7 @@
 {
   "name": "ER Map Editor",
   "id": "er_map_editor",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Tile map editor for PSP.",
   "author": "Ravine Productions",
   "ai_used": false,
   "requires_additional_files": false,

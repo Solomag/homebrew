@@ -1,7 +1,7 @@
 {
   "name": "Ballshot",
   "id": "ballshot",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua shooting game for PSP, based on an old Flash game.",
   "author": "D!S",
   "ai_used": false,
   "requires_additional_files": false,

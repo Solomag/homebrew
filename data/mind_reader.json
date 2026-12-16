@@ -1,7 +1,7 @@
 {
   "name": "Mind Reader",
   "id": "mind_reader",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Number game for PSP that appears to read your mind, using a maths trick.",
   "author": "Walook",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Flood of Tears",
   "id": "flood_of_tears",
-  "summary": "An annoying protagonist, an ordinary school life, a few friends here and there. This is the story of a young man who falls in love willingly, and perhaps of a couple young women who fall in love somewhat less willingly. [From insani ]",
+  "summary": "Visual novel about a young man's school life for PSP.",
   "author": "TMS",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,6 +25,6 @@
     ],
     "icon": "icons/flood_of_tears.png"
   },
-  "description": "Unofficial port of the freeware visual novel Flood of Tears to PSP.",
+  "description": "An annoying protagonist, an ordinary school life, a few friends here and there. This is the story of a young man who falls in love willingly, and perhaps of a couple young women who fall in love somewhat less willingly. [From insani ]",
   "website": "http://www.insani.org/fot.html"
 }

@@ -1,7 +1,7 @@
 {
   "name": "GBAdhoc",
   "id": "gbadhoc",
-  "summary": "Emulator for Game Boy Advance, Game Boy, and Game Boy Color titles with wireless ad hoc multiplayer link cable emulation and visual save states.",
+  "summary": "Game Boy Advance, Game Boy and Game Boy Color emulator with ad hoc multiplayer for PSP.",
   "author": "ShoshinFauteux",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,6 +25,6 @@
     ],
     "icon": "icons/gbadhoc.png"
   },
-  "description": "Game Boy Advance, Game Boy and Game Boy Color emulator for PSP with link cable play between two PSPs over ad-hoc. It also has save states with previews, remappable buttons and an in-game menu. Both players need the same ROM.",
+  "description": "Emulator for Game Boy Advance, Game Boy, and Game Boy Color titles with wireless ad hoc multiplayer link cable emulation and visual save states.",
   "source": "https://github.com/ShoshinFauteux/GBAdhoc"
 }

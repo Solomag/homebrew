@@ -1,7 +1,7 @@
 {
   "name": "You Are Broke!",
   "id": "you_are_broke!",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Adventure game demo for PSP made with the Integrity Engine during a game jam.",
   "author": "mrneo240",
   "ai_used": false,
   "requires_additional_files": false,

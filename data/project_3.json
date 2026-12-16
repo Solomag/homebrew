@@ -1,7 +1,7 @@
 {
   "name": "Project 3",
   "id": "project_3",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the SDL version of the falling sand game.",
   "author": "Sonicadvance1",
   "ai_used": false,
   "requires_additional_files": false,

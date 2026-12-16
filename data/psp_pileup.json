@@ -1,7 +1,7 @@
 {
   "name": "PSP Pileup",
   "id": "psp_pileup",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP based on Staker, with a minigame section added in a later release.",
   "author": "Sangheili",
   "ai_used": false,
   "requires_additional_files": false,

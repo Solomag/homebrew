@@ -1,7 +1,7 @@
 {
   "name": "LuaChase",
   "id": "luachase",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple chasing game for PSP, written in Lua and based on code from evilmana.",
   "author": "ScottyBoyNow",
   "ai_used": false,
   "requires_additional_files": false,

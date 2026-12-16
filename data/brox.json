@@ -1,7 +1,7 @@
 {
   "name": "Brox",
   "id": "brox",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Dots and Boxes game for PSP, written with PGE Lua.",
   "author": "Raveous",
   "ai_used": false,
   "requires_additional_files": false,

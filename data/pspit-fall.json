@@ -1,7 +1,7 @@
 {
   "name": "PSPit-fall",
   "id": "pspit-fall",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platform game for PSP based on Pitfall for the Atari.",
   "author": "Tarzan",
   "ai_used": false,
   "requires_additional_files": false,

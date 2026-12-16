@@ -1,7 +1,7 @@
 {
   "name": "Paper Battle",
   "id": "paper_battle",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Turn-based strategy game for PSP written in Lua for two players, based on the Paper War Game.",
   "author": "MitchellJM",
   "ai_used": false,
   "requires_additional_files": false,

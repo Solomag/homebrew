@@ -1,7 +1,7 @@
 {
   "name": "PSParty",
   "id": "psparty",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Party game for PSP in the style of Mario Party, written in Lua.",
   "author": "PSPHax0r9",
   "ai_used": false,
   "requires_additional_files": false,

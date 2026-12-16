@@ -1,7 +1,7 @@
 {
   "name": "PSPWorldClock",
   "id": "pspworldclock",
-  "summary": "Homebrew app for PSP.",
+  "summary": "World clock for PSP showing 24 major time zones, with a scrolling personal message at the top of the screen.",
   "author": "Glynnder",
   "ai_used": false,
   "requires_additional_files": false,

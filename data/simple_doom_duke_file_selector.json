@@ -1,7 +1,7 @@
 {
   "name": "Simple Doom/Duke File Selector",
   "id": "simple_doom_duke_file_selector",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File selector for the PSP Doom port.",
   "author": "Cpasjuste",
   "ai_used": false,
   "requires_additional_files": false,

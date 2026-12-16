@@ -1,7 +1,7 @@
 {
   "name": "MultiPixelFixel",
   "id": "multipixelfixel",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Dead pixel repair tool for PSP.",
   "author": "MexicanSnake",
   "ai_used": false,
   "requires_additional_files": false,

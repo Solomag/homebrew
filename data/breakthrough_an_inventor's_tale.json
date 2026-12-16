@@ -1,7 +1,7 @@
 {
   "name": "Breakthrough: An Inventor's Tale",
   "id": "breakthrough_an_inventor's_tale",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Breakout-style game for PSP with a story, power-ups, a level editor and boss fights that unlock bonus games.",
   "author": "Francisco Marquez, Robert Greaux",
   "ai_used": false,
   "requires_additional_files": false,

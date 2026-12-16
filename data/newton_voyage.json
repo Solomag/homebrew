@@ -1,7 +1,7 @@
 {
   "name": "Newton Voyage",
   "id": "newton_voyage",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space-themed game for PSP with simple controls and gameplay.",
   "author": "Sebastian Mihai",
   "ai_used": false,
   "requires_additional_files": false,

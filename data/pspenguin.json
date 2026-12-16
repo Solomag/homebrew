@@ -1,7 +1,7 @@
 {
   "name": "PSPenguin",
   "id": "pspenguin",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Windowing system for PSP written in Lua, letting programs create draggable windows with text and images.",
   "author": "FaT3oYCG",
   "ai_used": false,
   "requires_additional_files": false,

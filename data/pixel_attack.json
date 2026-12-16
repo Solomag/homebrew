@@ -1,7 +1,7 @@
 {
   "name": "Pixel Attack",
   "id": "pixel_attack",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP where you avoid falling and bouncing balls.",
   "author": "slicer4ever",
   "ai_used": false,
   "requires_additional_files": false,

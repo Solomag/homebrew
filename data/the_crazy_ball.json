@@ -1,7 +1,7 @@
 {
   "name": "The Crazy Ball",
   "id": "the_crazy_ball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Obstacle game for PSP where you guide a ball through a series of hazards.",
   "author": "fede94boss",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Puzzle",
   "id": "puzzle",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Sliding puzzle game for PSP, written in Lua.",
   "author": "Fazerick",
   "ai_used": false,
   "requires_additional_files": false,

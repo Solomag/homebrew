@@ -1,7 +1,7 @@
 {
   "name": "Treasure of Pharaoh",
   "id": "treasure_of_pharaoh",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lode Runner clone for PSP with improved graphics, sound effects and music.",
   "author": "snowymydog",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "PSP Adhoc IM",
   "id": "psp_adhoc_im",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Instant messaging application for PSP that chats over ad hoc Wi-Fi.",
   "author": "qwikrazor87",
   "ai_used": false,
   "requires_additional_files": false,

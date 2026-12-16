@@ -1,7 +1,7 @@
 {
   "name": "Simple Random Sentence Generator",
   "id": "simple_random_sentence_generator",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Random sentence generator for PSP that produces intentionally awkward 'Engrish' sentences, with a homework excuse mode.",
   "author": "Psyberjock, Noble",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "World Of Willisau",
   "id": "world_of_willisau",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Adventure RPG for PSP written in Lua, with a user interface based on World of Warcraft.",
   "author": "Shyv, Fushio",
   "ai_used": false,
   "requires_additional_files": false,

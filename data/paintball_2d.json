@@ -1,7 +1,7 @@
 {
   "name": "Paintball 2D",
   "id": "paintball_2d",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Top-down two-player paintball game for PSP written in Lua, with several maps.",
   "author": "Mr.Game, bboyjcm",
   "ai_used": false,
   "requires_additional_files": false,

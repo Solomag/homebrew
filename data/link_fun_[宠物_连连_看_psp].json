@@ -1,7 +1,7 @@
 {
   "name": "Link Fun [\u5ba0\u7269 \u8fde\u8fde \u770b PSP]",
   "id": "link_fun_[\u5ba0\u7269_\u8fde\u8fde_\u770b_psp]",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tile-matching game for PSP in the style of Chinese pet link-up puzzles.",
   "author": "Bian Wei (orbpig)",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Super Mario Power Doors",
   "id": "super_mario_power_doors",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Mario game for PSP in which he travels through doors and portals to reach Bowser and defeat him.",
   "author": "Xandu",
   "ai_used": false,
   "requires_additional_files": false,

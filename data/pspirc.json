@@ -1,7 +1,7 @@
 {
   "name": "PSPirc",
   "id": "pspirc",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Open-source IRC client for PSP, written in Lua.",
   "author": "AsErTo",
   "ai_used": false,
   "requires_additional_files": false,

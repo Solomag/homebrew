@@ -1,7 +1,7 @@
 {
   "name": "Balloon Pop Challenge",
   "id": "balloon_pop_challenge",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooting game for PSP.",
   "author": "Luke Ryan",
   "ai_used": false,
   "requires_additional_files": false,

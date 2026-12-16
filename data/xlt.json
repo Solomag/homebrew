@@ -1,7 +1,7 @@
 {
   "name": "XLT",
   "id": "xlt",
-  "summary": "Launcher for PSP on ARK custom firmware. Keeps XMB-style navigation (L/R for categories, d-pad within them) in a flatter look, with games, music, videos, pictures and files one button away.",
+  "summary": "XMB-style launcher for ARK custom firmware for PSP.",
   "author": "boubounokefalos",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/xlt.png"
   },
-  "description": "Light launcher for PSP on ARK custom firmware (ARK-4 or ARK-5). It scans the Memory Stick for games, music, videos and pictures, takes in-game screenshots and tracks play time per game.",
+  "description": "Launcher for PSP on ARK custom firmware. Keeps XMB-style navigation (L/R for categories, d-pad within them) in a flatter look, with games, music, videos, pictures and files one button away.",
   "source": "https://github.com/boubounokefalos/xlt-tool"
 }

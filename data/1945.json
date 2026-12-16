@@ -1,7 +1,7 @@
 {
   "name": "1945",
   "id": "1945",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling shooter for PSP, based on the arcade game 1945.",
   "author": "Shiftybill",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Truth or Shuffle",
   "id": "truth_or_shuffle",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Spin the bottle game for PSP in the style of Truth or Dare.",
   "author": "Xandu",
   "ai_used": false,
   "requires_additional_files": false,

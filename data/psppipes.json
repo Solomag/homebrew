@@ -1,7 +1,7 @@
 {
   "name": "PSPPipes",
   "id": "psppipes",
-  "summary": "Version of the puzzle game Pipes, written in Python. Rearrange tiles using the face buttons to create an unbroken pipe before a 10-second timer runs out.",
+  "summary": "Python version of the Pipes tile puzzle game for PSP.",
   "author": "Germano Fabio (Gefa)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,6 +25,6 @@
     ],
     "icon": "icons/psppipes.png"
   },
-  "description": "Pipes puzzle game clone for PSP, written in Python. Requires custom firmware and the Python files copied to the Memory Stick.",
+  "description": "Version of the puzzle game Pipes, written in Python. Rearrange tiles using the face buttons to create an unbroken pipe before a 10-second timer runs out.",
   "website": "https://web.archive.org/web/20091031064621/http://www.gefa.altervista.org/index.php?mod="
 }

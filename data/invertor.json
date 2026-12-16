@@ -1,7 +1,7 @@
 {
   "name": "Invertor",
   "id": "invertor",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Logic puzzle game for PSP, similar to Lights Out.",
   "author": "miinaturvat",
   "ai_used": false,
   "requires_additional_files": false,

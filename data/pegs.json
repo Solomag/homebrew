@@ -1,7 +1,7 @@
 {
   "name": "Pegs",
   "id": "pegs",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of Pegs, a game originally written for TI calculators.",
   "author": "Judas",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Space Invaders 2600",
   "id": "space_invaders_2600",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space Invaders reinterpretation in the Atari 2600 style for PSP.",
   "author": "Bastian Pflieger",
   "ai_used": false,
   "requires_additional_files": false,

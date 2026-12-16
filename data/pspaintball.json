@@ -1,7 +1,7 @@
 {
   "name": "PSPaintball",
   "id": "pspaintball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Paintball game for PSP, written in Lua.",
   "author": "slicer4ever, mr.game",
   "ai_used": false,
   "requires_additional_files": false,

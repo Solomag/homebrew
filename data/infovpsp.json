@@ -1,7 +1,7 @@
 {
   "name": "InfoVPSP",
   "id": "infovpsp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "System information viewer for PSP, available in Spanish, Catalan and English.",
   "author": "sergi70",
   "ai_used": false,
   "requires_additional_files": false,

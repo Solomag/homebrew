@@ -1,7 +1,7 @@
 {
   "name": "Awaker",
   "id": "awaker",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Racing game for PSP that also runs on Windows and Linux, released under a Creative Commons license.",
   "author": "Vinais Maxime, Genevois, Alexel",
   "ai_used": false,
   "requires_additional_files": false,

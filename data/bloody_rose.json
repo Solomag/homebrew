@@ -1,7 +1,7 @@
 {
   "name": "Bloody Rose",
   "id": "bloody_rose",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Adventure game for PSP, written in Lua.",
   "author": "supermagicien",
   "ai_used": false,
   "requires_additional_files": false,

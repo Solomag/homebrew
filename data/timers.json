@@ -1,7 +1,7 @@
 {
   "name": "Timers",
   "id": "timers",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Timer application for PSP that runs up to ten timers one after another, like a sports interval watch.",
   "author": "Baly23",
   "ai_used": false,
   "requires_additional_files": false,

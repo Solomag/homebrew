@@ -1,7 +1,7 @@
 {
   "name": "Funky Kong",
   "id": "funky_kong",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling take on Donkey Kong for PSP.",
   "author": "Zora_182",
   "ai_used": false,
   "requires_additional_files": false,

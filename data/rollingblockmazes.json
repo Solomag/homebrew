@@ -1,7 +1,7 @@
 {
   "name": "RollingBlockMazes",
   "id": "rollingblockmazes",
-  "summary": "Homebrew game for PSP.",
+  "summary": "3D puzzle game for PSP where you roll a red block through mazes to a destination.",
   "author": "xerpi",
   "ai_used": false,
   "requires_additional_files": false,

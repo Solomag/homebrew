@@ -1,7 +1,7 @@
 {
   "name": "MAME4ALL for PSP [Japanese]",
   "id": "mame4all_for_psp_[japanese]",
-  "summary": "Arcade emulator for PSP. Alternative name: Virtual Console Arcade. The romset seems to be based on MAME version 0.36 beta 1. A partial .dat file is included.",
+  "summary": "Japanese-localized MAME arcade emulator for PSP.",
   "author": "mameforpsp (681\u6c0f)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/mame4all_for_psp_[japanese].png"
   },
-  "description": "Modified MAME4ALL v4.9 arcade emulator for PSP that supports Japanese game names through a list file. It saves high scores and uses a different drawing method for the screen."
+  "description": "Arcade emulator for PSP. Alternative name: Virtual Console Arcade. The romset seems to be based on MAME version 0.36 beta 1. A partial .dat file is included."
 }

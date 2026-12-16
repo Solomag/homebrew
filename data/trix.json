@@ -1,7 +1,7 @@
 {
   "name": "TRIX",
   "id": "trix",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Rhythm-style action game for PSP based on The Matrix trilogy, written in Lua.",
   "author": "Zero.Wing",
   "ai_used": false,
   "requires_additional_files": false,

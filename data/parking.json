@@ -1,7 +1,7 @@
 {
   "name": "ParKing",
   "id": "parking",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Parking game for PSP written in Lua.",
   "author": "taeKy",
   "ai_used": false,
   "requires_additional_files": false,

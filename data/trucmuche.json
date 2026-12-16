@@ -1,7 +1,7 @@
 {
   "name": "Trucmuche",
   "id": "trucmuche",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Hidden object game for PSP adapted from a newspaper puzzle.",
   "author": "Cau'XPROD",
   "ai_used": false,
   "requires_additional_files": false,

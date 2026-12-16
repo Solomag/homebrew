@@ -1,7 +1,7 @@
 {
   "name": "Shox",
   "id": "shox",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple action game for PSP in which you steer a blue square and dodge obstacles.",
   "author": "c5cha7",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Speed & Pass",
   "id": "speed_&_pass",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple Lua game for PSP inspired by the retro handheld car game.",
   "author": "Sousanator",
   "ai_used": false,
   "requires_additional_files": false,

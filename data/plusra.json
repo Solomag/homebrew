@@ -1,7 +1,7 @@
 {
   "name": "Plusra",
   "id": "plusra",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Fast math puzzle game for PSP where you combine blocks to reach a target value.",
   "author": "Kcazer",
   "ai_used": false,
   "requires_additional_files": false,

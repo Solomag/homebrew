@@ -1,7 +1,7 @@
 {
   "name": "Clickr",
   "id": "clickr",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Casual counting game for PSP in which cars pass across the screen and you count them in real time with button presses.",
   "author": "ktix007",
   "ai_used": false,
   "requires_additional_files": false,

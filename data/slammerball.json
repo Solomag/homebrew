@@ -1,7 +1,7 @@
 {
   "name": "SlammerBall",
   "id": "slammerball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP where you play a ball that cannot stop moving.",
   "author": "MasterQ",
   "ai_used": false,
   "requires_additional_files": false,

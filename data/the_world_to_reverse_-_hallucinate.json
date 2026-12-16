@@ -1,7 +1,7 @@
 {
   "name": "The World To Reverse - Hallucinate",
   "id": "the_world_to_reverse_-_hallucinate",
-  "summary": "Hallucinate, the world within: a spite-filled girl, a cruel white room, an unspeakable crime. Flanca, the world without: the boy backstage, the forgotten bouquet, the man in black, the painter. A pair of powerful, uncompromising, and unconventional short stories.",
+  "summary": "Visual novel about a girl in a white room for PSP.",
   "author": "17",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,6 +25,6 @@
     ],
     "icon": "icons/the_world_to_reverse_-_hallucinate.png"
   },
-  "description": "Visual novel port for PSP, built on ONScripter, covering the hallucinate part of The world to reverse series. It is rated 15+.",
+  "description": "Hallucinate, the world within: a spite-filled girl, a cruel white room, an unspeakable crime. Flanca, the world without: the boy backstage, the forgotten bouquet, the man in black, the painter. A pair of powerful, uncompromising, and unconventional short stories.",
   "website": "https://apothes.is/hosted/at2006/theworldtoreverse.html"
 }

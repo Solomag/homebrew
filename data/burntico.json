@@ -1,7 +1,7 @@
 {
   "name": "Burntico",
   "id": "burntico",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Retro-style platform game for PSP with French text.",
   "author": "Alexandre Rimbot",
   "ai_used": false,
   "requires_additional_files": false,

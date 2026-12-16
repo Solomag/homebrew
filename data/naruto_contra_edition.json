@@ -1,7 +1,7 @@
 {
   "name": "Naruto Contra Edition",
   "id": "naruto_contra_edition",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling shooter for PSP based on the NES game Contra but featuring Naruto.",
   "author": "Tiago Araujo",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Naruto Pocket",
   "id": "naruto_pocket",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Naruto action game for PSP, written in Lua.",
   "author": "Kalog Dev Team",
   "ai_used": false,
   "requires_additional_files": false,

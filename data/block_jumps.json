@@ -1,7 +1,7 @@
 {
   "name": "Block Jumps",
   "id": "block_jumps",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Doodle Jump-style jumping game for PSP.",
   "author": "Zasisem",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Pong VS Arkanoid",
   "id": "pong_vs_arkanoid",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Pong game for PSP in the style of the 1972 Atari original, mixed with Arkanoid.",
   "author": "P22",
   "ai_used": false,
   "requires_additional_files": false,

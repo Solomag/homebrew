@@ -1,7 +1,7 @@
 {
   "name": "Go Go Go!!!!!",
   "id": "go_go_go!!!!!",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP written in Lua, using a tile map and a player figure.",
   "author": "Altunozara",
   "ai_used": false,
   "requires_additional_files": false,

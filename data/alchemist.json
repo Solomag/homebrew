@@ -1,7 +1,7 @@
 {
   "name": "Alchemist",
   "id": "alchemist",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP, written for Lua Player.",
   "author": "ade.se",
   "ai_used": false,
   "requires_additional_files": false,

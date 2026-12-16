@@ -1,7 +1,7 @@
 {
   "name": "Pssxp",
   "id": "pssxp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Snowboarding game for PSP, written in Lua.",
   "author": "Buddy4point0, DimentionT",
   "ai_used": false,
   "requires_additional_files": false,

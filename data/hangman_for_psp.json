@@ -1,7 +1,7 @@
 {
   "name": "Hangman for PSP",
   "id": "hangman_for_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Hangman game for PSP with two categories and 71 words in total, written in Lua.",
   "author": "pspwner",
   "ai_used": false,
   "requires_additional_files": false,

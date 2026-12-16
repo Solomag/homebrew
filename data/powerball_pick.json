@@ -1,7 +1,7 @@
 {
   "name": "PowerBALL Pick",
   "id": "powerball_pick",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Small app for PSP that picks Powerball lottery numbers for you.",
   "author": "the undead",
   "ai_used": false,
   "requires_additional_files": false,

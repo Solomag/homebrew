@@ -1,7 +1,7 @@
 {
   "name": "Jumper",
   "id": "jumper",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple platform game for PSP where you play a Mario-like character and jump over enemies rushing toward you.",
   "author": "Gutya",
   "ai_used": false,
   "requires_additional_files": false,

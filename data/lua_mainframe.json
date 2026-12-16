@@ -1,7 +1,7 @@
 {
   "name": "Lua Mainframe",
   "id": "lua_mainframe",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Lua file browser for PSP meant as a replacement for Lowser, with an image viewer, favorites and a shared library system.",
   "author": "Glynnder",
   "ai_used": false,
   "requires_additional_files": false,

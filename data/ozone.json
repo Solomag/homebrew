@@ -1,7 +1,7 @@
 {
   "name": "Ozone",
   "id": "ozone",
-  "summary": "Homebrew game for PSP. Won first place at the NEO Summer 2007 coding competition, and second at the GBAX 2007 Coding Competition.",
+  "summary": "Award-winning homebrew game from a coding competition for PSP.",
   "author": "Nacho S\u00e1nchez, C\u00e9sar Sampedro, David Garc\u00eda (Geardome)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
       "https://archive.org/download/ozone.7z/OZON00555_00001.png"
     ],
     "icon": "icons/ozone.png"
-  }
+  },
+  "description": "Homebrew game for PSP. Won first place at the NEO Summer 2007 coding competition, and second at the GBAX 2007 Coding Competition."
 }

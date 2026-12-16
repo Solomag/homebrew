@@ -1,7 +1,7 @@
 {
   "name": "Sokoban Remake",
   "id": "sokoban_remake",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the classic puzzle game Sokoban for PSP, where you push boxes to their goal squares.",
   "author": "BuciMaci88",
   "ai_used": false,
   "requires_additional_files": false,

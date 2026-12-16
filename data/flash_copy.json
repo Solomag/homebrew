@@ -1,7 +1,7 @@
 {
   "name": "Flash Copy",
   "id": "flash_copy",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Flash dumper for PSP that copies the contents of flash0 and flash1 to the memory stick.",
   "author": "gracz54",
   "ai_used": false,
   "requires_additional_files": false,

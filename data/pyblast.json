@@ -1,7 +1,7 @@
 {
   "name": "PyBlast",
   "id": "pyblast",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Turn-based 2D artillery tank game for PSP, similar to Scorched Earth and Xscorch.",
   "author": "trevis",
   "ai_used": false,
   "requires_additional_files": false,

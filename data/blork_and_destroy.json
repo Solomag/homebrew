@@ -1,7 +1,7 @@
 {
   "name": "Blork and Destroy",
   "id": "blork_and_destroy",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Target shooter for PSP inspired by the Kid Paddle comic.",
   "author": "Zouzzz",
   "ai_used": false,
   "requires_additional_files": false,

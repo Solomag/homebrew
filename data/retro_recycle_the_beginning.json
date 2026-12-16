@@ -1,7 +1,7 @@
 {
   "name": "Retro Recycle: The Beginning",
   "id": "retro_recycle_the_beginning",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Physics puzzle game for PSP, built with the Phoenix Game Engine and Chipmunk Physics.",
   "author": "MK2k",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "EDecrypt",
   "id": "edecrypt",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Decryption tool for PSP, based on the PSARDumper sources.",
   "author": "mc707",
   "ai_used": false,
   "requires_additional_files": false,

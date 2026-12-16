@@ -1,7 +1,7 @@
 {
   "name": "PPE Shooter",
   "id": "ppe_shooter",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small shooter for PSP, based on the author's Plasma Pong source code.",
   "author": "Dark_Sabre",
   "ai_used": false,
   "requires_additional_files": false,

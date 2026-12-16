@@ -1,7 +1,7 @@
 {
   "name": "Hear !t",
   "id": "hear_!t",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP written in Lua using the Phoenix Game Engine, made for a coding competition.",
   "author": "blue7, Preyker",
   "ai_used": false,
   "requires_additional_files": false,

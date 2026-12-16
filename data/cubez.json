@@ -1,7 +1,7 @@
 {
   "name": "Cubez",
   "id": "cubez",
-  "summary": "Puzzle game where falling cubes are cleared by pressing the corresponding face button matching their symbol. Chaining consecutive matches increases the score, while letting cubes reach the bottom raises a \"LOST\" meter that ends the game at 100.",
+  "summary": "Falling-cube puzzle game played with the face buttons for PSP.",
   "author": "Gozy",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/cubez.png"
   },
-  "description": "Simple 3D action game for PSP where you clear falling cubes.",
+  "description": "Puzzle game where falling cubes are cleared by pressing the corresponding face button matching their symbol. Chaining consecutive matches increases the score, while letting cubes reach the bottom raises a \"LOST\" meter that ends the game at 100.",
   "website": "https://web.archive.org/web/20060616142052/http://www.geocities.jp/gozy_2005/psp/index.html"
 }

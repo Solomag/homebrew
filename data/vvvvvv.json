@@ -1,7 +1,7 @@
 {
   "name": "VVVVVV",
   "id": "vvvvvv",
-  "summary": "Port of the commercial indie game, officially authorized for free distribution by the original creator. It supports custom levels and custom music converted to a PSP-compatible format.",
+  "summary": "Port of the platform game VVVVVV for PSP.",
   "author": "dntrnk",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/vvvvvv-psp/VVVV01095_00000.png"
     ],
     "icon": "icons/vvvvvv.png"
-  }
+  },
+  "description": "Port of the commercial indie game, officially authorized for free distribution by the original creator. It supports custom levels and custom music converted to a PSP-compatible format."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Defend your PSP",
   "id": "defend_your_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small shooter for PSP, written in Lua, where you shoot software updates that approach your PSP.",
   "author": "TacticalPenguin",
   "ai_used": false,
   "requires_additional_files": false,

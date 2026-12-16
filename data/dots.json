@@ -1,7 +1,7 @@
 {
   "name": "Dots",
   "id": "dots",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Dodging game for PSP similar to Dodge the Squares.",
   "author": "Nicko01",
   "ai_used": false,
   "requires_additional_files": false,

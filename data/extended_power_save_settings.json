@@ -1,7 +1,7 @@
 {
   "name": "Extended Power Save Settings",
   "id": "extended_power_save_settings",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Power-saving settings tool for PSP.",
   "author": "mascii",
   "ai_used": false,
   "requires_additional_files": false,

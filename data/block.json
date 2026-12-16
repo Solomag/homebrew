@@ -1,7 +1,7 @@
 {
   "name": "Block",
   "id": "block",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Top-down robot puzzle game for PSP.",
   "author": "PsPmad",
   "ai_used": false,
   "requires_additional_files": false,

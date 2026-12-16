@@ -1,7 +1,7 @@
 {
   "name": "Super Mario Milestone 2",
   "id": "super_mario_milestone_2",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Super Mario mod of SuperTux for PSP, with graphics largely based on New Super Mario Bros. for the DS.",
   "author": "Alienware",
   "ai_used": false,
   "requires_additional_files": false,

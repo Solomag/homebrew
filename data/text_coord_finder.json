@@ -1,7 +1,7 @@
 {
   "name": "Text Coord Finder",
   "id": "text_coord_finder",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Lua tool for PSP that helps you find screen coordinates for positioning text.",
   "author": "Gutya",
   "ai_used": false,
   "requires_additional_files": false,

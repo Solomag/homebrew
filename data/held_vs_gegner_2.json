@@ -1,7 +1,7 @@
 {
   "name": "Held vs Gegner 2",
   "id": "held_vs_gegner_2",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Fast active-time battle game for PSP.",
   "author": "Martin Ludwig",
   "ai_used": false,
   "requires_additional_files": false,

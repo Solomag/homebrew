@@ -1,7 +1,7 @@
 {
   "name": "AirStrike",
   "id": "airstrike",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D dogfight game for PSP, a port of the GP2X version of Airstrike in the tradition of Biplanes and BIP.",
   "author": "Cpasjuste",
   "ai_used": false,
   "requires_additional_files": false,

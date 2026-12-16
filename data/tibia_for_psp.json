@@ -1,7 +1,7 @@
 {
   "name": "Tibia for PSP",
   "id": "tibia_for_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of the RPG Tibia for PSP with a single-player mode and an in-game map editor.",
   "author": "LuMa",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Speed R\u00e9flex",
   "id": "speed_r\u00e9flex",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Reflex-testing game for PSP, written in Lua.",
   "author": "Stewart06, Skity",
   "ai_used": false,
   "requires_additional_files": false,

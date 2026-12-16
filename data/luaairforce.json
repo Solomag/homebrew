@@ -1,7 +1,7 @@
 {
   "name": "LuaAirForce",
   "id": "luaairforce",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling shoot-em-up for PSP, written in Lua.",
   "author": "Yoyomacy",
   "ai_used": false,
   "requires_additional_files": false,

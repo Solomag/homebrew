@@ -1,7 +1,7 @@
 {
   "name": "Invader Zim",
   "id": "invader_zim",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling avoider game for PSP written in Lua.",
   "author": "Shockzone Games",
   "ai_used": false,
   "requires_additional_files": false,

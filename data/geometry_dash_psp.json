@@ -1,7 +1,7 @@
 {
   "name": "Geometry Dash PSP",
   "id": "geometry_dash_psp",
-  "summary": "Port of Geometry Dash for the PSP, based on the Nintendo 3DS demake. It includes all main levels, and custom level support (GD 1.9 objects).",
+  "summary": "Port of Geometry Dash based on the 3DS demake for PSP.",
   "author": "rLeo2023",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/geometry_dash_psp.png"
   },
-  "description": "Port of the Nintendo 3DS version of Geometry Dash for PSP. It works on all PSP models including the PSP-1000, needs custom firmware, and supports custom levels."
+  "description": "Port of Geometry Dash for the PSP, based on the Nintendo 3DS demake. It includes all main levels, and custom level support (GD 1.9 objects)."
 }

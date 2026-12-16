@@ -1,7 +1,7 @@
 {
   "name": "PSP Office",
   "id": "psp_office",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Office-style suite for PSP including a word processor, MP3 player and picture viewer.",
   "author": "Static, Sharko",
   "ai_used": false,
   "requires_additional_files": false,

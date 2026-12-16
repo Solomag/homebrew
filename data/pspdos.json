@@ -1,7 +1,7 @@
 {
   "name": "PSPDos",
   "id": "pspdos",
-  "summary": "Homebrew app for PSP.",
+  "summary": "DOS-style console utility for PSP, written in Lua with a French interface.",
   "author": "Dark Sidious",
   "ai_used": false,
   "requires_additional_files": false,

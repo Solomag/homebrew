@@ -1,7 +1,7 @@
 {
   "name": "PSP Memo Recorder",
   "id": "psp_memo_recorder",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Audio recording demo for PSP.",
   "author": "lteixeira",
   "ai_used": false,
   "requires_additional_files": false,

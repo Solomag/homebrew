@@ -1,7 +1,7 @@
 {
   "name": "TehPwn",
   "id": "tehpwn",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Cursor-catching game for PSP.",
   "author": "Slasher",
   "ai_used": false,
   "requires_additional_files": false,

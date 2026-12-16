@@ -1,7 +1,7 @@
 {
   "name": "Battlecruiser Lua",
   "id": "battlecruiser_lua",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language space shoot 'em up for PSP with three play modes.",
   "author": "Rabierre",
   "ai_used": false,
   "requires_additional_files": false,

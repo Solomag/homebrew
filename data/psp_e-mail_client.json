@@ -1,7 +1,7 @@
 {
   "name": "PSP E-mail Client",
   "id": "psp_e-mail_client",
-  "summary": "Homebrew app for PSP.",
+  "summary": "E-mail client for PSP.",
   "author": "Cafe Hobbit",
   "ai_used": false,
   "requires_additional_files": false,

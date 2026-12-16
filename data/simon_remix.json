@@ -1,7 +1,7 @@
 {
   "name": "Simon Remix",
   "id": "simon_remix",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simon Says clone for PSP.",
   "author": "J@ricanese",
   "ai_used": false,
   "requires_additional_files": false,

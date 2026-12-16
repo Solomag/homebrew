@@ -1,7 +1,7 @@
 {
   "name": "Beware of the Square",
   "id": "beware_of_the_square",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Casual arcade game for PSP built around avoiding a square.",
   "author": "SolidCakeS",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "PSPlaylist",
   "id": "psplaylist",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Karaoke-style audio player for PSP with three modes and four interface languages.",
   "author": "Moikop",
   "ai_used": false,
   "requires_additional_files": false,

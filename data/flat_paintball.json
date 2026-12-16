@@ -1,7 +1,7 @@
 {
   "name": "Flat Paintball",
   "id": "flat_paintball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player paintball game for PSP played on a single console, with deathmatch and capture the flag modes.",
   "author": "Dman49",
   "ai_used": false,
   "requires_additional_files": false,

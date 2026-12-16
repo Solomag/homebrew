@@ -1,7 +1,7 @@
 {
   "name": "PSP CheatUp",
   "id": "psp_cheatup",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Cheat manager for PSP.",
   "author": "raing3",
   "ai_used": false,
   "requires_additional_files": false,

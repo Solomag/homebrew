@@ -1,7 +1,7 @@
 {
   "name": "PSPairs",
   "id": "pspairs",
-  "summary": "Card-matching game where players must spot pairs and call Snap to score. The goal is to get 5 matches before a 30-second timer runs out.",
+  "summary": "Card-matching game with Snap calls for PSP.",
   "author": "Kozine",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/pspairs.png"
   },
-  "description": "Card-matching reflex game for PSP. Cards are dealt at random and you press a button when two identical ones appear, aiming to get five matches before a 30 second timer runs out."
+  "description": "Card-matching game where players must spot pairs and call Snap to score. The goal is to get 5 matches before a 30-second timer runs out."
 }

@@ -1,7 +1,7 @@
 {
   "name": "PSPythagoras",
   "id": "pspythagoras",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Math tool for PSP that calculates the length of a missing side of a right-angled triangle.",
   "author": "JamesC",
   "ai_used": false,
   "requires_additional_files": false,

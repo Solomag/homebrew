@@ -1,7 +1,7 @@
 {
   "name": "PSP Drug Lord",
   "id": "psp_drug_lord",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Trading game for PSP, written in Lua.",
   "author": "John Comerford",
   "ai_used": false,
   "requires_additional_files": false,

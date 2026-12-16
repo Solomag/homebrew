@@ -1,7 +1,7 @@
 {
   "name": "Diluvium",
   "id": "diluvium",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small maze game for PSP, written in Lua.",
   "author": "L\u00e9o",
   "ai_used": false,
   "requires_additional_files": false,

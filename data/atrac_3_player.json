@@ -1,7 +1,7 @@
 {
   "name": "Atrac 3 Player",
   "id": "atrac_3_player",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Audio player for PSP that plays ATRAC3 (AT3) and other formats, with a playlist mode for the songs in a folder.",
   "author": "moonlight, weltall",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "LightCycles",
   "id": "lightcycles",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Light cycle game for PSP written in Lua, where two players steer cycles using different buttons.",
   "author": "Julio Cesar Ho",
   "ai_used": false,
   "requires_additional_files": false,

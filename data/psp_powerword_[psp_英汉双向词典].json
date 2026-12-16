@@ -1,7 +1,7 @@
 {
   "name": "PSP PowerWord [PSP \u82f1\u6c49\u53cc\u5411\u8bcd\u5178]",
   "id": "psp_powerword_[psp_\u82f1\u6c49\u53cc\u5411\u8bcd\u5178]",
-  "summary": "Bidirectional English-Chinese dictionary for the PSP. It features a custom input method mapped to the console's buttons for typing English letters and Chinese Pinyin or Wubi characters, supporting fuzzy searches and word association.",
+  "summary": "Bidirectional English-Chinese dictionary for PSP.",
   "author": "KRIS",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/psp_powerword_[psp_\u82f1\u6c49\u53cc\u5411\u8bcd\u5178].png"
   },
-  "description": "Chinese-English dictionary for PSP with an interface similar to PowerWord."
+  "description": "Bidirectional English-Chinese dictionary for the PSP. It features a custom input method mapped to the console's buttons for typing English letters and Chinese Pinyin or Wubi characters, supporting fuzzy searches and word association."
 }

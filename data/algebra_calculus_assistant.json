@@ -1,7 +1,7 @@
 {
   "name": "Algebra/Calculus Assistant",
   "id": "algebra_calculus_assistant",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Math helper for PSP, written in Lua, with seven built-in functions for algebra and calculus.",
   "author": "andyauff",
   "ai_used": false,
   "requires_additional_files": false,

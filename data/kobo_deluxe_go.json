@@ -1,7 +1,7 @@
 {
   "name": "Kobo Deluxe Go",
   "id": "kobo_deluxe_go",
-  "summary": "Enhanced port of XKobo. Scrolling 2D shooter with responsive controls, 50 levels of increasingly difficult enemy ships and labyrinth bases, improved graphics/sound, four extra skill levels, and a Classic mode.",
+  "summary": "Enhanced port of XKobo, a scrolling 2D shooter for PSP.",
   "author": "speccy88",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/kobo_deluxe_go.png"
   },
-  "description": "Port of the shoot-em-up Kobo Deluxe for PSP Go, run through ARK from internal storage. It has a larger game view option and keeps profiles and scores."
+  "description": "Enhanced port of XKobo. Scrolling 2D shooter with responsive controls, 50 levels of increasingly difficult enemy ships and labyrinth bases, improved graphics/sound, four extra skill levels, and a Classic mode."
 }

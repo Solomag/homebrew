@@ -1,7 +1,7 @@
 {
   "name": "Kanji Flashcards",
   "id": "kanji_flashcards",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Kanji flash card program for PSP, showing random cards in the manner of a hiragana or katakana quiz.",
   "author": "karurosu",
   "ai_used": false,
   "requires_additional_files": false,

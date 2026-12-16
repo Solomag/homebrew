@@ -1,7 +1,7 @@
 {
   "name": "Bunch of Flowers",
   "id": "bunch_of_flowers",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP with seven playable levels in this first release.",
   "author": "mcidclan",
   "ai_used": false,
   "requires_additional_files": false,

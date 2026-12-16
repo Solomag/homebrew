@@ -1,7 +1,7 @@
 {
   "name": "Narcissu",
   "id": "narcissu",
-  "summary": "The anonymous protagonist is diagnosed with a terminal illness shortly after his twentieth birthday, and is admitted to a hospital in Mito, Ibaraki. There he meets Setsumi, a woman a few years older, who is also terminally ill. Finding that they both reject to die either in hospital or at home, they steal a car and run away together. [Edited from Wikipedia ]",
+  "summary": "Visual novel about a man with a terminal illness for PSP.",
   "author": "Stage-nana & Regista & Sekai Project",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,6 +25,6 @@
     ],
     "icon": "icons/narcissu.png"
   },
-  "description": "Port of the visual novel Narcissu for PSP using the ONScripter engine. It is based on the translated web edition.",
+  "description": "The anonymous protagonist is diagnosed with a terminal illness shortly after his twentieth birthday, and is admitted to a hospital in Mito, Ibaraki. There he meets Setsumi, a woman a few years older, who is also terminally ill. Finding that they both reject to die either in hospital or at home, they steal a car and run away together. [Edited from Wikipedia ]",
   "website": "http://narcissu.insani.org/"
 }

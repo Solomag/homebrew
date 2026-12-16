@@ -1,7 +1,7 @@
 {
   "name": "3Design",
   "id": "3design",
-  "summary": "Homebrew app for PSP.",
+  "summary": "3D shape editor for PSP, written in Lua.",
   "author": "butterballer360",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "PSP Bound",
   "id": "psp_bound",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Obstacle course game for PSP, inspired by Starcraft Bound maps.",
   "author": "Slasher",
   "ai_used": false,
   "requires_additional_files": false,

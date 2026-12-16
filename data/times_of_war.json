@@ -1,7 +1,7 @@
 {
   "name": "Times of War",
   "id": "times_of_war",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooter game for PSP with diagonal scrolling, a story and 14 levels.",
   "author": "Madcupid, Dead Angel, RichardV",
   "ai_used": false,
   "requires_additional_files": false,

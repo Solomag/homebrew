@@ -1,7 +1,7 @@
 {
   "name": "Ionos",
   "id": "ionos",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Spanish-made adaptation of the arcade game Stacker for PSP.",
   "author": "DeViaNTe",
   "ai_used": false,
   "requires_additional_files": false,

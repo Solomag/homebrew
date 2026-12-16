@@ -1,7 +1,7 @@
 {
   "name": "EI0 Map Editor",
   "id": "ei0_map_editor",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Map editor for PSP, made for the game Earth Invaders 0.",
   "author": "smealum",
   "ai_used": false,
   "requires_additional_files": false,

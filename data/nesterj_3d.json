@@ -1,7 +1,7 @@
 {
   "name": "NesterJ 3D",
   "id": "nesterj_3d",
-  "summary": "Modified version of the NES emulator with support for 3D games, such as Rad Racer, Attack Animal Gakuen and Famicom Grand Prix II: 3D Hot Rally. The emulator comes in two builds: version A (intersection method) and version B (parallel method).",
+  "summary": "NES emulator with support for 3D games for PSP.",
   "author": "ruka, takka",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,6 +24,6 @@
     ],
     "icon": "icons/nesterj_3d.png"
   },
-  "description": "Experimental NesterJ build for PSP that supports NES and Famicom 3D games viewed with stereoscopic glasses. It comes in two versions, one for the cross-eyed method and one for the parallel method.",
+  "description": "Modified version of the NES emulator with support for 3D games, such as Rad Racer, Attack Animal Gakuen and Famicom Grand Prix II: 3D Hot Rally. The emulator comes in two builds: version A (intersection method) and version B (parallel method).",
   "website": "http://takka.tfact.net/2011/12/blog-post_13.html"
 }

@@ -1,7 +1,7 @@
 {
   "name": "The Way",
   "id": "the_way",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Memory game for PSP.",
   "author": "PSPfreak2007",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "OpenLara",
   "id": "openlara",
-  "summary": "Game engine for Tomb Raider. Data files from the original PlayStation 1 game are required. A demo version of Tomb Raider is included in the pack. Select the 'Game' icon to launch the demo level.",
+  "summary": "Tomb Raider game engine port for PSP.",
   "author": "XProger",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,7 +23,7 @@
     ],
     "icon": "icons/openlara.png"
   },
-  "description": "Engine for the original Tomb Raider for PSP. It needs the game data from the original PlayStation CD version.",
+  "description": "Game engine for Tomb Raider. Data files from the original PlayStation 1 game are required. A demo version of Tomb Raider is included in the pack. Select the 'Game' icon to launch the demo level.",
   "website": "http://xproger.info/projects/OpenLara/",
   "source": "https://github.com/XProger/OpenLara",
   "license": "BSD-2-Clause"

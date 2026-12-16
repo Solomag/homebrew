@@ -1,7 +1,7 @@
 {
   "name": "Smiley Scape",
   "id": "smiley_scape",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Maze puzzle game for PSP written in Lua, based on Wappo by Softex.",
   "author": "pucelano",
   "ai_used": false,
   "requires_additional_files": false,

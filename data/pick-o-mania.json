@@ -1,7 +1,7 @@
 {
   "name": "Pick-o-Mania",
   "id": "pick-o-mania",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP where you remove groups of adjacent same-colored blocks.",
   "author": "JustChris",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "ProgramLua",
   "id": "programlua",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Collection of Lua programming tutorials for PSP, so you can learn to program on the go.",
   "author": "ARza, Appleseed629",
   "ai_used": false,
   "requires_additional_files": false,

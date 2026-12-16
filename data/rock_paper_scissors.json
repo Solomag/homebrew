@@ -1,7 +1,7 @@
 {
   "name": "Rock Paper Scissors",
   "id": "rock_paper_scissors",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Rock paper scissors game for PSP.",
   "author": "Skippy911",
   "ai_used": false,
   "requires_additional_files": false,

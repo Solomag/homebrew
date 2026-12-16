@@ -1,7 +1,7 @@
 {
   "name": "Vortex Battle Arena",
   "id": "vortex_battle_arena",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small two-player game for PSP, made in four days for a Lua coding competition.",
   "author": "Akabane87",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "PSPirates",
   "id": "pspirates",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Pirate-themed ship battle game for PSP, written in Lua, where the goal is to destroy the opponent's ship.",
   "author": "MexicanSnake, Deanaw22",
   "ai_used": false,
   "requires_additional_files": false,

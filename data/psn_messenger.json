@@ -1,7 +1,7 @@
 {
   "name": "PSN Messenger",
   "id": "psn_messenger",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Messenger for PSP, in French, that works over ad-hoc WiFi within about 30 meters.",
   "author": "fableboss1",
   "ai_used": false,
   "requires_additional_files": false,

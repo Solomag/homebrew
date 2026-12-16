@@ -1,7 +1,7 @@
 {
   "name": "Lua Periodic Table",
   "id": "lua_periodic_table",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Periodic table for PSP, written in Lua.",
   "author": "Xandu",
   "ai_used": false,
   "requires_additional_files": false,

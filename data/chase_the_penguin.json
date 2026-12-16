@@ -1,7 +1,7 @@
 {
   "name": "Chase the Penguin",
   "id": "chase_the_penguin",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Crosshair game for PSP where you try to catch a penguin.",
   "author": "TacticalPenguin",
   "ai_used": false,
   "requires_additional_files": false,

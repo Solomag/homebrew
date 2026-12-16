@@ -1,7 +1,7 @@
 {
   "name": "FBA4PSP Psikyo",
   "id": "fba4psp_psikyo",
-  "summary": "This version of FinalBurn Alpha for PSP claims support for 13 Psikyo games (including clones). It comes in two different builds: no-cache (faster, requires more RAM) and cached (slower, requires less RAM).",
+  "summary": "FinalBurn Alpha arcade emulator build for Psikyo games for PSP.",
   "author": "OopsWare, Lbicelyne, Reprep",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/fba4psp_psikyo.png"
   },
-  "description": "Version of the FBA4PSP arcade emulator for PSP that supports 13 Psikyo games, including Gunbird, Strikers 1945, Samurai Aces and Tengai."
+  "description": "This version of FinalBurn Alpha for PSP claims support for 13 Psikyo games (including clones). It comes in two different builds: no-cache (faster, requires more RAM) and cached (slower, requires less RAM)."
 }

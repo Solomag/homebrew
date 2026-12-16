@@ -1,7 +1,7 @@
 {
   "name": "Sky Racer",
   "id": "sky_racer",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Racing game for PSP set in the sky, with three game modes including multiplayer.",
   "author": "Musky44",
   "ai_used": false,
   "requires_additional_files": false,

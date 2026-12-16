@@ -1,7 +1,7 @@
 {
   "name": "PSP Mug Hunt",
   "id": "psp_mug_hunt",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Duck Hunt variant for PSP where you shoot mosquitoes.",
   "author": "XccessX",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Wizznic",
   "id": "wizznic",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP played with bricks, teleporters and moving platforms across level packs.",
   "author": "Jimmy Christensen",
   "ai_used": false,
   "requires_additional_files": false,

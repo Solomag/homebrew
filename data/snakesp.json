@@ -1,7 +1,7 @@
 {
   "name": "SnakeSP",
   "id": "snakesp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Snake game for PSP, adapted from the classic.",
   "author": "MrMr[iCE]",
   "ai_used": false,
   "requires_additional_files": false,

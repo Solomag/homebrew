@@ -1,7 +1,7 @@
 {
   "name": "Horses",
   "id": "horses",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Horse betting game for PSP written in Lua.",
   "author": "Mark Foulger",
   "ai_used": false,
   "requires_additional_files": false,

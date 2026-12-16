@@ -1,7 +1,7 @@
 {
   "name": "Ping-PSP",
   "id": "ping-psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Pong clone for PSP in Spanish, with a two-player mode.",
   "author": "A-Einstein",
   "ai_used": false,
   "requires_additional_files": false,

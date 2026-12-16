@@ -1,7 +1,7 @@
 {
   "name": "Twisted System",
   "id": "twisted_system",
-  "summary": "2D clone of the Twisted System mini-game from Xbox's Fusion Frenzy. Jump over low beams and duck under high beams as the speed progressively increases.",
+  "summary": "2D clone of the Fusion Frenzy Twisted System mini-game for PSP.",
   "author": "Soadnation",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/twisted_system.png"
   },
-  "description": "Reflex game for PSP, a 2D clone of a Fusion Frenzy minigame. You jump over low beams and duck under high ones as they speed up."
+  "description": "2D clone of the Twisted System mini-game from Xbox's Fusion Frenzy. Jump over low beams and duck under high beams as the speed progressively increases."
 }

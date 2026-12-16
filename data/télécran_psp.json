@@ -1,7 +1,7 @@
 {
   "name": "T\u00e9l\u00e9cran PSP",
   "id": "t\u00e9l\u00e9cran_psp",
-  "summary": "Drawing application inspired by the classic Etch A Sketch (t\u00e9l\u00e9cran) toy, allowing users to sketch using the D-pad and control brush speed with face buttons. Lacks a save function.",
+  "summary": "Etch A Sketch-style drawing app for PSP.",
   "author": "kosinus",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/t\u00e9l\u00e9cran_psp.png"
   },
-  "description": "Simple drawing program for PSP modeled on the T\u00e9l\u00e9cran (Etch A Sketch style) toy. You move a brush with the d-pad at one of three speeds, and drawings cannot be saved."
+  "description": "Drawing application inspired by the classic Etch A Sketch (t\u00e9l\u00e9cran) toy, allowing users to sketch using the D-pad and control brush speed with face buttons. Lacks a save function."
 }

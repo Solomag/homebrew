@@ -1,7 +1,7 @@
 {
   "name": "PSP-SimpleGame",
   "id": "psp-simplegame",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple game for PSP written in Python with Stackless Python and PSP2D, built on a small game engine of the author's own.",
   "author": "Julien Coron",
   "ai_used": false,
   "requires_additional_files": false,

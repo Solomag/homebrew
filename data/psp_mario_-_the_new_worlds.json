@@ -1,7 +1,7 @@
 {
   "name": "PSP Mario - The New Worlds",
   "id": "psp_mario_-_the_new_worlds",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Open source clone of the original Super Mario Bros. for PSP, with a level editor.",
   "author": "dan369",
   "ai_used": false,
   "requires_additional_files": false,

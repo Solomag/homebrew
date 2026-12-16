@@ -1,7 +1,7 @@
 {
   "name": "ProtectMe",
   "id": "protectme",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Plugin for PSP that locks the console with a password stored in an encrypted file on the Memory Stick.",
   "author": "Maxence Ardouin (MaxTheBest)",
   "ai_used": false,
   "requires_additional_files": false,

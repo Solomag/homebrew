@@ -1,7 +1,7 @@
 {
   "name": "PSPick",
   "id": "pspick",
-  "summary": "This app will generate a list of the 100 possible combinations for a Masterlock combination lock given the last digit in the code.",
+  "summary": "Lock combination list generator for Masterlock padlocks for PSP.",
   "author": "Brad Dwyer (Yeldarb)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/pspick.png"
   },
-  "description": "Tool for PSP that lists the 100 possible Master Lock combinations once you enter the last digit of the code."
+  "description": "This app will generate a list of the 100 possible combinations for a Masterlock combination lock given the last digit in the code."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Hsv",
   "id": "hsv",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Painting application for PSP, written in Lua.",
   "author": "ema",
   "ai_used": false,
   "requires_additional_files": false,

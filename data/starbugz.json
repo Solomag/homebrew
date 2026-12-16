@@ -1,7 +1,7 @@
 {
   "name": "StarBugz",
   "id": "starbugz",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space Invaders clone for PSP, made with the JGE game engine and shared with source code.",
   "author": "Khors Entertainment",
   "ai_used": false,
   "requires_additional_files": false,

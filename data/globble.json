@@ -1,7 +1,7 @@
 {
   "name": "Globble",
   "id": "globble",
-  "summary": "You're a blob. Eat smaller blobs to collect points and grow. Don't get eaten by the big blobs. Contains two\u00a0 three-minute game modes. Share your best scores in the comments. Let me know if you beat\u00a01239 in classic, or\u00a0227 in survival. Runs well in ppsspp and on real hardware. All game-specific code and assets were made from scratch for the jam. Built with an engine/toolset I've been making for the PSP.\u00a0Maybe look forward to that in the future?",
+  "summary": "Blob-eating arcade game for PSP.",
   "author": "cg8516",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/globble.png"
   },
-  "description": "Game for PSP in which you gobble up blobs.",
+  "description": "You're a blob. Eat smaller blobs to collect points and grow. Don't get eaten by the big blobs. Contains two\u00a0 three-minute game modes. Share your best scores in the comments. Let me know if you beat\u00a01239 in classic, or\u00a0227 in survival. Runs well in ppsspp and on real hardware. All game-specific code and assets were made from scratch for the jam. Built with an engine/toolset I've been making for the PSP.\u00a0Maybe look forward to that in the future?",
   "website": "https://cg8516.itch.io/globble"
 }

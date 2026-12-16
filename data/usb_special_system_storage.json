@@ -1,7 +1,7 @@
 {
   "name": "USB Special System Storage",
   "id": "usb_special_system_storage",
-  "summary": "Homebrew app for PSP.",
+  "summary": "System storage tool for PSP that mounts the PSP system data on a PC over USB.",
   "author": "BOOSTER",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "ICO Applicator",
   "id": "ico_applicator",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for PSP that changes the icon shown for the PSP's removable disk when it is connected to a PC.",
   "author": "jojodu0010",
   "ai_used": false,
   "requires_additional_files": false,

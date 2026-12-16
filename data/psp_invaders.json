@@ -1,7 +1,7 @@
 {
   "name": "PSP Invaders",
   "id": "psp_invaders",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of SDL Invaders to PSP, a modern take on Space Invaders.",
   "author": "Percival",
   "ai_used": false,
   "requires_additional_files": false,

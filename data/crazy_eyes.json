@@ -1,7 +1,7 @@
 {
   "name": "Crazy Eyes",
   "id": "crazy_eyes",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Light-hearted game for PSP based on the Eye Spy mini game from WTF: Work Time Fun.",
   "author": "Killerfeeshy",
   "ai_used": false,
   "requires_additional_files": false,

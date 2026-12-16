@@ -1,7 +1,7 @@
 {
   "name": "Jump Duck Link",
   "id": "jump_duck_link",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Endless runner game for PSP where you jump and duck to avoid obstacles.",
   "author": "Waywardson",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Blob Volleyball",
   "id": "blob_volleyball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Physics-based volleyball game for PSP using the JelloPhysics library, inspired by the browser game Slime Volleyball.",
   "author": "Slasher",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Tweexter [French]",
   "id": "tweexter_[french]",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French version of Tweexter, a TextTwist clone for PSP.",
   "author": "reizen.dev",
   "ai_used": false,
   "requires_additional_files": false,

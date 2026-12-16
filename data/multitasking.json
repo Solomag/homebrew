@@ -1,7 +1,7 @@
 {
   "name": "MultiTasKing",
   "id": "multitasking",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Windowed multitasking environment for PSP, styled after Windows.",
   "author": "Carlosgs",
   "ai_used": false,
   "requires_additional_files": false,

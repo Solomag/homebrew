@@ -1,7 +1,7 @@
 {
   "name": "PSP Battery Timer",
   "id": "psp_battery_timer",
-  "summary": "Utility that measures your PSP's maximum battery life by running a Nyan Cat animation and saving the elapsed time every five minutes until the system dies.",
+  "summary": "Battery life measurement utility using a Nyan Cat animation for PSP.",
   "author": "snailface",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,5 @@
     ],
     "icon": "icons/psp_battery_timer.png"
   },
-  "description": "Battery life tester for PSP. Counts up from zero and saves progress every five minutes, so after the battery dies and you plug in again it shows how long it lasted. Written in Lua with a Nyan Cat theme."
+  "description": "Utility that measures your PSP's maximum battery life by running a Nyan Cat animation and saving the elapsed time every five minutes until the system dies."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Worm Warrior",
   "id": "worm_warrior",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the game Worm Warrior for PSP.",
   "author": "cdoty",
   "ai_used": false,
   "requires_additional_files": false,

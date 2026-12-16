@@ -1,7 +1,7 @@
 {
   "name": "PSP Sideshow Alley",
   "id": "psp_sideshow_alley",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Fairground-style shooting gallery game for PSP.",
   "author": "Rowanmcau, Johnny McKinney",
   "ai_used": false,
   "requires_additional_files": false,

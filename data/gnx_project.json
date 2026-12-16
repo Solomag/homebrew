@@ -1,7 +1,7 @@
 {
   "name": "GNX Project",
   "id": "gnx_project",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Shell for PSP that imitates the XMB menu and can return to itself after running homebrew, a UMD or the browser.",
   "author": "Geniux",
   "ai_used": false,
   "requires_additional_files": false,

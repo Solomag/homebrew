@@ -1,7 +1,7 @@
 {
   "name": "Light Cycle Clone",
   "id": "light_cycle_clone",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tron-style light cycle arcade game for PSP, with single-player and two-player modes on one PSP.",
   "author": "Luke Ryan",
   "ai_used": false,
   "requires_additional_files": false,

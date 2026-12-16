@@ -1,7 +1,7 @@
 {
   "name": "Lights Out",
   "id": "lights_out",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of the Tiger Electronics puzzle Lights Out for PSP.",
   "author": "Jeff Zemla",
   "ai_used": false,
   "requires_additional_files": false,

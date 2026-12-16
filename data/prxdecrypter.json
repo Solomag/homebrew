@@ -1,7 +1,7 @@
 {
   "name": "PRXdecrypter",
   "id": "prxdecrypter",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Tool for PSP that extracts and decrypts PRX modules from official updates, custom firmware, games and demos.",
   "author": "jas0nuk, Rahim-US",
   "ai_used": false,
   "requires_additional_files": false,

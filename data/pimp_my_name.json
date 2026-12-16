@@ -1,7 +1,7 @@
 {
   "name": "Pimp My Name",
   "id": "pimp_my_name",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Name tag maker for PSP written in Lua.",
   "author": "R. Yonaba",
   "ai_used": false,
   "requires_additional_files": false,

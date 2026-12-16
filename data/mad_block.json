@@ -1,7 +1,7 @@
 {
   "name": "Mad Block",
   "id": "mad_block",
-  "summary": "mad block how to install: simply extract the folder and then place it inside your game folder on your hacked psp. objective: you are the green block, kill all other blocks. controls: shoot: x,square, triangle, circle. move: arrows keys. pause: start. gold coins are points. green coins are multiplier. I know the music isnt that. thats why you can stop it at any time by pressing select. credits: the people that made oslib. the people that made oslib mod. the people that made rythym core alpha for the dsi.",
+  "summary": "Block puzzle game for PSP.",
   "author": "G33",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/mad_block.png"
   },
-  "description": "Arena shooter for PSP in the style of Geometry Wars."
+  "description": "mad block how to install: simply extract the folder and then place it inside your game folder on your hacked psp. objective: you are the green block, kill all other blocks. controls: shoot: x,square, triangle, circle. move: arrows keys. pause: start. gold coins are points. green coins are multiplier. I know the music isnt that. thats why you can stop it at any time by pressing select. credits: the people that made oslib. the people that made oslib mod. the people that made rythym core alpha for the dsi."
 }

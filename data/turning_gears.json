@@ -1,7 +1,7 @@
 {
   "name": "Turning Gears",
   "id": "turning_gears",
-  "summary": "~Synopsis~ La Divina Commedia: A Divine Comedy massacre red cat decaying corpses saw injection cord festival clapping hands acclamation cat's arm bakery boy fate gears gears gears gears gears gears Now----La Divina Commedia begins [from the translation project page ]",
+  "summary": "Visual novel inspired by the Divine Comedy for PSP.",
   "author": "ZIGZAG",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,5 @@
     ],
     "icon": "icons/turning_gears.png"
   },
-  "description": "Port of the visual novel Turning Gears: La Divina Commedia for PSP, built on ONScripter. It is rated 15+."
+  "description": "~Synopsis~ La Divina Commedia: A Divine Comedy massacre red cat decaying corpses saw injection cord festival clapping hands acclamation cat's arm bakery boy fate gears gears gears gears gears gears Now----La Divina Commedia begins [from the translation project page ]"
 }

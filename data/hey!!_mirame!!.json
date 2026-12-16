@@ -1,7 +1,7 @@
 {
   "name": "Hey!! Mirame!!",
   "id": "hey!!_mirame!!",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Novelty Lua program for PSP, inspired by a retail game, in which you choose eyes and make them wink or look left and right.",
   "author": "Neo_Ace",
   "ai_used": false,
   "requires_additional_files": false,

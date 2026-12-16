@@ -1,7 +1,7 @@
 {
   "name": "Medieval Escape",
   "id": "medieval_escape",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language maze game for PSP with several difficulty levels, a choice of characters and a built-in map editor.",
   "author": "Chicky",
   "ai_used": false,
   "requires_additional_files": false,

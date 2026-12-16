@@ -1,7 +1,7 @@
 {
   "name": "Random Shooter",
   "id": "random_shooter",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space shoot 'em up for PSP.",
   "author": "Zack",
   "ai_used": false,
   "requires_additional_files": false,

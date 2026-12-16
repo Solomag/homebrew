@@ -1,7 +1,7 @@
 {
   "name": "Assault Mission",
   "id": "assault_mission",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP in which you dodge enemy aircraft until you reach your destination.",
   "author": "DimensionT",
   "ai_used": false,
   "requires_additional_files": false,

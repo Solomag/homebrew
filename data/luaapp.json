@@ -1,7 +1,7 @@
 {
   "name": "LuaApp",
   "id": "luaapp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "French-language Lua tutorial app for PSP.",
   "author": "CristianoH",
   "ai_used": false,
   "requires_additional_files": false,

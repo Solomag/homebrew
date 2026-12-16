@@ -1,7 +1,7 @@
 {
   "name": "FruitsDay",
   "id": "fruitsday",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP, originally developed for mobile devices.",
   "author": "Miroslaw Zielinski",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Heads or Tails",
   "id": "heads_or_tails",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Coin-flipping game for PSP.",
   "author": "x323, playa93",
   "ai_used": false,
   "requires_additional_files": false,

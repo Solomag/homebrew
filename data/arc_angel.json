@@ -1,7 +1,7 @@
 {
   "name": "Arc Angel",
   "id": "arc_angel",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Gradius-style shooter for PSP with original artwork.",
   "author": "Remi59",
   "ai_used": false,
   "requires_additional_files": false,

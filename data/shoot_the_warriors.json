@@ -1,7 +1,7 @@
 {
   "name": "Shoot the Warriors",
   "id": "shoot_the_warriors",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooting game for PSP based on The Warriors, with a French interface.",
   "author": "Team Vortex",
   "ai_used": false,
   "requires_additional_files": false,

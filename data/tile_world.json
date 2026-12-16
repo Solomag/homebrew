@@ -1,7 +1,7 @@
 {
   "name": "Tile World",
   "id": "tile_world",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of Tile World for PSP, a game that emulates Chip's Challenge using its own graphics and sound.",
   "author": "thepixelatedpoo",
   "ai_used": false,
   "requires_additional_files": false,

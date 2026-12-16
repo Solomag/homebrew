@@ -1,7 +1,7 @@
 {
   "name": "Light Cycle 3D",
   "id": "light_cycle_3d",
-  "summary": "Virtual game of chicken between luminescent motorbikes. The game won first place at the Homebrew Idol 2 coding competition of June 2009.",
+  "summary": "Light cycle game with motorbikes for PSP.",
   "author": "Jordan Rehn (SG57)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,5 @@
     ],
     "icon": "icons/light_cycle_3d.png"
   },
-  "description": "Tron-inspired 3D light cycle racing game for PSP using GLtron models, with customizable skins."
+  "description": "Virtual game of chicken between luminescent motorbikes. The game won first place at the Homebrew Idol 2 coding competition of June 2009."
 }

@@ -1,7 +1,7 @@
 {
   "name": "PSPMAME Technos",
   "id": "pspmame_technos",
-  "summary": "MAME emulator for PSP, based on MAME 0.97. Claims support for 46 games. A compatibility list for an earlier version is available (in Japanese).",
+  "summary": "MAME 0.97-based emulator for Technos arcade games for PSP.",
   "author": "TMK",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/technos.7z/TECH00756_00000.jpg"
     ],
     "icon": "icons/pspmame_technos.png"
-  }
+  },
+  "description": "MAME emulator for PSP, based on MAME 0.97. Claims support for 46 games. A compatibility list for an earlier version is available (in Japanese)."
 }

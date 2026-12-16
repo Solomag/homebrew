@@ -1,7 +1,7 @@
 {
   "name": "VGS Online",
   "id": "vgs_online",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua homebrew for PSP, in French, aiming to be a virtual hub where players chat and organize multiplayer sessions.",
   "author": "Mikapsp",
   "ai_used": false,
   "requires_additional_files": false,

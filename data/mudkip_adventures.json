@@ -1,7 +1,7 @@
 {
   "name": "Mudkip Adventures",
   "id": "mudkip_adventures",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Action game for PSP built around the Pokemon character Mudkip.",
   "author": "Alexander Berl (Raphael)",
   "ai_used": false,
   "requires_additional_files": false,

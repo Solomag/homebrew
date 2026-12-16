@@ -1,7 +1,7 @@
 {
   "name": "Stars Pong Hockey",
   "id": "stars_pong_hockey",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Pong game for PSP where paddles move both vertically and horizontally, played in eight-point matches.",
   "author": "Team Memories",
   "ai_used": false,
   "requires_additional_files": false,

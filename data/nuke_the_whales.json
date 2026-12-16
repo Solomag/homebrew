@@ -1,7 +1,7 @@
 {
   "name": "Nuke The Whales",
   "id": "nuke_the_whales",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple game for PSP in which you nuke whales, written in Lua.",
   "author": "MR.X 256",
   "ai_used": false,
   "requires_additional_files": false,

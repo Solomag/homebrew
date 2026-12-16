@@ -1,7 +1,7 @@
 {
   "name": "Kill All Gnomes",
   "id": "kill_all_gnomes",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooting game for PSP written in Lua.",
   "author": "MrX256",
   "ai_used": false,
   "requires_additional_files": false,

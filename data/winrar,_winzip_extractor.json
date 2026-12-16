@@ -1,7 +1,7 @@
 {
   "name": "Winrar, Winzip Extractor",
   "id": "winrar,_winzip_extractor",
-  "summary": "Homebrew app for PSP.",
+  "summary": "RAR and ZIP archive extractor for PSP.",
   "author": "Ayrton990",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "PSP Maze",
   "id": "psp_maze",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Rogue-like maze game for PSP.",
   "author": "Raion",
   "ai_used": false,
   "requires_additional_files": false,

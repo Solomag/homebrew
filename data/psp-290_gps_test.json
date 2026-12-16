@@ -1,7 +1,7 @@
 {
   "name": "PSP-290 GPS Test",
   "id": "psp-290_gps_test",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Test program for the GPS receiver accessory of the PSP-290.",
   "author": "Denis Televnyy (Deniska)",
   "ai_used": false,
   "requires_additional_files": false,

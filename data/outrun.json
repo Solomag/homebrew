@@ -1,7 +1,7 @@
 {
   "name": "Outrun",
   "id": "outrun",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Racing game for PSP written in Lua.",
   "author": "Yoyomacy",
   "ai_used": false,
   "requires_additional_files": false,

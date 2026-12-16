@@ -1,7 +1,7 @@
 {
   "name": "McDonalds Serve 'n Go",
   "id": "mcdonalds_serve_'n_go",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Customer-serving game for PSP based on a web game called McDonald's McFun and Serv.",
   "author": "Sousanator",
   "ai_used": false,
   "requires_additional_files": false,

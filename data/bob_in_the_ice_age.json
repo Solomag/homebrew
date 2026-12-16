@@ -1,7 +1,7 @@
 {
   "name": "Bob in: The Ice Age",
   "id": "bob_in_the_ice_age",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D platformer for PSP built from material taken from SuperTux.",
   "author": "Alex Gilbert",
   "ai_used": false,
   "requires_additional_files": false,

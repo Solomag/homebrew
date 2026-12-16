@@ -1,7 +1,7 @@
 {
   "name": "Biohazard",
   "id": "biohazard",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Top-down Zelda-style adventure for PSP themed on Resident Evil.",
   "author": "Eskema",
   "ai_used": false,
   "requires_additional_files": false,

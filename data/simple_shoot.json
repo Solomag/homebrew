@@ -1,7 +1,7 @@
 {
   "name": "Simple Shoot",
   "id": "simple_shoot",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of the classic Atari Asteroids for PSP, where you shoot drifting rocks in space.",
   "author": "Nubek, Barus5, Pixelman",
   "ai_used": false,
   "requires_additional_files": false,

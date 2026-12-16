@@ -1,7 +1,7 @@
 {
   "name": "Esquivalo",
   "id": "esquivalo",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small dodging game for PSP.",
   "author": "Dioni0396, PSPrekiem",
   "ai_used": false,
   "requires_additional_files": false,

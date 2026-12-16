@@ -1,7 +1,7 @@
 {
   "name": "Appzer",
   "id": "appzer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Lua file browser for PSP, for the PGE version of Lua Player.",
   "author": "FaT3oYCG",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "MelodyStar",
   "id": "melodystar",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small musical game for PSP.",
   "author": "rayZor",
   "ai_used": false,
   "requires_additional_files": false,

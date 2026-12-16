@@ -1,7 +1,7 @@
 {
   "name": "Wall Breaker",
   "id": "wall_breaker",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of the Flash game Sobics for PSP.",
   "author": "Diggen (BennyS)",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Terraria",
   "id": "terraria",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of Terraria for PSP, written in Lua.",
   "author": "DirecT",
   "ai_used": false,
   "requires_additional_files": false,

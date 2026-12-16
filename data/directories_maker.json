@@ -1,7 +1,7 @@
 {
   "name": "Directories Maker",
   "id": "directories_maker",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for PSP, in French, that creates all the standard folders needed on the Memory Stick with one click.",
   "author": "Stifpsp",
   "ai_used": false,
   "requires_additional_files": false,

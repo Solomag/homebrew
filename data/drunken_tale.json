@@ -1,7 +1,7 @@
 {
   "name": "Drunken Tale",
   "id": "drunken_tale",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP where you play a drunk man trying to reach the bar.",
   "author": "Eskema",
   "ai_used": false,
   "requires_additional_files": false,

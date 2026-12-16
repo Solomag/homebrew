@@ -1,7 +1,7 @@
 {
   "name": "GPSP",
   "id": "gpsp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "GPS front end for PSP that provides a graphical interface for a GPS receiver.",
   "author": "Brek Martin (Art)",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "2P Pong",
   "id": "2p_pong",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player Pong game for PSP, written in Lua.",
   "author": "Spiderjames",
   "ai_used": false,
   "requires_additional_files": false,

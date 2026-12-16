@@ -1,7 +1,7 @@
 {
   "name": "LinternaSP",
   "id": "linternasp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Spanish utility for PSP that works as a flashlight, can help clear dead pixels, and enables USB connection.",
   "author": "A-Einstein",
   "ai_used": false,
   "requires_additional_files": false,

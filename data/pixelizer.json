@@ -1,7 +1,7 @@
 {
   "name": "Pixelizer",
   "id": "pixelizer",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Picture puzzle game for PSP where you fill in squares to form an image, with designs in the style of Animal Crossing.",
   "author": "Judas",
   "ai_used": false,
   "requires_additional_files": false,

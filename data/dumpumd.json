@@ -1,7 +1,7 @@
 {
   "name": "DumpUMD",
   "id": "dumpumd",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for PSP that can dump and launch a UMD, expose it over USB, and browse files to launch EBOOTs and manage folders.",
   "author": "Team Salex",
   "ai_used": false,
   "requires_additional_files": false,

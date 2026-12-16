@@ -1,7 +1,7 @@
 {
   "name": "Cubynergy",
   "id": "cubynergy",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Wave survival game for PSP where you fight off waves of enemies.",
   "author": "Team Zenyth",
   "ai_used": false,
   "requires_additional_files": false,

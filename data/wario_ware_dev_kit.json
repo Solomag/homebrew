@@ -1,7 +1,7 @@
 {
   "name": "Wario Ware Dev Kit",
   "id": "wario_ware_dev_kit",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Development kit for PSP for making mini-games for a Wario Ware PSP game.",
   "author": "Sam (youresam)",
   "ai_used": false,
   "requires_additional_files": false,

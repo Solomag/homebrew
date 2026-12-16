@@ -1,7 +1,7 @@
 {
   "name": "Comando Suicida",
   "id": "comando_suicida",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Old-school shooter for PSP where you destroy invading troops.",
   "author": "Eskema",
   "ai_used": false,
   "requires_additional_files": false,

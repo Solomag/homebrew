@@ -1,7 +1,7 @@
 {
   "name": "Box Maze",
   "id": "box_maze",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tiny maze game for PSP written in Lua, using no external images and a script of only about 5 KB.",
   "author": "andyauff",
   "ai_used": false,
   "requires_additional_files": false,

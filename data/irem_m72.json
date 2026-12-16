@@ -1,7 +1,7 @@
 {
   "name": "Irem M72",
   "id": "irem_m72",
-  "summary": "Version of PSPMAME supporting games from the Irem M72 arcade board, including R-Type and Hammerin' Harry. Recompiled from source from late 2006.",
+  "summary": "PSPMAME build for Irem M72 arcade games for PSP.",
   "author": "\uff30\uff33\uff30\u958b\u767a\u5e7c\u7a1a\u5712",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/m-72_20210910/20210910181408.png"
     ],
     "icon": "icons/irem_m72.png"
-  }
+  },
+  "description": "Version of PSPMAME supporting games from the Irem M72 arcade board, including R-Type and Hammerin' Harry. Recompiled from source from late 2006."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Brewbot Battle",
   "id": "brewbot_battle",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle shooter for PSP, written in Lua.",
   "author": "JC",
   "ai_used": false,
   "requires_additional_files": false,

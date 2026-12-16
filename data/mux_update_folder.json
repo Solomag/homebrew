@@ -1,7 +1,7 @@
 {
   "name": "MUX Update Folder",
   "id": "mux_update_folder",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Tool for PSP that keeps up to nine firmware UPDATE folders on the Memory Stick so you can switch between different updates.",
   "author": "KingSebo",
   "ai_used": false,
   "requires_additional_files": false,

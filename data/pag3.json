@@ -1,7 +1,7 @@
 {
   "name": "Pag3",
   "id": "pag3",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Small HTML editor for PSP that helps you build websites without knowing HTML.",
   "author": "pront0",
   "ai_used": false,
   "requires_additional_files": false,

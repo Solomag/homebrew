@@ -1,7 +1,7 @@
 {
   "name": "1808",
   "id": "1808",
-  "summary": "Lua-based strategy game where two players share a single PSP to battle as French or Spanish forces during the 1808 Spanish War of Independence. Inspired by the classic game North and South, it features turn-based map movement and tactical real-time battles.",
+  "summary": "Two-player Lua strategy game set in the Spanish War of Independence for PSP.",
   "author": "mikethunder",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/1808.png"
   },
-  "description": "Two-player strategy game for PSP, inspired by North and South and set in the Peninsular War. One player commands the Spanish army and the other the French, on a single PSP. Made with Lua Player.",
+  "description": "Lua-based strategy game where two players share a single PSP to battle as French or Spanish forces during the 1808 Spanish War of Independence. Inspired by the classic game North and South, it features turn-based map movement and tactical real-time battles.",
   "website": "https://trabajosdemike.blogspot.com/2015/03/1808.html"
 }

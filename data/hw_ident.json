@@ -1,7 +1,7 @@
 {
   "name": "HW Ident",
   "id": "hw_ident",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for PSP that shows hardware information based on the NAND ID and PS code.",
   "author": "harleyg",
   "ai_used": false,
   "requires_additional_files": false,

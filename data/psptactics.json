@@ -1,7 +1,7 @@
 {
   "name": "PSPtactics",
   "id": "psptactics",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Turn-based strategy game for PSP for two players, similar to Final Fantasy Tactics.",
   "author": "David Galvez Roca",
   "ai_used": false,
   "requires_additional_files": false,

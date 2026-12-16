@@ -1,7 +1,7 @@
 {
   "name": "e[mulator] for PSP",
   "id": "e[mulator]_for_psp",
-  "summary": "Multi-system emulator for PSP. Emulated systems: PC Engine, NES, Game Boy, WonderSwan, Sega Game Gear, Sega Master System, NeoGeo Pocket, Atari Lynx.",
+  "summary": "Multi-system emulator for PC Engine, NES, Game Boy and more for PSP.",
   "author": "T. Kawamorita (e)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/emulator_082f.7z/EMUL01224_00001.png"
     ],
     "icon": "icons/e[mulator]_for_psp.png"
-  }
+  },
+  "description": "Multi-system emulator for PSP. Emulated systems: PC Engine, NES, Game Boy, WonderSwan, Sega Game Gear, Sega Master System, NeoGeo Pocket, Atari Lynx."
 }

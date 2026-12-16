@@ -1,7 +1,7 @@
 {
   "name": "Hustlaz Shell Music Player",
   "id": "hustlaz_shell_music_player",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Early shell for PSP with a built-in MP3 player and a loader for homebrew applications.",
   "author": "2.6CRACKED!, Rikardo_92, PSP-KID",
   "ai_used": false,
   "requires_additional_files": false,

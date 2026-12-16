@@ -1,7 +1,7 @@
 {
   "name": "Musical Blind Test",
   "id": "musical_blind_test",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Music quiz game for PSP.",
   "author": "Sk4rT4l",
   "ai_used": false,
   "requires_additional_files": false,

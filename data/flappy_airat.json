@@ -1,7 +1,7 @@
 {
   "name": "Flappy Airat",
   "id": "flappy_airat",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Modified version of Flappy Bird PSP.",
   "author": "SIG, Gears, A12T Games",
   "ai_used": false,
   "requires_additional_files": false,

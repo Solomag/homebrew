@@ -1,7 +1,7 @@
 {
   "name": "infXion",
   "id": "infxion",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooter for PSP in which you control a nanobot turret inside a red blood cell, defending it from infection.",
   "author": "CBarox",
   "ai_used": false,
   "requires_additional_files": false,

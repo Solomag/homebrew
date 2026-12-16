@@ -1,7 +1,7 @@
 {
   "name": "GameAndWatch Attack",
   "id": "gameandwatch_attack",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP written in Lua featuring Mr.",
   "author": "pspsalv2",
   "ai_used": false,
   "requires_additional_files": false,

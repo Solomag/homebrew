@@ -1,7 +1,7 @@
 {
   "name": "Play List M",
   "id": "play_list_m",
-  "summary": "Play List M is an application that serves to play playlists in .plm format. Playlists must be created with Play List M for PC (Windows only).",
+  "summary": "Playlist player for .plm playlists for PSP.",
   "author": "mpm88",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/play_list_m.png"
   },
-  "description": "Music player for PSP that plays playlists made with a companion PC application, in Spanish."
+  "description": "Play List M is an application that serves to play playlists in .plm format. Playlists must be created with Play List M for PC (Windows only)."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Shooting Watch",
   "id": "shooting_watch",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Lua game for PSP based on a Hudson handheld game.",
   "author": "Jasper",
   "ai_used": false,
   "requires_additional_files": false,

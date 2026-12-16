@@ -1,7 +1,7 @@
 {
   "name": "Ntrok",
   "id": "ntrok",
-  "summary": "Tron-style game modified from the KDE game KTron. Players control two squares simultaneously - one with the D-pad and one with the face buttons - attempting to avoid collisions without moving backward.",
+  "summary": "Tron-style game based on KDE's KTron for PSP.",
   "author": "Mike Ravenelle",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/ntrok.png"
   },
-  "description": "Tron-style game for PSP based on the KDE game KTron. You steer two squares and avoid collisions."
+  "description": "Tron-style game modified from the KDE game KTron. Players control two squares simultaneously - one with the D-pad and one with the face buttons - attempting to avoid collisions without moving backward."
 }

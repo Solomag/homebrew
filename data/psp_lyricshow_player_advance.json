@@ -1,7 +1,7 @@
 {
   "name": "PSP LyricShow Player Advance",
   "id": "psp_lyricshow_player_advance",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Port of the Java mobile app LyricShow Player to PSP, an MP3 player that shows synchronized lyrics.",
   "author": "gadget2k, Sylwer",
   "ai_used": false,
   "requires_additional_files": false,

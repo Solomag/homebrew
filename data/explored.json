@@ -1,7 +1,7 @@
 {
   "name": "Explored",
   "id": "explored",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File explorer for PSP written in Lua.",
   "author": "adrian-SAYA",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Tingle Tactics",
   "id": "tingle_tactics",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua Zelda minigame for PSP based on Tingle Tactics DX.",
   "author": "Vaza",
   "ai_used": false,
   "requires_additional_files": false,

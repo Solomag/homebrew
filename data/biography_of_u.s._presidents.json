@@ -1,7 +1,7 @@
 {
   "name": "Biography of U.S. Presidents",
   "id": "biography_of_u.s._presidents",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Reference application for PSP with short biographies of U.S. presidents, listed in order of election and shown with portraits.",
   "author": "SuperbatXS",
   "ai_used": false,
   "requires_additional_files": false,

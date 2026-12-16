@@ -1,7 +1,7 @@
 {
   "name": "3DnRaya",
   "id": "3dnraya",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Three-in-a-row (Tic Tac Toe) game for PSP, played on a 3D board that you can rotate to change the viewing angle.",
   "author": "xerpi",
   "ai_used": false,
   "requires_additional_files": false,

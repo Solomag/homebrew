@@ -1,7 +1,7 @@
 {
   "name": "SokobanLP",
   "id": "sokobanlp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Sokoban puzzle game for PSP, written in Lua.",
   "author": "nzero",
   "ai_used": false,
   "requires_additional_files": false,

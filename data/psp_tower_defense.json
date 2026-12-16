@@ -1,7 +1,7 @@
 {
   "name": "PSP Tower Defense",
   "id": "psp_tower_defense",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tower defense game for PSP based on Desktop Tower Defence.",
   "author": "TacticalPenguin",
   "ai_used": false,
   "requires_additional_files": false,

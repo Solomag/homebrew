@@ -1,7 +1,7 @@
 {
   "name": "SaveGame Saver",
   "id": "savegame_saver",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Backup tool for PSP that saves and restores your SAVEDATA folder.",
   "author": "fede94boss",
   "ai_used": false,
   "requires_additional_files": false,

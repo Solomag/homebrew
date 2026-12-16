@@ -1,7 +1,7 @@
 {
   "name": "Sonic Battle Arena",
   "id": "sonic_battle_arena",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D Sonic fighting game for PSP, coded from scratch in Lua.",
   "author": "Vaza",
   "ai_used": false,
   "requires_additional_files": false,

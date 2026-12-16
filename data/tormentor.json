@@ -1,7 +1,7 @@
 {
   "name": "Tormentor",
   "id": "tormentor",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Novelty Lua program for PSP in which you torment a stick figure with the buttons.",
   "author": "Hooger",
   "ai_used": false,
   "requires_additional_files": false,

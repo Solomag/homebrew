@@ -1,7 +1,7 @@
 {
   "name": "IR Wave Viewer",
   "id": "ir_wave_viewer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Infrared waveform viewer and recorder for the IrDA port for PSP.",
   "author": "\u6751\u4e2d \u662d\u96c4 (STEAR)",
   "ai_used": false,
   "requires_additional_files": false,

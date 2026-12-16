@@ -1,7 +1,7 @@
 {
   "name": "Dead Space Survivor",
   "id": "dead_space_survivor",
-  "summary": "Homebrew game for PSP.",
+  "summary": "First-person shooter for PSP inspired by Dead Space, with claustrophobic levels and necromorph enemies.",
   "author": "Honkytonkman (Adriano)",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "GTA Jump",
   "id": "gta_jump",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platform game for PSP, an update of Ponies and Kittens.",
   "author": "HardHat, John-Paul Gignac",
   "ai_used": false,
   "requires_additional_files": false,

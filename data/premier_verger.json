@@ -1,7 +1,7 @@
 {
   "name": "Premier Verger",
   "id": "premier_verger",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Adaptation of the Haba board game First Orchard for young children, in French.",
   "author": "Zouzzz",
   "ai_used": false,
   "requires_additional_files": false,

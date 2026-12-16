@@ -1,7 +1,7 @@
 {
   "name": "El Ahogado",
   "id": "el_ahogado",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Hangman-style word game for PSP, in Spanish.",
   "author": "el_QAT",
   "ai_used": false,
   "requires_additional_files": false,

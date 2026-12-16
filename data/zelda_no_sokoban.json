@@ -1,7 +1,7 @@
 {
   "name": "Zelda No Sokoban",
   "id": "zelda_no_sokoban",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Sokoban clone for PSP, an early release.",
   "author": "rabzaman, tybu",
   "ai_used": false,
   "requires_additional_files": false,

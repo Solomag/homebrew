@@ -1,7 +1,7 @@
 {
   "name": "MathematiX",
   "id": "mathematix",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language catching game for PSP where you catch falling mathematical formulas.",
   "author": "nicovideo, cloos",
   "ai_used": false,
   "requires_additional_files": false,

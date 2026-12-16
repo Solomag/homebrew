@@ -1,7 +1,7 @@
 {
   "name": "Psx-P",
   "id": "psx-p",
-  "summary": "PlayStation 1 emulator for PSP. Requires the SCPH1001.BIN bios file. Note: version Alpha 2 of this emulator was released after version Beta 1.",
+  "summary": "PlayStation 1 emulator for PSP.",
   "author": "Yoshihiro",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/psx-p.png"
   },
-  "description": "PlayStation emulator for PSP, based on the PCSX core. You need to supply a PSX BIOS file and your own game backups.",
+  "description": "PlayStation 1 emulator for PSP. Requires the SCPH1001.BIN bios file. Note: version Alpha 2 of this emulator was released after version Beta 1.",
   "website": "https://web.archive.org/web/20070107025135/http://yoshihiro.sceners.org:80/"
 }

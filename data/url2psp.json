@@ -1,7 +1,7 @@
 {
   "name": "URL2PSP",
   "id": "url2psp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File downloader for PSP firmware 1.5 and 2.0 using eLoader.",
   "author": "David Beyer",
   "ai_used": false,
   "requires_additional_files": false,

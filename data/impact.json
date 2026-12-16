@@ -1,7 +1,7 @@
 {
   "name": "Impact",
   "id": "impact",
-  "summary": "Puzzle game where you control two objects simultaneously, one with standard controls and the other inverted. You must navigate both around walls and speed-altering tiles, with a mapmaker included for custom levels.",
+  "summary": "Puzzle game controlling two objects with normal and inverted controls for PSP.",
   "author": "Slicer4ever",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,5 @@
     ],
     "icon": "icons/impact.png"
   },
-  "description": "Pong-like game for PSP in which the aim is to make two blocks collide. It includes a map maker."
+  "description": "Puzzle game where you control two objects simultaneously, one with standard controls and the other inverted. You must navigate both around walls and speed-altering tiles, with a mapmaker included for custom levels."
 }

@@ -1,7 +1,7 @@
 {
   "name": "SuperHaxagon",
   "id": "superhaxagon",
-  "summary": "Port of SuperHaxagon, an open-source clone of the game Super Hexagon. The objective is to survive as long as possible by dodging falling walls within a spinning, rhythm-based maze.",
+  "summary": "Port of SuperHaxagon, a Super Hexagon clone for PSP.",
   "author": "dntrnk",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/superhaxagon.png"
   },
+  "description": "Port of SuperHaxagon, an open-source clone of the game Super Hexagon. The objective is to survive as long as possible by dodging falling walls within a spinning, rhythm-based maze.",
   "website": "https://dntrnk.ru"
 }

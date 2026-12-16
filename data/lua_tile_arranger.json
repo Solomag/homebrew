@@ -1,7 +1,7 @@
 {
   "name": "Lua Tile Arranger",
   "id": "lua_tile_arranger",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Tile map editor for PSP that runs on the console itself.",
   "author": "Lukas Meisterhofer",
   "ai_used": false,
   "requires_additional_files": false,

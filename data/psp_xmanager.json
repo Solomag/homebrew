@@ -1,7 +1,7 @@
 {
   "name": "PSP XManager",
   "id": "psp_xmanager",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File manager for PSP built with LuaDEV and a text interface.",
   "author": "Xerpi",
   "ai_used": false,
   "requires_additional_files": false,

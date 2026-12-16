@@ -1,7 +1,7 @@
 {
   "name": "RoadCode",
   "id": "roadcode",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Driving theory test for PSP written in Lua, with French road code questions.",
   "author": "zbouznik, Marc6310",
   "ai_used": false,
   "requires_additional_files": false,

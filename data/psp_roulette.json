@@ -1,7 +1,7 @@
 {
   "name": "PSP Roulette",
   "id": "psp_roulette",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Roulette game for PSP, written in Lua, played with virtual money.",
   "author": "FrankDeath",
   "ai_used": false,
   "requires_additional_files": false,

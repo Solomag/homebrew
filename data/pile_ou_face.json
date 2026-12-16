@@ -1,7 +1,7 @@
 {
   "name": "Pile ou Face",
   "id": "pile_ou_face",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Coin flipping game for PSP, in French (heads or tails).",
   "author": "TeamPCT",
   "ai_used": false,
   "requires_additional_files": false,

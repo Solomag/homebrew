@@ -1,7 +1,7 @@
 {
   "name": "pyMenu",
   "id": "pymenu",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Alternative menu for PSP and PS Vita, written with StacklessPython.",
   "author": "Acid Snake",
   "ai_used": false,
   "requires_additional_files": false,

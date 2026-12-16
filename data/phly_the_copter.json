@@ -1,7 +1,7 @@
 {
   "name": "Phly The Copter",
   "id": "phly_the_copter",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of the online game Fly The Copter for PSP, made with OSLib.",
   "author": "PearLBLacK",
   "ai_used": false,
   "requires_additional_files": false,

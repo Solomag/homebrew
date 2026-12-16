@@ -1,7 +1,7 @@
 {
   "name": "Spacelua",
   "id": "spacelua",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling space shooter for PSP, written in Lua.",
   "author": "Taz666",
   "ai_used": false,
   "requires_additional_files": false,

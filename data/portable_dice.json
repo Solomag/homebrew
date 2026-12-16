@@ -1,7 +1,7 @@
 {
   "name": "Portable Dice",
   "id": "portable_dice",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Dice rolling app for PSP.",
   "author": "Arag7make",
   "ai_used": false,
   "requires_additional_files": false,

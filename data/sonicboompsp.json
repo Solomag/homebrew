@@ -1,7 +1,7 @@
 {
   "name": "SonicBoomPSP",
   "id": "sonicboompsp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "App for PSP that plays a high-pitched tone that mostly only people under about 20 can hear.",
   "author": "Pen Hacks",
   "ai_used": false,
   "requires_additional_files": false,

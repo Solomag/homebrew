@@ -1,7 +1,7 @@
 {
   "name": "Factorunner",
   "id": "factorunner",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platformer for PSP with high difficulty.",
   "author": "xSlendiX",
   "ai_used": false,
   "requires_additional_files": false,

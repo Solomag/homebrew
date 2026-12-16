@@ -1,7 +1,7 @@
 {
   "name": "Freeze Owata [\uff75\uff9c\uff80\u30d6\u30e9\u30a6\u30b6]",
   "id": "freeze_owata_[\uff75\uff9c\uff80\u30d6\u30e9\u30a6\u30b6]",
-  "summary": "Dedicated 2channel (Japanese textboard) browser for the PSP. It features thread browsing, posting, inline image viewing, NG (spam/word) filtering, and customizable fonts and colors.",
+  "summary": "Browser for the Japanese 2channel textboard for PSP.",
   "author": "347 \u25c6R1ZuQv9Urk",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,6 @@
     ],
     "icon": "icons/freeze_owata_[\uff75\uff9c\uff80\u30d6\u30e9\u30a6\u30b6].png"
   },
-  "description": "Browser for 2ch-style Japanese bulletin boards for PSP. It supports custom board lists and image fetching.",
+  "description": "Dedicated 2channel (Japanese textboard) browser for the PSP. It features thread browsing, posting, inline image viewing, NG (spam/word) filtering, and customizable fonts and colors.",
   "website": "https://web.archive.org/web/20100406231809/http://owata.sourceforge.jp:80/"
 }

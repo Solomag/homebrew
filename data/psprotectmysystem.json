@@ -1,7 +1,7 @@
 {
   "name": "PSProtectMySystem",
   "id": "psprotectmysystem",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Password protection plugin for PSP that asks for a password at startup.",
   "author": "FraPSP98",
   "ai_used": false,
   "requires_additional_files": false,

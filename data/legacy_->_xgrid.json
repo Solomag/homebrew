@@ -1,7 +1,7 @@
 {
   "name": "Legacy -> xGrid",
   "id": "legacy_->_xgrid",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Pac-Man-like game for PSP with several levels and difficulty that rises as you play.",
   "author": "Jordan Rehn (SG57)",
   "ai_used": false,
   "requires_additional_files": false,

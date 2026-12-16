@@ -1,7 +1,7 @@
 {
   "name": "Pousse-PousseVs",
   "id": "pousse-poussevs",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player clone of Dong-DongVs, a WarioWare minigame from the Game Boy Advance.",
   "author": "Carish",
   "ai_used": false,
   "requires_additional_files": false,

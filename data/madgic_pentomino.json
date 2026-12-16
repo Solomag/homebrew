@@ -1,7 +1,7 @@
 {
   "name": "MaDGic Pentomino",
   "id": "madgic_pentomino",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Maths puzzle game for PSP with pentomino pieces.",
   "author": "Moaku",
   "ai_used": false,
   "requires_additional_files": false,

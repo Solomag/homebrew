@@ -1,7 +1,7 @@
 {
   "name": "Chip's Challenge",
   "id": "chip's_challenge",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the 1989 tile-based puzzle game Chip's Challenge for PSP, containing five levels.",
   "author": "Chimecho",
   "ai_used": false,
   "requires_additional_files": false,

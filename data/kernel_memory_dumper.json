@@ -1,7 +1,7 @@
 {
   "name": "Kernel Memory Dumper",
   "id": "kernel_memory_dumper",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Kernel memory dumping tool for PSP, with source.",
   "author": "TyRaNiD",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Fighter Revolution",
   "id": "fighter_revolution",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Single player fighting game for PSP written in Lua.",
   "author": "Ya2ron1, Juan11962, Belto1",
   "ai_used": false,
   "requires_additional_files": false,

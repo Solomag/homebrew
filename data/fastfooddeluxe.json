@@ -1,7 +1,7 @@
 {
   "name": "FastFoodDeluxe",
   "id": "fastfooddeluxe",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of FastFood Deluxe for PSP, a fast food restaurant simulation.",
   "author": "Bumuckl",
   "ai_used": false,
   "requires_additional_files": false,

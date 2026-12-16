@@ -1,7 +1,7 @@
 {
   "name": "Optique Memory",
   "id": "optique_memory",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Memory game for PSP written in Lua.",
   "author": "Pilout",
   "ai_used": false,
   "requires_additional_files": false,

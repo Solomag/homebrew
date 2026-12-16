@@ -1,7 +1,7 @@
 {
   "name": "Pictionary",
   "id": "pictionary",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Drawing and guessing game for PSP for two players, with a paint mode and score keeping.",
   "author": "Gogmaghog",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "PSPMAME Sega",
   "id": "pspmame_sega",
-  "summary": "MAME emulator for PSP, based on MAME 0.97. Claims support for 136 games. A compatibility list for an earlier version is available (in Japanese).",
+  "summary": "MAME 0.97-based emulator for Sega arcade games for PSP.",
   "author": "TMK",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,5 @@
     ],
     "icon": "icons/pspmame_sega.png"
   },
-  "description": "Arcade emulator for PSP based on MAME 0.97, covering Sega arcade games. You must supply your own ROMs."
+  "description": "MAME emulator for PSP, based on MAME 0.97. Claims support for 136 games. A compatibility list for an earlier version is available (in Japanese)."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Bruce Lua",
   "id": "bruce_lua",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Fast-paced 2D beat-em-up for PSP, written in Lua.",
   "author": "PSPKOR",
   "ai_used": false,
   "requires_additional_files": false,

@@ -1,7 +1,7 @@
 {
   "name": "Pointless Pacman",
   "id": "pointless_pacman",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D Pac-Man clone for PSP written in C.",
   "author": "Brek Martin (Art)",
   "ai_used": false,
   "requires_additional_files": false,

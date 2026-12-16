@@ -1,7 +1,7 @@
 {
   "name": "ModPlay",
   "id": "modplay",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Mod music player for PSP, written in Lua, that plays MOD, XM and IT files and supports unlimited subdirectories for browsing.",
   "author": "Spike_132000",
   "ai_used": false,
   "requires_additional_files": false,

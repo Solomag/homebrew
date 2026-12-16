@@ -1,7 +1,7 @@
 {
   "name": "Lode PSP",
   "id": "lode_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Action puzzle game for PSP in the style of Lode Runner, where you dig and collect.",
   "author": "N.I",
   "ai_used": false,
   "requires_additional_files": false,

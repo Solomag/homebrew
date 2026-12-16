@@ -1,7 +1,7 @@
 {
   "name": "A Happy Valentine",
   "id": "a_happy_valentine",
-  "summary": "The side story taking place after 40 days and 40 nights of Rain . It's a special day, and Kyrie is trying to celebrate this special day for Yuu. [From V-N.net ]",
+  "summary": "Visual novel side story to 40 Days and 40 Nights of Rain for PSP.",
   "author": "ZIGZAG",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,6 +25,6 @@
     ],
     "icon": "icons/a_happy_valentine.png"
   },
-  "description": "Visual novel for PSP, a short side story to 40 Days and 40 Nights of Rain. It runs on ONScripter, and playing the main story first is recommended.",
+  "description": "The side story taking place after 40 days and 40 nights of Rain . It's a special day, and Kyrie is trying to celebrate this special day for Yuu. [From V-N.net ]",
   "website": "http://zigzag-game.sakura.ne.jp/ame/extra/v.html"
 }

@@ -1,7 +1,7 @@
 {
   "name": "El Nim",
   "id": "el_nim",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Nim game for PSP, in Spanish.",
   "author": "Francisco Mu\u00f1oz",
   "ai_used": false,
   "requires_additional_files": false,

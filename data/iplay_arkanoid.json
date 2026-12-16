@@ -1,7 +1,7 @@
 {
   "name": "iPlay Arkanoid",
   "id": "iplay_arkanoid",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Brick-breaking game for PSP written in Lua.",
   "author": "J3r3mie",
   "ai_used": false,
   "requires_additional_files": false,
