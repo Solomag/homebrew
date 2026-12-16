@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-tile-arranger.-7z/LUAT01506_00000.jpg"
     ],
     "icon": "icons/lua_tile_arranger.png"
-  }
+  },
+  "description": "Tile map editor for PSP that runs on the console itself. The saved maps can be read from almost any programming language, and later versions added a file browser."
 }

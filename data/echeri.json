@@ -24,5 +24,6 @@
       "https://archive.org/download/echeri.-7z/ECHE00592_00003.jpg"
     ],
     "icon": "icons/echeri.png"
-  }
+  },
+  "description": "Space-themed dodging game for PSP. The interface is in Spanish."
 }

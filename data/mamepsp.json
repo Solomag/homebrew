@@ -22,5 +22,6 @@
       "https://archive.org/download/mamepsp.-7z/MAME00531_00000.jpg"
     ],
     "icon": "icons/mamepsp.png"
-  }
+  },
+  "description": "Early MAME-based arcade emulator for PSP, with a long list of games known to run well, including Pac-Man variants, Galaxian, Frogger and 1942. It is unfinished with known problems, and you supply your own ROMs."
 }

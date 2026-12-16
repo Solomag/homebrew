@@ -23,5 +23,6 @@
     ],
     "icon": "icons/laserix_2.png"
   },
+  "description": "Port of the Lua puzzle game Laserix 2 for PSP using the PGE engine. It is based on the flash game Laserix and extends it to 52 levels.",
   "website": "http://degling.free.fr/LASERIX/indexUK.html"
 }

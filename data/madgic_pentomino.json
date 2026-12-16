@@ -23,5 +23,6 @@
     ],
     "icon": "icons/madgic_pentomino.png"
   },
+  "description": "Maths puzzle game for PSP with pentomino pieces. It offers Easy, Normal and Hard difficulty and Basic and Free game modes.",
   "website": "https://web.archive.org/web/20060110145157/http://psp.madgic.ch/"
 }

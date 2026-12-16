@@ -22,5 +22,6 @@
       "https://archive.org/download/pxl-installer-1.3.7z/PXL_01586_00000.jpg"
     ],
     "icon": "icons/pxl_installer.png"
-  }
+  },
+  "description": "Theme installer for PSP. It downloads and installs official PTF themes and unofficial CTF themes, downloads wallpapers, and can install the CXMB plugin without a PC."
 }

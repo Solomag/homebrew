@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_cheat_hacker.png"
   },
+  "description": "Cheat code tool for PSP that works similarly to Pro Action Replay.",
   "website": "http://nekokabu.s7.xrea.com/"
 }

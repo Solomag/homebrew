@@ -23,5 +23,6 @@
     ],
     "icon": "icons/tjaplayer.png"
   },
+  "description": "TJA file player for PSP, for Taiko drum rhythm charts. It is not fully compatible with Taiko-san Jiro, so BPM and offset settings may need adjusting.",
   "website": "https://web.archive.org/web/20101009012227/http://www.geocities.jp:80/okiater/"
 }

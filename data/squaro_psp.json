@@ -23,6 +23,7 @@
     ],
     "icon": "icons/squaro_psp.png"
   },
+  "description": "Port of SquarO, a single-player logic puzzle reminiscent of Minesweeper, for PSP.",
   "website": "http://mileskabal.com/psp/",
   "source": "https://github.com/mileskabal/squaro-psp",
   "license": "CC-BY-NC-SA-3.0"

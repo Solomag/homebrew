@@ -22,5 +22,6 @@
       "https://archive.org/download/pspoof.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/pspoof.png"
-  }
+  },
+  "description": "File transfer tool for PSP that sends any file to another PSP through the Photo Sharing feature. Splits large files into 2MB pieces and rejoins them on the other side."
 }

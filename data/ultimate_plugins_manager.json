@@ -22,5 +22,6 @@
       "https://archive.org/download/upm.-7z/UPMH00242_00000.jpg"
     ],
     "icon": "icons/ultimate_plugins_manager.png"
-  }
+  },
+  "description": "Plugin manager for PSP that enables plugins separately for the XMB, games and PS1 games. It also has a file explorer that can copy, move and delete files."
 }

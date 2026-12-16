@@ -24,5 +24,6 @@
       "https://archive.org/download/castle_medieval1.1.7z/CAST01714_00000.png"
     ],
     "icon": "icons/castle_medieval.png"
-  }
+  },
+  "description": "2D puzzle game for PSP in which you search a castle for clues and items to solve puzzles across 33 chambers."
 }

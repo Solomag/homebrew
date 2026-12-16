@@ -24,5 +24,6 @@
       "https://archive.org/download/tropas-aereas.-7z/TROP01258_00001.jpg"
     ],
     "icon": "icons/tropas_aereas.png"
-  }
+  },
+  "description": "Remake of the arcade shooter 1942 for PSP, made with OSlib."
 }

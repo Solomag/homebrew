@@ -23,5 +23,6 @@
     ],
     "icon": "icons/megadrive_for_psp.png"
   },
+  "description": "Sega Mega Drive/Genesis emulator for PSP, based on Genesis Plus, that loads zipped ROMs. It sets the CPU to 333 MHz, so use it at your own risk.",
   "website": "https://web.archive.org/web/20050618021310/http://osakanapsp.hp.infoseek.co.jp:80/"
 }

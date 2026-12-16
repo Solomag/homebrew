@@ -22,5 +22,6 @@
       "https://archive.org/download/pspweb-cam-v-0.1.7z/PSPW01096_00000.jpg"
     ],
     "icon": "icons/pspweb!cam.png"
-  }
+  },
+  "description": "Webcam app for PSP that takes snapshots with the Go!Cam or Chotto Shot and sends them to a PC over wireless."
 }

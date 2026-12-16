@@ -22,5 +22,6 @@
       "https://archive.org/download/hide-folders-v-2-es.-7z/HIDE01297_00000.jpg"
     ],
     "icon": "icons/hide_folders.png"
-  }
+  },
+  "description": "Utility for PSP that hides folders. You choose which folders to hide and which to show."
 }

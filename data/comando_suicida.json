@@ -22,5 +22,6 @@
       "https://archive.org/download/comandos-1.5.7z/COMA01063_00000.jpg"
     ],
     "icon": "icons/comando_suicida.png"
-  }
+  },
+  "description": "Old-school shooter for PSP where you destroy invading troops."
 }

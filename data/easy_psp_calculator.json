@@ -25,5 +25,6 @@
     ],
     "icon": "icons/easy_psp_calculator.png"
   },
+  "description": "Basic calculator for PSP. It covers the most common operations without going as far as a scientific calculator, and is navigated with the d-pad and face buttons.",
   "website": "https://web.archive.org/web/20091207082722/http://pucelano-psp.iespana.es/"
 }

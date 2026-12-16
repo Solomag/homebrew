@@ -22,5 +22,6 @@
       "https://archive.org/download/fishing.-7z/FISH00712_00000.jpg"
     ],
     "icon": "icons/fishing.png"
-  }
+  },
+  "description": "Fishing simulator for PSP written in Lua. You catch different fish, earn money for upgrades and unlock new fishing spots."
 }

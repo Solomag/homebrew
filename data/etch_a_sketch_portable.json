@@ -23,5 +23,6 @@
     ],
     "icon": "icons/etch_a_sketch_portable.png"
   },
+  "description": "Etch A Sketch drawing toy clone for PSP, written in Lua. You can also change the color of the toy.",
   "website": "http://zeroxorxdiexskater.weebly.com/etch-a-sketch-portable.html"
 }

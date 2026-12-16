@@ -22,5 +22,6 @@
       "https://archive.org/download/anno-2-d-1604.7z/20210809001807.png"
     ],
     "icon": "icons/anno_1604_2d.png"
-  }
+  },
+  "description": "French-language demo of a 2D Anno 1604 clone for PSP. You can build houses, plant trees and change the view, but there are no computer opponents."
 }

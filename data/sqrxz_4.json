@@ -23,5 +23,6 @@
     ],
     "icon": "icons/sqrxz_4.png"
   },
+  "description": "Jump and run platformer for PSP, another entry in the Sqrxz series based on the original Sqrxz.",
   "website": "https://www.sqrxz.de/sqrxz-4/"
 }

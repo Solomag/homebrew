@@ -22,5 +22,6 @@
       "https://archive.org/download/extraction-gui.-7z/20210611185021.png"
     ],
     "icon": "icons/lua_file_manager_and_extraction_wizard.png"
-  }
+  },
+  "description": "Lua file manager for PSP with a GUI for extracting zip files."
 }

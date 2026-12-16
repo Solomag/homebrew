@@ -22,5 +22,6 @@
       "https://archive.org/download/ledit-1.0/20211229165839.png"
     ],
     "icon": "icons/ledit.png"
-  }
+  },
+  "description": "Text editor for PSP with line numbers, configurable themes and backgrounds, and quick joystick navigation."
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/blockamok_remix.png"
   },
+  "description": "3D block-dodging game for PSP, written from scratch in C and rendered on the CPU. It updates the original Blockamok and also runs on many other platforms.",
   "source": "https://github.com/Mode8fx/blockamok",
   "license": "MIT"
 }

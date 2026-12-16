@@ -23,5 +23,6 @@
     ],
     "icon": "icons/vexed.png"
   },
+  "description": "Port of Vexed for PSP, an award-winning puzzle game originally made for Palm OS.",
   "website": "https://web.archive.org/web/20060105214510/http://www.psplua.com:80/members/cancan/index.php?para=2&title=2"
 }

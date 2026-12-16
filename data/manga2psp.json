@@ -24,5 +24,6 @@
       "https://archive.org/download/manga-2-psp-v-1.7z/MANG00777_00000.jpg"
     ],
     "icon": "icons/manga2psp.png"
-  }
+  },
+  "description": "Manga reader for PSP, built with OSLib and similar to PSPComic. Images must be converted to a compatible format before they can be viewed."
 }

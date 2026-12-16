@@ -26,5 +26,6 @@
       "https://archive.org/download/down-psp-v-1.9-beta.-7z/20210623205733.png"
     ],
     "icon": "icons/downpsp.png"
-  }
+  },
+  "description": "Homebrew downloader and installer for PSP that connects to the PSP Scenebeta site so you can install apps, games and emulators without a computer. The interface is in English and Spanish, but the database is Spanish only."
 }

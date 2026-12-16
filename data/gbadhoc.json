@@ -25,5 +25,6 @@
     ],
     "icon": "icons/gbadhoc.png"
   },
+  "description": "Game Boy Advance, Game Boy and Game Boy Color emulator for PSP with link cable play between two PSPs over ad-hoc. It also has save states with previews, remappable buttons and an in-game menu. Both players need the same ROM.",
   "source": "https://github.com/ShoshinFauteux/GBAdhoc"
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/gnx_20210826/GNXH00237_00000.png"
     ],
     "icon": "icons/gnx_project.png"
-  }
+  },
+  "description": "Shell for PSP that imitates the XMB menu and can return to itself after running homebrew, a UMD or the browser. It includes file and save data tools, UMD dumping, and a store for downloading game saves. The interface is in Spanish."
 }

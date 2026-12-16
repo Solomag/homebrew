@@ -22,5 +22,6 @@
       "https://archive.org/download/are-you-fast.-7z/ARE%2000995_00000.jpg"
     ],
     "icon": "icons/are_you_fast.png"
-  }
+  },
+  "description": "Reaction game for PSP. You try to press all the buttons as quickly as possible and beat your previous record."
 }

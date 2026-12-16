@@ -22,5 +22,6 @@
       "https://archive.org/download/horses-v-1.1.7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/horses.png"
-  }
+  },
+  "description": "Horse betting game for PSP written in Lua. You bet on one of six horses and try to win as much money as you can."
 }

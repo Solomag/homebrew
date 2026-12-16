@@ -22,5 +22,6 @@
       "https://archive.org/download/kobo-deluxe-go/KOBO01637_00000.png"
     ],
     "icon": "icons/kobo_deluxe_go.png"
-  }
+  },
+  "description": "Port of the shoot-em-up Kobo Deluxe for PSP Go, run through ARK from internal storage. It has a larger game view option and keeps profiles and scores."
 }

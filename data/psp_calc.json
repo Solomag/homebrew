@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-calc-v-0-2.7z/PSPC01084_00000.jpg"
     ],
     "icon": "icons/psp_calc.png"
-  }
+  },
+  "description": "Calculator for PSP."
 }

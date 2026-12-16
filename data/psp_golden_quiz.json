@@ -24,5 +24,6 @@
       "https://archive.org/download/pspgq.-7z/PSPG00395_00000.jpg"
     ],
     "icon": "icons/psp_golden_quiz.png"
-  }
+  },
+  "description": "Soccer trivia game for PSP, with multiple-choice questions in English and Spanish. Written in Lua and formerly called PSP Golden Goal."
 }

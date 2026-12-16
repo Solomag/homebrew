@@ -25,5 +25,6 @@
     ],
     "icon": "icons/don't_let_it_in!.png"
   },
+  "description": "Simple defense game for PSP made in seven days for a Halloween game jam.",
   "website": "https://iridescentrose1337.itch.io/dont-let-it-in"
 }

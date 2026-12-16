@@ -23,5 +23,6 @@
     ],
     "icon": "icons/project_3.png"
   },
+  "description": "Port of the SDL version of the falling sand game.",
   "website": "https://web.archive.org/web/20060901150555/http://famoussa1.freecoolsite.com/"
 }

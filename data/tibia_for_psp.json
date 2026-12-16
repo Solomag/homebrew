@@ -25,5 +25,6 @@
       "https://archive.org/download/tibia-pspv-0.2.7z/TIBI00979_00000.jpg"
     ],
     "icon": "icons/tibia_for_psp.png"
-  }
+  },
+  "description": "Clone of the RPG Tibia for PSP with a single-player mode and an in-game map editor."
 }

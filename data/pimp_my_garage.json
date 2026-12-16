@@ -22,5 +22,6 @@
       "https://archive.org/download/pmgp.7z/__SC00923_00000.jpg"
     ],
     "icon": "icons/pimp_my_garage.png"
-  }
+  },
+  "description": "Portable version of the Pimp My Garage tool for customizing cars in Grand Theft Auto: Liberty City Stories. It has four save slots, custom color palettes and a basic MP3 player, and exports the result to the game."
 }

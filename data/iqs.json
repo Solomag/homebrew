@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-iqs-v-012.7z/IQS 01324_00000.jpg"
     ],
     "icon": "icons/iqs.png"
-  }
+  },
+  "description": "Button-bashing game for PSP written in Lua, similar to Dance Dance Revolution but played with your fingers."
 }

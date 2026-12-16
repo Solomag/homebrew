@@ -22,5 +22,6 @@
       "https://archive.org/download/worlds-hardest-game.-7z/WORL01831_00000.jpg"
     ],
     "icon": "icons/the_world's_hardest_game.png"
-  }
+  },
+  "description": "Port of the flash game The World's Hardest Game for PSP, an action game that tests reflexes and skill."
 }

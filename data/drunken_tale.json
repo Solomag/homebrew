@@ -22,5 +22,6 @@
       "https://archive.org/download/drunken-psp-v-1.7z/DRUN01232_00000.jpg"
     ],
     "icon": "icons/drunken_tale.png"
-  }
+  },
+  "description": "Puzzle game for PSP where you play a drunk man trying to reach the bar."
 }

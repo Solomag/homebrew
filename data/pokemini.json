@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pokemini.png"
   },
+  "description": "Pokemon Mini handheld emulator for PSP, also available on other platforms.",
   "website": "https://www.pokemon-mini.net/tools/pokemini"
 }

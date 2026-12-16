@@ -23,5 +23,6 @@
     ],
     "icon": "icons/the_eye_of_typhoon.png"
   },
+  "description": "Port of The Eye Of Typhoon (Tsunami Edition) for PSP, a homebrew remake of the 1996 Neo Geo MVS fighting game. It was ported using the JCSP and PPSSPP emulators.",
   "website": "https://ozzyouzo.itch.io/teot"
 }

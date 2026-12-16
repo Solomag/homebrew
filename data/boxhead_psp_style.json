@@ -23,5 +23,6 @@
     ],
     "icon": "icons/boxhead_psp_style.png"
   },
+  "description": "Top-down zombie shoot-em-up for PSP, cloned from the Flash game series Boxhead: The Zombie Wars.",
   "website": "http://JordanSg57.googlepages.com"
 }

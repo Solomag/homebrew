@@ -25,5 +25,6 @@
     ],
     "icon": "icons/bgen.png"
   },
+  "description": "Music-driven game for PSP that pays tribute to Nine Inch Nails, using tracks from the free album The Slip. The songs shape the gameplay, with different body types and abilities appearing as they play.",
   "website": "http://frankiesquest.blogspot.com/2011/05/b-gen-tribute-to-nine-inch-nails.html"
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/brain-boxer-v-1.00.7z/BRAI01345_00000.png"
     ],
     "icon": "icons/brainboxer.png"
-  }
+  },
+  "description": "Trivia quiz for PSP, written in Lua. It tests your knowledge of assorted topics, including PSP matters and world affairs."
 }

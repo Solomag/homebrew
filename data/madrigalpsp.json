@@ -22,5 +22,6 @@
       "https://archive.org/download/madrigal-psp-v-1.0.7z/MADR01273_00000.jpg"
     ],
     "icon": "icons/madrigalpsp.png"
-  }
+  },
+  "description": "Game & Watch handheld simulator emulator for PSP, based on the Game & Watch libretro core and work by Andre Leiradella. It runs the simulators originally made by MADrigal."
 }

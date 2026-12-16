@@ -22,5 +22,6 @@
       "https://archive.org/download/slimChoice.7z/SLIM01296_00000.jpg"
     ],
     "icon": "icons/slimchoice.png"
-  }
+  },
+  "description": "Replacement menu for eLoader on PSP that can also be installed as a standalone application. A rewrite of easyChoice that keeps only the core features and uses the same button controls as eMenu."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/firmware_dumper.png"
   },
+  "description": "Firmware dumper for PSP.",
   "website": "https://mobilehackerz.jp/contents/Software/PSP/Others"
 }

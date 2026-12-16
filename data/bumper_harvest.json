@@ -26,5 +26,6 @@
     ],
     "icon": "icons/bumper_harvest.png"
   },
+  "description": "Pinball and brick-breaker mix for PSP, adapted from a popular PC casual game. You aim a ball launcher and fire at the field, lighting up bumpers to clear them.",
   "website": "https://web.archive.org/web/20080325015317/http://www.studiokagato.com:80/"
 }

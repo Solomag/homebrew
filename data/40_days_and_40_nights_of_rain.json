@@ -25,5 +25,6 @@
     ],
     "icon": "icons/40_days_and_40_nights_of_rain.png"
   },
+  "description": "Visual novel for PSP, an unofficial port of the English translation of the original by ZIGZAG. It runs on the ONScripter engine.",
   "website": "http://zigzag-game.sakura.ne.jp/ame/index.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_memo_[psp\u30e1\u30e2\u5e33].png"
   },
+  "description": "Japanese text editor for PSP that uses Simple IME for input.",
   "website": "https://web.archive.org/web/20160827204241/http://stear.c.ooco.jp:80/psp/indx.htm"
 }

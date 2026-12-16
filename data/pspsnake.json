@@ -24,5 +24,6 @@
       "https://archive.org/download/pspsnake-109216.7z/PSPS00741_00000.jpg"
     ],
     "icon": "icons/pspsnake.png"
-  }
+  },
+  "description": "Snake game for PSP with Classic, Arcade and Extreme modes."
 }

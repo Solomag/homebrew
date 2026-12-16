@@ -24,5 +24,6 @@
       "https://archive.org/download/ataca.7z/ATAC00506_00000.jpg"
     ],
     "icon": "icons/ataca.png"
-  }
+  },
+  "description": "Shooting game for PSP, made for a summer coding competition."
 }

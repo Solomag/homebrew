@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_timer.png"
   },
+  "description": "Simple timer for PSP, useful for timing things such as cooking instant noodles.",
   "website": "https://web.archive.org/web/20060619114950/http://ix2y-tnb.asablo.jp/blog/cat/pspsoft/"
 }

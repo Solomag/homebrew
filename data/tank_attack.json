@@ -22,5 +22,6 @@
       "https://archive.org/download/tank-attack-v.-4.7z/TANK01278_00000.jpg"
     ],
     "icon": "icons/tank_attack.png"
-  }
+  },
+  "description": "Two-player tank game for PSP."
 }

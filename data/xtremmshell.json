@@ -22,5 +22,6 @@
       "https://archive.org/download/shell.-7z/SHEL00504_00000.jpg"
     ],
     "icon": "icons/xtremmshell.png"
-  }
+  },
+  "description": "Lua shell for PSP, in French."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/graphic-creator-2.0.7z/GRAP01630_00000.jpg"
     ],
     "icon": "icons/graphic_creator.png"
-  }
+  },
+  "description": "Drawing application for PSP with several drawing modes, adjustable pencil thickness and color palette. Artwork can be saved as JPG or PNG."
 }

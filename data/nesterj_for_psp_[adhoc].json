@@ -25,5 +25,6 @@
     ],
     "icon": "icons/nesterj_for_psp_[adhoc].png"
   },
+  "description": "NES and Famicom emulator for PSP, a port of NNNesterJ with ad hoc support. It is compatible with that program's SRAM and save state files.",
   "website": "http://rukapsp.genin.jp"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/super-mario-toy-psp.-7z/SUPE01685_00000.jpg"
     ],
     "icon": "icons/super_mario_toy.png"
-  }
+  },
+  "description": "2D platformer for PSP with some RPG elements. It stars Mario and Link and is set in a world styled after The Legend of Zelda: The Minish Cap."
 }

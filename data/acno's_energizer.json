@@ -22,5 +22,6 @@
       "https://archive.org/download/acnos-energizer.-7z/LUAP01078_00000.jpg"
     ],
     "icon": "icons/acno's_energizer.png"
-  }
+  },
+  "description": "Port of a Flash game originally published on Miniclip in 2000, for PSP. Written in Lua, with menus and music."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/planet-smash.-7z/PLAN01572_00000.jpg"
     ],
     "icon": "icons/planet_smash.png"
-  }
+  },
+  "description": "Shoot 'em up for PSP with a rotating 360 degree view rather than a fixed scroll direction. It uses pre-rendered spaceships and a soundtrack by Danceaway."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/ppeshooter.-7z/PPES00969_00001.png"
     ],
     "icon": "icons/ppe_shooter.png"
-  }
+  },
+  "description": "Small shooter for PSP, based on the author's Plasma Pong source code."
 }

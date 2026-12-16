@@ -22,5 +22,6 @@
       "https://archive.org/download/mario-foraine-v-0.2.7z/MARI01538_00000.png"
     ],
     "icon": "icons/mario_foraine.png"
-  }
+  },
+  "description": "French-language Mario fan game for PSP, written in Lua, where you try to rescue the princess from Bowser."
 }

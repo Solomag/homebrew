@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psppipes.png"
   },
+  "description": "Pipes puzzle game clone for PSP, written in Python. Requires custom firmware and the Python files copied to the Memory Stick.",
   "website": "https://web.archive.org/web/20091031064621/http://www.gefa.altervista.org/index.php?mod="
 }

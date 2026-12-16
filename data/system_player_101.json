@@ -22,5 +22,6 @@
       "https://archive.org/download/systemplayer101slimfat.7z/ANDE00748_00000.jpg"
     ],
     "icon": "icons/system_player_101.png"
-  }
+  },
+  "description": "File browser and media player for PSP, written in Lua. It can copy, move and install files, play MP3s and view PNG and JPG images."
 }

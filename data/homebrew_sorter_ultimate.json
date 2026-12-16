@@ -23,5 +23,6 @@
     ],
     "icon": "icons/homebrew_sorter_ultimate.png"
   },
+  "description": "Utility for PSP that sorts categories and apps on the XMB, including on PSP Go and Adrenaline on Vita. It can auto-alphabetize, set up Game Categories Lite, handle ISO formats such as CSO and ZSO, and perform file operations.",
   "source": "https://github.com/wad11656/Homebrew-Sorter-Ultimate"
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/uvao_project/RENP00683_00000.png"
     ],
     "icon": "icons/uvao_project.png"
-  }
+  },
+  "description": "Visual novel engine for PSP written in Lua, imitating Ren'Py scripting. It supports narration, menu branching, conditions, character sprites and music, with scripts placed in a games folder."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/mddp_v3.5.7z/MARI02693_00000.jpg"
     ],
     "icon": "icons/mario_don't_drop_the_psp.png"
-  }
+  },
+  "description": "Small catching game for PSP in which you catch falling PSPs."
 }

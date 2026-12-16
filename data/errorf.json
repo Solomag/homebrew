@@ -24,5 +24,6 @@
       "https://archive.org/download/errorf-2.7z/20210623204758.png"
     ],
     "icon": "icons/errorf.png"
-  }
+  },
+  "description": "Error code lookup tool for PSP, written in Lua. It looks up the error codes found on the PlayStation Portable."
 }

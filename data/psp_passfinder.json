@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-pass-finder.-7z/pic_0000.png"
     ],
     "icon": "icons/psp_passfinder.png"
-  }
+  },
+  "description": "Lua tool for PSP that recovers forgotten passwords by reading the registry file, including the parental control PIN and PlayStation Store account password and e-mail."
 }

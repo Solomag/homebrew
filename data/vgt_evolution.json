@@ -24,5 +24,6 @@
       "https://archive.org/download/vgt-evolution/20210814172121.png"
     ],
     "icon": "icons/vgt_evolution.png"
-  }
+  },
+  "description": "Multifunctional utility for PSP with an interface resembling Mac OS, in Spanish and English. It includes a stopwatch, a dead-pixel fixer, system information and restart and shutdown options."
 }

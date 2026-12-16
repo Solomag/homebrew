@@ -25,5 +25,6 @@
     ],
     "icon": "icons/last_call.png"
   },
+  "description": "Adventure and puzzle game for PSP made for a coding competition.",
   "website": "http://www.adamcon.org/~dmwick/psp/"
 }

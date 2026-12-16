@@ -22,5 +22,6 @@
       "https://archive.org/download/elmer-run.-7z/20220107044342.png"
     ],
     "icon": "icons/elmerrun.png"
-  }
+  },
+  "description": "Platformer for PSP. Guide Elmer to eat all the apples on each level, then reach the flower while avoiding enemies."
 }

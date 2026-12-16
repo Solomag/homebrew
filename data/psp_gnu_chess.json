@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_gnu_chess.png"
   },
+  "description": "Port of GNU Chess 5.7 to PSP, with a user interface added by Ludovic Jacomme. Plays chess against the computer.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/250-PSP-GNU-CHESS-Chess-game-for-PSP-v1.0.3.html"
 }

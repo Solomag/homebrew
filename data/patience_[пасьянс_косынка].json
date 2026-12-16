@@ -23,5 +23,6 @@
     ],
     "icon": "icons/patience_[\u043f\u0430\u0441\u044c\u044f\u043d\u0441_\u043a\u043e\u0441\u044b\u043d\u043a\u0430].png"
   },
+  "description": "Klondike solitaire card game for PSP. Cards are picked up and placed with the analog stick and face buttons.",
   "source": "https://github.com/da-nie/PSPPatience"
 }

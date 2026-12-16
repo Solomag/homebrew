@@ -26,5 +26,6 @@
     ],
     "icon": "icons/lightmp3.png"
   },
+  "description": "Audio player for PSP supporting MP3, OGG Vorbis, FLAC, Atrac3+ and WMA. It lowers the CPU clock to save battery.",
   "source": "https://github.com/ErikPshat/lightmp3"
 }

@@ -26,5 +26,6 @@
     ],
     "icon": "icons/gunnar_hero.png"
   },
+  "description": "Guitar Hero-style rhythm game for PSP. You can add your own songs, and it works with songs from freetar.net.",
   "website": "http://teamsushi.org"
 }

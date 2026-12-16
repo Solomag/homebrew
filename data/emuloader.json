@@ -25,5 +25,6 @@
     ],
     "icon": "icons/emuloader.png"
   },
+  "description": "Emulator pack loader for PSP that starts most of the emulators from one menu. It appears in the XMB as Hedda's Emu Pack Loader.",
   "website": "https://web.archive.org/web/20101012011314/http://www.tokyodrift-dev.info:80/"
 }

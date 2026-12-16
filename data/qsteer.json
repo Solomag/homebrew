@@ -25,5 +25,6 @@
     ],
     "icon": "icons/qsteer.png"
   },
+  "description": "Remote control application for PSP that lets you drive Tomy Qsteer miniature cars. The interface is in French.",
   "website": "https://web.archive.org/web/20130519112941/http://pacopad.free.fr"
 }

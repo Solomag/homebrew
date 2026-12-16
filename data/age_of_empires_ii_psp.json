@@ -22,5 +22,6 @@
       "https://archive.org/download/aoe-ii-0.2-indev-b-0002/AOE%2001457_00000.png"
     ],
     "icon": "icons/age_of_empires_ii_psp.png"
-  }
+  },
+  "description": "Early test version of a real-time strategy game for PSP, based on Age of Empires and written in Lua. It has a resource panel and a configurable list of civilizations."
 }

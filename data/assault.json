@@ -22,5 +22,6 @@
       "https://archive.org/download/asu.-7z/ASUH00233_00000.png"
     ],
     "icon": "icons/assault.png"
-  }
+  },
+  "description": "2D top-down shooter for PSP, for two players on the same console. It has flame animations and menu music."
 }

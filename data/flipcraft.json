@@ -22,5 +22,6 @@
       "https://archive.org/download/flipCraft1.3/FLIP01069_00000.png"
     ],
     "icon": "icons/flipcraft.png"
-  }
+  },
+  "description": "Clone of a sandbox building game for PSP, in Russian."
 }

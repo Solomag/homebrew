@@ -22,5 +22,6 @@
       "https://archive.org/download/crea-01015-00000/CREA01015_00000.jpg"
     ],
     "icon": "icons/creatdir.png"
-  }
+  },
+  "description": "Utility for PSP that checks for and recreates the standard folders on the Memory Stick for 3.80 M33 custom firmware, without needing a format. Meant for that firmware only."
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/submission.7z/20220107222033.png"
     ],
     "icon": "icons/submission.png"
-  }
+  },
+  "description": "Boat shooting game for PSP, written in Lua."
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/rythm-engine-rbm.-7z/RYTH01355_00000.jpg"
     ],
     "icon": "icons/rythm_engine.png"
-  }
+  },
+  "description": "Rhythm action shooter for PSP where you keep a rhythm bar high by jumping off flashing walls in time with the music, while fighting enemies and bosses."
 }

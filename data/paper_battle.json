@@ -24,5 +24,6 @@
       "https://archive.org/download/paper-battle.-7z/pic_0000.jpg"
     ],
     "icon": "icons/paper_battle.png"
-  }
+  },
+  "description": "Turn-based strategy game for PSP written in Lua for two players, based on the Paper War Game. You eliminate the opponent's soldiers."
 }

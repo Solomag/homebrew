@@ -22,5 +22,6 @@
       "https://archive.org/download/pspflight-v1.0.0.7z/PSPF01377_00000.png"
     ],
     "icon": "icons/psp_flight.png"
-  }
+  },
+  "description": "Simple flight simulator for PSP, made as an April Fools joke."
 }

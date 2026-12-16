@@ -22,5 +22,6 @@
       "https://archive.org/download/threes-psp/THRE01035_00000.png"
     ],
     "icon": "icons/threes.png"
-  }
+  },
+  "description": "Unofficial implementation of the puzzle game Threes for PSP. It is similar to 2048 but starts from the numbers 1, 2 and 3."
 }

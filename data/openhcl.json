@@ -23,6 +23,7 @@
     ],
     "icon": "icons/openhcl.png"
   },
+  "description": "Port of Hydra Castle Labyrinth for PSP, a metroidvania similar to The Maze of Galious. It is a fan-made cross-platform port.",
   "source": "https://github.com/JeffRuLz/OpenHCL",
   "license": "GPL-3.0"
 }

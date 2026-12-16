@@ -23,5 +23,6 @@
     ],
     "icon": "icons/iplay_arkanoid.png"
   },
+  "description": "Brick-breaking game for PSP written in Lua. Levels and skins are stored in files so you can make your own; you get three lives per level, and losing the ball halves your score.",
   "website": "https://web.archive.org/web/20090122182254/http://j3r3miedev.e3b.org:80/"
 }

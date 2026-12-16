@@ -22,5 +22,6 @@
       "https://archive.org/download/peng-snow.-7z/PENG00817_00001.png"
     ],
     "icon": "icons/penguin_snowboarding.png"
-  }
+  },
+  "description": "Lua game for PSP where you steer a penguin down a hill while dodging obstacles. It was formerly known as Penguin Bobsled."
 }

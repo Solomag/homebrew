@@ -25,5 +25,6 @@
     ],
     "icon": "icons/bomberman_arena.png"
   },
+  "description": "Bomberman reimplementation for PSP, written in C.",
   "website": "https://shur1k3n.webnode.page/"
 }

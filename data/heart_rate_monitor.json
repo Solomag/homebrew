@@ -22,5 +22,6 @@
       "https://archive.org/download/hrm.-7z/EBOO00649_00001.jpg"
     ],
     "icon": "icons/heart_rate_monitor.png"
-  }
+  },
+  "description": "Heart rate monitor for PSP. A chest-strap transmitter's signal is picked up by a coil of copper wire plugged into the microphone input, and the PSP shows the heart rate and statistics."
 }

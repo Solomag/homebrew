@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspnotes.png"
   },
+  "description": "Note-taking app for PSP for jotting down simple notes.",
   "source": "https://github.com/mickael2054/PSPNotes"
 }

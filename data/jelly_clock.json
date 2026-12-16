@@ -22,5 +22,6 @@
       "https://archive.org/download/jelly-clock.-7z/JELL01036_00002.jpg"
     ],
     "icon": "icons/jelly_clock.png"
-  }
+  },
+  "description": "Clock demo for PSP built on the Jelly physics library, where the display wobbles like jelly. You can only zoom in and out."
 }

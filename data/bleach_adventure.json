@@ -22,5 +22,6 @@
       "https://archive.org/download/bleach-adventure.-7z/BLEA01517_00002.png"
     ],
     "icon": "icons/bleach_adventure.png"
-  }
+  },
+  "description": "RPG demo for PSP based on the Bleach manga, with Final Fantasy-style turn-based combat against hollows. Text is in French."
 }

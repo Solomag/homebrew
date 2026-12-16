@@ -24,5 +24,6 @@
       "https://archive.org/download/gwp.-7z/GWPH00238_00001.png"
     ],
     "icon": "icons/geometry_wars_portable.png"
-  }
+  },
+  "description": "Port of the twin-stick shooter Geometry Wars: Retro Evolved for PSP."
 }

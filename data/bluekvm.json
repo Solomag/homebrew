@@ -22,5 +22,6 @@
       "https://archive.org/download/bluekvm.7z/BLUE00758_00000.jpg"
     ],
     "icon": "icons/bluekvm.png"
-  }
+  },
+  "description": "Port of the J2ME Kilobyte Virtual Machine for PSP, allowing Java ME programs to run."
 }

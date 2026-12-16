@@ -23,5 +23,6 @@
     ],
     "icon": "icons/text_2_draw.png"
   },
+  "description": "Drawing program for PSP that lets you make pictures out of text characters.",
   "website": "https://web.archive.org/web/20090206070723/http://j3r3miedev.e3b.org:80/download.php?view=text-2-draw-v0-1"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-sideshow-alley.-7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/psp_sideshow_alley.png"
-  }
+  },
+  "description": "Fairground-style shooting gallery game for PSP. Score varies by what you hit within the time limit."
 }

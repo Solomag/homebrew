@@ -22,5 +22,6 @@
       "https://archive.org/download/flashcopy13.7z/FLAS01069_00001.jpg"
     ],
     "icon": "icons/flash_copy.png"
-  }
+  },
+  "description": "Flash dumper for PSP that copies the contents of flash0 and flash1 to the memory stick."
 }

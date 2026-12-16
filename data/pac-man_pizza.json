@@ -22,5 +22,6 @@
       "https://archive.org/download/pac-man-pizza.-7z/PAC-01196_00000.jpg"
     ],
     "icon": "icons/pac-man_pizza.png"
-  }
+  },
+  "description": "Simple jumping game for PSP in which you collect pizzas for points. It is based on Sonic Catch Those Rings."
 }

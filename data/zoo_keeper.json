@@ -22,5 +22,6 @@
       "https://archive.org/download/zk102.7z/ZK1000376_00002.png"
     ],
     "icon": "icons/zoo_keeper.png"
-  }
+  },
+  "description": "Puzzle game for PSP, a clone of the Flash game Zookeeper with Bejeweled-style gameplay."
 }

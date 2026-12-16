@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psp_music_center.png"
   },
+  "description": "Music player for PSP powered by FFmpeg, so it plays any audio codec FFmpeg supports. Uses the PSP's hardware decoders for some formats.",
   "website": "https://code.google.com/archive/p/pmc"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/worm_warrior.png"
   },
+  "description": "Port of the game Worm Warrior for PSP.",
   "website": "https://rastersoft.net/?p=178"
 }

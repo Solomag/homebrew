@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_maze.png"
   },
+  "description": "Rogue-like maze game for PSP.",
   "website": "https://web.archive.org/web/20060619114950/http://ix2y-tnb.asablo.jp/blog/cat/pspsoft/"
 }

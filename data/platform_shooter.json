@@ -22,5 +22,6 @@
       "https://archive.org/download/platform-shooter/PLAT01686_00000.png"
     ],
     "icon": "icons/platform_shooter.png"
-  }
+  },
+  "description": "Platform shooter game for PSP that can be customized with resource packs. Packs can change textures, sounds, levels, game rules, languages and the font."
 }

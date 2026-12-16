@@ -25,6 +25,7 @@
     ],
     "icon": "icons/phase.png"
   },
+  "description": "Platformer for PSP about building up inertia, made for a game jam.",
   "website": "https://jormii.itch.io/phase",
   "source": "https://github.com/Jormii/BackAway"
 }

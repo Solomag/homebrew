@@ -23,5 +23,6 @@
     ],
     "icon": "icons/paper_psp.png"
   },
+  "description": "Paper.io style game for PSP written in C with SDL2. You claim territory by enclosing area and cut through opponents' trails to eliminate them.",
   "source": "https://github.com/jeromeberg/paper-psp"
 }

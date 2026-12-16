@@ -23,5 +23,6 @@
     ],
     "icon": "icons/goodbookr_(statenvertaling).png"
   },
+  "description": "Bible reader for PSP with the Dutch Statenvertaling text, based on the Bookr ebook reader. It has keyword, chapter and verse search, Greek and Hebrew word lookup, bookmarks and adjustable fonts and colors.",
   "website": "https://web.archive.org/web/20120122103317/http://www.pspcoder.net:80/goodbookr/"
 }

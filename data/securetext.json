@@ -23,5 +23,6 @@
     ],
     "icon": "icons/securetext.png"
   },
+  "description": "Text encryption tool for PSP. Port of SecureText for Windows, it encrypts and decrypts messages with RC4 and encodes them as plain text so they can be sent by e-mail.",
   "website": "https://web.archive.org/web/20060218140031/http://globware.com/psphomebrew_securetext.php"
 }

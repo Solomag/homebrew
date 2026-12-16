@@ -22,5 +22,6 @@
       "https://archive.org/download/mazzee.-7z/MAZZ00620_00000.jpg"
     ],
     "icon": "icons/mazzee_ii.png"
-  }
+  },
+  "description": "Maze game for PSP that also has a PC version, with a teleport move and a pause function."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/at-3-play.-7z/AT3P00510_00000.jpg"
     ],
     "icon": "icons/atrac_3_player.png"
-  }
+  },
+  "description": "Audio player for PSP that plays ATRAC3 (AT3) and other formats, with a playlist mode for the songs in a folder. It can also save the decoded audio to a WAV file."
 }

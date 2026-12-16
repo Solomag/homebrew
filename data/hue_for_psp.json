@@ -23,5 +23,6 @@
     ],
     "icon": "icons/hue_for_psp.png"
   },
+  "description": "PC Engine emulator for PSP, based on FPCE, XPCE and HuE. Early builds were known as XPCE 4 PSP.",
   "website": "https://web.archive.org/web/20051215061430/http://dev-e.sakura.ne.jp:80/"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/espressa_lite_psp.png"
   },
+  "description": "Drawing and simple image editing application for PSP, based on LuaPlayer. It has brushes, a configurable canvas size and a pixel-move mode.",
   "source": "https://github.com/Devloaf/Espressa-Lite-PSP"
 }

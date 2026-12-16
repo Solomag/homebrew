@@ -22,5 +22,6 @@
       "https://archive.org/download/text-20-coord-20-finder.-7z/LUAP01126_00000.png"
     ],
     "icon": "icons/text_coord_finder.png"
-  }
+  },
+  "description": "Lua tool for PSP that helps you find screen coordinates for positioning text. You list the text lines in a config file and switch between them in the app."
 }

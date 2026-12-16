@@ -22,5 +22,6 @@
       "https://archive.org/download/super-cobra-v-07.7z/HEL 01226_00000.jpg"
     ],
     "icon": "icons/supercobra.png"
-  }
+  },
+  "description": "Side-scrolling plane shooter for PSP in the style of SuperCobra, written in Lua."
 }

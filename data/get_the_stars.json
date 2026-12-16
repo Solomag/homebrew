@@ -24,5 +24,6 @@
       "https://archive.org/download/get-stars.-7z/GETT01298_00001.png"
     ],
     "icon": "icons/get_the_stars.png"
-  }
+  },
+  "description": "Game for PSP that uses 3D graphics but is played on a 2D map."
 }

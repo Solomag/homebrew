@@ -23,5 +23,6 @@
     ],
     "icon": "icons/poly_calcul_psp.png"
   },
+  "description": "Basic calculator for PSP, in French.",
   "website": "https://keniumdev.blogspot.com/2008/04/nouvelle-version-de-poly-calcul-psp-v11.html"
 }

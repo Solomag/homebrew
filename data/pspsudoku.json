@@ -24,5 +24,6 @@
       "https://archive.org/download/pspsudoku-v-1.0.7z/PSPS01234_00000.jpg"
     ],
     "icon": "icons/pspsudoku.png"
-  }
+  },
+  "description": "Sudoku puzzle game for PSP, written in Lua."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/crazyeyes-v-1.3.7z/CRAZ01255_00000.jpg"
     ],
     "icon": "icons/crazy_eyes.png"
-  }
+  },
+  "description": "Light-hearted game for PSP based on the Eye Spy mini game from WTF: Work Time Fun."
 }

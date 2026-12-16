@@ -22,5 +22,6 @@
       "https://archive.org/download/guitar-helper.-7z/GUIT01228_00000.jpg"
     ],
     "icon": "icons/guitar_helper.png"
-  }
+  },
+  "description": "Guitar aid for PSP with a tuner, chord chart and effects catalogue, written in Lua."
 }

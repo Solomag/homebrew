@@ -22,5 +22,6 @@
       "https://archive.org/download/hvsg2.5/HVSG00589_00001.png"
     ],
     "icon": "icons/held_vs_gegner_2.png"
-  }
+  },
+  "description": "Fast active-time battle game for PSP. It runs best on a PSP Go because timing depends on frame rate."
 }

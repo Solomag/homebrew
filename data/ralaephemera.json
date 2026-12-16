@@ -22,5 +22,6 @@
       "https://archive.org/download/ralaephemera/RALA00871_00000.png"
     ],
     "icon": "icons/ralaephemera.png"
-  }
+  },
+  "description": "Roguelike for PSP set in the Ralagenetica universe. It is a playtest build that needs a PSP-2000 or later, and also runs in PPSSPP."
 }

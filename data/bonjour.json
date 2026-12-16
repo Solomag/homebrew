@@ -22,5 +22,6 @@
       "https://archive.org/download/bonjourv-1.7z/BONJ00735_00000.jpg"
     ],
     "icon": "icons/bonjour.png"
-  }
+  },
+  "description": "French phrasebook for PSP with common words and phrases grouped by situation, such as eating at restaurants or shopping."
 }

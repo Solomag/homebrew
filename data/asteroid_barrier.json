@@ -24,5 +24,6 @@
       "https://archive.org/download/asteroid-barrier.-7z/ASTE01583_00000.jpg"
     ],
     "icon": "icons/asteroid_barrier.png"
-  }
+  },
+  "description": "Pong variant for PSP, set in space with a shooter element. One or two players can play on the same console."
 }

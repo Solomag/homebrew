@@ -23,5 +23,6 @@
     ],
     "icon": "icons/yabause.png"
   },
+  "description": "Sega Saturn emulator for PSP, an experimental port of Yabause 0.9.10.",
   "website": "http://yabause.org"
 }

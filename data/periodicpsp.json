@@ -24,5 +24,6 @@
       "https://archive.org/download/periodicpsp.7z/PERI01186_00001.jpg"
     ],
     "icon": "icons/periodicpsp.png"
-  }
+  },
+  "description": "Periodic table of the elements for PSP, showing 14 pieces of information for each element, including the lanthanoids and actinoids."
 }

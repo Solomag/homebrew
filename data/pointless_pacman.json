@@ -22,5 +22,6 @@
       "https://archive.org/download/pointless-pacman.-7z/POIN01585_00015.png"
     ],
     "icon": "icons/pointless_pacman.png"
-  }
+  },
+  "description": "2D Pac-Man clone for PSP written in C."
 }

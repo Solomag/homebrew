@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-circles.-7z/PSP_01079_00000.jpg"
     ],
     "icon": "icons/circles.png"
-  }
+  },
+  "description": "Lua shooter for PSP in which you aim a crosshair with the analog stick and use bullets and grenades. It needs a recent LuaPlayer."
 }

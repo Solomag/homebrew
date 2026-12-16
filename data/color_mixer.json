@@ -22,5 +22,6 @@
       "https://archive.org/download/colormixer.7z/snap.png"
     ],
     "icon": "icons/color_mixer.png"
-  }
+  },
+  "description": "Color mixing tool for PSP, written in Lua. You adjust RGB values to mix colors."
 }

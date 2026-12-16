@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ultimate_lua_shell.png"
   },
+  "description": "Lua launcher shell for PSP with a Memory Stick file browser, an application list and a game list. It includes the two-player tank game Tank Attack as a bundled game.",
   "website": "https://web.archive.org/web/20080705162537/http://ultimatepsphomebrew.110mb.com/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/snk.7z_202104/SNKH00332_00000.jpg"
     ],
     "icon": "icons/pspmame_snk.png"
-  }
+  },
+  "description": "Arcade emulator for PSP based on MAME 0.97, covering SNK arcade games. You must supply your own ROMs."
 }

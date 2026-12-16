@@ -25,5 +25,6 @@
     ],
     "icon": "icons/exultpsp.png"
   },
+  "description": "Port of Exult for PSP, a engine for playing Ultima VII. You need to supply the original game data from Black Gate, Forge of Virtue, Serpent Isle or Silver Seed.",
   "website": "https://web.archive.org/web/20141120205322/http://thefoodsucks.com/portfolio/exult-psp/"
 }

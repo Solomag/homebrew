@@ -23,5 +23,6 @@
     ],
     "icon": "icons/backrooms_psp.png"
   },
+  "description": "3D horror game for PSP set in the Backrooms. In each level you activate three wall relays and find the exit door while a pursuer chases you.",
   "source": "https://github.com/Zerd0n/backrooms-psp"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pspreader-112.7z/PSPR00986_00000.jpg"
     ],
     "icon": "icons/pspreader.png"
-  }
+  },
+  "description": "Text reader for PSP. Opens TXT, HTML and C files, supports Chinese and English fonts, bookmarks and search."
 }

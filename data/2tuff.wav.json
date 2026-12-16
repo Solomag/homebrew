@@ -23,5 +23,6 @@
     ],
     "icon": "icons/2tuff.wav.png"
   },
+  "description": "Music player for PSP that plays MP3 files from folders and M3U or PLS playlists. It shows album covers and synced lyrics, has visualizers and themes, and keeps a favorites list. Requires custom firmware.",
   "source": "https://github.com/ZaidRaed4/2TUFF.wav"
 }

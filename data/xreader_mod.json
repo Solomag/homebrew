@@ -22,5 +22,6 @@
       "https://archive.org/download/xReader_1.3.0_1528_sulokuMOD2.7z/20210726052953.png"
     ],
     "icon": "icons/xreader_mod.png"
-  }
+  },
+  "description": "Modified xReader for PSP, an ebook reader, image viewer and music player. This version defaults to English instead of Chinese and adds features aimed at reading comics."
 }

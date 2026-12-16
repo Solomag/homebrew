@@ -22,5 +22,6 @@
       "https://archive.org/download/srsg.-7z/LUAP01292_00001.jpg"
     ],
     "icon": "icons/simple_random_sentence_generator.png"
-  }
+  },
+  "description": "Random sentence generator for PSP that produces intentionally awkward 'Engrish' sentences, with a homework excuse mode. You can go back to the previous sentence and save favorites to a file to review later. Standalone, with LuaPlayer included."
 }

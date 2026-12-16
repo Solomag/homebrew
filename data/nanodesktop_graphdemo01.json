@@ -23,5 +23,6 @@
     ],
     "icon": "icons/nanodesktop_graphdemo01.png"
   },
+  "description": "Graphics demo for PSP showing the graphical system planned for the Nanodesktop SDK. It needs the Nanodesktop modules and font files copied to the Memory Stick.",
   "website": "https://web.archive.org/web/20131219023717/http://visilab.unime.it/~filippo/Nanodesktop/nanodesktop.htm"
 }

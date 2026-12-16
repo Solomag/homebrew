@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-book-reader-v-1.9.0/PSP-01687_00000.png"
     ],
     "icon": "icons/psp-bookreader.png"
-  }
+  },
+  "description": "EPUB e-book reader for PSP. It indexes the .epub files on the Memory Stick and ships with its own fonts."
 }

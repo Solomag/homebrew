@@ -22,5 +22,6 @@
       "https://archive.org/download/pencil-puzzles.-7z/PENC01400_00000.jpg"
     ],
     "icon": "icons/pencil_puzzles.png"
-  }
+  },
+  "description": "Puzzle game for PSP written in Lua, based on the pencil puzzles in Tips and Tricks magazine. New puzzles can be made from image templates."
 }

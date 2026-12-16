@@ -22,5 +22,6 @@
       "https://archive.org/download/smxpv1.01byakabane.7z/SMXP01692_00000.jpg"
     ],
     "icon": "icons/sprite_maker_xp.png"
-  }
+  },
+  "description": "Sprite sheet maker for PSP that builds sheets in the RPG Maker XP format from skin, eyes, hair and clothing parts, with the option to add your own accessories. French-language."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/sirens-0.9.1.7z/SIRE00969_00000.jpg"
     ],
     "icon": "icons/sirens.png"
-  }
+  },
+  "description": "Music player for PSP, formerly named CoolPlayer. Plays APE, FLAC, TTA, WavPack, MP3, OGG, WMA, AAC and CUE files. Chinese-language interface."
 }

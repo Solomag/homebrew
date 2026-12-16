@@ -22,5 +22,6 @@
       "https://archive.org/download/pspaintball.7z/LUAP01126_00001.png"
     ],
     "icon": "icons/pspaintball.png"
-  }
+  },
+  "description": "Paintball game for PSP, written in Lua."
 }

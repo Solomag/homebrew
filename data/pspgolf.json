@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspgolf.png"
   },
+  "description": "Minigolf game for PSP written in Lua, inspired by Kolf. Maps can be drawn as PNG images in any paint program, with wall bounces, sand and water handled during play.",
   "website": "https://web.archive.org/web/20060223002117/http://dev.laurin.net.tf:80/"
 }

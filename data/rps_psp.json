@@ -22,5 +22,6 @@
       "https://archive.org/download/rps-psp-v-2.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/rps_psp.png"
-  }
+  },
+  "description": "Simple rock paper scissors game for PSP, written in Lua."
 }

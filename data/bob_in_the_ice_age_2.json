@@ -23,5 +23,6 @@
     ],
     "icon": "icons/bob_in_the_ice_age_2.png"
   },
+  "description": "2D platformer for PSP based on SuperTux, an update of Bob in: The Ice Age.",
   "website": "https://web.archive.org/web/20090418022932/http://bobpsp.co.nr:80/"
 }

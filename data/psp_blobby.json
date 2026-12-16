@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-volley.-7z/PSP%2000910_00000.jpg"
     ],
     "icon": "icons/psp_blobby.png"
-  }
+  },
+  "description": "Blobby Volley clone for PSP, written in C with OSLib using graphics from the Blobby Volley 2 project. Points are not displayed and the game is unfinished."
 }

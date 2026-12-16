@@ -23,5 +23,6 @@
     ],
     "icon": "icons/vice-psp.png"
   },
+  "description": "Commodore 64 emulator for PSP, a port of the Versatile Commodore Emulator (VICE).",
   "website": "https://psp.akop.org/vice.htm"
 }

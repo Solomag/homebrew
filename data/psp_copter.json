@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-copter-by-preyker.-7z/PSP%2001917_00000.jpg"
     ],
     "icon": "icons/psp_copter.png"
-  }
+  },
+  "description": "Clone of the Helicopter game for PSP, made with the Phoenix Game Engine in Lua."
 }

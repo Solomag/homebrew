@@ -23,6 +23,7 @@
     ],
     "icon": "icons/because_i_have_no_artistic_skills_-_i_never_reach_it.png"
   },
+  "description": "Minigame for PSP, the third part of a three-part series, made for a 2013 homebrew competition.",
   "source": "https://github.com/PuKoren/bihnas-part3-i-never-reach-it",
   "license": "GPL-2.0"
 }

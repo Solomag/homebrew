@@ -23,5 +23,6 @@
     ],
     "icon": "icons/lightway.png"
   },
+  "description": "French shooter for PSP, released as a demo with eight playable levels.",
   "website": "http://stifpsp.dev.free.fr/release.html"
 }

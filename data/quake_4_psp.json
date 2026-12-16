@@ -22,5 +22,6 @@
       "https://archive.org/download/quake-4-psphomebrewgamewaddoom.-7z/QUAK00427_00000.jpg"
     ],
     "icon": "icons/quake_4_psp.png"
-  }
+  },
+  "description": "DoomPSP mod for PSP that restyles Doom II after Quake 4. It contains a single level."
 }

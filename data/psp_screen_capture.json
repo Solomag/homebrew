@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_screen_capture.png"
   },
+  "description": "Screenshot tool for PSP that saves the screen during gameplay as an image file, aimed at firmware 1.50.",
   "website": "http://nekokabu.s7.xrea.com/"
 }

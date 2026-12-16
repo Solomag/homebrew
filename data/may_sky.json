@@ -25,5 +25,6 @@
     ],
     "icon": "icons/may_sky.png"
   },
+  "description": "Port of the visual novel May Sky for PSP using the ONScripter engine.",
   "website": "http://altogether.insani.org/2008/5.html"
 }

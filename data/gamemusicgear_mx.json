@@ -22,5 +22,6 @@
       "https://archive.org/download/gmgear-mx.-7z/pic_0005.png"
     ],
     "icon": "icons/gamemusicgear_mx.png"
-  }
+  },
+  "description": "Multiformat music player for PSP designed for video game music, based on players like XMMS and Winamp."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/mario-speed-coins.-7z/MARI01627_00000.png"
     ],
     "icon": "icons/mario_coin_speed.png"
-  }
+  },
+  "description": "Mario fan game for PSP where you collect all the coins and reach the exit before time runs out."
 }

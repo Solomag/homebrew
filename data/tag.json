@@ -22,5 +22,6 @@
       "https://archive.org/download/tag.7z/TAGH00316_00000.png"
     ],
     "icon": "icons/tag.png"
-  }
+  },
+  "description": "Two-player game of tag for PSP. The player marked with a plus is it, and a tagged player gets one second to run before they can be tagged back."
 }

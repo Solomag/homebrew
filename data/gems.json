@@ -24,5 +24,6 @@
       "https://archive.org/download/gems.-7z/GEMS00300_00000.jpg"
     ],
     "icon": "icons/gems.png"
-  }
+  },
+  "description": "Clone of a popular Flash gem-matching game for PSP, written in C."
 }

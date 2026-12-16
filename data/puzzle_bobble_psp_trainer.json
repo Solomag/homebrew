@@ -22,5 +22,6 @@
       "https://archive.org/download/puzzle-bobble-psp-trainer/PUZZ02485_00001.png"
     ],
     "icon": "icons/puzzle_bobble_psp_trainer.png"
-  }
+  },
+  "description": "Cheat trainer for the PSP version of Puzzle Bobble. It provides infinite time and unlocks all levels, bonuses and points."
 }

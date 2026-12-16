@@ -22,5 +22,6 @@
       "https://archive.org/download/shoot-the-warriors.-7z/SHOO01925_00001.jpg"
     ],
     "icon": "icons/shoot_the_warriors.png"
-  }
+  },
+  "description": "Shooting game for PSP based on The Warriors, with a French interface. It has several levels and a boss."
 }

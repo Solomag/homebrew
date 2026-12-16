@@ -25,5 +25,6 @@
     ],
     "icon": "icons/gta_jump.png"
   },
+  "description": "Platform game for PSP, an update of Ponies and Kittens. It comes with a Windows level editor.",
   "website": "http://www.adamcon.org/~dmwick/psp/"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fnaf_sister_location_custom_night_psp.png"
   },
+  "description": "Remake of the Five Nights at Freddy's: Sister Location Custom Night for PSP, written in C++. Not all features are implemented.",
   "website": "https://technicaljicama.itch.io/fnaf-sister-location-custom-night-psp"
 }

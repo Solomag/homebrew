@@ -22,5 +22,6 @@
       "https://archive.org/download/neutron_psp_v1.7z/20220127231239.png"
     ],
     "icon": "icons/neutron.png"
-  }
+  },
+  "description": "Lightcycle racing game for PSP in the style of Tron, played on the outside of a 3D cube against the computer. It is a port of the iPhone version."
 }

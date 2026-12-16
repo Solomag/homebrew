@@ -22,5 +22,6 @@
       "https://archive.org/download/pspinvaders.-7z/PSPI01071_00000.jpg"
     ],
     "icon": "icons/psp_invaders.png"
-  }
+  },
+  "description": "Port of SDL Invaders to PSP, a modern take on Space Invaders."
 }

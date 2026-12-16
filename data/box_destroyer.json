@@ -25,5 +25,6 @@
       "https://archive.org/download/box-destroyer.-7z/pic_0007.png"
     ],
     "icon": "icons/box_destroyer.png"
-  }
+  },
+  "description": "Physics puzzle game for PSP cloned from the Flash game Totem Destroyer, with 14 levels."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/swarm_rampage.png"
   },
+  "description": "Strategy game demo for PSP based on the Swarm Rampage PC game, made with the Phoenix Game Engine.",
   "website": "https://web.archive.org/web/20100531175117/http://swarm-rampage-psp.webs.com/downloads.htm"
 }

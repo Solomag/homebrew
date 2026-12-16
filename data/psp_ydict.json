@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-ydict-ver-0.2.7z/PSP%2001165_00000.jpg"
     ],
     "icon": "icons/psp_ydict.png"
-  }
+  },
+  "description": "English-Chinese dictionary for PSP that uses a Stardict database."
 }

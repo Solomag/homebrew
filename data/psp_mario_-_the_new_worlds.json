@@ -22,5 +22,6 @@
       "https://archive.org/download/pspmario-the-new-worldsv-003.7z/snap002.bmp.png"
     ],
     "icon": "icons/psp_mario_-_the_new_worlds.png"
-  }
+  },
+  "description": "Open source clone of the original Super Mario Bros. for PSP, with a level editor."
 }

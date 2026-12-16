@@ -22,5 +22,6 @@
       "https://archive.org/download/world-of-willisau-v-0.4.7z/WORL01733_00001.jpg"
     ],
     "icon": "icons/world_of_willisau.png"
-  }
+  },
+  "description": "Adventure RPG for PSP written in Lua, with a user interface based on World of Warcraft."
 }

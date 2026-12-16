@@ -22,5 +22,6 @@
       "https://archive.org/download/pspchat/PSPC00802_00000.png"
     ],
     "icon": "icons/pspchat.png"
-  }
+  },
+  "description": "Chat room client for PSP users. Needs a Wi-Fi connection; you choose a username, and the relay automatically bans use of certain words."
 }

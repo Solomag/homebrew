@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fishell.png"
   },
+  "description": "Operating system shell simulator for PSP, with a Windows-like desktop. It has multiple desktops and users, a music player, image viewer and UMD launcher and dumper, in French, Spanish, Catalan and English.",
   "website": "https://web.archive.org/web/20141203130737/http://fishell-psp.tk"
 }

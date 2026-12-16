@@ -23,5 +23,6 @@
     ],
     "icon": "icons/milkytracker.png"
   },
+  "description": "Port of the cross-platform tracker for PSP, for composing .MOD and .XM music. It recreates the workflow of FastTracker II, with playback modes for Amiga ProTracker compatibility.",
   "source": "https://github.com/TheMorc/MilkyTrackerPSP"
 }

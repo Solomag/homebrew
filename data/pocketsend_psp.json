@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pocketsend_psp.png"
   },
+  "description": "File transfer app for PSP implementing the LocalSend protocol, so the PSP can receive files from a phone over a shared hotspot or LAN. Transfers use unencrypted HTTP, so LocalSend's encryption setting must be turned off.",
   "source": "https://github.com/caesarium25/PocketSend-PSP"
 }

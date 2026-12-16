@@ -24,5 +24,6 @@
       "https://archive.org/download/setgoolv-30-cfingles.-7z/snap.png"
     ],
     "icon": "icons/setgool.png"
-  }
+  },
+  "description": "2D side-scrolling shooter for PSP with two selectable spaceships, bosses and many enemies."
 }

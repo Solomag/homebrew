@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psparticle_player.png"
   },
+  "description": "MP3 player for PSP with particle-based visual effects. Built with the PGE game engine and requires custom firmware.",
   "website": "http://www.mk2k.net"
 }

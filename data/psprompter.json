@@ -22,5 +22,6 @@
       "https://archive.org/download/psprompter.-7z/PSPR01020_00001.jpg"
     ],
     "icon": "icons/psprompter.png"
-  }
+  },
+  "description": "Teleprompter for PSP that scrolls text files, with adjustable speed, text size, color and background. Holds up to five text files."
 }

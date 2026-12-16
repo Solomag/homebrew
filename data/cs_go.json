@@ -24,5 +24,6 @@
       "https://archive.org/download/csgo.-7z_202101/CSGO00505_00002.png"
     ],
     "icon": "icons/cs_go.png"
-  }
+  },
+  "description": "Counter-Strike 1.6 style mod for PSP built from CSDM, the Counter-Strike deathmatch mode."
 }

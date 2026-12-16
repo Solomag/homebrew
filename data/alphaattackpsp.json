@@ -22,5 +22,6 @@
       "https://archive.org/download/alpha-attack-psp-public-beta-1.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/alphaattackpsp.png"
-  }
+  },
+  "description": "Clone of AlphaAttack for PSP. You press face buttons to destroy falling alpha bombs before they hit the city, with rotating and regular bombs."
 }

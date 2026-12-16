@@ -22,5 +22,6 @@
       "https://archive.org/download/q-psp.-7z/Q-PS00369_00000.jpg"
     ],
     "icon": "icons/q-psp.png"
-  }
+  },
+  "description": "Trivia game for PSP with a Spanish interface, styled after the PSP system menu and its wave background."
 }

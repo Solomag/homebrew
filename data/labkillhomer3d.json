@@ -24,5 +24,6 @@
       "https://archive.org/download/labKillHomer3D.7z/pic_0001.jpg"
     ],
     "icon": "icons/labkillhomer3d.png"
-  }
+  },
+  "description": "3D maze game for PSP, also available on PC, made with the PFST3DEngine."
 }

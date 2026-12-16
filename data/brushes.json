@@ -22,5 +22,6 @@
       "https://archive.org/download/brushesv-1.5.7z/__SC01629_00001.jpg"
     ],
     "icon": "icons/brushes.png"
-  }
+  },
+  "description": "Drawing application for PSP that lets you paint with custom brushes made from your own PNG or JPG images."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-290-test.-7z/GPS_00899_00000.png"
     ],
     "icon": "icons/psp-290_gps_test.png"
-  }
+  },
+  "description": "Test program for the GPS receiver accessory of the PSP-290. It needs the usbacc.prx and usbgps.prx modules extracted from a firmware dump."
 }

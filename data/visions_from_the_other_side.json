@@ -25,5 +25,6 @@
     ],
     "icon": "icons/visions_from_the_other_side.png"
   },
+  "description": "Port of the English-translated visual novel Visions from the Other Side for PSP, running on ONScripter.",
   "website": "https://web.archive.org/web/20060821173619/http://nanakagi.hp.infoseek.co.jp:80/chisato/"
 }

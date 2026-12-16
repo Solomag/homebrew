@@ -22,5 +22,6 @@
       "https://archive.org/download/metroid-escape-mission-v-2.5.7z/METR02418_00003.png"
     ],
     "icon": "icons/metroid_escape_mission.png"
-  }
+  },
+  "description": "Metroid fan game for PSP."
 }

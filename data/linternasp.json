@@ -24,5 +24,6 @@
       "https://archive.org/download/linterna-sp/LINT00992_00000.png"
     ],
     "icon": "icons/linternasp.png"
-  }
+  },
+  "description": "Spanish utility for PSP that works as a flashlight, can help clear dead pixels, and enables USB connection."
 }

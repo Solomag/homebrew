@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-filer-6.6-go.-7z/PSP%2001173_00000.jpg"
     ],
     "icon": "icons/psp_filer_6.6_go.png"
-  }
+  },
+  "description": "Modified PSP Filer 6.6 for the PSP Go. Can browse both ms0:/ and ef0:/ when installed on the Memory Stick, but only ef0:/ when installed on internal storage."
 }

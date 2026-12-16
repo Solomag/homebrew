@@ -23,5 +23,6 @@
     ],
     "icon": "icons/extended_power_save_settings.png"
   },
+  "description": "Power-saving settings tool for PSP. It extends the standard power options so they can be configured quickly, and detects the PSP model, including automatic backlight adjustment on the PSP-3000.",
   "website": "https://web.archive.org/web/20090620063341/http://psp.me.land.to:80/ext.html"
 }

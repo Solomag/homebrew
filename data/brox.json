@@ -22,5 +22,6 @@
       "https://archive.org/download/brox.-7z/BROX00315_00000.jpg"
     ],
     "icon": "icons/brox.png"
-  }
+  },
+  "description": "Dots and Boxes game for PSP, written with PGE Lua."
 }

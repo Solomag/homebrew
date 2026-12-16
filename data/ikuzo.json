@@ -24,5 +24,6 @@
       "https://archive.org/download/ikuzo.-7z/IKUZ00402_00000.jpg"
     ],
     "icon": "icons/ikuzo.png"
-  }
+  },
+  "description": "Simple vertical shooter for PSP."
 }

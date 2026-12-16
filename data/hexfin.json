@@ -22,5 +22,6 @@
       "https://archive.org/download/hexfin-0.2.0/HEXF00880_00000.png"
     ],
     "icon": "icons/hexfin.png"
-  }
+  },
+  "description": "Native Jellyfin client for PSP that streams media from your Jellyfin server and decodes it with the Media Engine. It signs in with Quick Connect and needs a PSP running 6.61 with ARK, plus a saved Wi-Fi connection."
 }

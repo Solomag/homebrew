@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_boxing_south_park.png"
   },
+  "description": "South Park fan game for PSP, written in Lua.",
   "website": "http://mileskabal.com/psp/"
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/vortexbattlearenar1.7z/pic_0002.png"
     ],
     "icon": "icons/vortex_battle_arena.png"
-  }
+  },
+  "description": "Small two-player game for PSP, made in four days for a Lua coding competition."
 }

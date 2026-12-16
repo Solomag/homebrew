@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-mainframe.-7z/LUAP01126_00001.png"
     ],
     "icon": "icons/lua_mainframe.png"
-  }
+  },
+  "description": "Lua file browser for PSP meant as a replacement for Lowser, with an image viewer, favorites and a shared library system."
 }

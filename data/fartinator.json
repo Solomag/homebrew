@@ -22,5 +22,6 @@
       "https://archive.org/download/farti-nator-v-1.0.7z/FART01279_00000.jpg"
     ],
     "icon": "icons/fartinator.png"
-  }
+  },
+  "description": "Prank application for PSP that plays fart sounds. It has a Spanish interface."
 }

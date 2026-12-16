@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_catarom_fx.png"
   },
+  "description": "Viewer for the Comiket catalog on PSP, based on data from Comiket 80. The interface is in Japanese and it runs on custom firmware.",
   "website": "https://web.archive.org/web/20120121100125/http://akiba.geocities.jp/pspfx/"
 }

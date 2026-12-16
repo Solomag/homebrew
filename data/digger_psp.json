@@ -24,5 +24,6 @@
       "https://archive.org/download/6785-digger-psp-neoflash-edition.-7z/678502728_00000.jpg"
     ],
     "icon": "icons/digger_psp.png"
-  }
+  },
+  "description": "Port of Digger Remastered for PSP, a remake of the 1983 PC arcade game Digger. You eat emeralds and gold while avoiding enemies, and music and sound effects are missing."
 }

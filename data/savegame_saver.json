@@ -23,5 +23,6 @@
     ],
     "icon": "icons/savegame_saver.png"
   },
+  "description": "Backup tool for PSP that saves and restores your SAVEDATA folder. It was made with Lua Player Plus.",
   "website": "https://web.archive.org/web/20121231010622/http://taketheball.altervista.org/"
 }

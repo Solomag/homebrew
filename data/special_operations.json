@@ -22,5 +22,6 @@
       "https://archive.org/download/spec-ops-for-fw-150.7z/pic_0001.png"
     ],
     "icon": "icons/special_operations.png"
-  }
+  },
+  "description": "2D Splinter Cell style platformer for PSP, with a level editor."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/sdlBasic.7z/SDLB00805_00000.jpg"
     ],
     "icon": "icons/sdlbasic.png"
-  }
+  },
+  "description": "Port of the BASIC interpreter sdlBasic to PSP. It is a small multiplatform interpreter based on wxBasic."
 }

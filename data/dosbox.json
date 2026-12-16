@@ -23,6 +23,7 @@
     ],
     "icon": "icons/dosbox.png"
   },
+  "description": "Port of the DOSBox DOS emulator for PSP, recompiled from the 2008 source.",
   "source": "https://github.com/PSP-Archive/dosbox_psp",
   "license": "GPL-2.0"
 }

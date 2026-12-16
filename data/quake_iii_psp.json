@@ -23,6 +23,7 @@
     ],
     "icon": "icons/quake_iii_psp.png"
   },
+  "description": "Modified build of a PSP port of Quake III. It adds cheat key bindings and a set of small maps that run at playable frame rates with bots.",
   "source": "https://github.com/Crow-bar/PSPQuake3",
   "license": "GPL-2.0"
 }

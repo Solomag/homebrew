@@ -24,5 +24,6 @@
       "https://archive.org/download/vsiuo-v2bunch-of-flowers.7z/VSIU02423_00000.png"
     ],
     "icon": "icons/bunch_of_flowers.png"
-  }
+  },
+  "description": "Game for PSP with seven playable levels in this first release."
 }

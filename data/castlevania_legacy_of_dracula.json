@@ -24,5 +24,6 @@
       "https://archive.org/download/cv-lod.-7z/CV_L00471_00000.jpg"
     ],
     "icon": "icons/castlevania_legacy_of_dracula.png"
-  }
+  },
+  "description": "Action platform game for PSP made with the OpenBOR engine."
 }

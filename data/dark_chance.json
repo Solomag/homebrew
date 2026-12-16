@@ -23,5 +23,6 @@
     ],
     "icon": "icons/dark_chance.png"
   },
+  "description": "Lottery number generator for PSP, rewritten in C from an earlier Lua version.",
   "website": "https://web.archive.org/web/20100303094126/http://hakuryu188-dev.blogspot.com:80/2010/01/release-dark-chance-v1-la-richesse.html"
 }

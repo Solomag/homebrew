@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-for-you/LUA%2001030_00000.png"
     ],
     "icon": "icons/lua_for_you.png"
-  }
+  },
+  "description": "Spanish educational application for PSP for learning to program in Lua."
 }

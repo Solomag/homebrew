@@ -24,5 +24,6 @@
       "https://archive.org/download/chic-00704-00000/CHIC00704_00000.png"
     ],
     "icon": "icons/chickey_chick.png"
-  }
+  },
+  "description": "Platformer for PSP inspired by The New Zealand Story. You guide a chick through levels and clear enemies by throwing eggs, and a level editor is included."
 }

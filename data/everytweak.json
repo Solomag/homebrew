@@ -22,5 +22,6 @@
       "https://archive.org/download/fixer_202108/FIXE00542_00000.png"
     ],
     "icon": "icons/everytweak.png"
-  }
+  },
+  "description": "Antivirus for PSP, with a Spanish interface. It removes common viruses that infect USB devices, including older PSP ones like Format.A, creates the main PSP folders, and can update its database online."
 }

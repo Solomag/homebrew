@@ -22,5 +22,6 @@
       "https://archive.org/download/2048_20260930/204800206_00000.png"
     ],
     "icon": "icons/2048_for_psp.png"
-  }
+  },
+  "description": "Port of the sliding-tile puzzle 2048 for PSP. You merge matching numbered tiles to build larger numbers."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/drag-mini-mod.-7z/DRAG01001_00000.jpg"
     ],
     "icon": "icons/drag_mini_mod.png"
-  }
+  },
+  "description": "Modified version of the drag racing game Drag Mini for PSP, with many graphical changes and some bug fixes."
 }

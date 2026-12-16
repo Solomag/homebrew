@@ -22,5 +22,6 @@
       "https://archive.org/download/the-paparazzi.-7z/THE_01330_00000.jpg"
     ],
     "icon": "icons/the_paparazzi.png"
-  }
+  },
+  "description": "Photography game for PSP where you play a paparazzo photographing passing stars, who are ghosts, before the camera battery runs out. It has five levels."
 }

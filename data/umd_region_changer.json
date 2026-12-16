@@ -23,5 +23,6 @@
     ],
     "icon": "icons/umd_region_changer.png"
   },
+  "description": "Region-change utility for PSP that lets a UMD from another region be played. Run it with the UMD door open, then close the door once the XMB has loaded. It does not support Game Categories Lite.",
   "source": "https://github.com/PSP-Archive/UMD_Region_Changer"
 }

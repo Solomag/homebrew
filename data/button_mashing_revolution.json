@@ -24,5 +24,6 @@
       "https://archive.org/download/lua_BMR.7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/button_mashing_revolution.png"
-  }
+  },
+  "description": "Dance Dance Revolution clone for PSP with six songs, four difficulty levels and three modes."
 }

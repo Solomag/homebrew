@@ -25,5 +25,6 @@
     ],
     "icon": "icons/time_cube.png"
   },
+  "description": "Match-4 puzzle game for PSP with 3D cubes, with single-player and multiplayer modes. The multiplayer mode is inspired by Bust-a-Move.",
   "website": "https://code.google.com/archive/p/time-cube-the-puzzle-game"
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/psp_idps_dumper.png"
   },
+  "description": "Tool for PSP and PS Vita that finds and dumps the console's IDPS, its unique identifier, which also carries information about the model.",
   "source": "https://github.com/Yoti/psp_idpsdump",
   "license": "GPL-3.0"
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/a_happy_valentine.png"
   },
+  "description": "Visual novel for PSP, a short side story to 40 Days and 40 Nights of Rain. It runs on ONScripter, and playing the main story first is recommended.",
   "website": "http://zigzag-game.sakura.ne.jp/ame/extra/v.html"
 }

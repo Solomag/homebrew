@@ -24,5 +24,6 @@
       "https://archive.org/download/ttr.-7z/TTR.png"
     ],
     "icon": "icons/ttr_table_top_rally.png"
-  }
+  },
+  "description": "Side-scrolling car dodging game for PSP."
 }

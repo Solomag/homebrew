@@ -24,5 +24,6 @@
       "https://archive.org/download/mario-fusion-nm.-7z/MARI01189_00000.png"
     ],
     "icon": "icons/mario_fusion.png"
-  }
+  },
+  "description": "Mario tribute platformer for PSP with breakable blocks, animated tiles, mushrooms, coins, goombas, flowers and shells. Written in C, it also runs on Windows, Mac OS X and Linux."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspxti.png"
   },
+  "description": "TI-92 calculator emulator for PSP. Port of XTiger.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/categories/4-TI-92"
 }

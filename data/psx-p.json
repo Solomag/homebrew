@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psx-p.png"
   },
+  "description": "PlayStation emulator for PSP, based on the PCSX core. You need to supply a PSX BIOS file and your own game backups.",
   "website": "https://web.archive.org/web/20070107025135/http://yoshihiro.sceners.org:80/"
 }

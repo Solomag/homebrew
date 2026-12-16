@@ -24,5 +24,6 @@
       "https://archive.org/download/delta-force.-7z/DELT01017_00002.jpg"
     ],
     "icon": "icons/delta_force.png"
-  }
+  },
+  "description": "Top-down zombie shooter for PSP."
 }

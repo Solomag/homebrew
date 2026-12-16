@@ -22,5 +22,6 @@
       "https://archive.org/download/yama-irc.-7z/20210721201620.png"
     ],
     "icon": "icons/yamairc.png"
-  }
+  },
+  "description": "IRC client for PSP and Zune HD. It supports private messages, actions, joining and leaving channels, multiple channels, selectable user lists and an on-screen keyboard."
 }

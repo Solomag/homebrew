@@ -22,5 +22,6 @@
       "https://archive.org/download/file-sort-v-15-incl-source.-7z/pic_0001.jpg"
     ],
     "icon": "icons/filesort.png"
-  }
+  },
+  "description": "File organizing tool for PSP. It can dump the flash and sort files by name or type."
 }

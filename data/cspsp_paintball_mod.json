@@ -22,5 +22,6 @@
       "https://archive.org/download/cspsp-paint-ball-mo-d.-7z/CSPS01600_00000.jpg"
     ],
     "icon": "icons/cspsp_paintball_mod.png"
-  }
+  },
+  "description": "Paintball mod of the 2D Counter-Strike clone CSPSP, for PSP. Includes 26 maps."
 }

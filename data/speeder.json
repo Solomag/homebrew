@@ -22,5 +22,6 @@
       "https://archive.org/download/speederbhKh.7z/SPEE00712_00000.jpg"
     ],
     "icon": "icons/speeder.png"
-  }
+  },
+  "description": "Simple space game for PSP where you fly and dodge asteroids. Keeps a high score for each difficulty level."
 }

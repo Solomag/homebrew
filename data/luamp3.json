@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-mp-3.7z/LUAM00498_00000.jpg"
     ],
     "icon": "icons/luamp3.png"
-  }
+  },
+  "description": "French-language MP3 player for PSP, written in Lua."
 }

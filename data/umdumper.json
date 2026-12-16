@@ -23,5 +23,6 @@
     ],
     "icon": "icons/umdumper.png"
   },
+  "description": "UMD backup tool for PSP that copies your own game discs to a Memory Stick Pro Duo. It supports compressed CSO output and can play MP3 music while ripping.",
   "website": "https://web.archive.org/web/20080530103723/http://phonicuk.com:80/Default.aspx"
 }

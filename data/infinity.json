@@ -23,6 +23,7 @@
     ],
     "icon": "icons/infinity.png"
   },
+  "description": "Tool for PSP that enables persistent custom firmware on firmware 6.60 and 6.61 for every model.",
   "website": "https://infinity.lolhax.org/",
   "source": "https://github.com/DaveeFTW/Infinity",
   "license": "MIT"

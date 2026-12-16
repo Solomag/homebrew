@@ -25,5 +25,6 @@
     ],
     "icon": "icons/the_world_to_reverse_-_hallucinate.png"
   },
+  "description": "Visual novel port for PSP, built on ONScripter, covering the hallucinate part of The world to reverse series. It is rated 15+.",
   "website": "https://apothes.is/hosted/at2006/theworldtoreverse.html"
 }

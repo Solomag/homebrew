@@ -22,5 +22,6 @@
       "https://archive.org/download/fbi-archive-joke-app.-7z/pic_0001.jpg"
     ],
     "icon": "icons/fbi_archive.png"
-  }
+  },
+  "description": "Joke application for PSP written in Lua. It pretends to be something it is not and does nothing harmful."
 }

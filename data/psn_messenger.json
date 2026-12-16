@@ -22,5 +22,6 @@
       "https://archive.org/download/msn.7z/pic_0000.png"
     ],
     "icon": "icons/psn_messenger.png"
-  }
+  },
+  "description": "Messenger for PSP, in French, that works over ad-hoc WiFi within about 30 meters. Both PSPs need the program installed."
 }

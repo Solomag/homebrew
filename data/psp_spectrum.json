@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_spectrum.png"
   },
+  "description": "Audio analyzer for PSP written in Lua, based on a WAV hex opener. Reads 16-bit WAV files.",
   "website": "https://www2.spsc.tugraz.at/people/marian/8_fosk/index.html"
 }

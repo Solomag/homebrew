@@ -24,5 +24,6 @@
       "https://archive.org/download/pspadhoc-messenger.-7z/20210718192422.png"
     ],
     "icon": "icons/psp_adhoc_messenger.png"
-  }
+  },
+  "description": "Ad hoc chat program for PSP. Keeps a timestamped list of conversations, plays a sound on new messages and shows when someone connects or disconnects."
 }

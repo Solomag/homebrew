@@ -22,5 +22,6 @@
       "https://archive.org/download/kdumper_20050607/KDUM01259_00000.png"
     ],
     "icon": "icons/kernel_memory_dumper.png"
-  }
+  },
+  "description": "Kernel memory dumping tool for PSP, with source. It enters kernel mode and writes memory and boot ROM regions to files."
 }

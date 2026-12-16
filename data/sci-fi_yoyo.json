@@ -22,5 +22,6 @@
       "https://archive.org/download/scifiyoyo-henc.-7z/20220107073353.png"
     ],
     "icon": "icons/sci-fi_yoyo.png"
-  }
+  },
+  "description": "Clone of a mini-game from New Super Mario Bros. for PSP, with some changes."
 }

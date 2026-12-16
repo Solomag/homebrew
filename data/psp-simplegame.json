@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psp-simplegame.png"
   },
+  "description": "Simple game for PSP written in Python with Stackless Python and PSP2D, built on a small game engine of the author's own.",
   "source": "https://github.com/jchome/PSP-SimpleGame"
 }

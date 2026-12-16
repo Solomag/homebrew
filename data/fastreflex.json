@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fastreflex.png"
   },
+  "description": "Small reflex game for PSP in which you jump and hit targets before time runs out. It has a French interface.",
   "website": "https://web.archive.org/web/20100429025506/http://www.fullpsp.sitew.com:80/"
 }

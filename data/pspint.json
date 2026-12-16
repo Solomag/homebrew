@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspint.png"
   },
+  "description": "Intellivision emulator for PSP. Port of jzIntv.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/219-PSPInt-Intellivision-Emulator-for-PSP-v1.1.0-SLIM.html"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/run-stick.-7z/RUNS00819_00000.jpg"
     ],
     "icon": "icons/run!_stick!_run!.png"
-  }
+  },
+  "description": "2D platform shooter for PSP, written in Lua, with a Russian interface."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/stitch'd.png"
   },
+  "description": "Old-fashioned 2D platformer for PSP, written in C++.",
   "website": "https://code.google.com/archive/p/stitchd/"
 }

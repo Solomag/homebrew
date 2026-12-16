@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspectrum.png"
   },
+  "description": "ZX Spectrum emulator for PSP. Later versions are based on the Fuse emulator.",
   "website": "https://web.archive.org/web/20060615095144/http://personal.telefonica.terra.es:80/web/exkq/pspectrum/homeeng.html"
 }

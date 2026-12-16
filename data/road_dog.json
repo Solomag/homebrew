@@ -22,5 +22,6 @@
       "https://archive.org/download/road-dog-v-2c.-7z/snap001.bmp.png"
     ],
     "icon": "icons/road_dog.png"
-  }
+  },
+  "description": "Wi-Fi hotspot finder for PSP meant for use while driving. It gives sound and speech cues so you can keep the PSP in your pocket."
 }

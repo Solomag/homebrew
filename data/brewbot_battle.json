@@ -22,5 +22,6 @@
       "https://archive.org/download/brew-bot-battle.-7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/brewbot_battle.png"
-  }
+  },
+  "description": "Puzzle shooter for PSP, written in Lua. In the story, robots built by Sony attack homebrew as it loads, and you fight back with a friendly character's help."
 }

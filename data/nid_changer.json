@@ -22,5 +22,6 @@
       "https://archive.org/download/nid-00755-00000/NID%2000755_00000.jpg"
     ],
     "icon": "icons/nid_changer.png"
-  }
+  },
+  "description": "Developer tool for PSP that changes the NIDs in a PRX or ELF file between the old (3.52 and earlier) and new (3.71) schemes. It does not check that the changed code still works."
 }

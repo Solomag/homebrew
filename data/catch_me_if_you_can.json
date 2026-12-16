@@ -24,5 +24,6 @@
       "https://archive.org/download/catch_me_if_you_can.7z/CATC01967_00000.png"
     ],
     "icon": "icons/catch_me_if_you_can.png"
-  }
+  },
+  "description": "Chase game for PSP for up to three players, written in Lua, with German text."
 }

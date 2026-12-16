@@ -22,5 +22,6 @@
       "https://archive.org/download/hnd_psp3xx.7z/HND_01039_00000.jpg"
     ],
     "icon": "icons/hokuto_no_doom.png"
-  }
+  },
+  "description": "Doom total conversion for PSP based on the Hokuto no Ken (Fist of the North Star) anime, with nine remapped levels. It runs on Chilly Willy's Doom PSP port."
 }

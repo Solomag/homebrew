@@ -23,5 +23,6 @@
     ],
     "icon": "icons/jump_'n_bump.png"
   },
+  "description": "Port of Jump 'n Bump for PSP, the freeware multiplayer platform game from 1998, made from the Unix/SDL version. Two players can play a match on one PSP.",
   "website": "https://web.archive.org/web/20080416101704/http://www.mk2k.net:80/serendipity/index.php?/archives/7-Jump-n-Bump-PSP-1.51b-Backlog.html"
 }

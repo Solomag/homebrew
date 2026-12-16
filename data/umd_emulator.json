@@ -22,5 +22,6 @@
       "https://archive.org/download/umd-01103-00000/UMDE00847_00001.jpg"
     ],
     "icon": "icons/umd_emulator.png"
-  }
+  },
+  "description": "UMD emulator and ISO loader for PSP, built on Fastloader. It runs backed-up game, video and audio ISOs from the XMB, and works only on firmware 1.50."
 }

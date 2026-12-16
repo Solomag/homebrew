@@ -23,5 +23,6 @@
     ],
     "icon": "icons/cmfilemanager_psp.png"
   },
+  "description": "File manager for PSP with an interface modelled on the LineageOS/CM file manager, built with the PSPSDK and a modified glib2d. It aims to be stable and modern, and its move function works properly.",
   "source": "https://github.com/joel16/CMFileManager-PSP"
 }

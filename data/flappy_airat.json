@@ -22,5 +22,6 @@
       "https://archive.org/download/flappy-airat-rus-v-2.0.7z/FLAP01693_00003.jpg"
     ],
     "icon": "icons/flappy_airat.png"
-  }
+  },
+  "description": "Modified version of Flappy Bird PSP."
 }

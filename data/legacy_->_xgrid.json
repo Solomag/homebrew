@@ -24,5 +24,6 @@
       "https://archive.org/download/legacy-xgridv-1-cf.-7z/LEGA01152_00001.jpg"
     ],
     "icon": "icons/legacy_->_xgrid.png"
-  }
+  },
+  "description": "Pac-Man-like game for PSP with several levels and difficulty that rises as you play."
 }

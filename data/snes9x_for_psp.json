@@ -22,5 +22,6 @@
       "https://archive.org/download/snes-9-x.-7z/20210609163224.png"
     ],
     "icon": "icons/snes9x_for_psp.png"
-  }
+  },
+  "description": "Early Super Nintendo emulator for PSP based on Snes9x. You place ROM files in a folder of your choice. The Japanese readme says it only runs on firmware 1.00, though a way to run it on 1.5 had been found."
 }

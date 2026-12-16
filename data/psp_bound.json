@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-bound-v-1a.-7z/BOUN00504_00000.jpg"
     ],
     "icon": "icons/psp_bound.png"
-  }
+  },
+  "description": "Obstacle course game for PSP, inspired by Starcraft Bound maps. Source code is included so the community can build custom maps."
 }

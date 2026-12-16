@@ -22,5 +22,6 @@
       "https://archive.org/download/3-dn-raya.-7z/3DNR00626_00001.png"
     ],
     "icon": "icons/3dnraya.png"
-  }
+  },
+  "description": "Three-in-a-row (Tic Tac Toe) game for PSP, played on a 3D board that you can rotate to change the viewing angle. Made with LuaDEV."
 }

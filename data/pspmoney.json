@@ -22,5 +22,6 @@
       "https://archive.org/download/pspmoney.-7z/PSPM00763_00001.jpg"
     ],
     "icon": "icons/pspmoney.png"
-  }
+  },
+  "description": "Currency converter for PSP, written in Lua, with English and German interfaces. Can download current exchange rates from the European Central Bank."
 }

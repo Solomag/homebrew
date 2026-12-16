@@ -23,5 +23,6 @@
     ],
     "icon": "icons/rogue_clone_ii.png"
   },
+  "description": "Port of Rogue Clone II for Win32 to PSP. It is a roguelike with Japanese and English versions.",
   "website": "http://mirakichi.karou.jp/software/Rogue.html"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pspfcodes-v.-2.7z/pic_0003.png"
     ],
     "icon": "icons/pspfcodes.png"
-  }
+  },
+  "description": "Reference app for PSP, in German, that lists PSP error codes and explains what they mean."
 }

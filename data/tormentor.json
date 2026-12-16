@@ -22,5 +22,6 @@
       "https://archive.org/download/tormentor.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/tormentor.png"
-  }
+  },
+  "description": "Novelty Lua program for PSP in which you torment a stick figure with the buttons. You can switch between characters."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/zelda_return_of_the_hylian.png"
   },
+  "description": "PSP port of the French fan-made Zelda game Return of the Hylian. It requires custom firmware and includes help screens and OGG music.",
   "website": "https://sourceforge.net/projects/zelda-roth-psp/"
 }

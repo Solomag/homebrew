@@ -24,5 +24,6 @@
       "https://archive.org/download/doki-doki-alpha-1.0/DOKI01507_00000.png"
     ],
     "icon": "icons/doki_doki_literature_club.png"
-  }
+  },
+  "description": "PSP port of the visual novel Doki Doki Literature Club. It is early in development and has only 26 dialogues."
 }

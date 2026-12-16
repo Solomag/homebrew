@@ -22,5 +22,6 @@
       "https://archive.org/download/maxime-calculator.-7z/MAXI01643_00000.jpg"
     ],
     "icon": "icons/maxime_calculator.png"
-  }
+  },
+  "description": "Calculator for PSP with an animated menu and a built-in music player."
 }

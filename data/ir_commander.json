@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ir_commander.png"
   },
+  "description": "Universal infrared remote control for PSP. It sends standard Pronto Hex codes to control TVs and other home appliances.",
   "website": "https://web.archive.org/web/20060203035809/http://www.ahman.co.nr:80/"
 }

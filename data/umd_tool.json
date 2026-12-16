@@ -23,5 +23,6 @@
     ],
     "icon": "icons/umd_tool.png"
   },
+  "description": "UMD tool for PSP that dumps discs and launches them with various settings.",
   "website": "https://web.archive.org/web/20060710082549/http://hem.bredband.net/kalsod/"
 }

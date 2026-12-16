@@ -22,5 +22,6 @@
       "https://archive.org/download/lethal-shot-1.0.7z/pic_0003.png"
     ],
     "icon": "icons/lethal_shot.png"
-  }
+  },
+  "description": "Top-down shooter for PSP in which you must defeat your opponent before they defeat you. Available in Spanish and English."
 }

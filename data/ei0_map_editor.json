@@ -24,5 +24,6 @@
       "https://archive.org/download/mapeditor.-7z/MAPH00222_00000.jpg"
     ],
     "icon": "icons/ei0_map_editor.png"
-  }
+  },
+  "description": "Map editor for PSP, made for the game Earth Invaders 0. It can also be used to make your own maps and games."
 }

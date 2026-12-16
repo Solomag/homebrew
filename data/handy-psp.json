@@ -23,5 +23,6 @@
     ],
     "icon": "icons/handy-psp.png"
   },
+  "description": "Atari Lynx emulator for PSP, based on Handy for Windows. It runs at CPU 333MHz and bus 111MHz.",
   "website": "https://web.archive.org/web/20050826141050/http://d.hatena.ne.jp:80/EXCEED/"
 }

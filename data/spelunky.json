@@ -23,6 +23,7 @@
     ],
     "icon": "icons/spelunky.png"
   },
+  "description": "Remake of Spelunky Classic, the 2008 freeware PC platformer by Derek Yu, for PSP. Built in C++ with OpenGL ES and SDL.",
   "source": "https://github.com/dbeef/spelunky-psp",
   "license": "GPL-3.0"
 }

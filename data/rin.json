@@ -23,5 +23,6 @@
     ],
     "icon": "icons/rin.png"
   },
+  "description": "Game Boy and Game Boy Color emulator for PSP, based on the Windows emulator TGB Dual.",
   "website": "http://mirakichi.karou.jp/software/RIN.html"
 }

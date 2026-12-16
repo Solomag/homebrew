@@ -23,5 +23,6 @@
     ],
     "icon": "icons/bob_in_the_ice_age.png"
   },
+  "description": "2D platformer for PSP built from material taken from SuperTux. It was one of its author's first games, ported from PC.",
   "website": "https://web.archive.org/web/20080502220913/http://www.bobpsp.co.nr:80/"
 }

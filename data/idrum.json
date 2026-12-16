@@ -24,5 +24,6 @@
       "https://archive.org/download/i-drum-v-2.0.7z/IDRU00807_00000.png"
     ],
     "icon": "icons/idrum.png"
-  }
+  },
+  "description": "Drum simulator for PSP with hihat, crash, splash, ride, toms, snare and bass drum."
 }

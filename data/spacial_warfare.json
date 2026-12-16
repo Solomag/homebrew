@@ -24,5 +24,6 @@
       "https://archive.org/download/special-warfare.-7z/SPEC01449_00000.jpg"
     ],
     "icon": "icons/spacial_warfare.png"
-  }
+  },
+  "description": "3D arcade shooter for PSP, inspired by Galaga."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/cubez.png"
   },
+  "description": "Simple 3D action game for PSP where you clear falling cubes.",
   "website": "https://web.archive.org/web/20060616142052/http://www.geocities.jp/gozy_2005/psp/index.html"
 }

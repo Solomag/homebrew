@@ -22,5 +22,6 @@
       "https://archive.org/download/bublle-evolution.-7z/BUBL01659_00002.png"
     ],
     "icon": "icons/bubble_evolution.png"
-  }
+  },
+  "description": "Small Lua game for PSP, with French text."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ragdoll_cannon.png"
   },
+  "description": "Clone of the Flash game Ragdoll Cannon for PSP.",
   "website": "http://walar.free.fr"
 }

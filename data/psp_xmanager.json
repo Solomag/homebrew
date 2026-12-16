@@ -22,5 +22,6 @@
       "https://archive.org/download/pspxmanagervbeta.7z/20210704133524.png"
     ],
     "icon": "icons/psp_xmanager.png"
-  }
+  },
+  "description": "File manager for PSP built with LuaDEV and a text interface. Includes a music player, an image viewer and Memory Stick file management."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/gol-02013-00000/GOL_00758_00000.png"
     ],
     "icon": "icons/the_game_of_life_-_the_sound_of_life.png"
-  }
+  },
+  "description": "Conway's Game of Life for PSP. It offers empty, random and glider gun starting patterns, a generation counter, pausing, cell editing and screenshots."
 }

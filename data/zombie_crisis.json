@@ -23,5 +23,6 @@
     ],
     "icon": "icons/zombie_crisis.png"
   },
+  "description": "Standalone Duke Nukem 3D mod for PSP, ported from JonoF's Jfduke3d.",
   "website": "https://web.archive.org/web/20080626125516/http://www.moddb.com:80/games/zombie-crisis"
 }

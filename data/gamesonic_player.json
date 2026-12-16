@@ -22,5 +22,6 @@
       "https://archive.org/download/848-game-sonic-playe.-7z/20221009223913.png"
     ],
     "icon": "icons/gamesonic_player.png"
-  }
+  },
+  "description": "Media player for PSP and PS Vita running 6.60 TN-V custom firmware. It plays video formats such as AVI, MPEG and WMV and audio formats such as MP3, WMA and AC3."
 }

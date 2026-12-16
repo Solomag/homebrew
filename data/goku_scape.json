@@ -22,5 +22,6 @@
       "https://archive.org/download/goku-scape.-7z/GOKU00994_00001.png"
     ],
     "icon": "icons/goku_scape.png"
-  }
+  },
+  "description": "Dragon Ball Z fan game for PSP, written in Lua, that tests your reflexes. The interface is in Spanish."
 }

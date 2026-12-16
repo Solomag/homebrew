@@ -24,5 +24,6 @@
       "https://archive.org/download/spider.-7z/SPID00615_00000.jpg"
     ],
     "icon": "icons/spider_solitaire.png"
-  }
+  },
+  "description": "Spider Solitaire for PSP, written in Python on the Stackless Python port. Updated to support custom firmware 3.xx and above, with separate installs for older firmware."
 }

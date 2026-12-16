@@ -22,5 +22,6 @@
       "https://archive.org/download/snap004/snap004.bmp.png"
     ],
     "icon": "icons/chuckie_egg.png"
-  }
+  },
+  "description": "SDL port of the platform game Chuckie Egg for PSP, based on a BBC Micro version. Only the one-player mode is implemented, and it needs custom firmware 5.xx."
 }

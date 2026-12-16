@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspvice.png"
   },
+  "description": "Commodore 64 emulator for PSP. Port of VICE, based on PS2VICE.",
   "website": "https://web.archive.org/web/20080105015629/http://perso.numericable.fr:80/~ckckck/C64_PSPVice.html"
 }

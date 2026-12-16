@@ -25,5 +25,6 @@
     ],
     "icon": "icons/mudkip_adventures.png"
   },
+  "description": "Action game for PSP built around the Pokemon character Mudkip. You keep wild Pokemon away from your collected food using attacks and by blocking their path. It was made in 72 hours as a test for the openTri engine.",
   "source": "https://github.com/albe/mudkip-adventures"
 }

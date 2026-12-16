@@ -25,5 +25,6 @@
     ],
     "icon": "icons/hide_your_folders.png"
   },
+  "description": "Utility for PSP that hides and unhides your important folders, and can create new ones. It works on all PSP models and firmwares.",
   "website": "https://punker69.blogspot.com/2011/05/hide-your-folders-v02.html"
 }

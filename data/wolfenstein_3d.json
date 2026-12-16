@@ -22,5 +22,6 @@
       "https://archive.org/download/wolf-3-d-v-6.0.7z/WOLF00856_00000.png"
     ],
     "icon": "icons/wolfenstein_3d.png"
-  }
+  },
+  "description": "Wolfenstein 3D port for PSP, based on HardHat's port with source included. You must supply the data files from the original game, either the shareware or full versions, including Spear of Destiny."
 }

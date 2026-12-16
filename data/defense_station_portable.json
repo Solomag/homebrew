@@ -25,5 +25,6 @@
     ],
     "icon": "icons/defense_station_portable.png"
   },
+  "description": "Customizable tower defense game for PSP. Desktop versions are available for building new levels, with examples and a tutorial.",
   "website": "https://ironshod.co.nz/2009/05/30/defense-station-portable-v2-released/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/shooting-watch.-7z/SHOO01378_00000.jpg"
     ],
     "icon": "icons/shooting_watch.png"
-  }
+  },
+  "description": "Lua game for PSP based on a Hudson handheld game. The goal is to press a single button as fast as you can."
 }

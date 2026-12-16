@@ -22,5 +22,6 @@
       "https://archive.org/download/formido.7z/FORM00752_00000.jpg"
     ],
     "icon": "icons/formido.png"
-  }
+  },
+  "description": "Shooting game for PSP in which you fight off enemy bugs for as long as possible. It is based on SDL Formido."
 }

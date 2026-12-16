@@ -23,5 +23,6 @@
     ],
     "icon": "icons/jpeg_viewer_for_psp.png"
   },
+  "description": "JPEG image viewer for PSP, meant to be faster than the built-in viewer. It has a simple file manager for the Memory Stick and MP3 playback.",
   "website": "https://jview.nomaki.jp/"
 }

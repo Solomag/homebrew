@@ -22,5 +22,6 @@
       "https://archive.org/download/dj-pana-v-0.5.7z/DJ%20P00887_00000.jpg"
     ],
     "icon": "icons/dj_pana.png"
-  }
+  },
+  "description": "Music player for PSP with several sound effect options and visualizers."
 }

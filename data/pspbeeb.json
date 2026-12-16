@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspbeeb.png"
   },
+  "description": "BBC Micro emulator for PSP. Port of BeebEm.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/264-PSPBEEB-BBC-Micro-Emulator-for-PSP-v1.1.0-SLIM-+-IR.html"
 }

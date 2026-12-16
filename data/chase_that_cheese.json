@@ -22,5 +22,6 @@
       "https://archive.org/download/chase-that-cheese.-7z/pic_0000.png"
     ],
     "icon": "icons/chase_that_cheese.png"
-  }
+  },
+  "description": "Simple game for PSP written in Lua, based on a Flash game."
 }

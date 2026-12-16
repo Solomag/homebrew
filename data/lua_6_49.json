@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-6-49.7z/LPM300948_00001.jpg"
     ],
     "icon": "icons/lua_6_49.png"
-  }
+  },
+  "description": "Lottery game for PSP based on the Canadian LOTTO 6/49."
 }

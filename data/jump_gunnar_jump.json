@@ -25,5 +25,6 @@
     ],
     "icon": "icons/jump_gunnar_jump.png"
   },
+  "description": "Platformer for PSP with 30 levels. You play Gunnar, a sheep with a gun, who must collect at least half the fruit in each level to escape a shepherd's gauntlet. It can be modded.",
   "website": "http://www.adamcon.org/~dmwick/psp/"
 }

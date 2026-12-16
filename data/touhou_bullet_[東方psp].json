@@ -22,5 +22,6 @@
       "https://archive.org/download/touhou-bullet/TOUH01035_00000.png"
     ],
     "icon": "icons/touhou_bullet_[\u6771\u65b9psp].png"
-  }
+  },
+  "description": "Touhou bullet hell shooter for PSP. It requires custom firmware or firmware 1.50."
 }

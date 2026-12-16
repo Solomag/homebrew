@@ -25,5 +25,6 @@
     ],
     "icon": "icons/you_are_broke!.png"
   },
+  "description": "Adventure game demo for PSP made with the Integrity Engine during a game jam. The main gameplay was not finished in time.",
   "website": "https://mrneo240.itch.io/you-are-broke"
 }

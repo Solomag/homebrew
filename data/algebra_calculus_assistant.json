@@ -22,5 +22,6 @@
       "https://archive.org/download/algcalcasst.7z/ALGC01154_00000.jpg"
     ],
     "icon": "icons/algebra_calculus_assistant.png"
-  }
+  },
+  "description": "Math helper for PSP, written in Lua, with seven built-in functions for algebra and calculus."
 }

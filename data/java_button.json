@@ -23,5 +23,6 @@
     ],
     "icon": "icons/java_button.png"
   },
+  "description": "Joke application for PSP that shows a red Free Java Download button.",
   "source": "https://github.com/arigato-java/psp-java-button"
 }

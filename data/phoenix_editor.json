@@ -23,5 +23,6 @@
     ],
     "icon": "icons/phoenix_editor.png"
   },
+  "description": "Text and image editor for PSP made with PGE Lua.",
   "website": "http://samy-prog.blogspot.com/"
 }

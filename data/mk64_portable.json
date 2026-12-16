@@ -26,5 +26,6 @@
     ],
     "icon": "icons/mk64_portable.png"
   },
+  "description": "Unofficial fan port of Mario Kart 64 for PSP. It contains no game data, so you need your own US ROM of the game.",
   "source": "https://github.com/beckerd/psp_mk64_portable"
 }

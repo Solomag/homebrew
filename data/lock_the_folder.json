@@ -24,5 +24,6 @@
       "https://archive.org/download/lock-the-folder-1.1.7z/LOCK01430_00000.jpg"
     ],
     "icon": "icons/lock_the_folder.png"
-  }
+  },
+  "description": "Folder locking utility for PSP that locks PSP folders and hides files and subdirectories so Windows cannot access them, with password protection."
 }

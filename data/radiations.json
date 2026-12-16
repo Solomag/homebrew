@@ -24,5 +24,6 @@
       "https://archive.org/download/radiations.-7z/pic_0000.png"
     ],
     "icon": "icons/radiations.png"
-  }
+  },
+  "description": "Small shooter for PSP, written in Lua."
 }

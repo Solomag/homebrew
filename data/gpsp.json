@@ -22,5 +22,6 @@
       "https://archive.org/download/gpsp.-7z/snap.png"
     ],
     "icon": "icons/gpsp.png"
-  }
+  },
+  "description": "GPS front end for PSP that provides a graphical interface for a GPS receiver. It runs under Lua Player and was tested on firmware 1.50."
 }

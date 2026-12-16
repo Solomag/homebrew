@@ -23,5 +23,6 @@
     ],
     "icon": "icons/kosmodrones.png"
   },
+  "description": "Game for PSP in the spirit of Amiga classics like Turboraketti and Gravity Force.",
   "website": "https://www.kosmodrones.com/"
 }

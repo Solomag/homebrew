@@ -25,5 +25,6 @@
     ],
     "icon": "icons/bloodshot.png"
   },
+  "description": "Short top-down action game for PSP, made for a game jam.",
   "website": "https://seeseemelk.itch.io/bloodshot"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pspbopit-extremeesp.-7z/BOP%2000869_00000.png"
     ],
     "icon": "icons/psp_bop_it_extreme.png"
-  }
+  },
+  "description": "Lua game for PSP based on the Bop It toy. You follow a series of spoken commands and perform the matching action. Available in English, Spanish and Catalan."
 }

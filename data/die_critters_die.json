@@ -22,5 +22,6 @@
       "https://archive.org/download/die-critters-die-psp.-7z/DIEC01639_00001.jpg"
     ],
     "icon": "icons/die_critters_die.png"
-  }
+  },
+  "description": "Driving game for PSP where you steer a car and score points by running over animals such as possums and rabbits."
 }

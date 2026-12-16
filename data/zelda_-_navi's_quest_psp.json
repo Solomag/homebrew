@@ -25,5 +25,6 @@
     ],
     "icon": "icons/zelda_-_navi's_quest_psp.png"
   },
+  "description": "PSP port of the fan-made Zelda game Navi's Quest, based on the PC version. It requires custom firmware, does not work on the PSP-1000 because of memory limits, and can be completed on the PSP.",
   "website": "https://sourceforge.net/projects/zelda-roth-psp/"
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/mario-masochismv-015.7z/MARI01436_00001.png"
     ],
     "icon": "icons/mario_masochism.png"
-  }
+  },
+  "description": "Platform game for PSP written from scratch in C++ with a custom engine, in the spirit of punishingly hard Mario fan games."
 }

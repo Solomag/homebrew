@@ -23,5 +23,6 @@
     ],
     "icon": "icons/rspsardumper.png"
   },
+  "description": "Firmware dumper for PSP, derived from Psar Dumper. It extracts firmware from an official update EBOOT and can read the EBOOT from, and dump to, a PC over USBHostFS.",
   "website": "https://web.archive.org/web/20170606162549/http://redsquirrel87.altervista.org/doku.php/rspsar-dumper"
 }

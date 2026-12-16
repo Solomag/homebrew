@@ -22,5 +22,6 @@
       "https://archive.org/download/frech-to-tuga.-7z/20210723230257.png"
     ],
     "icon": "icons/frenchtotuga.png"
-  }
+  },
+  "description": "French to Portuguese translator for PSP for words and short phrases. It only accepts French input."
 }

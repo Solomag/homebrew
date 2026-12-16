@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-animation-studio.-7z/LUAP01126_00000.png"
     ],
     "icon": "icons/psp_animation_studio.png"
-  }
+  },
+  "description": "Animation tool for PSP. Lets you create simple animations on the console."
 }

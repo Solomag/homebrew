@@ -23,5 +23,6 @@
     ],
     "icon": "icons/next_element.png"
   },
+  "description": "Logic puzzle game for PSP with 30 levels of rising difficulty, in which you clear every field on the screen.",
   "website": "http://www.zielok.com/?action=onegame&game=next_element"
 }

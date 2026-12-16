@@ -22,5 +22,6 @@
       "https://archive.org/download/pintor.-7z/PINT00476_00000.jpg"
     ],
     "icon": "icons/pintor.png"
-  }
+  },
+  "description": "Port of Pintor, a small maze game inspired by a Sinclair Spectrum title. You paint the path around the squares to change their color and score, with two to four bugs in play."
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/musikr.-7z/MUSI00635_00000.jpg"
     ],
     "icon": "icons/musikr.png"
-  }
+  },
+  "description": "Guess-the-song music game for PSP. A random song from your own music folder plays and you pick the right title from a list, with score and timer tracking. Available in Spanish, English, French and Italian."
 }

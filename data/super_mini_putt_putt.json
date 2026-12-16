@@ -22,5 +22,6 @@
       "https://archive.org/download/super-mini-putt-putt.-7z/LUAP01126_00001.jpg"
     ],
     "icon": "icons/super_mini_putt_putt.png"
-  }
+  },
+  "description": "Mini golf game for PSP, written in Lua. It has eight holes."
 }

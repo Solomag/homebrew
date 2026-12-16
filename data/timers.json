@@ -22,5 +22,6 @@
       "https://archive.org/download/timers.-7z/TIME00628_00000.jpg"
     ],
     "icon": "icons/timers.png"
-  }
+  },
+  "description": "Timer application for PSP that runs up to ten timers one after another, like a sports interval watch."
 }

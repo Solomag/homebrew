@@ -22,5 +22,6 @@
       "https://archive.org/download/pspcw.-7z/PSPC00461_00000.jpg"
     ],
     "icon": "icons/pspcw.png"
-  }
+  },
+  "description": "Word processor for writing documents on the PSP."
 }

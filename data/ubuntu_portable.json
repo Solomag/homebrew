@@ -22,5 +22,6 @@
       "https://archive.org/download/ubuntu-portable-v-1.0.7z/snap.png"
     ],
     "icon": "icons/ubuntu_portable.png"
-  }
+  },
+  "description": "Spanish-language shell for PSP styled after the Ubuntu Linux desktop."
 }

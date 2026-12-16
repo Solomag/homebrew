@@ -24,5 +24,6 @@
       "https://archive.org/download/impact.-7z/IMPA00446_00000.jpg"
     ],
     "icon": "icons/impact.png"
-  }
+  },
+  "description": "Pong-like game for PSP in which the aim is to make two blocks collide. It includes a map maker."
 }

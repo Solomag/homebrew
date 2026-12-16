@@ -24,5 +24,6 @@
       "https://archive.org/download/ionos.-7z/pic_0001.png"
     ],
     "icon": "icons/ionos.png"
-  }
+  },
+  "description": "Spanish-made adaptation of the arcade game Stacker for PSP. You stack sliding rows as high as you can; rows speed up each level and background smoke obscures the screen."
 }

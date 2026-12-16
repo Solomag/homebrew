@@ -22,5 +22,6 @@
       "https://archive.org/download/lottery-pick-v-0.4-.-7z/LUAP01126_00000.png"
     ],
     "icon": "icons/powerball_pick.png"
-  }
+  },
+  "description": "Small app for PSP that picks Powerball lottery numbers for you."
 }

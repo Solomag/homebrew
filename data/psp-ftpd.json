@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp-ftpd.png"
   },
+  "description": "FTP server for PSP that lets you send and get files or whole folders over WiFi from a PC FTP client, without cables.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/339-PSP-FTPD-A-FTP-Server-on-your-PSP-v0.5.0.html"
 }

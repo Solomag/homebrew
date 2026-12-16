@@ -24,5 +24,6 @@
       "https://archive.org/download/pspadrive.7z/PSPA01406_00000.jpg"
     ],
     "icon": "icons/pspadrive.png"
-  }
+  },
+  "description": "Port of the Genesis Plus Sega Genesis and Mega Drive emulator to PSP. You must supply your own ROMs."
 }

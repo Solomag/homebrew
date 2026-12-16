@@ -23,5 +23,6 @@
     ],
     "icon": "icons/newton_voyage.png"
   },
+  "description": "Space-themed game for PSP with simple controls and gameplay.",
   "website": "http://sebastianmihai.com/newton-voyage.html"
 }

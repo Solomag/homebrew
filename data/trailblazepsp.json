@@ -23,5 +23,6 @@
     ],
     "icon": "icons/trailblazepsp.png"
   },
+  "description": "Image viewer for PSP that displays and manipulates PNG images in 3D, with screenshot support.",
   "website": "https://web.archive.org/web/20100714114809/http://dangee.net/tblaz1.html"
 }

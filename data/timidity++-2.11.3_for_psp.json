@@ -22,5 +22,6 @@
       "https://archive.org/download/timidity.7z/20210614220954.png"
     ],
     "icon": "icons/timidity++-2.11.3_for_psp.png"
-  }
+  },
+  "description": "Port of TiMidity++ 2.11.3 for PSP, a software synthesizer that plays MIDI files by converting them to audio."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/squarez.png"
   },
+  "description": "Simple action game for PSP controlled with the analog stick. Based on a game called Ball, itself inspired by Eskiv.",
   "website": "https://web.archive.org/web/20060218135950/http://globware.com/psphomebrew_squarez.php"
 }

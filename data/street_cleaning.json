@@ -22,5 +22,6 @@
       "https://archive.org/download/sc.7z/SCHO00214_00000.jpg"
     ],
     "icon": "icons/street_cleaning.png"
-  }
+  },
+  "description": "Simple game for PSP in which you drive a truck and collect trash from the street, until it can hold no more."
 }

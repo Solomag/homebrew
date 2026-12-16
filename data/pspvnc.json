@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspvnc.png"
   },
+  "description": "VNC client for PSP that lets you view and control a PC desktop over Wi-Fi.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/311-PSPVNC-Portable-VNC-v1.2.8-IR-3.80-3.90.html"
 }

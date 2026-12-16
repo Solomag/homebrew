@@ -22,5 +22,6 @@
       "https://archive.org/download/assault-mission.-7z_202103/ASSA01503_00000.jpg"
     ],
     "icon": "icons/assault_mission.png"
-  }
+  },
+  "description": "Arcade game for PSP in which you dodge enemy aircraft until you reach your destination."
 }

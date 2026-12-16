@@ -23,5 +23,6 @@
     ],
     "icon": "icons/the_crazy_ball.png"
   },
+  "description": "Obstacle game for PSP where you guide a ball through a series of hazards.",
   "website": "https://web.archive.org/web/20121231010622/http://taketheball.altervista.org:80/"
 }

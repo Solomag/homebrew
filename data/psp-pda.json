@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psp-pda.png"
   },
+  "description": "PDA suite for PSP with a notepad, music player, image viewer, address book, calendar, calculator and alarm clock.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/313-PSP-PDA-A-set-of-PDA-applications-for-PSP-v1.3.2.html"
 }

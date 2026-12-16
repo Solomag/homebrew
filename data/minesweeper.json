@@ -24,5 +24,6 @@
       "https://archive.org/download/minesweeper.-7z/MINE01156_00000.jpg"
     ],
     "icon": "icons/minesweeper.png"
-  }
+  },
+  "description": "Windows Minesweeper clone for PSP with three difficulty levels and custom minefields. Source is included, written in C++ with OSLib."
 }

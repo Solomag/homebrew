@@ -23,5 +23,6 @@
     ],
     "icon": "icons/prime.png"
   },
+  "description": "Metroid-based game for PSP, converted from Quake and Kurok.",
   "website": "https://web.archive.org/web/20100313151818/http://www.moddb.com:80/games/prime"
 }

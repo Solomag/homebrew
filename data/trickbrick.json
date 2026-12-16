@@ -22,5 +22,6 @@
       "https://archive.org/download/trick-brickv-3.7z/Unbenannt.PNG"
     ],
     "icon": "icons/trickbrick.png"
-  }
+  },
+  "description": "Prank tool for PSP that makes you think you have bricked the console while flashing 5.00 M33 firmware."
 }

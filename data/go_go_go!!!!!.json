@@ -22,5 +22,6 @@
       "https://archive.org/download/go-go-go.-7z/GO%20G00613_00000.jpg"
     ],
     "icon": "icons/go_go_go!!!!!.png"
-  }
+  },
+  "description": "Game for PSP written in Lua, using a tile map and a player figure."
 }

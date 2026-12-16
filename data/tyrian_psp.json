@@ -23,6 +23,7 @@
     ],
     "icon": "icons/tyrian_psp.png"
   },
+  "description": "Port of the PC vertical-scrolling shooter Tyrian for PSP, based on the OpenTyrian code. You fly a ship with different weapons and shields, and spend money earned from enemies and bonuses on upgrades.",
   "source": "https://github.com/PSP-Archive/Open-Tyrian-PSP",
   "license": "GPL-2.0"
 }

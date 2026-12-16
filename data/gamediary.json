@@ -23,6 +23,7 @@
     ],
     "icon": "icons/gamediary.png"
   },
+  "description": "Playtime tracker for PSP. It runs in the background, logs session lengths for PSP games and PS1 games via POPS, and shows statistics with game icons.",
   "source": "https://github.com/OniMock/GameDiary",
   "license": "MIT"
 }

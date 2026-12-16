@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pile_ou_face.png"
   },
+  "description": "Coin flipping game for PSP, in French (heads or tails).",
   "website": "https://web.archive.org/web/20090224035532/http://teampct.e3b.org:80/index.php"
 }

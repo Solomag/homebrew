@@ -22,5 +22,6 @@
       "https://archive.org/download/woxy-lounge.-7z/20210731031902.png"
     ],
     "icon": "icons/woxy_loungeacts_grabber.png"
-  }
+  },
+  "description": "Podcast downloader for PSP on firmware 1.0 and 1.5. It fetches the WOXY.COM lounge acts podcast list and downloads the songs you choose to the PSP music folder."
 }

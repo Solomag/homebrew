@@ -22,5 +22,6 @@
       "https://archive.org/download/drill-psp.-7z/DRIL00746_00000.jpg"
     ],
     "icon": "icons/mr_driller_psp.png"
-  }
+  },
+  "description": "Port of the Mr. Driller style puzzle game for PSP. It is based on Drill2x, a GP2X port of the SDL remake Miss Driller."
 }

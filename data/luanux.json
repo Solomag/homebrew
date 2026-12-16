@@ -22,5 +22,6 @@
       "https://archive.org/download/luanux.-7z/LUAP01126_00000.png"
     ],
     "icon": "icons/luanux.png"
-  }
+  },
+  "description": "Windowing system for PSP, written in Lua, in an early alpha state. It has draggable, minimisable windows with a taskbar, a start menu for launching applications, several workspaces, and colours configurable through a settings file."
 }

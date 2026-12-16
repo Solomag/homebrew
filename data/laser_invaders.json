@@ -24,5 +24,6 @@
       "https://archive.org/download/laser-invaders-v-5.7z/LASE01534_00000.png"
     ],
     "icon": "icons/laser_invaders.png"
-  }
+  },
+  "description": "Laser control game for PSP, based on califrag's PSP laser idea and using the Go!Cam camera as input."
 }

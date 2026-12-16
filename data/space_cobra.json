@@ -23,5 +23,6 @@
     ],
     "icon": "icons/space_cobra.png"
   },
+  "description": "2D pixel art platformer action game for PSP, based on the manga and anime Space Pirate Cobra.",
   "website": "https://misterpix.itch.io/spacecobra"
 }

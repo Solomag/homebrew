@@ -25,6 +25,7 @@
     ],
     "icon": "icons/pspminesweeper.png"
   },
+  "description": "Minesweeper puzzle game for PSP, written in C.",
   "source": "https://github.com/Ryp/PSPgames",
   "license": "GPL-3.0"
 }

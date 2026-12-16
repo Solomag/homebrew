@@ -25,5 +25,6 @@
     ],
     "icon": "icons/the_letter.png"
   },
+  "description": "Port of the short visual novel Tegami for PSP, built on ONScripter.",
   "website": "http://insani.org/tegami.html"
 }

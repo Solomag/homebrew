@@ -25,5 +25,6 @@
     ],
     "icon": "icons/kitten_cannon_cash_tournament.png"
   },
+  "description": "Port of the flash game Kitty Cannon for PSP, in which you launch cats for distance. This update to Kitten Cannon adds a cash tournament system.",
   "website": "https://web.archive.org/web/20090724032016/http://sg57.digital-insanity.com:80/"
 }

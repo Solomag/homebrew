@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-nds/PSP-00517_00000.png"
     ],
     "icon": "icons/psp-nds.png"
-  }
+  },
+  "description": "Nintendo DS emulator for PSP with an ARM9 dynarec and optional Media Engine support. You supply your own .nds ROMs plus bios7.bin, bios9.bin and firmware.bin, and real hardware needs custom firmware."
 }

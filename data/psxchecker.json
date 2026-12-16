@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psxchecker.png"
   },
+  "description": "Hardware test tool for PSP. It checks the buttons, looks for dead or stuck pixels and backlight bleeding on the screen, and tests the speakers.",
   "source": "https://github.com/ansman/psxchecker"
 }

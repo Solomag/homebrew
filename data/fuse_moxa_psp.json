@@ -22,5 +22,6 @@
       "https://archive.org/download/mosser.-7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/fuse_moxa_psp.png"
-  }
+  },
+  "description": "Lua port of the puzzle game mosser for PSP, which won an award in the 2004 HOTSOUP script contest."
 }

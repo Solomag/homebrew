@@ -22,5 +22,6 @@
       "https://archive.org/download/zoid-homebrew/EBOO00649_00002.png"
     ],
     "icon": "icons/zoid.png"
-  }
+  },
+  "description": "Media app for PSP that plays music, videos, internet radio, podcasts and manga or comics, with nine themes. It needs custom firmware, and Books may run short of memory on a PSP-1000."
 }

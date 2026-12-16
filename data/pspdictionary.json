@@ -26,5 +26,6 @@
       "https://archive.org/download/pspdictionary-v-3.1.0.7z/PSPD01742_00000.png"
     ],
     "icon": "icons/pspdictionary.png"
-  }
+  },
+  "description": "Multi-language translator for PSP, written in Python. Can work offline or use online translation services."
 }

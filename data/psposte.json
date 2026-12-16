@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psposte.png"
   },
+  "description": "Email client for PSP supporting SMTP and POP3. Can retrieve, store, compose and display messages from multiple servers.",
   "website": "https://web.archive.org/web/20081107233116/http://www.psposte.org/"
 }

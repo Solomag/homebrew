@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_car_control.png"
   },
+  "description": "Experimental Lua program for PSP that acts as a wireless remote control for a modified car, based on a 2006 demonstration. Requires Lua Player 0.15 or newer.",
   "website": "https://web.archive.org/web/20080106130031/http://www.waciworld.com/psp_controlled_car/"
 }

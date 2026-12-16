@@ -25,5 +25,6 @@
     ],
     "icon": "icons/tsukihime_fools_errand.png"
   },
+  "description": "Unofficial port of the visual novel Tsukihime Fool's Errand for PSP, a fan game presented as a sequel to Tsukihime.",
   "website": "http://mirrormoon.org/projects/complete/tsukihime/tsukihime-fools-errand/"
 }

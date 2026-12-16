@@ -23,5 +23,6 @@
     ],
     "icon": "icons/valentines_day.png"
   },
+  "description": "Adventure game for PSP, made in two weeks for a monthly PSP game jam.",
   "website": "https://cg8516.itch.io/valentines-day-psp"
 }

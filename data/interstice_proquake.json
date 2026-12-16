@@ -23,6 +23,7 @@
     ],
     "icon": "icons/interstice_proquake.png"
   },
+  "description": "Quake source port for PSP, built on Insomnia ProQuake. It runs the base game and several mods, with a compatibility list for PSP-1000 and slim models.",
   "source": "https://github.com/MotoLegacy/Interstice-ProQuake",
   "license": "GPL-2.0"
 }

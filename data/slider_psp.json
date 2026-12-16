@@ -22,5 +22,6 @@
       "https://archive.org/download/slider-psp.-7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/slider_psp.png"
-  }
+  },
+  "description": "Sliding panel puzzle for PSP where you rearrange squares into numerical order."
 }

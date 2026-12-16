@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pimp_my_name.png"
   },
+  "description": "Name tag maker for PSP written in Lua. You choose a name of up to 8 characters, a color and a font, and enter it with an on-screen keyboard.",
   "source": "https://github.com/Yonaba/pimp-my-name"
 }

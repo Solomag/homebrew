@@ -22,5 +22,6 @@
       "https://archive.org/download/abbaye-psp.-7z/ABBA00823_00001.png"
     ],
     "icon": "icons/l'abbaye_des_morts.png"
-  }
+  },
+  "description": "Port of the freeware platformer L'Abbaye des Morts by Locomalito for PSP, styled like a ZX Spectrum game with black backgrounds, one-color sprites and 1-bit sound."
 }

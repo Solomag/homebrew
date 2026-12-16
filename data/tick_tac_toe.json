@@ -22,5 +22,6 @@
       "https://archive.org/download/tic-tac-toelua.-7z/TIC%2001427_00000.png"
     ],
     "icon": "icons/tick_tac_toe.png"
-  }
+  },
+  "description": "Two-player Tic Tac Toe game for PSP, written in Lua. There is no computer opponent."
 }

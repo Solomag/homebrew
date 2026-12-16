@@ -23,5 +23,6 @@
     ],
     "icon": "icons/paf_the_blork_reloaded.png"
   },
+  "description": "Whac-A-Mole style game for PSP written in Lua for young children, based on the Kid Paddle comics.",
   "website": "http://bidouillouzzz.blogspot.com/2014/01/paf-blork-reloaded-libere.html"
 }

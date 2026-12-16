@@ -22,5 +22,6 @@
       "https://archive.org/download/mario-bros.-7z_202104/MARI00910_00000.jpg"
     ],
     "icon": "icons/mario_bros._classic.png"
-  }
+  },
+  "description": "Clone of the Mario Bros. arcade game for PSP. It is endless, and the player cannot be hurt. A few minor glitches remain."
 }

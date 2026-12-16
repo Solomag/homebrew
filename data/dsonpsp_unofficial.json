@@ -22,5 +22,6 @@
       "https://archive.org/download/dsonpspunnoficial01.7z/DSON01936_00000.png"
     ],
     "icon": "icons/dsonpsp_unofficial.png"
-  }
+  },
+  "description": "Unofficial continuation of the DSonPSP Nintendo DS emulator for PSP, based on the DeSmuME core."
 }

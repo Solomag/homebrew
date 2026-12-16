@@ -22,5 +22,6 @@
       "https://archive.org/download/pong.-7z/PONG00308_00000.jpg"
     ],
     "icon": "icons/pong_portable.png"
-  }
+  },
+  "description": "Small Pong game for PSP with single-player and two-player modes. It only works on firmware 1.00."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psplyric-show-player-advance-1.11-fr.-7z/20221009204516.png"
     ],
     "icon": "icons/psp_lyricshow_player_advance.png"
-  }
+  },
+  "description": "Port of the Java mobile app LyricShow Player to PSP, an MP3 player that shows synchronized lyrics. This version has English and French translations."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/lichess-handheld/LICH01789_00000.png"
     ],
     "icon": "icons/lichess_handheld.png"
-  }
+  },
+  "description": "Chess client for Lichess on PSP and 3DS, sharing C++ code between both builds. The PSP version connects over Wi-Fi with HTTPS."
 }

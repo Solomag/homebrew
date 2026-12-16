@@ -23,6 +23,7 @@
     ],
     "icon": "icons/p-twit!.png"
   },
+  "description": "Twitter client for PSP for writing tweets.",
   "website": "https://fnordig.de/2014/12/03/a-story-of-hacking-or-rust-on-the-psp/",
   "source": "https://github.com/badboy/p-twit",
   "license": "GPL-2.0"

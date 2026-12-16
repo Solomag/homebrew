@@ -22,5 +22,6 @@
       "https://archive.org/download/wizznic-0.9.1-psp.-7z/WIZZ01425_00000.jpg"
     ],
     "icon": "icons/wizznic.png"
-  }
+  },
+  "description": "Puzzle game for PSP played with bricks, teleporters and moving platforms across level packs."
 }

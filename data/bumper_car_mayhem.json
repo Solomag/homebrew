@@ -24,5 +24,6 @@
       "https://archive.org/download/bumper.7z/BUMP00651_00000.jpg"
     ],
     "icon": "icons/bumper_car_mayhem.png"
-  }
+  },
+  "description": "Bumper car racing game for PSP with a fully rotating isometric view. You try to smash your opponents."
 }

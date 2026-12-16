@@ -22,5 +22,6 @@
       "https://archive.org/download/find-c.-7z/LUAP02374_00000.jpg"
     ],
     "icon": "icons/findc.png"
-  }
+  },
+  "description": "Coordinate finder for PSP Lua programmers, written in Lua. It helps place text on screen and lets you swap in your own background pictures."
 }

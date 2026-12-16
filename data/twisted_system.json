@@ -22,5 +22,6 @@
       "https://archive.org/download/twisted-system.-7z/TWIS01417_00000.png"
     ],
     "icon": "icons/twisted_system.png"
-  }
+  },
+  "description": "Reflex game for PSP, a 2D clone of a Fusion Frenzy minigame. You jump over low beams and duck under high ones as they speed up."
 }

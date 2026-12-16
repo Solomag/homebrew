@@ -23,6 +23,7 @@
     ],
     "icon": "icons/psp_2048.png"
   },
+  "description": "2048 clone for PSP. Slide numbered tiles around the grid and merge matching ones to reach the 2048 tile.",
   "source": "https://github.com/AnderainLovelace/psp2048",
   "license": "GPL-2.0"
 }

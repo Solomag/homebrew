@@ -22,5 +22,6 @@
       "https://archive.org/download/djdrops-demo-5-fixed.-7z/DJ%20D01353_00000.png"
     ],
     "icon": "icons/dj_drops.png"
-  }
+  },
+  "description": "Musical puzzle game for PSP where you survive each level until the music ends. It includes the levels from Mega Drops 1 and 2, a Tetris and Lumines style game, plus new ones."
 }

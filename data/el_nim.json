@@ -24,5 +24,6 @@
       "https://archive.org/download/el-nim-sb.-7z/ELNI00618_00000.jpg"
     ],
     "icon": "icons/el_nim.png"
-  }
+  },
+  "description": "Nim game for PSP, in Spanish. Two players take one or two tokens at a time, and it supports both the version where taking the last token loses and the one where it wins."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/telecran-psp.-7z/TELE01057_00000.jpg"
     ],
     "icon": "icons/t\u00e9l\u00e9cran_psp.png"
-  }
+  },
+  "description": "Simple drawing program for PSP modeled on the T\u00e9l\u00e9cran (Etch A Sketch style) toy. You move a brush with the d-pad at one of three speeds, and drawings cannot be saved."
 }

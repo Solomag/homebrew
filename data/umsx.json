@@ -23,5 +23,6 @@
     ],
     "icon": "icons/umsx.png"
   },
+  "description": "MSX emulator for PSP, based on fMSX. It supports save states and a cheat feature, and you supply your own ROMs in its roms folder.",
   "website": "https://code.google.com/archive/p/developia/"
 }

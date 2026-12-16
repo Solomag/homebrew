@@ -22,5 +22,6 @@
       "https://archive.org/download/sonic-catch-those-rings.-7z/SONI02246_00001.jpg"
     ],
     "icon": "icons/sonic_catch_those_rings!.png"
-  }
+  },
+  "description": "Small Lua game for PSP in which you move and jump to catch rings."
 }

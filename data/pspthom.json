@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspthom.png"
   },
+  "description": "Thomson TO7-70 emulator for PSP. Port of Thom.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/350-PSPTHOM-A-TO7-70-emulator-for-PSP-v1.2.1.html"
 }

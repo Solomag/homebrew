@@ -23,5 +23,6 @@
     ],
     "icon": "icons/rocketman_psp.png"
   },
+  "description": "2D platformer for PSP written in C++, with its own BMP loader, renderer, collision manager and physics handler.",
   "source": "https://github.com/JamaicaNater/RocketManPSP"
 }

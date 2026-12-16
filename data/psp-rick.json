@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp-rick.png"
   },
+  "description": "Port of xRick, an open-source rewrite of the platformer Rick Dangerous.",
   "website": "https://web.archive.org/web/20060113224329/http://www.kaillera.com:80/psprick/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psp_racer_0.01_beta_version.7z/PSP_02621_00000.jpg"
     ],
     "icon": "icons/psp_racer.png"
-  }
+  },
+  "description": "Early car game for PSP, written in Lua. Has a menu and car selection, and you steer the car along the road."
 }

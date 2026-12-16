@@ -22,5 +22,6 @@
       "https://archive.org/download/nand-manager-v-0.51/20211228173809.png"
     ],
     "icon": "icons/nand_manager.png"
-  }
+  },
+  "description": "NAND backup and restore tool for PSP, run from the XMB on 3.xx-based custom firmware. It is compatible with Pandora and Universal Unbricker dump files, and misuse can brick the console."
 }

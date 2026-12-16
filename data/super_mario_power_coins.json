@@ -22,5 +22,6 @@
       "https://archive.org/download/smpc-psp.-7z/snap000.bmp.png"
     ],
     "icon": "icons/super_mario_power_coins.png"
-  }
+  },
+  "description": "Clone of the Spanish Flash game Super Mario Power Coins for PSP."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/puzzle-shuffle.-7z/LUAP01292_00000.jpg"
     ],
     "icon": "icons/puzzleshuffle.png"
-  }
+  },
+  "description": "Slide puzzle game for PSP written in Lua. You can create and play your own puzzles, change the number of tiles, and save and load puzzles."
 }

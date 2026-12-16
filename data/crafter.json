@@ -22,5 +22,6 @@
       "https://archive.org/download/crafter-psp/CRAF00519_00001.png"
     ],
     "icon": "icons/crafter.png"
-  }
+  },
+  "description": "Block-building sandbox for PSP with generated worlds, caves, water, lava and trees. You place and remove blocks such as dirt, stone, wood and ores, and there is torch lighting and a day and night cycle."
 }

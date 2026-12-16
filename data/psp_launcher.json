@@ -22,5 +22,6 @@
       "https://archive.org/download/psplauncher-beta.-7z/LAUN01275_00000.png"
     ],
     "icon": "icons/psp_launcher.png"
-  }
+  },
+  "description": "Small file browser and launcher for PSP. Browses the Memory Stick, can enable USB mode without exiting, and runs most homebrew directly."
 }

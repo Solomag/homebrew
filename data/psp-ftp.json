@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp-ftp.png"
   },
+  "description": "Command-line FTP client for PSP, used to talk to an FTP server.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/88-PSPFtp-A-command-Line-Ftp-client-on-your-PSP-v1.0.html"
 }

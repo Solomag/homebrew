@@ -25,5 +25,6 @@
     ],
     "icon": "icons/space_escape.png"
   },
+  "description": "Classic space shooter for PSP where the aim is to survive as long as possible.",
   "website": "https://web.archive.org/web/20070125104040/http://insomniac.0x89.org:80/"
 }

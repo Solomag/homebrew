@@ -23,5 +23,6 @@
     ],
     "icon": "icons/komi_tube.png"
   },
+  "description": "Native YouTube client for PSP that browses and plays videos over Wi-Fi, with no companion server.",
   "source": "https://github.com/kouminiku-9900/komi-tube"
 }

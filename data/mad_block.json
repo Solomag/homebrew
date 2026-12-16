@@ -22,5 +22,6 @@
       "https://archive.org/download/mad-block.7z/mad-block.jpg"
     ],
     "icon": "icons/mad_block.png"
-  }
+  },
+  "description": "Arena shooter for PSP in the style of Geometry Wars."
 }

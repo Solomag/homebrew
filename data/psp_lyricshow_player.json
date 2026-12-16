@@ -22,5 +22,6 @@
       "https://archive.org/download/mp-3-player-097.7z/MP3P01021_00000.png"
     ],
     "icon": "icons/psp_lyricshow_player.png"
-  }
+  },
+  "description": "Chinese-language music player for PSP built on Lua Player HM 6.6. Displays lyrics synchronized to the MP3 being played."
 }

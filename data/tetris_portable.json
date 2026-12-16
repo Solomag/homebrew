@@ -22,5 +22,6 @@
       "https://archive.org/download/tetrisportable03_eboot.7z/TETR02255_00000.jpg"
     ],
     "icon": "icons/tetris_portable.png"
-  }
+  },
+  "description": "Simple Tetris clone for PSP, built from the Hello World, PSP sample code."
 }

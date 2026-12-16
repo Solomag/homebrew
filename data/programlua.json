@@ -22,5 +22,6 @@
       "https://archive.org/download/program-luav-1.0.7z/PROG01279_00000.jpg"
     ],
     "icon": "icons/programlua.png"
-  }
+  },
+  "description": "Collection of Lua programming tutorials for PSP, so you can learn to program on the go."
 }

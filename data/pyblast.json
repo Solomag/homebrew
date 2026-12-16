@@ -24,5 +24,6 @@
       "https://archive.org/download/pyblast.7z/snap.png"
     ],
     "icon": "icons/pyblast.png"
-  }
+  },
+  "description": "Turn-based 2D artillery tank game for PSP, similar to Scorched Earth and Xscorch."
 }

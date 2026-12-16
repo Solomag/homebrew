@@ -22,5 +22,6 @@
       "https://archive.org/download/jumpingrectangle.7z/JUMP01711_00000.png"
     ],
     "icon": "icons/jumping_rectangle.png"
-  }
+  },
+  "description": "Parkour game for PSP with a built-in level editor."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/golden_guy_in_a_dungeon.png"
   },
+  "description": "Unfinished dungeon game for PSP inspired by The Legend of Zelda, made with GameMaker for a game jam.",
   "website": "https://jabupl.itch.io/golden-guy-in-a-dungeon"
 }

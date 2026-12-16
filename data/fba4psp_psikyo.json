@@ -22,5 +22,6 @@
       "https://archive.org/download/fba-4-psp-psikyocorenocache.-7z/FBA402237_00000.jpg"
     ],
     "icon": "icons/fba4psp_psikyo.png"
-  }
+  },
+  "description": "Version of the FBA4PSP arcade emulator for PSP that supports 13 Psikyo games, including Gunbird, Strikers 1945, Samurai Aces and Tengai."
 }

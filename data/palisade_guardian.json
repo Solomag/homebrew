@@ -22,5 +22,6 @@
       "https://archive.org/download/palisade-guardian.-7z/PALI01646_00000.png"
     ],
     "icon": "icons/palisade_guardian.png"
-  }
+  },
+  "description": "Shooting game for PSP in which you aim a crosshair and fire at enemies."
 }

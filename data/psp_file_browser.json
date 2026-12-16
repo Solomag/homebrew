@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_file_browser.png"
   },
+  "description": "Japanese file browser for PSP that uses intraFont. Made with PSP Filer in mind, though it has no tree view.",
   "website": "https://web.archive.org/web/20130131003529/http://pctoolone.com/?p=1110"
 }

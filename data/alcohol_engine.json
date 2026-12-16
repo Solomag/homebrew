@@ -22,5 +22,6 @@
       "https://archive.org/download/alcohol-engine.-7z/ALCO01336_00000.jpg"
     ],
     "icon": "icons/alcohol_engine.png"
-  }
+  },
+  "description": "Blood alcohol calculator for PSP. It estimates your level from the drinks consumed (beer, wine, spirits), weight and sex."
 }

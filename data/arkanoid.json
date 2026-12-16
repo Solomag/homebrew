@@ -22,5 +22,6 @@
       "https://archive.org/download/arkanoid.-7z/ARKA00809_00000.jpg"
     ],
     "icon": "icons/arkanoid.png"
-  }
+  },
+  "description": "Arkanoid clone for PSP, played with the console turned sideways. You move the paddle with up and down, and insert a virtual coin before play."
 }

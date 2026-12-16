@@ -22,5 +22,6 @@
       "https://archive.org/download/war-pong.-7z/WAR%2000734_00002.png"
     ],
     "icon": "icons/war_pong.png"
-  }
+  },
+  "description": "Game for PSP combining a shooter with classic Pong gameplay, made with the Phoenix Game Engine."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/naruto-packet.-7z/NARU01265_00001.jpg"
     ],
     "icon": "icons/naruto_pocket.png"
-  }
+  },
+  "description": "Naruto action game for PSP, written in Lua."
 }

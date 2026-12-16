@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pxmil.png"
   },
+  "description": "Sharp X1 emulator for PSP. Port of X millennium, it runs without a ROM file thanks to a built-in pseudo IPL. It loads .2d, .d88, .88d and .2hd disk images and needs custom firmware.",
   "source": "https://github.com/j3tm0t0/pxmil"
 }

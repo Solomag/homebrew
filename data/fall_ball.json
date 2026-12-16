@@ -22,5 +22,6 @@
       "https://archive.org/download/fall-ball.-7z/pic_0003.png"
     ],
     "icon": "icons/fall_ball.png"
-  }
+  },
+  "description": "Simple game for PSP in which you steer a falling ball through holes."
 }

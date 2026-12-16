@@ -22,5 +22,6 @@
       "https://archive.org/download/counter-strike.-7z/COUN01394_00001.jpg"
     ],
     "icon": "icons/counter_strike.png"
-  }
+  },
+  "description": "Counter-Strike themed Doom-engine WAD for PSP with nine levels, including a de_dust recreation, and weapons from a knife to shotguns and a machine gun."
 }

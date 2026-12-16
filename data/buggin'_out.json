@@ -25,5 +25,6 @@
     ],
     "icon": "icons/buggin'_out.png"
   },
+  "description": "3D platformer for PSP, made for a game jam.",
   "website": "https://thegoodjakeward.itch.io/buggin-out"
 }

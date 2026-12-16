@@ -24,5 +24,6 @@
       "https://archive.org/download/kobo-deluxe.-7z/KOBO01010_00001.png"
     ],
     "icon": "icons/kobo_deluxe.png"
-  }
+  },
+  "description": "Port of Kobo Deluxe for PSP, the enhanced version of the shoot-em-up XKobo."
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/moveit2xxvbeta.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/move_it.png"
-  }
+  },
+  "description": "Sliding block puzzle game for PSP, inspired by a bonus game in WinOnCD 5."
 }

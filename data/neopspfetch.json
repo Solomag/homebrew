@@ -23,6 +23,7 @@
     ],
     "icon": "icons/neopspfetch.png"
   },
+  "description": "System information viewer for PSP in the style of NeoFetch on Linux. It shows ASCII art alongside firmware version, motherboard model and battery details. It is signed and runs on official and custom firmware.",
   "source": "https://github.com/Wyped/NeoPspFetch",
   "license": "MIT"
 }

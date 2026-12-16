@@ -24,5 +24,6 @@
       "https://archive.org/download/pilota-1.2.7z/PILO00794_00000.jpg"
     ],
     "icon": "icons/pilota.png"
-  }
+  },
+  "description": "Simple flight simulator for PSP written in Lua, named after Pilotwings. You pick one of four planes (two civilian, two military), evade missiles and shoot down enemy aircraft."
 }

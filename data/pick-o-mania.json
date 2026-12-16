@@ -22,5 +22,6 @@
       "https://archive.org/download/pick-o-mania.-7z/PICK01046_00000.jpg"
     ],
     "icon": "icons/pick-o-mania.png"
-  }
+  },
+  "description": "Puzzle game for PSP where you remove groups of adjacent same-colored blocks. Clearing more blocks at once scores more points."
 }

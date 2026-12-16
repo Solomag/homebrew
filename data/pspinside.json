@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspinside.png"
   },
+  "description": "Hacking and system information tool for PSP, used to inspect the console internals.",
   "website": "http://hitmen.c02.at/html/psp_releases.html"
 }

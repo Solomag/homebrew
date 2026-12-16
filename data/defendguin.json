@@ -23,5 +23,6 @@
     ],
     "icon": "icons/defendguin.png"
   },
+  "description": "Port of Defendguin for PSP, a shooter loosely based on the arcade game Defender.",
   "website": "https://newbreedsoftware.com/defendguin/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/ps1p_alpha1.7z/snap.png"
     ],
     "icon": "icons/ps1p.png"
-  }
+  },
+  "description": "PlayStation emulator for PSP that runs ISO, BIN, Z and ZNX images."
 }

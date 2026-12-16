@@ -24,5 +24,6 @@
       "https://archive.org/download/l.-i.-s-b-4-en.-7z/L.I.00749_00000.jpg"
     ],
     "icon": "icons/lost_in_space_-_asteroid_mission.png"
-  }
+  },
+  "description": "Shooter for PSP inspired by Geometry Wars, an improved version of Polygun Wars Mission: Asteroid."
 }

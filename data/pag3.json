@@ -24,5 +24,6 @@
       "https://archive.org/download/pag3.7z/PAG300363_00001.jpg"
     ],
     "icon": "icons/pag3.png"
-  }
+  },
+  "description": "Small HTML editor for PSP that helps you build websites without knowing HTML."
 }

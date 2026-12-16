@@ -22,5 +22,6 @@
       "https://archive.org/download/psptetris_v2_0/PSPT01412_00000.png"
     ],
     "icon": "icons/tetris.png"
-  }
+  },
+  "description": "Tetris remake for PSP with player profiles, a high score table, difficulty levels and sound. You can change backgrounds and play your own music while playing."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/dragon_fighter.png"
   },
+  "description": "Simple map and player engine for PSP.",
   "website": "https://web.archive.org/web/20060614023643/http://psp.indocron.org/"
 }

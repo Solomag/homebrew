@@ -23,5 +23,6 @@
     ],
     "icon": "icons/super_mini_sonic.png"
   },
+  "description": "Sonic-themed mod of Super Mini Mario V3 for PSP, with a Shadow variant. It replaces Mario's world with Sonic's.",
   "website": "http://maximesimon.free.fr/"
 }

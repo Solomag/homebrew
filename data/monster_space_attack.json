@@ -24,5 +24,6 @@
       "https://archive.org/download/m-s-a-0.2.7z/pic_0001.png"
     ],
     "icon": "icons/monster_space_attack.png"
-  }
+  },
+  "description": "French-language space shooter for PSP, written in Lua, with three game modes."
 }

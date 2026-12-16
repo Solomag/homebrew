@@ -22,5 +22,6 @@
       "https://archive.org/download/psp_oto_test2.7z/PSP_01365_00000.jpg"
     ],
     "icon": "icons/psp_oto.png"
-  }
+  },
+  "description": "Music player for PSP that adds a graphical interface to xkazoku's sound functions. Plays MIDI, MP3, Ogg Vorbis and uncompressed WAV."
 }

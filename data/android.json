@@ -22,5 +22,6 @@
       "https://archive.org/download/android.-7z/ANDR00705_00000.png"
     ],
     "icon": "icons/android.png"
-  }
+  },
+  "description": "Shell for PSP, an alternative XMB written in Lua with an Android-like look. It has notes, a calculator, a calendar and an online update system."
 }

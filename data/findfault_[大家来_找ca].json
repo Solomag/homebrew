@@ -22,5 +22,6 @@
       "https://archive.org/download/topoc-find-faultr-1.-7z/TOPO01654_00001.jpg"
     ],
     "icon": "icons/findfault_[\u5927\u5bb6\u6765_\u627eca].png"
-  }
+  },
+  "description": "Spot-the-difference game for PSP, in Chinese, built with the libnge2 library."
 }

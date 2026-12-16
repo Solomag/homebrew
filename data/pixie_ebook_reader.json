@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pixie_ebook_reader.png"
   },
+  "description": "E-book reader for PSP that handles plain text, Palm Doc (PDB) files and book files converted from HTML with a command-line tool. It has bookmarks, adjustable fonts and configurable key mapping.",
   "website": "https://web.archive.org/web/20050713030925/http://www.nightmode.org:80/pixie/"
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/openlara.png"
   },
+  "description": "Engine for the original Tomb Raider for PSP. It needs the game data from the original PlayStation CD version.",
   "website": "http://xproger.info/projects/OpenLara/",
   "source": "https://github.com/XProger/OpenLara",
   "license": "BSD-2-Clause"

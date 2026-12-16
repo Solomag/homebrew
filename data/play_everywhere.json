@@ -22,5 +22,6 @@
       "https://archive.org/download/play-everywhere.-7z/PLAY01500_00001.png"
     ],
     "icon": "icons/play_everywhere.png"
-  }
+  },
+  "description": "Multi-purpose homebrew for PSP written in Lua, in French."
 }

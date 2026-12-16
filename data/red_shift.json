@@ -25,5 +25,6 @@
     ],
     "icon": "icons/red_shift.png"
   },
+  "description": "Port of the English-translated visual novel Tokoyo no Hoshizora to PSP, using the ONScripter engine.",
   "website": "http://www.insani.org/redshift.html"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/metroid-return-of-the-sa-x.-7z/pic_0001.png"
     ],
     "icon": "icons/metroid_return_of_the_sa-x.png"
-  }
+  },
+  "description": "Metroid clone for PSP, written in Lua. It is unfinished."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/boxed_in.png"
   },
+  "description": "Puzzle shooter for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20080514015159/http://members.cox.net:80/mathfacts/"
 }

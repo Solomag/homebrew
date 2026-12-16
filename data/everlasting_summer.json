@@ -24,5 +24,6 @@
       "https://archive.org/download/everlasting-summer/SLUS00584_00002.png"
     ],
     "icon": "icons/everlasting_summer.png"
-  }
+  },
+  "description": "Port of the freeware Russian visual novel Everlasting Summer to PSP, converted from RenPy to Lua. It has an 18+ age rating."
 }

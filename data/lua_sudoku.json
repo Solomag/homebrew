@@ -22,5 +22,6 @@
       "https://archive.org/download/luadoku.-7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/lua_sudoku.png"
-  }
+  },
+  "description": "Sudoku game for PSP, written in Lua. Fill the 9x9 grid so every row, column and 3x3 region holds the digits 1 to 9. Requires LuaPlayer 0.15 or newer."
 }

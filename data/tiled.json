@@ -22,5 +22,6 @@
       "https://archive.org/download/061217-tiled-v-2.7z/061201161_00000.jpg"
     ],
     "icon": "icons/tiled.png"
-  }
+  },
+  "description": "Sliding tile puzzle for PSP, written in C and ported from a PC version."
 }

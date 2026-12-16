@@ -22,5 +22,6 @@
       "https://archive.org/download/balls-panic.-7z/BALL00985_00000.jpg"
     ],
     "icon": "icons/balls_panic.png"
-  }
+  },
+  "description": "Casual game for PSP. You control a blue ball and avoid touching the red ones."
 }

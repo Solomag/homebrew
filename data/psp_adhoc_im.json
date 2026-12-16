@@ -24,5 +24,6 @@
       "https://archive.org/download/psp-adhoc-im-ver.-4.7z/20210721115605.png"
     ],
     "icon": "icons/psp_adhoc_im.png"
-  }
+  },
+  "description": "Instant messaging application for PSP that chats over ad hoc Wi-Fi. Supports an on-screen keyboard or Danzeff-style keyboard and saving menu preferences."
 }

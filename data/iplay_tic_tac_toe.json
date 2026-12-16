@@ -23,5 +23,6 @@
     ],
     "icon": "icons/iplay_tic_tac_toe.png"
   },
+  "description": "French Tic Tac Toe game for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20081219041824/http://j3r3miedev.e3b.org:80/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/file-manager.-7z/20210723225521.png"
     ],
     "icon": "icons/psp_file_manager_extractor.png"
-  }
+  },
+  "description": "File manager and ZIP extraction tool for PSP, modified from a Lua extraction GUI. Runs on Lua Player HM v2."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pspto-joypad.-7z/20210720214825.png"
     ],
     "icon": "icons/psp_to_joypad.png"
-  }
+  },
+  "description": "Turns a PSP into a wireless joypad for a computer over Wi-Fi, supporting two PSPs at once. The analog stick axes and sensitivity can be adjusted."
 }

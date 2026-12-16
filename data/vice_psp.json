@@ -23,5 +23,6 @@
     ],
     "icon": "icons/vice_psp.png"
   },
+  "description": "Commodore 64 emulator for PSP. It builds on Akop's VICE PSP port and DelayedQuasar's changes, and adds some extra options.",
   "source": "https://github.com/rsn8887/pspvice"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/lonpos-100256.7z/20210703185408.png"
     ],
     "icon": "icons/lonpos.png"
-  }
+  },
+  "description": "Logic puzzle game for PSP in which you fit pentomino-style pieces into a set area such as a rectangle or pyramid."
 }

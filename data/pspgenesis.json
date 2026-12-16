@@ -22,5 +22,6 @@
       "https://archive.org/download/pspgenesis.-7z/PSPG02034_00000.jpg"
     ],
     "icon": "icons/pspgenesis.png"
-  }
+  },
+  "description": "Sega Genesis (Mega Drive) emulator for PSP. Port of Generator, running about 90% of games with sound."
 }

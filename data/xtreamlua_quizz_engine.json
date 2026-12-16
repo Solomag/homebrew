@@ -22,5 +22,6 @@
       "https://archive.org/download/xqe.-7z/XQEH00238_00000.jpg"
     ],
     "icon": "icons/xtreamlua_quizz_engine.png"
-  }
+  },
+  "description": "Quiz engine for PSP written in Lua. You add quizzes as folders containing a question file and images, and each shows in the menu."
 }

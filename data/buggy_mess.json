@@ -25,5 +25,6 @@
     ],
     "icon": "icons/buggy_mess.png"
   },
+  "description": "Platformer for PSP made with GameMaker 8.1.",
   "website": "https://megagameboy.itch.io/buggy-mess"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/siren64.png"
   },
+  "description": "Nintendo 64 emulator for PSP, a modified DaedalusX64 tuned for Fushigi no Dungeon: Furai no Shiren 64. The readme is mostly in Japanese.",
   "website": "https://web.archive.org/web/20100219005435/http://004993.blog107.fc2.com:80/"
 }

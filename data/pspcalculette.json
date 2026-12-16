@@ -22,5 +22,6 @@
       "https://archive.org/download/pspcalculettev2.7z/20210725024110.png"
     ],
     "icon": "icons/pspcalculette.png"
-  }
+  },
+  "description": "Calculator for PSP with basic operations, some trigonometric functions and a currency converter."
 }

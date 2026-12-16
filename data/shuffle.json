@@ -22,5 +22,6 @@
       "https://archive.org/download/shuffle.-7z/SHUF00717_00000.png"
     ],
     "icon": "icons/shuffle.png"
-  }
+  },
+  "description": "15 puzzle clone for PSP, written in Lua. You slide shuffled tiles around the empty space to restore a picture chosen at random from 15 images, and can show tile numbers if it gets too hard."
 }

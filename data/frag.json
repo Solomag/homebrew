@@ -24,5 +24,6 @@
       "https://archive.org/download/frag.-7z/FRAG00288_00000.jpg"
     ],
     "icon": "icons/frag.png"
-  }
+  },
+  "description": "Overhead shooter for PSP in the style of Counter-Strike, with multiple players."
 }

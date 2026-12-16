@@ -22,5 +22,6 @@
       "https://archive.org/download/1945.7z/pic_0001.png"
     ],
     "icon": "icons/1945.png"
-  }
+  },
+  "description": "Side-scrolling shooter for PSP, based on the arcade game 1945."
 }

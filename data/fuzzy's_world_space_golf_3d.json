@@ -22,5 +22,6 @@
       "https://archive.org/download/fuzzys-world.-7z/FUZZ01258_00000.png"
     ],
     "icon": "icons/fuzzy's_world_space_golf_3d.png"
-  }
+  },
+  "description": "3D remake of the 1995 minigolf game Fuzzy's World of Miniature Space Golf for PSP, made with LuaDEV. It works on all PSP models."
 }

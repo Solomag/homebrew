@@ -22,5 +22,6 @@
       "https://archive.org/download/pme-0205.7z/PMEH00322_00000.jpg"
     ],
     "icon": "icons/portable_meditation_engine.png"
-  }
+  },
+  "description": "Binaural beat generator for PSP, based on the PC program BrainWave Generator. It plays through earphones and can load user-made presets."
 }

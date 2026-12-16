@@ -22,5 +22,6 @@
       "https://archive.org/download/dyp.-7z/__SC00836_00000.jpg"
     ],
     "icon": "icons/defend_your_psp.png"
-  }
+  },
+  "description": "Small shooter for PSP, written in Lua, where you shoot software updates that approach your PSP. It has a score and highscore, and speed increases as you play."
 }

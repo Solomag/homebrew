@@ -24,5 +24,6 @@
       "https://archive.org/download/space-evader-v-1.0.7z/SPAC01320_00000.jpg"
     ],
     "icon": "icons/space_evader.png"
-  }
+  },
+  "description": "Horizontally scrolling arcade game for PSP. You pilot a large spaceship and steer through narrow gaps while avoiding the walls."
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/lil-fighter.-7z/LIL%2701073_00000.jpg"
     ],
     "icon": "icons/lil'_fighter.png"
-  }
+  },
+  "description": "Beat-em-up for PSP based on the PC game Little Fighter 2."
 }

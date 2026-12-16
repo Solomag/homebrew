@@ -22,5 +22,6 @@
       "https://archive.org/download/pspenguin.-7z/20210613203654.png"
     ],
     "icon": "icons/pspenguin.png"
-  }
+  },
+  "description": "Windowing system for PSP written in Lua, letting programs create draggable windows with text and images."
 }

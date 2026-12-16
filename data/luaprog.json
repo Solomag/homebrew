@@ -22,5 +22,6 @@
       "https://archive.org/download/luaprog-1.0.7z/LUAP00873_00000.png"
     ],
     "icon": "icons/luaprog.png"
-  }
+  },
+  "description": "French-language Lua code editor for PSP. It lets you write programs on the console itself, useful for developing homebrew without a PC."
 }

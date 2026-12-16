@@ -22,5 +22,6 @@
       "https://archive.org/download/wire-war.-7z/WIRE00705_00000.jpg"
     ],
     "icon": "icons/wirewar.png"
-  }
+  },
+  "description": "Minimalist space shooter for PSP aimed at quick pick-up-and-play sessions, with no external graphics files."
 }

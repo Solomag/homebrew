@@ -22,5 +22,6 @@
       "https://archive.org/download/hardware-alarm-interface.-7z/20210610182954.png"
     ],
     "icon": "icons/hardware_alarm_interface.png"
-  }
+  },
+  "description": "Alarm clock for PSP that uses the hardware clock chip to wake the PSP from sleep or from power off. It works on PSP-1000 and slim models and can play a custom MP3."
 }

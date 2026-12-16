@@ -22,5 +22,6 @@
       "https://archive.org/download/duck-killer.-7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/duck_killer.png"
-  }
+  },
+  "description": "Simple but hard shooter for PSP, written in Lua, where you shoot ducks running down the screen as they get faster."
 }

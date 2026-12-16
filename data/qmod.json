@@ -23,5 +23,6 @@
     ],
     "icon": "icons/qmod.png"
   },
+  "description": "Sandbox mod for PSP built on the Quake/Kurok engine, similar to Garry's Mod. It mostly lets you spawn and pose props for screenshots.",
   "website": "https://web.archive.org/web/20191111155847/https://www.moddb.com/games/qmod-qreate"
 }

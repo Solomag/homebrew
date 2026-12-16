@@ -22,5 +22,6 @@
       "https://archive.org/download/naruto-contra-editionv-3.7z/NARU02133_00001.png"
     ],
     "icon": "icons/naruto_contra_edition.png"
-  }
+  },
+  "description": "Side-scrolling shooter for PSP based on the NES game Contra but featuring Naruto. You run through levels, defeat enemies and finish with a boss fight."
 }

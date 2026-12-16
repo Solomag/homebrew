@@ -22,5 +22,6 @@
       "https://archive.org/download/tranformersv0.2.7z/snap.png"
     ],
     "icon": "icons/transformers.png"
-  }
+  },
+  "description": "Shooter for PSP in French inspired by the Transformers robot battles, written in Lua."
 }

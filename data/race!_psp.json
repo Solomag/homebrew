@@ -23,5 +23,6 @@
     ],
     "icon": "icons/race!_psp.png"
   },
+  "description": "Neo Geo Pocket and Neo Geo Pocket Color emulator for PSP. It continues the earlier PSP port of RACE! and emulates the same systems as NeoPop PSP, but faster.",
   "website": "https://psp.akop.org/race.htm"
 }

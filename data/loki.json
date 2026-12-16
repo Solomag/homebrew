@@ -24,5 +24,6 @@
       "https://archive.org/download/loki.-7z/pic_0001.png"
     ],
     "icon": "icons/loki.png"
-  }
+  },
+  "description": "Demo game for PSP written in Lua for a coding competition."
 }

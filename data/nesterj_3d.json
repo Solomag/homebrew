@@ -24,5 +24,6 @@
     ],
     "icon": "icons/nesterj_3d.png"
   },
+  "description": "Experimental NesterJ build for PSP that supports NES and Famicom 3D games viewed with stereoscopic glasses. It comes in two versions, one for the cross-eyed method and one for the parallel method.",
   "website": "http://takka.tfact.net/2011/12/blog-post_13.html"
 }

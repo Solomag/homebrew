@@ -23,5 +23,6 @@
     ],
     "icon": "icons/lightmp3_kai.png"
   },
+  "description": "Improved Japanese version of LightMP3, a music player for PSP that runs at a low clock speed for long battery life.",
   "website": "https://web.archive.org/web/20080526121600/http://sakya.altervista.org:80/new/index.php?mod=none_lightmp3"
 }

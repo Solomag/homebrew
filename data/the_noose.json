@@ -25,5 +25,6 @@
     ],
     "icon": "icons/the_noose.png"
   },
+  "description": "Port of the horror visual novel The noose for PSP, built on ONScripter.",
   "website": "https://web.archive.org/web/20071217145244/http://www.grey-space.net:80/starchanchan/vn/projects-noose.html"
 }

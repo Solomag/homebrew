@@ -27,5 +27,6 @@
     ],
     "icon": "icons/portable_bubble.png"
   },
+  "description": "Puzzle Bubble clone for PSP. You can play level sets or randomly generated levels, and create or download new level sets.",
   "website": "https://web.archive.org/web/20090726080759/http://gefa.altervista.org:80/PortableBubble/index.html"
 }

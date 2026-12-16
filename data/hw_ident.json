@@ -23,5 +23,6 @@
     ],
     "icon": "icons/hw_ident.png"
   },
+  "description": "Utility for PSP that shows hardware information based on the NAND ID and PS code. It also saves the data to a file on the Memory Stick.",
   "website": "https://web.archive.org/web/20070117232527/http://harleyg.net:80/hwident.html"
 }

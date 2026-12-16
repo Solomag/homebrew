@@ -25,5 +25,6 @@
     ],
     "icon": "icons/flood_of_tears.png"
   },
+  "description": "Unofficial port of the freeware visual novel Flood of Tears to PSP.",
   "website": "http://www.insani.org/fot.html"
 }

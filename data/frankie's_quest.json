@@ -23,5 +23,6 @@
     ],
     "icon": "icons/frankie's_quest.png"
   },
+  "description": "Minesweeper game with role-playing elements for PSP, played in portrait orientation. It requires custom firmware.",
   "website": "http://frankiesquest.blogspot.com/2011/01/v04-released-for-windows-mac-psp.html"
 }

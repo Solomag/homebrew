@@ -22,5 +22,6 @@
       "https://archive.org/download/pspedict.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/pspedict.png"
-  }
+  },
+  "description": "Japanese-English dictionary for PSP using EDICT data files. Includes general, computer, legal and life sciences dictionaries plus a user dictionary, and supports searching by English, kana or kanji."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/dragons-lair.-7z/DRAG01205_00000.jpg"
     ],
     "icon": "icons/dragon's_lair_for_psp.png"
-  }
+  },
+  "description": "Version of the Dragon's Lair laserdisc game for PSP, with subtitles that can be edited to translate them into other languages."
 }

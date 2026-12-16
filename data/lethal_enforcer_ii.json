@@ -22,5 +22,6 @@
       "https://archive.org/download/lethal-enforcer.-7z/LETH00639_00000.jpg"
     ],
     "icon": "icons/lethal_enforcer_ii.png"
-  }
+  },
+  "description": "Work-in-progress clone of the arcade shooter Lethal Enforcers 2 for PSP, in which you stop bank robbers by shooting and reloading."
 }

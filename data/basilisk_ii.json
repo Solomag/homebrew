@@ -22,5 +22,6 @@
       "https://archive.org/download/b2test22.7z/20210607160204.png"
     ],
     "icon": "icons/basilisk_ii.png"
-  }
+  },
+  "description": "Port of the Basilisk II Macintosh II emulator for PSP, based on the JIT version. It runs Mac OS 7.0.1."
 }

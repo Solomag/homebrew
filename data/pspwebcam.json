@@ -22,5 +22,6 @@
       "https://archive.org/download/pspwebcam.-7z/20210720214711.png"
     ],
     "icon": "icons/pspwebcam.png"
-  }
+  },
+  "description": "Webcam app for PSP that sends camera photos to a PC, with a choice of 4:3 or 16:9 screen output."
 }

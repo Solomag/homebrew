@@ -22,5 +22,6 @@
       "https://archive.org/download/christmas-drop-off.-7z/CHRI01630_00000.jpg"
     ],
     "icon": "icons/christmas_drop-off.png"
-  }
+  },
+  "description": "Small Christmas-themed game for PSP, written in Lua."
 }

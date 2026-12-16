@@ -22,5 +22,6 @@
       "https://archive.org/download/hustlaz-shell-music.-7z/20210627171827.png"
     ],
     "icon": "icons/hustlaz_shell_music_player.png"
-  }
+  },
+  "description": "Early shell for PSP with a built-in MP3 player and a loader for homebrew applications. It was later renamed DesireShell."
 }

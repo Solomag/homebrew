@@ -22,5 +22,6 @@
       "https://archive.org/download/pspexel-v-1-0-by-kandibu.-7z/LUAP01292_00000.png"
     ],
     "icon": "icons/pspexel.png"
-  }
+  },
+  "description": "Spreadsheet-style program for PSP, an Excel clone written in Lua. Supports 130 variables, basic arithmetic and saving and loading."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pSPCBeta2.7z/__SC00941_00000.jpg"
     ],
     "icon": "icons/psp_super_portable_calendar.png"
-  }
+  },
+  "description": "Personal organizer and calendar for PSP to help manage daily schedules."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspalarm.png"
   },
+  "description": "Alarm clock for PSP. It reads the time from the XMB clock, lets you pick when it rings, and plays an MP3 file you can swap for any sound you like.",
   "website": "https://web.archive.org/web/20060710082549/http://hem.bredband.net/kalsod/"
 }

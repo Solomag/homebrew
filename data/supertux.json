@@ -22,5 +22,6 @@
       "https://archive.org/download/supertux-0.1.3.psp.7z/SUPE01928_00002.png"
     ],
     "icon": "icons/supertux.png"
-  }
+  },
+  "description": "Port of SuperTux, a 2D jump and run platformer in the style of the Super Mario games, for PSP. Gameplay is kept close to the original, with tweaks for handheld play."
 }

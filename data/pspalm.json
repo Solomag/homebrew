@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspalm.png"
   },
+  "description": "Multi-application suite for PSP inspired by Palm OS, written in Lua with a French interface. It bundles a clock, calculator, Memory Stick file explorer, text and HTML reader, games and settings.",
   "website": "https://web.archive.org/web/20081111195822/http://fleyc8.free.fr/"
 }

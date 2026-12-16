@@ -24,5 +24,6 @@
       "https://archive.org/download/psparty.-7z/PSPA00691_00000.jpg"
     ],
     "icon": "icons/psparty.png"
-  }
+  },
+  "description": "Party game for PSP in the style of Mario Party, written in Lua. Up to four players move around a map and play mini-games, and you can add your own custom characters."
 }

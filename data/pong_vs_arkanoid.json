@@ -24,5 +24,6 @@
       "https://archive.org/download/pong-vs-arkanoid.-7z/EBOO00649_00001.png"
     ],
     "icon": "icons/pong_vs_arkanoid.png"
-  }
+  },
+  "description": "Pong game for PSP in the style of the 1972 Atari original, mixed with Arkanoid."
 }

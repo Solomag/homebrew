@@ -24,5 +24,6 @@
       "https://archive.org/download/summerunv-0.3-cfplus-esp.-7z/SUMM01912_00000.jpg"
     ],
     "icon": "icons/summer_run.png"
-  }
+  },
+  "description": "One-button clicker game for PSP, programmed in Lua. Spanish-language."
 }

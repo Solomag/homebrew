@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fmsx_psp.png"
   },
+  "description": "Port of the fMSX MSX home computer emulator to PSP, written in C using GU for rendering.",
   "website": "https://psp.akop.org/fmsx.htm"
 }

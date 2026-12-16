@@ -22,5 +22,6 @@
       "https://archive.org/download/psplay-0.2.7z/PSPL00665_00000.jpg"
     ],
     "icon": "icons/psplay.png"
-  }
+  },
+  "description": "Music app for PSP, written in Lua, that lets you play instruments including acoustic, electric and bass guitar, drums and keyboard."
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/sdlpop-psp.png"
   },
+  "description": "Port of the Prince of Persia engine SDLPoP to PSP. It can load custom levelsets and mods.",
   "source": "https://github.com/chanunnaki/SDLPoP-PSP",
   "license": "GPL-3.0"
 }

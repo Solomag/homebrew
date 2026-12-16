@@ -22,5 +22,6 @@
       "https://archive.org/download/jumpducklink.7z/JUMP01297_00001.jpg"
     ],
     "icon": "icons/jump_duck_link.png"
-  }
+  },
+  "description": "Endless runner game for PSP where you jump and duck to avoid obstacles."
 }

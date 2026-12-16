@@ -23,5 +23,6 @@
     ],
     "icon": "icons/uosnes9x.png"
   },
+  "description": "Super Nintendo emulator for PSP, an experimental build of uo_Snes9x focused on speed. It is based on Snes9x 1.43 for PC.",
   "website": "https://web.archive.org/web/20101202012157/http://rukapsp.genin.jp"
 }

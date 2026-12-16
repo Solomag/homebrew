@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_quran.png"
   },
+  "description": "Islamic guide for PSP explaining the ritual washing and cleansing before prayer, with extra information about prayer itself.",
   "website": "https://web.archive.org/web/20210326084314/https://sites.google.com/site/pspquran2/islampsp"
 }

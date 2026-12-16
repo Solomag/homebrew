@@ -24,5 +24,6 @@
       "https://archive.org/download/planetrun.7z/PLAN00985_00005.png"
     ],
     "icon": "icons/planet_run.png"
-  }
+  },
+  "description": "Game for PSP similar to the classic Lunar Lander."
 }

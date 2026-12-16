@@ -24,5 +24,6 @@
       "https://archive.org/download/asterSpace3D.7z/20210725025414.png"
     ],
     "icon": "icons/asterspace3d.png"
-  }
+  },
+  "description": "3D space game for PSP, built on the author's own 3D engine and PSPGL. It has 10 levels whose parameters can be edited in an ini file."
 }

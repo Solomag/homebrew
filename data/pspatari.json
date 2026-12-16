@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspatari.png"
   },
+  "description": "Atari 800, 800XL, 130XE and 5200 emulator for PSP. Port of Atari800.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/categories/15-Atari-5200"
 }

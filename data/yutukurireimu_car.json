@@ -23,5 +23,6 @@
     ],
     "icon": "icons/yutukurireimu_car.png"
   },
+  "description": "Touhou Project version of the physics game JellyCar for PSP. You drive a squishy car through squishy levels to reach the exit.",
   "website": "https://web.archive.org/web/20100219005435/http://004993.blog107.fc2.com:80/"
 }

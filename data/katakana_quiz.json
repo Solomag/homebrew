@@ -22,5 +22,6 @@
       "https://archive.org/download/katakana-quiz.-7z/LUAP01126_00003.png"
     ],
     "icon": "icons/katakana_quiz.png"
-  }
+  },
+  "description": "Katakana flashcard quiz for PSP with an overview screen. It runs on Lua Player."
 }

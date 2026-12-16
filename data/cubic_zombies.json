@@ -25,5 +25,6 @@
     ],
     "icon": "icons/cubic_zombies.png"
   },
+  "description": "3D zombie shooter for PSP, released as an unfinished alpha.",
   "website": "https://web.archive.org/web/20081203152702/http://thayer-remodeling.com:80/"
 }

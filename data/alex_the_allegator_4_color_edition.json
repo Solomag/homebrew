@@ -23,5 +23,6 @@
     ],
     "icon": "icons/alex_the_allegator_4_color_edition.png"
   },
+  "description": "Platformer for PSP, a clone of Alex the Alligator based on the color edition and data mod by Tim Wright. It supports custom map sets.",
   "website": "https://web.archive.org/web/20090216023210/http://www.mk2k.net:80/serendipity/index.php?/archives/26-Alex-the-Allegator-4-Color-Edition-PSP.html"
 }

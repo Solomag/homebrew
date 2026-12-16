@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psp_bot.png"
   },
+  "description": "Port of the Light-Bot Flash game to PSP. A logic puzzle where you program a robot to light up tiles, written in C with intraFont-G and pspgu.",
   "source": "https://github.com/libcg/PSP_Bot"
 }

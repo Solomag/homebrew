@@ -22,5 +22,6 @@
       "https://archive.org/download/binary-watch.-7z/BINA01116_00001.jpg"
     ],
     "icon": "icons/binarywatch.png"
-  }
+  },
+  "description": "Binary clock application for PSP, styled after a binary wrist watch. The interface is in German."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/graph.-7z/snap.png"
     ],
     "icon": "icons/graph.png"
-  }
+  },
+  "description": "Puzzle game for PSP similar to Peg Jump, made with OSLib."
 }

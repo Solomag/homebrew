@@ -24,5 +24,6 @@
       "https://archive.org/download/blind-assistant-cfw-006.7z/CORE00297_00000.jpg"
     ],
     "icon": "icons/blind_assistant.png"
-  }
+  },
+  "description": "Assistive software for PSP aimed at blind and visually impaired people. It is built on the Nanodesktop environment and talks to the user with a speech synthesis engine."
 }

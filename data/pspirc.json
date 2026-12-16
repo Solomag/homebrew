@@ -22,5 +22,6 @@
       "https://archive.org/download/pspirc.-7z/PSPI00561_00000.jpg"
     ],
     "icon": "icons/pspirc.png"
-  }
+  },
+  "description": "Open-source IRC client for PSP, written in Lua. Supports multiple channels, private messages, receiving files over DCC and an on-screen keyboard."
 }

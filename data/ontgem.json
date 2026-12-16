@@ -22,5 +22,6 @@
       "https://archive.org/download/ontgem.-7z/ONTG00458_00000.jpg"
     ],
     "icon": "icons/ontgem.png"
-  }
+  },
+  "description": "Email client for PSP that sends email over a WLAN connection, using an on-screen keyboard. A later version can also send SMS."
 }

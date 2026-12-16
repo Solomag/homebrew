@@ -25,5 +25,6 @@
       "https://archive.org/download/moorhun-v-3.7z/MOOR00945_00000.jpg"
     ],
     "icon": "icons/moorhuhn_psp.png"
-  }
+  },
+  "description": "Remake of the German shoot-em-up Moorhuhn for PSP."
 }

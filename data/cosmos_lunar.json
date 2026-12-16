@@ -25,5 +25,6 @@
     ],
     "icon": "icons/cosmos_lunar.png"
   },
+  "description": "Survival game for PSP in which you collect air while dodging asteroids. Available in English and French.",
   "source": "https://github.com/team-zenyth/Cosmos-Lunar"
 }

@@ -25,6 +25,7 @@
     ],
     "icon": "icons/untitled.png"
   },
+  "description": "2D raycaster game for PSP, made for the 2022 PSP Game Jam.",
   "website": "https://korigamik.itch.io/untitled-psp",
   "source": "https://github.com/KorigamiK/UntitledPSP",
   "license": "MIT"

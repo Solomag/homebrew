@@ -26,5 +26,6 @@
     ],
     "icon": "icons/motion_pong.png"
   },
+  "description": "Pong game for PSP made to test and demonstrate PSP motion kits.",
   "website": "http://bumuckl.com/page/motion-pong"
 }

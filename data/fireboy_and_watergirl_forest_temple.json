@@ -22,5 +22,6 @@
       "https://archive.org/download/fireboy-and-watergirl-forest-temple/FORE02251_00001.png"
     ],
     "icon": "icons/fireboy_and_watergirl_forest_temple.png"
-  }
+  },
+  "description": "Port of the Fireboy and Watergirl: Forest Temple puzzle platformer to PSP, with 32 levels. It supports two-player play over WLAN using two PSPs."
 }

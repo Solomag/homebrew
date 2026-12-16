@@ -22,5 +22,6 @@
       "https://archive.org/download/mouche.-7z/MOUC00449_00001.jpg"
     ],
     "icon": "icons/mouche.png"
-  }
+  },
+  "description": "Minigame for PSP where you play a fly, buzzing to the end of the course."
 }

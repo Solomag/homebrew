@@ -22,5 +22,6 @@
       "https://archive.org/download/sudoku-zen-3xxr-2.7z/SUDO01391_00000.jpg"
     ],
     "icon": "icons/sudokuzen.png"
-  }
+  },
+  "description": "Sudoku game for PSP with several visual themes."
 }

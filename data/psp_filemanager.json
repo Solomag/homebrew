@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_filemanager.png"
   },
+  "description": "File manager for PSP. Copies, moves, deletes and replaces files, launches BOOT.BIN, DATA.PSP and some EBOOT files, and includes an FTP server and UMD ripping module.",
   "source": "https://github.com/PSP-Archive/PSP-File-Manager"
 }

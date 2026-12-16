@@ -22,5 +22,6 @@
       "https://archive.org/download/pspencyclopedia.7z/pic_0003.png"
     ],
     "icon": "icons/pspencyclopedia.png"
-  }
+  },
+  "description": "Pocket encyclopedia for PSP."
 }

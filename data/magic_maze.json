@@ -23,5 +23,6 @@
     ],
     "icon": "icons/magic_maze.png"
   },
+  "description": "Adaptation of Ravensburger's Labyrinth board game for PSP, written in Lua.",
   "website": "https://www.txori.com/magicmaze"
 }

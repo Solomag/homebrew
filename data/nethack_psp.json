@@ -23,5 +23,6 @@
     ],
     "icon": "icons/nethack_psp.png"
   },
+  "description": "Port of NetHack 3.4.3 for PSP, based on glHack. It is playable, but text entry for wishing, engraving and naming is not supported.",
   "website": "https://web.archive.org/web/20071218145304/http://www.feelthepawa.com/psp/nethack/screenshots.html"
 }

@@ -25,5 +25,6 @@
       "https://archive.org/download/nerv-os.-7z/nervos-v20.png"
     ],
     "icon": "icons/nervos.png"
-  }
+  },
+  "description": "Shell replacement for PSP with a text editor, web browser and calculator. It supports up to three user accounts."
 }

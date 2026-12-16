@@ -23,5 +23,6 @@
     ],
     "icon": "icons/cave_story_[\u6d1e\u7a9f\u7269\u8a9e].png"
   },
+  "description": "Port of Cave Story (Doukutsu Monogatari) for PSP, the freeware side-scrolling platformer by Studio Pixel. It can use save files from the Windows version.",
   "website": "https://web.archive.org/web/20091229200333/http://sites.google.com:80/site/cavestorypsp/"
 }

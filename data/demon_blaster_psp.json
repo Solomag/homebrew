@@ -23,5 +23,6 @@
     ],
     "icon": "icons/demon_blaster_psp.png"
   },
+  "description": "Raycaster first-person shooter for PSP with nine levels, a minimap and chiptune music for each level. Requires custom firmware.",
   "source": "https://github.com/AdamLovattDevOps/demon-blaster-psp"
 }

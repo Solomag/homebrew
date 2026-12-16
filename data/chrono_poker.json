@@ -22,5 +22,6 @@
       "https://archive.org/download/chrono-poker.-7z/CHRO01226_00000.jpg"
     ],
     "icon": "icons/chrono_poker.png"
-  }
+  },
+  "description": "Blinds timer for poker games with friends, for PSP. It tracks time and automatically raises the blinds every 5, 10, 15 or 20 minutes. The interface is in French."
 }

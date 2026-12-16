@@ -22,5 +22,6 @@
       "https://archive.org/download/dow-x-mod-v-0.4/DOW-01047_00001.png"
     ],
     "icon": "icons/dow-x_mod.png"
-  }
+  },
+  "description": "Unofficial update of Dow, a Lua development tool for PSP. It lets you write Lua code directly on the console, with a text editor, menu and text browser."
 }

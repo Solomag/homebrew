@@ -22,5 +22,6 @@
       "https://archive.org/download/reverzi.7z/REVE00775_00000.png"
     ],
     "icon": "icons/reverzi.png"
-  }
+  },
+  "description": "Othello/Reversi game for PSP. Port of Reverzi by Jakub Drnec."
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/dizzy.png"
   },
+  "description": "Platform game for PSP based on the Dizzy series, with a from-scratch engine and graphics taken from the official games.",
   "source": "https://github.com/da-nie/Dizzy-PSP-Game",
   "license": "MIT"
 }

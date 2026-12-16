@@ -25,5 +25,6 @@
     ],
     "icon": "icons/hexaxis_xxi.png"
   },
+  "description": "Puzzle game for PSP based on Devil Dice and Bombastic, with a playing field tilted vertically like Tetris.",
   "website": "https://web.archive.org/web/20071231185137/http://darksoft.net:80/hexaxispsp.php"
 }

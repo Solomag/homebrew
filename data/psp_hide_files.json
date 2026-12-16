@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-hide-files.-7z/PSP%2001184_00000.jpg"
     ],
     "icon": "icons/psp_hide_files.png"
-  }
+  },
+  "description": "Utility for PSP that hides ISOs, music, photos, videos and other files from the XMB. The interface is in Spanish and it works on Slim models."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/mug-hunt.-7z/LUAP01126_00001.png"
     ],
     "icon": "icons/psp_mug_hunt.png"
-  }
+  },
+  "description": "Duck Hunt variant for PSP where you shoot mosquitoes. Also has a clay shooting option and a gore mode. Runs on Lua Player 0.14."
 }

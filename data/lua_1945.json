@@ -23,5 +23,6 @@
     ],
     "icon": "icons/lua_1945.png"
   },
+  "description": "Remake of the arcade shooter 1942 for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20201019180256/https://sites.google.com/site/pipagerardo/"
 }

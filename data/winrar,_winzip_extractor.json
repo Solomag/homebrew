@@ -22,5 +22,6 @@
       "https://archive.org/download/winrar-winzip-extractor-v-0.3.7z/pic_0000.png"
     ],
     "icon": "icons/winrar,_winzip_extractor.png"
-  }
+  },
+  "description": "Archive extractor for PSP with a simple interface for unpacking RAR and ZIP files, modified from corytheidiot's Lua File Manager and Extraction GUI."
 }

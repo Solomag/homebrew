@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pmp_mod_m4g3.png"
   },
+  "description": "PMP video player based on PMP Mod with added network support, so the PSP can act as a streaming client.",
   "website": "https://optixx.org/2006/02/"
 }

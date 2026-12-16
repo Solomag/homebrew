@@ -22,5 +22,6 @@
       "https://archive.org/download/bm-advanced.-7z/LUAP01126_00001.jpg"
     ],
     "icon": "icons/button_mashing_advanced.png"
-  }
+  },
+  "description": "Lua button-mashing fight game for PSP against five AI opponents. You build up rage with button presses and release it to damage the enemy, who does the same to you."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/past-01220-00000/20210723014955.png"
     ],
     "icon": "icons/alice_in_pasta_crocket.png"
-  }
+  },
+  "description": "Pong-like game for PSP in which you smash a ball into a lemon pie that fights back. It has single-player and two-player modes, three difficulty levels, and gauges for star attacks and shields."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pspMastermind.7z/PSPM01383_00000.jpg"
     ],
     "icon": "icons/pspmastermind.png"
-  }
+  },
+  "description": "Mastermind code-breaking game for PSP, written in Lua with a French interface."
 }

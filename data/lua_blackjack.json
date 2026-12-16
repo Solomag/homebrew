@@ -22,5 +22,6 @@
       "https://archive.org/download/luablackjack-v-1.0.7z/LUAB01405_00000.png"
     ],
     "icon": "icons/lua_blackjack.png"
-  }
+  },
+  "description": "Blackjack card game for PSP written in Lua."
 }

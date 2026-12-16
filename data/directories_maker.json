@@ -23,5 +23,6 @@
     ],
     "icon": "icons/directories_maker.png"
   },
+  "description": "Utility for PSP, in French, that creates all the standard folders needed on the Memory Stick with one click.",
   "website": "http://stifpsp.dev.free.fr/"
 }

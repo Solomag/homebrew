@@ -22,5 +22,6 @@
       "https://archive.org/download/rin-rx.-7z/RIN_00498_00000.png"
     ],
     "icon": "icons/rin_rx.png"
-  }
+  },
+  "description": "Modified version of the RIN Game Boy emulator for PSP, based on TGB Dual. It adds rewind and screenshot features."
 }

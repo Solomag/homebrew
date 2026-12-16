@@ -22,5 +22,6 @@
       "https://archive.org/download/usbsss-100.7z/USBS00723_00000.png"
     ],
     "icon": "icons/usb_special_system_storage.png"
-  }
+  },
+  "description": "System storage tool for PSP that mounts the PSP system data on a PC over USB. It also gives direct access to UMD contents, so you can dump a disc by copying files."
 }

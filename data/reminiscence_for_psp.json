@@ -25,5 +25,6 @@
       "https://archive.org/download/reminiscence.-7z/REMI01205_00000.jpg"
     ],
     "icon": "icons/reminiscence_for_psp.png"
-  }
+  },
+  "description": "Port of REminiscence for PSP, a re-implementation of the engine of Flashback: The Quest for Identity, a 2D platformer in the style of Another World. You need the original game data."
 }

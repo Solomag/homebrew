@@ -26,5 +26,6 @@
       "https://archive.org/download/academic-aid/ACAD01099_00001.png"
     ],
     "icon": "icons/academic_aid.png"
-  }
+  },
+  "description": "Study tool for PSP aimed at high school and college students. It works through algebra, calculus, trigonometry and some physics formulas: you enter the variables and it shows the worked steps."
 }

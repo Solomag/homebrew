@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-keys-test.-7z_202101/PSP%2001135_00000.jpg"
     ],
     "icon": "icons/psp_keys_test.png"
-  }
+  },
+  "description": "Diagnostic tool for PSP written in Lua. Tests the buttons, analog stick and speakers, and can check for and attempt to repair bad pixels."
 }

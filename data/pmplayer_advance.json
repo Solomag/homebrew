@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pmplayer_advance.png"
   },
+  "description": "Media player for PSP.",
   "website": "https://code.google.com/archive/p/pmplayer-advance/"
 }

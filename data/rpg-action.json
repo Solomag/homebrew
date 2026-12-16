@@ -23,5 +23,6 @@
     ],
     "icon": "icons/rpg-action.png"
   },
+  "description": "Action RPG project for PSP built with OSLib, aiming for a style like Secret of Mana or Shining Force. It is an early work in progress.",
   "website": "http://casaproduction.free.fr/projetecole.html"
 }

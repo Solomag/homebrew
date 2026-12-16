@@ -22,5 +22,6 @@
       "https://archive.org/download/map-editor-mario-version.-7z/MAP%2002352_00000.jpg"
     ],
     "icon": "icons/map_editor_mario_version.png"
-  }
+  },
+  "description": "Tile map editor for PSP with Mario-style graphics. You choose a map size, up to 17 tiles high with unlimited width, then place tiles and save the map for loading later."
 }

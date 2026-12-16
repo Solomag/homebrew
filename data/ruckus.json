@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ruckus.png"
   },
+  "description": "MP3 player for PSP designed for DJs. It offers cueing with 1/60 second precision, tempo adjustment of plus or minus 12 percent and pitch bend.",
   "website": "https://web.archive.org/web/20061004011257/http://captaindan.org/"
 }

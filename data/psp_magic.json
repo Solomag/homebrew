@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_magic.png"
   },
+  "description": "Etch-A-Sketch style drawing toy for PSP, based on the Magic Screen mechanical toy.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/categories/76-Magic-Screen"
 }

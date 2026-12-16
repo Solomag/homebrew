@@ -25,5 +25,6 @@
       "https://archive.org/download/anisepsp/ANIS00771_00000.png"
     ],
     "icon": "icons/anisepsp.png"
-  }
+  },
+  "description": "Emulator for PSP that runs bishoujo dating simulation games originally made for DOS PCs. Development has stopped."
 }

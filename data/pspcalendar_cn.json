@@ -22,5 +22,6 @@
       "https://archive.org/download/pspcalendar-cn/PSPC01182_00000.png"
     ],
     "icon": "icons/pspcalendar_cn.png"
-  }
+  },
+  "description": "Chinese calendar for PSP."
 }

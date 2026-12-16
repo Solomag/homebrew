@@ -22,5 +22,6 @@
       "https://archive.org/download/minicraft-optimized/MINI01874_00000.png"
     ],
     "icon": "icons/minicraft_optimized.png"
-  }
+  },
+  "description": "Performance-tuned Minicraft for PSP, a top-down survival adventure with an Air Wizard boss. It adds an indicator showing where the wizard is when off screen."
 }

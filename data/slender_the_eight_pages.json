@@ -23,6 +23,7 @@
     ],
     "icon": "icons/slender_the_eight_pages.png"
   },
+  "description": "Port of the 2012 horror game Slender: The Eight Pages for PSP, with its main gameplay intact. Built on OneLua with some visual glitches. Not suitable for younger players.",
   "source": "https://github.com/IridescentRose/Slender-PSP",
   "license": "MIT"
 }

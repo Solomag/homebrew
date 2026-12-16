@@ -23,5 +23,6 @@
     ],
     "icon": "icons/homebrew_sorter_for_game_categories_revised.png"
   },
+  "description": "Utility for PSP that rearranges homebrew and ISOs on the XMB. This version also sorts the category folders of the Game Categories Revised plugin and the apps inside them.",
   "website": "https://web.archive.org/web/20250706233245/http://psp.me.land.to/hs.html"
 }

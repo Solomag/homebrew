@@ -25,5 +25,6 @@
     ],
     "icon": "icons/asterz.png"
   },
+  "description": "Space shoot 'em up for PSP, partly inspired by Asteroids. It combines 3D rendering with 2D objects, and you can switch weapons and do barrel rolls.",
   "website": "http://slasher.team-duck.com/Development/Asterz"
 }

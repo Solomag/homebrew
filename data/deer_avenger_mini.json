@@ -22,5 +22,6 @@
       "https://archive.org/download/deer-avenger-mini-v-2.00.7z/DEER01868_00000.png"
     ],
     "icon": "icons/deer_avenger_mini.png"
-  }
+  },
+  "description": "Lua clone of the PC and Mac game Deer Avenger for PSP."
 }

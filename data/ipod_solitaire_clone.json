@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ipod_solitaire_clone.png"
   },
+  "description": "Solitaire card game for PSP, ported from a version the author made for an iPod clone. It plays much like the Windows version and supports custom soundtracks.",
   "website": "https://web.archive.org/web/20110216081510/http://sites.google.com:80/site/neotechni/Home/programs"
 }

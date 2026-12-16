@@ -24,5 +24,6 @@
       "https://archive.org/download/platform-portable.-7z/PLAT01694_00001.png"
     ],
     "icon": "icons/platform_portable.png"
-  }
+  },
+  "description": "Jump 'n' run platformer for PSP."
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/idaft.png"
   },
+  "description": "Daft Punk soundboard for PSP, a port of the iDaft soundboards from dothedaft.com.",
   "source": "https://github.com/mileskabal/idaft-psp",
   "license": "CC-BY-NC-SA-3.0"
 }

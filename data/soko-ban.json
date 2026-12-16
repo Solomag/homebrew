@@ -22,5 +22,6 @@
       "https://archive.org/download/sokoban.-7z_202107/SOKO00717_00002.png"
     ],
     "icon": "icons/soko-ban.png"
-  }
+  },
+  "description": "Sokoban clone for PSP where you push boxes onto marked spots, with levels stored as text maps. Russian-language."
 }

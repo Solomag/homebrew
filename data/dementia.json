@@ -24,5 +24,6 @@
       "https://archive.org/download/dementia.-7z/DEME00807_00003.jpg"
     ],
     "icon": "icons/dementia.png"
-  }
+  },
+  "description": "Grid-based color-changing logic puzzle for PSP, similar to Lights Out. It has 80 levels."
 }

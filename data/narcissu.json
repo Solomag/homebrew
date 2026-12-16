@@ -25,5 +25,6 @@
     ],
     "icon": "icons/narcissu.png"
   },
+  "description": "Port of the visual novel Narcissu for PSP using the ONScripter engine. It is based on the translated web edition.",
   "website": "http://narcissu.insani.org/"
 }

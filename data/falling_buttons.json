@@ -22,5 +22,6 @@
       "https://archive.org/download/falling-buttons-v-2.0.7z/FALL01778_00000.jpg"
     ],
     "icon": "icons/falling_buttons.png"
-  }
+  },
+  "description": "Reflex game for PSP with mechanics similar to a rhythm game."
 }

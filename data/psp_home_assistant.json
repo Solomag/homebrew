@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-home-assistant/HOME01347_00000.png"
     ],
     "icon": "icons/psp_home_assistant.png"
-  }
+  },
+  "description": "Home Assistant client for PSP. Connects to your Home Assistant server to control lights, switches, climate devices and media players, with live updates over WebSocket."
 }

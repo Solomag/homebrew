@@ -25,5 +25,6 @@
     ],
     "icon": "icons/shooting_star_hill.png"
   },
+  "description": "Unofficial port of the visual novel Shooting Star Hill to PSP, using the ONScripter engine.",
   "website": "https://web.archive.org/web/20071121224421/http://vndb.org:80/v59"
 }

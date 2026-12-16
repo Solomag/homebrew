@@ -24,5 +24,6 @@
       "https://archive.org/download/beware-of-the-square-signed.-7z/BEWA02600_00001.png"
     ],
     "icon": "icons/beware_of_the_square.png"
-  }
+  },
+  "description": "Casual arcade game for PSP built around avoiding a square."
 }

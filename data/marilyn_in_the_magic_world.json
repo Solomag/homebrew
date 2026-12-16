@@ -22,5 +22,6 @@
       "https://archive.org/download/marilyn-in-the-magic-world.-7z/pic_0006.png"
     ],
     "icon": "icons/marilyn_in_the_magic_world.png"
-  }
+  },
+  "description": "Unofficial PSP port of a PS1 fan game starring an original character named Marilyn. It is an early alpha, and the readme covers ways to get the game running."
 }

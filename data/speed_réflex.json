@@ -22,5 +22,6 @@
       "https://archive.org/download/speed-reflexv-2.5.7z/SPEE01378_00001.jpg"
     ],
     "icon": "icons/speed_r\u00e9flex.png"
-  }
+  },
+  "description": "Reflex-testing game for PSP, written in Lua. You must brake in time to avoid an accident, and a timer shows your reaction time."
 }

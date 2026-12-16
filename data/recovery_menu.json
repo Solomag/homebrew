@@ -22,5 +22,6 @@
       "https://archive.org/download/recovery-menu-tu-2.7z/20210722215325.png"
     ],
     "icon": "icons/recovery_menu.png"
-  }
+  },
+  "description": "Recovery menu for PSP in EBOOT form, made for HEN and custom firmware."
 }

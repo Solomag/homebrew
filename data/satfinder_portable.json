@@ -25,5 +25,6 @@
       "https://archive.org/download/satfinder.-7z/20210925060117.png"
     ],
     "icon": "icons/satfinder_portable.png"
-  }
+  },
+  "description": "Astronomy application for PSP for locating artificial satellites that are visible to the naked eye, centred on the ISS. It also covers constellations, the Sun and the Moon, in English and Spanish."
 }

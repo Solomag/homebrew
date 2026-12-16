@@ -23,5 +23,6 @@
     ],
     "icon": "icons/peter_student_psp.png"
   },
+  "description": "Platformer for PSP made with the QuickGame API.",
   "source": "https://github.com/MavikBow/Peter-Student-PSP"
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/jolly_2_psp.png"
   },
+  "description": "Fan-made port of Jolly 2, a Five Nights at Freddy's fan game, for PSP using OneLua. Gameplay is almost the same as the PC version.",
   "source": "https://github.com/maxdevpsp/jolly2psp",
   "license": "MIT"
 }

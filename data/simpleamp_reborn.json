@@ -22,5 +22,6 @@
       "https://archive.org/download/simpleamp.-7z/__SC01279_00001.jpg"
     ],
     "icon": "icons/simpleamp_reborn.png"
-  }
+  },
+  "description": "MP3 player for PSP with a file browser, normal, shuffle and repeat modes, and equalizer or oscilloscope visualizations. Supports fast forward and rewind and gain adjustment, and lowers the clock speed to save battery."
 }

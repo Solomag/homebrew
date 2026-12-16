@@ -23,5 +23,6 @@
     ],
     "icon": "icons/tamasky.png"
   },
+  "description": "Virtual pet game for PSP inspired by Tamagotchi. You adopt an animal, feed it and clean up after it. Its status follows the PSP clock, so the console does not need to stay on.",
   "website": "https://web.archive.org/web/20071011070524/http://devsgen.com:80/index.php?option=com_content&task=view&id=36&Itemid=1"
 }

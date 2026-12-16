@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fastfooddeluxe.png"
   },
+  "description": "Port of FastFood Deluxe for PSP, a fast food restaurant simulation. You manage stock, advertising and employees. It is available in French, German and English.",
   "website": "http://www.bumuckl.com/"
 }

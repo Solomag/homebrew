@@ -22,5 +22,6 @@
       "https://archive.org/download/dsonpsp-beta-7-wip.-7z/pic_0000.png"
     ],
     "icon": "icons/dsonpsp.png"
-  }
+  },
+  "description": "Nintendo DS emulator for PSP, based on the DeSmuME core. You supply .nds ROMs in an NDSROM folder, and it is a proof-of-concept beta."
 }

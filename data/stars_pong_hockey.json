@@ -22,5 +22,6 @@
       "https://archive.org/download/stars-pong-hockey.-7z/STAR01604_00000.jpg"
     ],
     "icon": "icons/stars_pong_hockey.png"
-  }
+  },
+  "description": "Pong game for PSP where paddles move both vertically and horizontally, played in eight-point matches. Solo mode against the computer and two-player mode on one PSP."
 }

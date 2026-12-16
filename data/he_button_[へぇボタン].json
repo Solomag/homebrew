@@ -23,5 +23,6 @@
     ],
     "icon": "icons/he_button_[\u3078\u3047\u30dc\u30bf\u30f3].png"
   },
+  "description": "Novelty button application for PSP. It works only on firmware 1.00.",
   "website": "https://web.archive.org/web/20050516014358/http://www.nurs.or.jp:80/~calcium/wearable/"
 }

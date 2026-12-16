@@ -25,5 +25,6 @@
     ],
     "icon": "icons/micropython_psp.png"
   },
+  "description": "MicroPython, a compact Python 3, for PSP and PPSSPP. It runs .py scripts from a list or main.py, and examples cover buttons, the stick, files, asyncio, sound, Wi-Fi and graphics. Real hardware needs custom firmware.",
   "source": "https://github.com/thirdr/micropython-psp"
 }

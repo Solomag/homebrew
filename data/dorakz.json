@@ -25,5 +25,6 @@
     ],
     "icon": "icons/dorakz.png"
   },
+  "description": "Utility for PSP that creates standard folders, clears ISO and web browser caches, cleans the SAVEDATA folder and writes a 6.60 version file.",
   "website": "https://code.google.com/archive/p/dorakz/downloads"
 }

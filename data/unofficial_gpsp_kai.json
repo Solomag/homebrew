@@ -22,5 +22,6 @@
       "https://archive.org/download/uo-gp-sp-kai-3.4-test-3-build-152/UO%20G02371_00001.png"
     ],
     "icon": "icons/unofficial_gpsp_kai.png"
-  }
+  },
+  "description": "Game Boy Advance emulator for PSP, an unofficial enhanced version of gpSP. It includes tilt-sensor emulation using the analog stick."
 }

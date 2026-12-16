@@ -22,5 +22,6 @@
       "https://archive.org/download/android.-7z_202107/ANDR00705_00000.png"
     ],
     "icon": "icons/android_kit_kat_psp.png"
-  }
+  },
+  "description": "Shell for PSP styled after Android Kit Kat, based on an earlier Android ICS shell. Some functions do not work."
 }

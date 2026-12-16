@@ -22,5 +22,6 @@
       "https://archive.org/download/pong-lesi-v-01a/PING00699_00000.png"
     ],
     "icon": "icons/pong_lesi.png"
-  }
+  },
+  "description": "Pong game for PSP, in French. It works on all firmwares that can run homebrew."
 }

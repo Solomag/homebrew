@@ -23,5 +23,6 @@
     ],
     "icon": "icons/cuthbert_in_the_abyss.png"
   },
+  "description": "Game for PSP made for a speed-coding contest.",
   "website": "https://web.archive.org/web/20190721231839/http://latelier240.fr/"
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/pipeline.-7z/PIPE00822_00000.png"
     ],
     "icon": "icons/pipeline.png"
-  }
+  },
+  "description": "Remake of the puzzle game Pipemania (Pipe Dream). You build a path from start to end out of randomly supplied pipes before the water flows. It has 43 levels and a level editor."
 }

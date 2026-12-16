@@ -23,5 +23,6 @@
     ],
     "icon": "icons/obstacle.png"
   },
+  "description": "Dodging game for PSP that tests your reflexes by having you avoid white rectangles.",
   "website": "https://web.archive.org/web/20120427120320/http://taketheball.altervista.org:80/index.html"
 }

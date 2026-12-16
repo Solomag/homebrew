@@ -24,5 +24,6 @@
       "https://archive.org/download/taz666sspaceluav10.7z/LUAP01292_00001.png"
     ],
     "icon": "icons/spacelua.png"
-  }
+  },
+  "description": "Side-scrolling space shooter for PSP, written in Lua. French-language."
 }

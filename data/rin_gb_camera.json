@@ -24,5 +24,6 @@
       "https://archive.org/download/rin-gbcamera-v-1.4/RIN_01410_00000.png"
     ],
     "icon": "icons/rin_gb_camera.png"
-  }
+  },
+  "description": "Game Boy and Game Boy Color emulator for PSP that also supports the Game Boy Camera. You supply your own ROMs, which can be .gb, .gbc, .zip or .gz files."
 }

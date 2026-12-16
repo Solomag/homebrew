@@ -22,5 +22,6 @@
       "https://archive.org/download/red.-7z/REDH00283_00002.png"
     ],
     "icon": "icons/red.png"
-  }
+  },
+  "description": "Lua game for PSP where you guide a red ball through narrow paths to the exit without touching the walls."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/cps1psp.png"
   },
+  "description": "Capcom CPS-1 arcade emulator for PSP. You supply the ROM files.",
   "website": "https://web.archive.org/web/20071029170153/http://nj-emu.tfact.jp:80/"
 }

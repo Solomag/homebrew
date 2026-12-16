@@ -24,5 +24,6 @@
       "https://archive.org/download/arc-angel.-7z/ARCA00765_00000.jpg"
     ],
     "icon": "icons/arc_angel.png"
-  }
+  },
+  "description": "Gradius-style shooter for PSP with original artwork. A remix version has improved graphics, and the game data is large."
 }

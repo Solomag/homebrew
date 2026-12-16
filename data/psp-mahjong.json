@@ -22,5 +22,6 @@
       "https://archive.org/download/mahjong.7z/MAHJ00740_00000.jpg"
     ],
     "icon": "icons/psp-mahjong.png"
-  }
+  },
+  "description": "Mahjong solitaire game for PSP."
 }

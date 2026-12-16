@@ -24,5 +24,6 @@
       "https://archive.org/download/reactor.-7z/20210722215009.png"
     ],
     "icon": "icons/reactor.png"
-  }
+  },
+  "description": "Breakout-inspired game for PSP, written in Lua. You steer a deflector shield with the analog stick to bounce a proton into particles without touching the reactor wall."
 }

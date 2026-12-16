@@ -22,5 +22,6 @@
       "https://archive.org/download/PSPXLoader/PSPX00770_00000.png"
     ],
     "icon": "icons/pspxloader.png"
-  }
+  },
+  "description": "Loader for PSP firmware 1.5 that patches the kernel so modules can be loaded from the Memory Stick."
 }

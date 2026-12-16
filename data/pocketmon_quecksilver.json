@@ -22,5 +22,6 @@
       "https://archive.org/download/pocketmon_quecksilver.7z/POCK02269_00001.jpg"
     ],
     "icon": "icons/pocketmon_quecksilver.png"
-  }
+  },
+  "description": "Pokemon-style game for PSP written in Lua."
 }

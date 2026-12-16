@@ -23,5 +23,6 @@
     ],
     "icon": "icons/super_mini_halo.png"
   },
+  "description": "Halo-themed mod of Super Mini Mario V3 for PSP. Its folders are renamed so it can be installed alongside other Mini Mario games.",
   "source": "https://github.com/JpDeathBlade/Super-Mini-Halo"
 }

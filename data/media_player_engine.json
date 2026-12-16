@@ -22,5 +22,6 @@
       "https://archive.org/download/media-player-engine.-7z/20210613205859.png"
     ],
     "icon": "icons/media_player_engine.png"
-  }
+  },
+  "description": "Media player for PSP, written in Lua, for MP3, AA3 and OGG files. The interface is modelled on Windows Media Player, and there is a settings menu."
 }

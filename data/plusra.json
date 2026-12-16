@@ -23,5 +23,6 @@
     ],
     "icon": "icons/plusra.png"
   },
+  "description": "Fast math puzzle game for PSP where you combine blocks to reach a target value. Port of a PC game, with a changed scoring system, extra levels and saving.",
   "website": "https://web.archive.org/web/20100226194237/http://tsundere.fr/plusra-psp-74.html#more-74"
 }

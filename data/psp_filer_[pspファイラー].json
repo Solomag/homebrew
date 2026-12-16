@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_filer_[psp\u30d5\u30a1\u30a4\u30e9\u30fc].png"
   },
+  "description": "File manager for PSP with text, hex, JPEG and PNG viewers. Shows free flash space, can look inside ISO, CSO, ZIP and RAR files, and has advanced options for experienced users.",
   "website": "https://web.archive.org/web/20100522213319/http://www.geocities.jp/mediumgauge/"
 }

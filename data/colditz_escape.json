@@ -23,6 +23,7 @@
     ],
     "icon": "icons/colditz_escape.png"
   },
+  "description": "Rewritten game engine for PSP of the Amiga game Escape From Colditz, reverse engineered from the original. It also runs on desktop systems.",
   "source": "https://github.com/aperture-software/colditz-escape",
   "license": "GPL-3.0"
 }

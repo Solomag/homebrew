@@ -22,5 +22,6 @@
       "https://archive.org/download/esquivalo.-7z/ESQU00986_00000.jpg"
     ],
     "icon": "icons/esquivalo.png"
-  }
+  },
+  "description": "Small dodging game for PSP. You avoid bouncing balls."
 }

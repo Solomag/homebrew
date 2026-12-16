@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ir_wave_viewer.png"
   },
+  "description": "Infrared waveform viewer for PSP that displays IrDA port signals in real time and can record and analyze about five seconds of data. Works on the PSP-1000 only.",
   "website": "https://web.archive.org/web/20160827204241/http://stear.c.ooco.jp:80/psp/indx.htm"
 }

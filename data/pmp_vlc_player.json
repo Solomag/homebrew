@@ -22,5 +22,6 @@
       "https://archive.org/download/pmpvlc-11-m-33-p-86.7z/PMPV01123_00000.jpg"
     ],
     "icon": "icons/pmp_vlc_player.png"
-  }
+  },
+  "description": "Streaming media player for PSP that plays TV or films streamed from VLC Player on a PC."
 }

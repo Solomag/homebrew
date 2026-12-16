@@ -22,5 +22,6 @@
       "https://archive.org/download/chase-the-penguin.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/chase_the_penguin.png"
-  }
+  },
+  "description": "Crosshair game for PSP where you try to catch a penguin. Two players can take turns on the same console, and it runs inside LuaPlayer."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/sega.7z_202104/SEGA00416_00000.jpg"
     ],
     "icon": "icons/pspmame_sega.png"
-  }
+  },
+  "description": "Arcade emulator for PSP based on MAME 0.97, covering Sega arcade games. You must supply your own ROMs."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/shot-simpsons-ver-3.3.7z/SHOT01755_00000.jpg"
     ],
     "icon": "icons/shot_simpsons.png"
-  }
+  },
+  "description": "Shooting game for PSP with eight levels, each built around a different Simpsons family member. Goals vary, such as hitting the target a set number of times or only shooting the hand. French-language."
 }

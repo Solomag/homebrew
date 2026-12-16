@@ -23,5 +23,6 @@
     ],
     "icon": "icons/project_starfighter.png"
   },
+  "description": "Port of Project Starfighter, a horizontal space shooter with RPG elements.",
   "website": "https://pr-starfighter.github.io/"
 }

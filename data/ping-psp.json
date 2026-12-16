@@ -24,5 +24,6 @@
       "https://archive.org/download/ping-psp/PING00686_00000.png"
     ],
     "icon": "icons/ping-psp.png"
-  }
+  },
+  "description": "Pong clone for PSP in Spanish, with a two-player mode."
 }

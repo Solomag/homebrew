@@ -23,5 +23,6 @@
     ],
     "icon": "icons/project_2.png"
   },
+  "description": "Top-down Tron clone for PSP. You can play against an AI opponent, or two players can share the PSP using the buttons on either side.",
   "website": "https://web.archive.org/web/20060901150555/http://famoussa1.freecoolsite.com/"
 }

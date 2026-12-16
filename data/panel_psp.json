@@ -23,5 +23,6 @@
     ],
     "icon": "icons/panel_psp.png"
   },
+  "description": "Hardware test panel for PSP showing battery, free space, volume and WLAN switch state. It tests all buttons and the analog stick, and is meant for ARK-5 in Spanish or English.",
   "source": "https://github.com/JuanCarlosGP/panel-psp"
 }

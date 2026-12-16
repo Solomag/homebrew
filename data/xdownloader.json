@@ -22,5 +22,6 @@
       "https://archive.org/download/xDownloaderv1.0.7z/XDOW01420_00000.jpg"
     ],
     "icon": "icons/xdownloader.png"
-  }
+  },
+  "description": "Homebrew downloader for PSP in French, similar to Cydia. It lets you download and install homebrews, themes and more from the author's website, using a database that can be updated at launch."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/blocks_that_fall.png"
   },
+  "description": "Falling-block puzzle game for PSP with graphics drawn on the 3D hardware. It was an experiment to try out the PS2DEV PSP development kit.",
   "website": "https://www.villehelin.com/psp.html"
 }

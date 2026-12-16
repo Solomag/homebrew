@@ -22,5 +22,6 @@
       "https://archive.org/download/lualinker_v02.7z/LUAL01278_00000.jpg"
     ],
     "icon": "icons/lualinker.png"
-  }
+  },
+  "description": "Remote file downloader for PSP. It fetches files from a list of websites kept on the Memory Stick, with customisable bookmarks, file extension lists and save folders. It can also pull files from another PSP running a web server."
 }

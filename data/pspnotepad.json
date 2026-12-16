@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-notepad.-7z/PSPN01022_00000.png"
     ],
     "icon": "icons/pspnotepad.png"
-  }
+  },
+  "description": "Notepad for PSP that runs under LuaPlayer."
 }

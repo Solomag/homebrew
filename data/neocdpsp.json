@@ -23,5 +23,6 @@
     ],
     "icon": "icons/neocdpsp.png"
   },
+  "description": "Neo Geo CD emulator for PSP, based on Neo4ALL and code from Ruka's PSP emulators.",
   "website": "http://yoyofr92.free.fr/psp/neogeo.html"
 }

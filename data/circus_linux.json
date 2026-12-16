@@ -22,5 +22,6 @@
       "https://archive.org/download/circuslynux.7z/CIRC01225_00000.jpg"
     ],
     "icon": "icons/circus_linux.png"
-  }
+  },
+  "description": "Port of Circus Linux! for PSP, itself based on the Atari 2600 game Circus Atari. You slide a device sideways to bounce objects into a wall, a bit like Breakout."
 }

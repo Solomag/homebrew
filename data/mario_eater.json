@@ -23,5 +23,6 @@
     ],
     "icon": "icons/mario_eater.png"
   },
+  "description": "Lua minigame for PSP where you move a flower to eat falling Marios. There are three levels, and you advance by reaching 100 points. Needs LuaPlayerHM.",
   "source": "https://github.com/Yonaba/mario-eater"
 }

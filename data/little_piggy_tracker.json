@@ -23,5 +23,6 @@
     ],
     "icon": "icons/little_piggy_tracker.png"
   },
+  "description": "Sample-based music tracker for PSP in the style of LSDj. Under PPSSPP it starts with a black screen unless a workaround is used.",
   "source": "https://github.com/djdiskmachine/LittleGPTracker"
 }

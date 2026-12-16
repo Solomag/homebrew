@@ -22,5 +22,6 @@
       "https://archive.org/download/fibonacci.-7z/FIBO00894_00000.jpg"
     ],
     "icon": "icons/fibonacci_calculator.png"
-  }
+  },
+  "description": "Fibonacci number calculator for PSP. It writes the result to a text file and can compute up to the 95th number."
 }

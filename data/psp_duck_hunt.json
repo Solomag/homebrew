@@ -22,5 +22,6 @@
       "https://archive.org/download/e-ws-ps-p-duck-hunt-v-0.0.7z/EWS-01785_00001.png"
     ],
     "icon": "icons/psp_duck_hunt.png"
-  }
+  },
+  "description": "Clone of the NES game Duck Hunt for PSP."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/dealuk.-7z/LPM300948_00000.jpg"
     ],
     "icon": "icons/so_do_we_have_a_deal_or_what?_[uk].png"
-  }
+  },
+  "description": "Deal or No Deal style quiz-show game for PSP. You pick a case, open the others and decide whether to accept the banker's offers. Stats are kept in a stats file, so overwriting it on update erases them."
 }

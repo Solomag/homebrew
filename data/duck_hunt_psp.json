@@ -23,5 +23,6 @@
     ],
     "icon": "icons/duck_hunt_psp.png"
   },
+  "description": "Recreation of the NES game Duck Hunt for PSP, with two game modes, a minigame and an HD mode. It supports 6.XX firmware and has a loadable version for Vita custom firmware.",
   "website": "https://web.archive.org/web/20120523204221/http://fouadtjuhmaster.mobie.in:80/"
 }

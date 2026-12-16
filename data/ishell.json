@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ishell.png"
   },
+  "description": "Apple-themed shell for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20120121182227/http://www.theteamshippuden.com/"
 }

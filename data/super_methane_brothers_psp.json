@@ -25,6 +25,7 @@
     ],
     "icon": "icons/super_methane_brothers_psp.png"
   },
+  "description": "Port of Super Methane Brothers, a commercial Amiga platformer, for PSP. You fire gas clouds that trap enemies. It is based on a Linux conversion of the game.",
   "website": "https://methane.sourceforge.net/",
   "source": "https://github.com/PSP-Archive/Super-Methane-Brothers-PSP",
   "license": "GPL-2.0"

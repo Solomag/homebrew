@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-e-mail-and-sms.-7z/PSP%2001377_00000.png"
     ],
     "icon": "icons/psp_email_and_sms.png"
-  }
+  },
+  "description": "Lua application for PSP that sends e-mail and text messages over Wi-Fi, including Verizon texts and text2phone messages. Has a selectable background."
 }

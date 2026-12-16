@@ -22,5 +22,6 @@
       "https://archive.org/download/mame-4-all-v-4.9r-2-jp.-7z/MAME01395_00001.jpg"
     ],
     "icon": "icons/mame4all_for_psp_[japanese].png"
-  }
+  },
+  "description": "Modified MAME4ALL v4.9 arcade emulator for PSP that supports Japanese game names through a list file. It saves high scores and uses a different drawing method for the screen."
 }

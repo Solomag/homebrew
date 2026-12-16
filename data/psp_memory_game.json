@@ -22,5 +22,6 @@
       "https://archive.org/download/memory.-7z_202101/MEMO00473_00000.png"
     ],
     "icon": "icons/psp_memory_game.png"
-  }
+  },
+  "description": "Card-matching memory game for PSP, written in Lua. Works as a standalone EBOOT."
 }

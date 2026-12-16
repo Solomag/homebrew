@@ -22,5 +22,6 @@
       "https://archive.org/download/DSPSPHTM/DSPS00627_00000.png"
     ],
     "icon": "icons/dead_space_survivor.png"
-  }
+  },
+  "description": "First-person shooter for PSP inspired by Dead Space, with claustrophobic levels and necromorph enemies. It has no maps or saves, is aimed at adults, and needs custom firmware."
 }

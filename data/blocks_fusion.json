@@ -24,5 +24,6 @@
       "https://archive.org/download/elemental371.7z/BLOC01234_00000.jpg"
     ],
     "icon": "icons/blocks_fusion.png"
-  }
+  },
+  "description": "Colour-matching puzzle game for PSP. You line up four or more blocks of the same colour horizontally or vertically to clear them. It began as a Lua project and was rewritten in C/C++."
 }

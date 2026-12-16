@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fighter_revolution.png"
   },
+  "description": "Single player fighting game for PSP written in Lua. Playable characters are Iron Man and Goku.",
   "website": "https://web.archive.org/web/20090628003956/http://frpsp.webs.com:80/"
 }

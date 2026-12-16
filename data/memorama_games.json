@@ -22,5 +22,6 @@
       "https://archive.org/download/memorama-games.-7z/MEMO01340_00000.jpg"
     ],
     "icon": "icons/memorama_games.png"
-  }
+  },
+  "description": "Card matching game for PSP that also runs on the PS Vita."
 }

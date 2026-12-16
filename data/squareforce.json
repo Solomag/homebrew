@@ -25,5 +25,6 @@
       "https://archive.org/download/square-force.-7z/SQUA01120_00001.png"
     ],
     "icon": "icons/squareforce.png"
-  }
+  },
+  "description": "2D space shooter for PSP in which you build and design your own spaceship from scratch. The demo is in English and French, and the project is open for translation."
 }

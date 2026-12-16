@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pollo_pollo.png"
   },
+  "description": "Puzzle game for PSP, a tribute to Puyo Puyo for the MSX. It runs on the author's MGE game engine.",
   "website": "https://web.archive.org/web/20070225063859/http://newolds.blogsome.com:80/"
 }

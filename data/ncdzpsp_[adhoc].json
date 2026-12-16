@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ncdzpsp_[adhoc].png"
   },
+  "description": "Neo Geo CDZ emulator for PSP, with ad hoc support.",
   "website": "https://web.archive.org/web/20071012002229/http://nj-emu.tfact.jp:80/"
 }

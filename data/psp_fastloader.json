@@ -22,5 +22,6 @@
       "https://archive.org/download/fastloader.-7z/snap.png"
     ],
     "icon": "icons/psp_fastloader.png"
-  }
+  },
+  "description": "ISO loader for PSP that works on firmware 1.50 only. It can also dump UMDs and split them into parts."
 }

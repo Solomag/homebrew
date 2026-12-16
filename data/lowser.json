@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-player-0.5-with-lowser-0.12/LUAP02459_00000.png"
     ],
     "icon": "icons/lowser.png"
-  }
+  },
+  "description": "Lua application browser for PSP. It lists the Memory Stick contents and runs Lua applications packaged as folders with an index.lua, showing their icons."
 }

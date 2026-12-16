@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-klappe.-7z/PSP%2000880_00007.jpg"
     ],
     "icon": "icons/psp_klappe.png"
-  }
+  },
+  "description": "Film clapperboard application for PSP, with a counter, editable production title, selectable skins and a test pattern. Menu text is in German."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/guitarbox.png"
   },
+  "description": "Real-time audio effects processor for PSP. It processes signals from guitars, microphones and other instruments and applies effects as you play.",
   "website": "https://rocamatics.wordpress.com/2008/08/15/guitarbox-10/"
 }

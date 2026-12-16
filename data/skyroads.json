@@ -22,5 +22,6 @@
       "https://archive.org/download/sky-roads.-7z/SKYR00816_00000.jpg"
     ],
     "icon": "icons/skyroads.png"
-  }
+  },
+  "description": "Remake of the 1990s DOS game SkyRoads for PSP, based on a PC clone. You can build your own levels by editing the map files."
 }

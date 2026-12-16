@@ -22,5 +22,6 @@
       "https://archive.org/download/ballion.-7z/BALL00705_00000.png"
     ],
     "icon": "icons/ballion.png"
-  }
+  },
+  "description": "Ball-bouncing game for PSP, controlled with the left and right buttons. An optional MP3 can be played, but it slows the game down."
 }

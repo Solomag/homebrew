@@ -23,5 +23,6 @@
     ],
     "icon": "icons/slendercraft.png"
   },
+  "description": "Very basic remake of Slender for PSP, built on the S4inexCraft engine.",
   "website": "http://lamecraft.altervista.org/altre-mod.html"
 }

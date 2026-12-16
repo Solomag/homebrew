@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pstruments_portable_guitare.png"
   },
+  "description": "Virtual guitar for PSP, with a French interface.",
   "website": "https://web.archive.org/web/20070623025320/http://cauxprod.ifrance.com/"
 }

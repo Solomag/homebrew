@@ -22,5 +22,6 @@
       "https://archive.org/download/pousse-pousse-vs.-7z/POUS01524_00000.jpg"
     ],
     "icon": "icons/pousse-poussevs.png"
-  }
+  },
+  "description": "Two-player clone of Dong-DongVs, a WarioWare minigame from the Game Boy Advance. Each player uses one trigger, and the goal is to push a stone off the opponent's side."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/castle_wars.png"
   },
+  "description": "Strategy game for PSP based on a Flash game, for two players or against the CPU. You use cards to build up your castle while attacking your opponent's, winning by building a tall tower or sinking the enemy castle.",
   "website": "https://web.archive.org/web/20080529131109/http://k0s4.wordpress.com:80/"
 }

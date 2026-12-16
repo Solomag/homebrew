@@ -23,5 +23,6 @@
     ],
     "icon": "icons/globble.png"
   },
+  "description": "Game for PSP in which you gobble up blobs.",
   "website": "https://cg8516.itch.io/globble"
 }

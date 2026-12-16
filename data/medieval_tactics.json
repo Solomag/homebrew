@@ -25,6 +25,7 @@
     ],
     "icon": "icons/medieval_tactics.png"
   },
+  "description": "Isometric turn-based strategy game for PSP, strongly inspired by Into the Breach and made for a PSP game jam.",
   "website": "https://psjuan97.itch.io/medieval-tactics",
   "source": "https://github.com/psjuan97/Stardust-Celeste"
 }

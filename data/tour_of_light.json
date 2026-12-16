@@ -23,6 +23,7 @@
     ],
     "icon": "icons/tour_of_light.png"
   },
+  "description": "Anti-gravity racing game for PSP.",
   "website": "https://web.archive.org/web/20230913170029/https://chacheechoo.itch.io/tour-of-light",
   "source": "https://github.com/ChaCheeChoo/GAAS-Engine"
 }

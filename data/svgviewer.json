@@ -22,5 +22,6 @@
       "https://archive.org/download/svgviewer.-7z/SVGV00866_00001.jpg"
     ],
     "icon": "icons/svgviewer.png"
-  }
+  },
+  "description": "SVG image viewer for PSP. It comes with sample vector images and only runs on firmware 1.0 and 1.50."
 }

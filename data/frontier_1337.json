@@ -23,5 +23,6 @@
     ],
     "icon": "icons/frontier_1337.png"
   },
+  "description": "Port of Frontier: Elite II (Atari ST, 1993) to PSP, based on the GLFrontier source code.",
   "website": "https://www.txori.com/frontier"
 }

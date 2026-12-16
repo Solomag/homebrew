@@ -24,5 +24,6 @@
       "https://archive.org/download/si2600_final.7z/SI2600420_00000.jpg"
     ],
     "icon": "icons/space_invaders_2600.png"
-  }
+  },
+  "description": "Reinterpretation of Space Invaders for PSP, in the style of the Atari 2600 version, with more than 23 modes such as invisible, stronger or fast enemies, multiple shots and time trial. Each mode has its own high score and you can save a replay of your best run."
 }

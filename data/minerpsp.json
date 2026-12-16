@@ -22,5 +22,6 @@
       "https://archive.org/download/mine-00940-00000/MINE00940_00001.png"
     ],
     "icon": "icons/minerpsp.png"
-  }
+  },
+  "description": "Mining game for PSP based on the public domain Miner VGA. You dig underground, collect and sell valuable materials to win the love of Miss Mimi."
 }

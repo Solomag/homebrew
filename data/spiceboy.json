@@ -22,5 +22,6 @@
       "https://archive.org/download/spice-boy.-7z/SPIC00798_00000.jpg"
     ],
     "icon": "icons/spiceboy.png"
-  }
+  },
+  "description": "Game Boy and Game Boy Color emulator for PSP, with a basic ROM browser. Runs at full speed with sound."
 }

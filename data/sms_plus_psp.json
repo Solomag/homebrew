@@ -23,5 +23,6 @@
     ],
     "icon": "icons/sms_plus_psp.png"
   },
+  "description": "Sega Master System and Game Gear emulator for PSP, a port of Charles MacDonald's SMS Plus written in C with GU rendering.",
   "website": "http://psp.akop.org/smsplus.htm"
 }

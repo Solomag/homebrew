@@ -23,5 +23,6 @@
     ],
     "icon": "icons/phone_repertory.png"
   },
+  "description": "Phone directory for PSP that stores up to 10 contacts, each of which can have a personal picture. Contacts are entered by editing a text file.",
   "website": "http://creative.lescigales.org"
 }

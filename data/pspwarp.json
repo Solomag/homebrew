@@ -22,5 +22,6 @@
       "https://archive.org/download/pspwarp-v-0.3b.-7z/PSPW00781_00000.jpg"
     ],
     "icon": "icons/pspwarp.png"
-  }
+  },
+  "description": "Interactive image warping tool for PSP, based on the GIMP plugin IWarp. Supports PNG and JPEG."
 }

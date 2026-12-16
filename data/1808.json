@@ -23,5 +23,6 @@
     ],
     "icon": "icons/1808.png"
   },
+  "description": "Two-player strategy game for PSP, inspired by North and South and set in the Peninsular War. One player commands the Spanish army and the other the French, on a single PSP. Made with Lua Player.",
   "website": "https://trabajosdemike.blogspot.com/2015/03/1808.html"
 }

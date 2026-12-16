@@ -24,5 +24,6 @@
       "https://archive.org/download/ags-runtime.-7z/AGS_01054_00000.jpg"
     ],
     "icon": "icons/adventure_game_studio_runtime_for_psp.png"
-  }
+  },
+  "description": "Port of the Adventure Game Studio runtime for PSP, for playing compatible AGS adventure games. It needs a PSP 2000, 3000 or Go with custom firmware for the extra memory, and games must use 320x200 or 320x240 resolution."
 }

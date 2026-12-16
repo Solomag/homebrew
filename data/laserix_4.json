@@ -23,5 +23,6 @@
     ],
     "icon": "icons/laserix_4.png"
   },
+  "description": "Puzzle game for PSP based on the flash game Laserix by Jason Storhed.",
   "website": "http://www.idev-world.de"
 }

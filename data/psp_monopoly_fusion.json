@@ -22,5 +22,6 @@
       "https://archive.org/download/psp_monopoly_fusion_ger.7z/PSP_02495_00001.jpg"
     ],
     "icon": "icons/psp_monopoly_fusion.png"
-  }
+  },
+  "description": "German version of the PSP Monopoly board game clone."
 }

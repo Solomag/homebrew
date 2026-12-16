@@ -25,5 +25,6 @@
     ],
     "icon": "icons/no_bugs_allowed.png"
   },
+  "description": "First-person shooter for PSP, also on PC, based on Kurok on the PSP and FitzQuake Plus on the PC. You aim with the analog stick and buy items in a shop. It needs custom firmware.",
   "website": "https://web.archive.org/web/20121123001259/http://www.moddb.com/games/no-bugs-allowed"
 }

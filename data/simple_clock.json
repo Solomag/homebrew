@@ -23,5 +23,6 @@
     ],
     "icon": "icons/simple_clock.png"
   },
+  "description": "Alarm clock for PSP that shows the date and time and can wake you at a set time. The readme is in Japanese and says it was tested on 5.00 M33-6.",
   "website": "https://web.archive.org/web/20130420064724/http://alicemargatroid.com:80/?"
 }

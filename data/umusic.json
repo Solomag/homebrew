@@ -23,5 +23,6 @@
     ],
     "icon": "icons/umusic.png"
   },
+  "description": "Lightweight music player for PSP, written in Lua.",
   "source": "https://github.com/SamueleAmato/UMusic"
 }

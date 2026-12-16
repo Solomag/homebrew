@@ -22,5 +22,6 @@
       "https://archive.org/download/jumps.-7z/JUMP00527_00002.png"
     ],
     "icon": "icons/block_jumps.png"
-  }
+  },
+  "description": "Doodle Jump-style jumping game for PSP. You hop upward from block to block and can shrink or enlarge your character to reach higher platforms."
 }

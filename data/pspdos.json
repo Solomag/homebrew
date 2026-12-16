@@ -22,5 +22,6 @@
       "https://archive.org/download/pspdos.7z/PSPD00665_00000.png"
     ],
     "icon": "icons/pspdos.png"
-  }
+  },
+  "description": "DOS-style console utility for PSP, written in Lua with a French interface. Offers some basic DOS commands plus a few PSP-specific ones."
 }

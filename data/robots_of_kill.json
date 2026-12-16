@@ -24,5 +24,6 @@
       "https://archive.org/download/robotsOfKill-PSP_0.6.7z/ROBO01773_00003.png"
     ],
     "icon": "icons/robots_of_kill.png"
-  }
+  },
+  "description": "Small multiplayer real-time strategy game for PSP, unfinished. It is built on the All the Same cross-platform game framework."
 }

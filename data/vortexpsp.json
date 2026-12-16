@@ -23,5 +23,6 @@
     ],
     "icon": "icons/vortexpsp.png"
   },
+  "description": "Space skill game for PSP, released as a demo.",
   "website": "https://web.archive.org/web/20060415153923/http://www.mach-one.hu:80/"
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/PSPUtilities/PSPU01199_00000.png"
     ],
     "icon": "icons/psputilities.png"
-  }
+  },
+  "description": "Utility app for PSP, in Spanish, that hides Memory Stick folders, tests console buttons and can pandorize the battery."
 }

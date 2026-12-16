@@ -23,5 +23,6 @@
     ],
     "icon": "icons/froggba.png"
   },
+  "description": "Game Boy Advance emulator for PSP, a modernized TempGBA with improved compatibility.",
   "source": "https://github.com/tzubertowski/FrogGBA"
 }

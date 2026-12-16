@@ -23,5 +23,6 @@
     ],
     "icon": "icons/go_fish.png"
   },
+  "description": "Go Fish card game for PSP, played against the computer. It is written in Lua.",
   "source": "https://github.com/dsixda/PSP-Go-Fish"
 }

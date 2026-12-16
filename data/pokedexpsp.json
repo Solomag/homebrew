@@ -22,5 +22,6 @@
       "https://archive.org/download/pokedex-psp.-7z/POKE00963_00000.png"
     ],
     "icon": "icons/pokedexpsp.png"
-  }
+  },
+  "description": "Pokedex for PSP that shows locations, stats, TM/HM moves, egg moves and move lists for all 386 Pokemon. It supports the FireRed and LeafGreen versions."
 }

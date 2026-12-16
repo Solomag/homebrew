@@ -22,5 +22,6 @@
       "https://archive.org/download/url2pspv011.7z/URL200992_00000.png"
     ],
     "icon": "icons/url2psp.png"
-  }
+  },
+  "description": "File downloader for PSP firmware 1.5 and 2.0 using eLoader. It downloads files from http and public ftp addresses over Wi-Fi straight to the PSP."
 }

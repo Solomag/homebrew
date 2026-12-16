@@ -23,5 +23,6 @@
     ],
     "icon": "icons/euromillion_player.png"
   },
+  "description": "Lottery game for PSP based on the European Euromillions draw. It has a French interface.",
   "website": "https://keniumdev.blogspot.com"
 }

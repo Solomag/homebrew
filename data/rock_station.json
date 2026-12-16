@@ -22,5 +22,6 @@
       "https://archive.org/download/rock-station.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/rock_station.png"
-  }
+  },
+  "description": "Music application for PSP with a drum simulator and a guitar simulator. It can also play music from the MUSIC folder and lets you compose your own music."
 }

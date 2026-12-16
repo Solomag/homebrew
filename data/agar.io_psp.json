@@ -23,5 +23,6 @@
     ],
     "icon": "icons/agar.io_psp.png"
   },
+  "description": "Fan-made port of the online game Agar.io for PSP.",
   "source": "https://github.com/SJRNoodles/AgarioPSP"
 }

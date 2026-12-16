@@ -25,5 +25,6 @@
     ],
     "icon": "icons/cow_tips.png"
   },
+  "description": "Quote viewer for PSP that shows cow-themed advice, modified from a Chuck Norris fact viewer. Written in Lua.",
   "website": "https://gtamp.com/PSP/lua.php"
 }

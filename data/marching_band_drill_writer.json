@@ -23,5 +23,6 @@
     ],
     "icon": "icons/marching_band_drill_writer.png"
   },
+  "description": "Marching band drill designer for PSP. You place an X on the field wherever a band member should stand for each set, like a drill sheet, and can save, load and delete sets.",
   "website": "https://web.archive.org/web/20080422020520/http://www.andyauff.com:80/"
 }

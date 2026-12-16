@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fish_fillets_-_next_generation.png"
   },
+  "description": "Port of Fish Fillets Next Generation for PSP, a puzzle game similar to Sokoban. Each level asks you to find a safe way out for two fish.",
   "website": "https://web.archive.org/web/20201012234522/https://sites.google.com/site/filletspsp/home"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/melody.7z/20221009130716.png"
     ],
     "icon": "icons/melody.png"
-  }
+  },
+  "description": "Standalone music player for PSP, taken from Choice BETA 1.5. It plays MP3 files from the Memory Stick music folder."
 }

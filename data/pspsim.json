@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspsim.png"
   },
+  "description": "SAM Coupe emulator for PSP. Port of SimCoupe.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/280-PSPSIM-A-SamCoupe-Emulator-for-PSP-v1.2.1-speed.html"
 }

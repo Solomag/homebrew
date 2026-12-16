@@ -25,5 +25,6 @@
     ],
     "icon": "icons/cristal_sky.png"
   },
+  "description": "Windows Vista lookalike shell for PSP. A rewritten, copyright-free edition of Cristal Vista with several languages, though some features were dropped.",
   "website": "http://www.cristalvista.at.ua"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psplayer-20.7z/20210613204911.png"
     ],
     "icon": "icons/psplayer.png"
-  }
+  },
+  "description": "Media player for PSP. Plays MP3, AAC, M4A and OGG audio, shows JPG, PNG, BMP and GIF images, and reads text files; successor to PSPlayerMT."
 }

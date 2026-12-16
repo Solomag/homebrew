@@ -23,5 +23,6 @@
     ],
     "icon": "icons/river.png"
   },
+  "description": "Simple reflex game for PSP written in Lua, aimed mainly at young children.",
   "website": "http://bidouillouzzz.blogspot.com/2015/12/psp-psvita-river-libere.html"
 }

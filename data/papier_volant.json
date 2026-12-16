@@ -23,5 +23,6 @@
     ],
     "icon": "icons/papier_volant.png"
   },
+  "description": "Game for PSP in which you steer a falling paper airplane and dodge clouds.",
   "website": "https://web.archive.org/web/20100325031316/http://teambuddies.webnode.com/"
 }

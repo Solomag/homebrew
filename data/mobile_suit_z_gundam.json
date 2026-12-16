@@ -25,5 +25,6 @@
     ],
     "icon": "icons/mobile_suit_z_gundam.png"
   },
+  "description": "OpenBOR shoot-em-up for PSP based on the Z Gundam anime. The demo has five playable characters and three stages.",
   "website": "https://web.archive.org/web/20100123043440/http://sites.google.com:80/site/nickypbor/demo"
 }

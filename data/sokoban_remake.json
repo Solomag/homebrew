@@ -24,5 +24,6 @@
       "https://archive.org/download/sokobanRemake.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/sokoban_remake.png"
-  }
+  },
+  "description": "Port of the classic puzzle game Sokoban for PSP, where you push boxes to their goal squares."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/teh-pwn-v.-01.7z/TEHP00827_00000.jpg"
     ],
     "icon": "icons/tehpwn.png"
-  }
+  },
+  "description": "Cursor-catching game for PSP. You score 10 points for each cursor you catch and lose 10 for each miss."
 }

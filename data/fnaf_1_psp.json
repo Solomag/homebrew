@@ -25,5 +25,6 @@
     ],
     "icon": "icons/fnaf_1_psp.png"
   },
+  "description": "Recreation of Five Nights at Freddy's 1 for PSP. Images and audio can be replaced to mod the game.",
   "website": "https://basdev.itch.io/fnaf1psp"
 }

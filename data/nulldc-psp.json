@@ -25,6 +25,7 @@
     ],
     "icon": "icons/nulldc-psp.png"
   },
+  "description": "Sega Dreamcast emulator for PSP, written in C++. It is experimental and needs the dc_boot.bin and dc_flash.bin files.",
   "website": "https://psp-archive.github.io/nulldce-psp",
   "source": "https://github.com/PSP-Archive/nulldce-psp"
 }

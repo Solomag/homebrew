@@ -23,5 +23,6 @@
     ],
     "icon": "icons/dr._mario_psp.png"
   },
+  "description": "Dr. Mario clone for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20060321055650/http://haggar.pocketheaven.com/index.php?file=1"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/airstrike.png"
   },
+  "description": "2D dogfight game for PSP, a port of the GP2X version of Airstrike in the tradition of Biplanes and BIP.",
   "website": "https://web.archive.org/web/20070430030500/http://mydedibox.fr:80/"
 }

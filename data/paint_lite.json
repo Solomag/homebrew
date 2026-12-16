@@ -22,5 +22,6 @@
       "https://archive.org/download/paint-lite-0.3-b-0001/PAIN01438_00000.png"
     ],
     "icon": "icons/paint_lite.png"
-  }
+  },
+  "description": "Painting application for PSP written in Lua, with pencil, brush and eraser tools and several color palettes."
 }

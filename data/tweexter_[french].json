@@ -23,5 +23,6 @@
     ],
     "icon": "icons/tweexter_[french].png"
   },
+  "description": "French version of Tweexter, a TextTwist clone for PSP. You arrange a given seven-letter word into valid words to advance.",
   "website": "https://reizencroft.wordpress.com/projects/tweexter/"
 }

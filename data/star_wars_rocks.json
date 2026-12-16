@@ -22,5 +22,6 @@
       "https://archive.org/download/swrocks102.7z/SWSP01176_00000.jpg"
     ],
     "icon": "icons/star_wars_rocks.png"
-  }
+  },
+  "description": "Mod of Space Rocks for PSP that replaces most of the graphics and adds Star Wars sounds and music."
 }

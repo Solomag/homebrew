@@ -25,5 +25,6 @@
       "https://archive.org/download/blob-vb-1.7z/BLOB00535_00000.jpg"
     ],
     "icon": "icons/blob_volleyball.png"
-  }
+  },
+  "description": "Physics-based volleyball game for PSP using the JelloPhysics library, inspired by the browser game Slime Volleyball."
 }

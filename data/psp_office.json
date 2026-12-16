@@ -22,5 +22,6 @@
       "https://archive.org/download/pspoffice.-7z/PSPO00863_00000.jpg"
     ],
     "icon": "icons/psp_office.png"
-  }
+  },
+  "description": "Office-style suite for PSP including a word processor, MP3 player and picture viewer. The project is abandoned."
 }

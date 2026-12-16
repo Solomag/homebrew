@@ -22,5 +22,6 @@
       "https://archive.org/download/eliminated.-7z/20210623205310.png"
     ],
     "icon": "icons/eliminated.png"
-  }
+  },
+  "description": "Space shooter for PSP written in Lua, with a French interface."
 }

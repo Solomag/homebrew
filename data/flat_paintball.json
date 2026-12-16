@@ -22,5 +22,6 @@
       "https://archive.org/download/flat-paintball-v-1.0-unsigned.-7z/EBOO00649_00000.png"
     ],
     "icon": "icons/flat_paintball.png"
-  }
+  },
+  "description": "Two-player paintball game for PSP played on a single console, with deathmatch and capture the flag modes. It is written in Lua."
 }

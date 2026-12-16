@@ -22,5 +22,6 @@
       "https://archive.org/download/geometry-dash-3ds-psp/GEOM01777_00000.png"
     ],
     "icon": "icons/geometry_dash_psp.png"
-  }
+  },
+  "description": "Port of the Nintendo 3DS version of Geometry Dash for PSP. It works on all PSP models including the PSP-1000, needs custom firmware, and supports custom levels."
 }

@@ -25,5 +25,6 @@
       "https://archive.org/download/times-of-war.-7z/TIME00993_00002.jpg"
     ],
     "icon": "icons/times_of_war.png"
-  }
+  },
+  "description": "Shooter game for PSP with diagonal scrolling, a story and 14 levels. It supports several languages."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/win-shell-5-03-cf-401.7z/WINS01010_00000.png"
     ],
     "icon": "icons/winshell.png"
-  }
+  },
+  "description": "Shell for PSP imitating Windows XP, with several applications and mini-games, in English and Spanish."
 }

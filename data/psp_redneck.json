@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psp_redneck.png"
   },
+  "description": "Chuck Norris fact viewer variant for PSP, modified from an earlier fact viewer.",
   "website": "https://gtamp.com/PSP/lua.php"
 }

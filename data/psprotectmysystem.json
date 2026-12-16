@@ -22,5 +22,6 @@
       "https://archive.org/download/psprotectmysystem.7z/20210724181854.png"
     ],
     "icon": "icons/psprotectmysystem.png"
-  }
+  },
+  "description": "Password protection plugin for PSP that asks for a password at startup. Can use a keyboard or numeric password."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/animate.png"
   },
+  "description": "Virtual pet game for PSP, similar to Tamagotchi. Caring actions such as feeding and sleeping are done through minigames.",
   "website": "https://web.archive.org/web/20070125104309/http://insomniac.0x89.org/index.php?id=39"
 }

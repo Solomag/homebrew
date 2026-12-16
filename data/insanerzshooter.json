@@ -23,5 +23,6 @@
     ],
     "icon": "icons/insanerzshooter.png"
   },
+  "description": "Classic 2D shoot 'em up for PSP, made with SDL.",
   "website": "https://code.google.com/archive/p/insanerzshooter/"
 }

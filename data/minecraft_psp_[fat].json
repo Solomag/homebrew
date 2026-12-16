@@ -23,6 +23,7 @@
     ],
     "icon": "icons/minecraft_psp_[fat].png"
   },
+  "description": "Minecraft remake for PSP, updated from woolio's Minecraft PSP.",
   "source": "https://github.com/Minecraft-PSP-2023/Minecraft-PSP",
   "license": "GPL-2.0"
 }

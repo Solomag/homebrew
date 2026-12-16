@@ -22,5 +22,6 @@
       "https://archive.org/download/tworld1.7z/TWOR00717_00000.png"
     ],
     "icon": "icons/tile_world.png"
-  }
+  },
+  "description": "Port of Tile World for PSP, a game that emulates Chip's Challenge using its own graphics and sound. Two level sets are included."
 }

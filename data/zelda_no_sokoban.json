@@ -22,5 +22,6 @@
       "https://archive.org/download/ultra_beta_ZNS.7z/20210620133108.png"
     ],
     "icon": "icons/zelda_no_sokoban.png"
-  }
+  },
+  "description": "Sokoban clone for PSP, an early release."
 }

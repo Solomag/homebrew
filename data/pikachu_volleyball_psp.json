@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pikachu_volleyball_psp.png"
   },
+  "description": "Native PSP port of the Pikachu Volleyball beach volleyball game. It targets 6.60 PRO-C custom firmware and also runs in PPSSPP.",
   "source": "https://github.com/athekat/Pikachu-Volleyball-PSP"
 }

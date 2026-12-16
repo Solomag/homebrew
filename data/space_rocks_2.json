@@ -22,5 +22,6 @@
       "https://archive.org/download/space-rocks.-7z/SPAC01006_00000.jpg"
     ],
     "icon": "icons/space_rocks_2.png"
-  }
+  },
+  "description": "Space shooter for PSP, ported from the PC game Space Rocks."
 }

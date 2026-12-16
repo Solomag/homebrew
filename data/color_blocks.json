@@ -22,5 +22,6 @@
       "https://archive.org/download/color-blocks.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/color_blocks.png"
-  }
+  },
+  "description": "Lua puzzle game for PSP where you remove blocks by grouping them by color. Needs Luaplayer 15 or later."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/njemu-cps1/CPS100279_00000.png"
     ],
     "icon": "icons/njemu_cps1.png"
-  }
+  },
+  "description": "Capcom Play System 1 arcade emulator for PSP. You supply your own ROMs."
 }

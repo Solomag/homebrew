@@ -23,5 +23,6 @@
     ],
     "icon": "icons/neptune_media_center.png"
   },
+  "description": "Media center for PSP styled after Microsoft's Portable Media Center. It plays music, shows photos and plays H.264/AAC MP4 videos directly, with no conversion needed.",
   "source": "https://github.com/hamzax1-1208/neptune-media-center"
 }

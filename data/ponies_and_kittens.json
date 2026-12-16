@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ponies_and_kittens.png"
   },
+  "description": "Platformer for PSP.",
   "website": "http://www.adamcon.org/~dmwick/psp/"
 }

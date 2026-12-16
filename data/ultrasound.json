@@ -22,5 +22,6 @@
       "https://archive.org/download/ultrasound.-7z/ULTR01073_00000.png"
     ],
     "icon": "icons/ultrasound.png"
-  }
+  },
+  "description": "Ultrasound generator for PSP with three modes: a 22 kHz tone meant to repel mosquitoes, an 18 kHz tone only younger people can hear, and a loud ultrasonic siren."
 }

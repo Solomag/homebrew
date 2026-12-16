@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_rhythm.png"
   },
+  "description": "Audio sequencer for PSP. Arrange sounds into rhythmic and melodic patterns, then combine the patterns into complete songs.",
   "website": "http://www.psprhythm.com/"
 }

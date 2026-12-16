@@ -25,5 +25,6 @@
     ],
     "icon": "icons/retro_recycle_the_beginning.png"
   },
+  "description": "Physics puzzle game for PSP, built with the Phoenix Game Engine and Chipmunk Physics.",
   "website": "http://www.mk2k.net"
 }

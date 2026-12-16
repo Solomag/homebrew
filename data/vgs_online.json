@@ -24,5 +24,6 @@
       "https://archive.org/download/vgs-online.-7z/pic_0002.png"
     ],
     "icon": "icons/vgs_online.png"
-  }
+  },
+  "description": "Lua homebrew for PSP, in French, aiming to be a virtual hub where players chat and organize multiplayer sessions. Online play works only over ad-hoc, and no VGS games exist for it."
 }

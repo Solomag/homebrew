@@ -24,5 +24,6 @@
       "https://archive.org/download/pmag-01.7z/PMAG00454_00000.jpg"
     ],
     "icon": "icons/psp_magazine_launcher.png"
-  }
+  },
+  "description": "Magazine reader for PSP with music playback while reading. Remembers your page across standby and uses a configuration file per magazine, which the app can generate."
 }

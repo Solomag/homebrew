@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psphugo.png"
   },
+  "description": "PC Engine (TurboGrafx-16) emulator for PSP. Port of Hu-Go.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/365-PSPHUGO-PC-Engine-Emulator-for-PSP-v1.3.1-Irda-Joystick.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/3design.png"
   },
+  "description": "3D shape editor for PSP, written in Lua. You create and manipulate cubes and pyramids, adjusting their size, height and rotation, and can save screenshots.",
   "website": "https://web.archive.org/web/20060713013748/http://www.psp-programming.com/butter/3design.html"
 }

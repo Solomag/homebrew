@@ -25,5 +25,6 @@
     ],
     "icon": "icons/adagio.png"
   },
+  "description": "Visual novel for PSP, a port of the short novel Adagio. It runs on the ONScripter engine.",
   "website": "http://www.insani.org/adagio.html"
 }

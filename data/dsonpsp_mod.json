@@ -22,5 +22,6 @@
       "https://archive.org/download/dsonpsp-mod-by-rnb-psp.-7z/DSON01750_00000.png"
     ],
     "icon": "icons/dsonpsp_mod.png"
-  }
+  },
+  "description": "Modified build of the DSONPSP Nintendo DS emulator for PSP with speed and frontend fixes. You supply .nds ROMs in an NDSROM folder."
 }

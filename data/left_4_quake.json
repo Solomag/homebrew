@@ -23,5 +23,6 @@
     ],
     "icon": "icons/left_4_quake.png"
   },
+  "description": "First-person shooter demo for PSP based on the Kurok engine.",
   "website": "https://web.archive.org/web/20111020145859/http://www.moddb.com:80/games/tsluecke"
 }

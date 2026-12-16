@@ -23,5 +23,6 @@
     ],
     "icon": "icons/crazy_snake.png"
   },
+  "description": "Snake clone for PSP with five levels and an endless mode that raises the level as your score grows. It has a layout made for the PSP Go.",
   "source": "https://github.com/georgesofianosgr/Crazy-Snake-PSP"
 }

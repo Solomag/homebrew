@@ -23,5 +23,6 @@
     ],
     "icon": "icons/color_studio.png"
   },
+  "description": "RGB color picker for PSP, written in Lua. It shows the color made by the RGB values as you change them and can take screenshots, which helps developers find exact values.",
   "website": "https://web.archive.org/web/20070717185038/http://www.andyauff.com:80/"
 }

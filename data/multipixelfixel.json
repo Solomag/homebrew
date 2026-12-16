@@ -22,5 +22,6 @@
       "https://archive.org/download/multi-pixel-fixer.-7z/20210708221807.png"
     ],
     "icon": "icons/multipixelfixel.png"
-  }
+  },
+  "description": "Dead pixel repair tool for PSP. It lets you work on several pixels at once with up to four cursors, and has a mode that changes the background color to help you find dead pixels."
 }

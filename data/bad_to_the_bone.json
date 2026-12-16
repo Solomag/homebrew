@@ -25,5 +25,6 @@
     ],
     "icon": "icons/bad_to_the_bone.png"
   },
+  "description": "Metroidvania-style platformer for PSP. You are cursed to be a skeleton with bones scattered across the map, and recovering body parts gives new abilities, leading to a fight with Death.",
   "website": "https://thegoodjakeward.itch.io/bad-to-the-bone"
 }

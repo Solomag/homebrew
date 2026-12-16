@@ -24,5 +24,6 @@
       "https://archive.org/download/pspquarium-0-1.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/pspquarium.png"
-  }
+  },
+  "description": "Aquarium simulator for PSP written in Lua."
 }

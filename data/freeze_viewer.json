@@ -23,5 +23,6 @@
     ],
     "icon": "icons/freeze_viewer.png"
   },
+  "description": "Image viewer for PSP, with a Japanese interface. It is based on the BGM filer from Freeze Owata+1.",
   "website": "https://web.archive.org/web/20171013004234/http://stear.c.ooco.jp:80/psp/indx.htm"
 }

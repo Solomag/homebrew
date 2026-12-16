@@ -23,6 +23,7 @@
     ],
     "icon": "icons/pico-drive.png"
   },
+  "description": "Sega Mega Drive/Genesis, Sega CD, 32X and Master System emulator for PSP. It is optimized for ARM and runs on PSP and PS Vita with Adrenaline, ARK or VHBL.",
   "website": "https://notaz.gp2x.de/pico.php",
   "source": "https://github.com/notaz/picodrive"
 }

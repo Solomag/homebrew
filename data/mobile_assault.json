@@ -25,5 +25,6 @@
       "https://archive.org/download/mobileassault.7z_202101/MOBI01397_00001.jpg"
     ],
     "icon": "icons/mobile_assault.png"
-  }
+  },
+  "description": "3D top-down attack helicopter shooter for PSP, inspired by EA's Desert Strike with simplified missions. It also runs on Mac and iOS."
 }

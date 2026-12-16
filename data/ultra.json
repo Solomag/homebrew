@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ultra.png"
   },
+  "description": "Arcade game for PSP, made by a small team who handled the code, music and graphics separately.",
   "website": "https://web.archive.org/web/20081111135541/http://www.realtech-vr.com/ultra/index.html"
 }

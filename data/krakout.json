@@ -23,5 +23,6 @@
     ],
     "icon": "icons/krakout.png"
   },
+  "description": "Unofficial port of Krakout for PSP, the 1987 ZX Spectrum Breakout-style game. It comes with tools to build levels and convert sound files.",
   "source": "https://github.com/da-nie/PSPKrakout"
 }

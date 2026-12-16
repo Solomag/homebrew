@@ -23,5 +23,6 @@
     ],
     "icon": "icons/yamada_[\u5c71\u7530\u306e\u4eba\u53c2\u3092\u3072\u305f\u3059\u3089\u907f\u3051\u308b\u30b2\u30fc\u30e0].png"
   },
+  "description": "Avoidance game for PSP modified from Crash!Car, in which you keep driving down a highway dodging giant carrots instead of cars.",
   "website": "https://www7b.biglobe.ne.jp/~hanu9/"
 }

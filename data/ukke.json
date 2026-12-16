@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ukke.png"
   },
+  "description": "Puzzle game for PSP written in Lua. It placed third in a Lua coding competition and was later ported to the Nintendo DS.",
   "website": "https://web.archive.org/web/20080703155629/http://www.realtech-vr.com/ukke/index.html"
 }

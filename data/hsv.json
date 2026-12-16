@@ -23,5 +23,6 @@
     ],
     "icon": "icons/hsv.png"
   },
+  "description": "Painting application for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20121108073119/http://www.geocities.ws/lua_ema/"
 }

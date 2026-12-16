@@ -22,5 +22,6 @@
       "https://archive.org/download/pile-ou-face-2.0-en.-7z/PILE01660_00000.png"
     ],
     "icon": "icons/heads_or_tails.png"
-  }
+  },
+  "description": "Coin-flipping game for PSP."
 }

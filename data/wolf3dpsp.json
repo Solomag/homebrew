@@ -22,5 +22,6 @@
       "https://archive.org/download/wolf3Dpsp_v6.1/WOLF01260_00000.png"
     ],
     "icon": "icons/wolf3dpsp.png"
-  }
+  },
+  "description": "Wolfenstein 3D port for PSP. The full game needs the original Wolf3D data files, which you must supply."
 }

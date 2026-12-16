@@ -25,5 +25,6 @@
     ],
     "icon": "icons/cubynergy.png"
   },
+  "description": "Wave survival game for PSP where you fight off waves of enemies.",
   "source": "https://github.com/team-zenyth/Cubynergy"
 }

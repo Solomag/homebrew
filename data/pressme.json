@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pressme.png"
   },
+  "description": "Button tester for PSP, written in C. It checks whether the buttons work, except the analog stick.",
   "website": "http://stifpsp.dev.free.fr/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pegs.-7z/PEGS00399_00000.jpg"
     ],
     "icon": "icons/pegs.png"
-  }
+  },
+  "description": "Clone of Pegs, a game originally written for TI calculators."
 }

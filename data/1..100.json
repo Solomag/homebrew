@@ -22,5 +22,6 @@
       "https://archive.org/download/1..100.7z/1..100286_00000.jpg"
     ],
     "icon": "icons/1..100.png"
-  }
+  },
+  "description": "Puzzle game for PSP, written in Lua. Based on the 100 Boxes idea, similar to the knight's tour: you fill every square of a grid without landing on any square twice."
 }

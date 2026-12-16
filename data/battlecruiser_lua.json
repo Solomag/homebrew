@@ -24,5 +24,6 @@
       "https://archive.org/download/battlecruiser-lua.-7z/BATT01691_00001.jpg"
     ],
     "icon": "icons/battlecruiser_lua.png"
-  }
+  },
+  "description": "French-language space shoot 'em up for PSP with three play modes. It won first place in an XtreamLua competition."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/uo_ograniser.png"
   },
+  "description": "Homebrew organiser for PSP, an unofficial extension of Ogranise. It sorts homebrew automatically, handles corrupted data icons, makes selective repairs and creates summary reports for 1.50 homebrews, all on the PSP without USB.",
   "website": "https://web.archive.org/web/20060823032347/http://hoshizora.tripod.com:80/uo_ograniser/index.html"
 }

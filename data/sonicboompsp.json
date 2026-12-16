@@ -22,5 +22,6 @@
       "https://archive.org/download/sonic-boom-psp-beta.-7z/SONI01592_00000.jpg"
     ],
     "icon": "icons/sonicboompsp.png"
-  }
+  },
+  "description": "App for PSP that plays a high-pitched tone that mostly only people under about 20 can hear."
 }

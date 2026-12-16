@@ -22,5 +22,6 @@
       "https://archive.org/download/mario-gold-rush.-7z/MARI01376_00003.png"
     ],
     "icon": "icons/mario_gold_rush.png"
-  }
+  },
+  "description": "Coin-collecting game for PSP with a Mario theme. Collect as many coins and points as you can before time runs out. Yellow coins are worth one coin, and red coins are worth two and more points. The time limit can be changed in options."
 }

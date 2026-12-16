@@ -23,6 +23,7 @@
     ],
     "icon": "icons/openttd_psp.png"
   },
+  "description": "Port of OpenTTD for PSP, a clone of Transport Tycoon Deluxe that adds new features to the original game.",
   "website": "https://sourceforge.net/projects/openttd-psp/",
   "license": "GPL-2.0"
 }

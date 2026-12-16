@@ -24,5 +24,6 @@
       "https://archive.org/download/team-fortress-1.3.7z/TEAM01393_00002.png"
     ],
     "icon": "icons/team_fortress.png"
-  }
+  },
+  "description": "Modified PSP Quake 1.1 for PSP that implements Quake Team Fortress 2.8."
 }

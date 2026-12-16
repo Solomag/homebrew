@@ -23,5 +23,6 @@
     ],
     "icon": "icons/music_sequencer.png"
   },
+  "description": "Basic music sequencer for PSP, written in Lua and similar in idea to MIDI. It supports multiple tracks and tempo changes.",
   "website": "https://web.archive.org/web/20060508133554/http://psplua.com/modules/mydownloads/viewcat.php?cid=5"
 }

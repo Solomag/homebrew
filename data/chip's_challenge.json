@@ -22,5 +22,6 @@
       "https://archive.org/download/chips-en-lua.-7z/CHIP01068_00000.png"
     ],
     "icon": "icons/chip's_challenge.png"
-  }
+  },
+  "description": "Port of the 1989 tile-based puzzle game Chip's Challenge for PSP, containing five levels."
 }

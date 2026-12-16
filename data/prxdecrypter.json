@@ -22,5 +22,6 @@
       "https://archive.org/download/prxdecrypter-2-3.7z/PRXD00547_00000.png"
     ],
     "icon": "icons/prxdecrypter.png"
-  }
+  },
+  "description": "Tool for PSP that extracts and decrypts PRX modules from official updates, custom firmware, games and demos."
 }

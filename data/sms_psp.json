@@ -22,5 +22,6 @@
       "https://archive.org/download/sms-psp-v-0.3.7z/PSPS00625_00000.jpg"
     ],
     "icon": "icons/sms_psp.png"
-  }
+  },
+  "description": "Sega Master System and Game Gear emulator for PSP, ported from the MasterGear emulator."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/smm-2.7z/20210725024338.png"
     ],
     "icon": "icons/super_mario_milestone_2.png"
-  }
+  },
+  "description": "Super Mario mod of SuperTux for PSP, with graphics largely based on New Super Mario Bros. for the DS. Second part of the Super Mario Milestone series."
 }

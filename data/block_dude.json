@@ -22,5 +22,6 @@
       "https://archive.org/download/block-dude-v.-1.7z/BLOC00909_00000.jpg"
     ],
     "icon": "icons/block_dude.png"
-  }
+  },
+  "description": "Remake of the TI-83 puzzle game Block Dude for PSP."
 }

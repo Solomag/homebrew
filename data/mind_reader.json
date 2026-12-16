@@ -24,5 +24,6 @@
       "https://archive.org/download/mind-reader.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/mind_reader.png"
-  }
+  },
+  "description": "Number game for PSP that appears to read your mind, using a maths trick."
 }

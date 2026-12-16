@@ -24,5 +24,6 @@
       "https://archive.org/download/new-alchemy.-7z/NEWA01005_00000.png"
     ],
     "icon": "icons/new_alchemy.png"
-  }
+  },
+  "description": "Remake of the element-combining game Alchemy for PSP."
 }

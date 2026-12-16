@@ -22,5 +22,6 @@
       "https://archive.org/download/PSPTransferer/PSPT01295_00000.png"
     ],
     "icon": "icons/psptransferer.png"
-  }
+  },
+  "description": "File copy tool for PSP, in German, that copies files from one Memory Stick to another without a PC. Limited to small files and works best with plugins disabled."
 }

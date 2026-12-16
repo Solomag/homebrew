@@ -22,5 +22,6 @@
       "https://archive.org/download/go-paint-v-2.7z/GO%21P00923_00000.png"
     ],
     "icon": "icons/go!_paint.png"
-  }
+  },
+  "description": "Drawing application for PSP, written in Lua. It has brush, shape and stamp tools, resolution changes, and saves to JPG or PNG. The interface is in Spanish."
 }

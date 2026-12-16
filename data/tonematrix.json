@@ -23,5 +23,6 @@
     ],
     "icon": "icons/tonematrix.png"
   },
+  "description": "16-grid rhythm sequencer for PSP with simulated drum sounds, based on the flash game Tone Matrix.",
   "source": "https://github.com/Babkock/ToneMatrix"
 }

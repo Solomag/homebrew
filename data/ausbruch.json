@@ -22,5 +22,6 @@
       "https://archive.org/download/ausbruch.-7z/20210809001259.png"
     ],
     "icon": "icons/ausbruch.png"
-  }
+  },
+  "description": "Breakout clone for PSP with a level editor."
 }

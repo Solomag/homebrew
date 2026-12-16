@@ -22,5 +22,6 @@
       "https://archive.org/download/pspgo.-7z/PSPG00393_00000.png"
     ],
     "icon": "icons/psp_go.png"
-  }
+  },
+  "description": "Game of Go for PSP. Can load SGF record files, though that support is still rough."
 }

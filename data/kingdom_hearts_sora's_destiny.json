@@ -22,5 +22,6 @@
       "https://archive.org/download/soras_destiny1.7z/SORA01464_00000.jpg"
     ],
     "icon": "icons/kingdom_hearts_sora's_destiny.png"
-  }
+  },
+  "description": "Jump-and-run platformer for PSP inspired by Kingdom Hearts: Chain of Memories."
 }

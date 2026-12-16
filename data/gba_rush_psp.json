@@ -23,5 +23,6 @@
     ],
     "icon": "icons/gba_rush_psp.png"
   },
+  "description": "Game Boy Advance emulator for PSP with two-player link cable emulation over ad-hoc Wi-Fi. You must supply your own GBA BIOS and ROMs. The interface is available in five languages.",
   "source": "https://github.com/redcode9/GBA-Rush-PSP"
 }

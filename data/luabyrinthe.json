@@ -23,5 +23,6 @@
     ],
     "icon": "icons/luabyrinthe.png"
   },
+  "description": "French-language puzzle game for PSP, written in Lua. Later versions have ten levels, joystick support and a button to speed up movement.",
   "source": "https://github.com/benja135/Luabyrinthe-PSP"
 }

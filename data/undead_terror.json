@@ -26,5 +26,6 @@
       "https://archive.org/download/undead-terror-beta-3.7z/UNDE01916_00001.png"
     ],
     "icon": "icons/undead_terror.png"
-  }
+  },
+  "description": "Zombie shooter for PSP with 10 levels and 4 scenarios. You kill a set number of zombies, reloading as you go, then finish each stage with a quick-time event."
 }

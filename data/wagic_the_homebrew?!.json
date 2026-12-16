@@ -26,5 +26,6 @@
     ],
     "icon": "icons/wagic_the_homebrew?!.png"
   },
+  "description": "Fantasy card battle game for PSP that follows the rules of Magic: The Gathering. You duel an AI with your own deck and earn credits to buy cards in the shop.",
   "source": "https://github.com/WagicProject/wagic"
 }

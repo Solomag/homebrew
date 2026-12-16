@@ -22,5 +22,6 @@
       "https://archive.org/download/aces-notepad.-7z/20210723055022.png"
     ],
     "icon": "icons/ace's_notepad.png"
-  }
+  },
+  "description": "Simple notepad for PSP, written in Lua. It uses an unusual text input scheme: a D-pad direction picks a letter group and a second button picks the letter."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psp_musical_blind_test_v0.2.7z/PSP_02700_00000.jpg"
     ],
     "icon": "icons/musical_blind_test.png"
-  }
+  },
+  "description": "Music quiz game for PSP. It picks five tracks from the MUSIC folder on the Memory Stick and plays one at random for you to identify, so at least five music files are required."
 }

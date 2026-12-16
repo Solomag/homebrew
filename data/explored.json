@@ -24,5 +24,6 @@
       "https://archive.org/download/explored-v-2.2/EXPL01067_00000.png"
     ],
     "icon": "icons/explored.png"
-  }
+  },
+  "description": "File explorer for PSP written in Lua. It can edit files, play music and run Lua scripts, and is available in French, Spanish and English."
 }

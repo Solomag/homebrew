@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspool.png"
   },
+  "description": "Pool game for PSP, a port of the PC game Another Pool.",
   "website": "https://web.archive.org/web/20060513071335/http://www.gophinx.co.uk:80/BlackPhoenix/"
 }

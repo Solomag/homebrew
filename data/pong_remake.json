@@ -24,5 +24,6 @@
       "https://archive.org/download/pong-remake.-7z/PONG01033_00000.jpg"
     ],
     "icon": "icons/pong_remake.png"
-  }
+  },
+  "description": "Pong game for PSP written in Lua, in French."
 }

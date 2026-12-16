@@ -25,5 +25,6 @@
     ],
     "icon": "icons/a_dream_of_summer.png"
   },
+  "description": "Visual novel for PSP, a port of the English-translated Hitonatsu no Yume. It runs on the ONScripter engine.",
   "website": "https://web.archive.org/web/20090923170510/http://deja-vu.mangasos.com:80/projects-adreamofsummer.html"
 }

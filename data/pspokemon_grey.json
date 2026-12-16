@@ -22,5 +22,6 @@
       "https://archive.org/download/pspokemon-grey.-7z/PSPO01331_00000.jpg"
     ],
     "icon": "icons/pspokemon_grey.png"
-  }
+  },
+  "description": "Pokemon-style RPG for PSP, a mod combining PSPokemon Black and White."
 }

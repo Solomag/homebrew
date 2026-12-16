@@ -22,5 +22,6 @@
       "https://archive.org/download/notepad-for-psp-v-3.7z/NOTE01349_00000.jpg"
     ],
     "icon": "icons/notepad_for_psp.png"
-  }
+  },
+  "description": "Text editor for PSP written in Lua, with a Windows-style interface and file dialog and a Simplified Chinese input method. It is based on TwinTail LDE."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psppress.-7z/PSPP00768_00000.jpg"
     ],
     "icon": "icons/psp_press.png"
-  }
+  },
+  "description": "Button-pressing game for PSP, written in Lua. Levels can be updated from the menu and the game is in German."
 }

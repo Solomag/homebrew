@@ -22,5 +22,6 @@
       "https://archive.org/download/infos-psp.-7z/INFO00658_00000.jpg"
     ],
     "icon": "icons/pspinfos.png"
-  }
+  },
+  "description": "System information app for PSP, written in Lua with a French interface. Shows details of the console."
 }

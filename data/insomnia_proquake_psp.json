@@ -25,6 +25,7 @@
     ],
     "icon": "icons/insomnia_proquake_psp.png"
   },
+  "description": "Quake engine for PSP, a modification of ProQuake focused on rendering optimization and mod support.",
   "source": "https://github.com/darkduke606/Insomnia-ProQuake-Engine",
   "license": "GPL-2.0"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspvba.png"
   },
+  "description": "Game Boy Advance emulator for PSP. Port of VisualBoyAdvance.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/87-PSPVBA-GameBoy-Advance-Emulator-for-PSP-v1.2.4.html"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/stuck-pixel-sniper.-7z/STUC01725_00000.png"
     ],
     "icon": "icons/stuck_pixel_sniper.png"
-  }
+  },
+  "description": "Stuck pixel fixer for PSP that targets just the affected pixel instead of flashing the whole screen in colors. You can change the background color to make the pixel easier to select."
 }

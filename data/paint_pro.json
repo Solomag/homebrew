@@ -23,5 +23,6 @@
     ],
     "icon": "icons/paint_pro.png"
   },
+  "description": "Image editing program for PSP, written in C with PSPSDK.",
   "source": "https://github.com/MasterMenSilver/PSP-Paint-Pro"
 }

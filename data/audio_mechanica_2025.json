@@ -23,5 +23,6 @@
     ],
     "icon": "icons/audio_mechanica_2025.png"
   },
+  "description": "Experimental guitar effect for PSP that processes audio input almost live, with a bit-crusher effect. Lag between input and output makes it more of a demo.",
   "source": "https://github.com/BrekMartin/Audio-Mechanica-2025"
 }

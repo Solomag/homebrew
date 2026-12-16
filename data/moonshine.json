@@ -25,5 +25,6 @@
     ],
     "icon": "icons/moonshine.png"
   },
+  "description": "Port of the visual novel Moonshine for PSP using the ONScripter engine.",
   "website": "http://altogether.insani.org/2008/4.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/contacts.png"
   },
+  "description": "Contact manager for PSP that stores entries in vCard (vcf) format. You can view, edit, add and delete contacts. Runs on Lua Player.",
   "website": "https://web.archive.org/web/20060622055229/http://www.campredon.net/psp/index.php?para=1&title=1"
 }

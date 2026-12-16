@@ -23,5 +23,6 @@
     ],
     "icon": "icons/space_cobra_retpixmod.png"
   },
+  "description": "2D pixel art platformer action game for PSP, based on the manga and anime Space Pirate Cobra. Six levels and three playable characters that unlock as you progress.",
   "website": "https://misterpix.itch.io/spacecobra"
 }

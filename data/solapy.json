@@ -23,5 +23,6 @@
     ],
     "icon": "icons/solapy.png"
   },
+  "description": "Adventure game series for PSP, programmed in Lua and made up of six episodes. French-language.",
   "website": "https://web.archive.org/web/20110626015621/http://www.solapy.sitew.com:80/"
 }

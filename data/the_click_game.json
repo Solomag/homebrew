@@ -22,5 +22,6 @@
       "https://archive.org/download/theclickgame.7z/THEC01249_00003.jpg"
     ],
     "icon": "icons/the_click_game.png"
-  }
+  },
+  "description": "Simple clicker game for PSP, made with Lua."
 }

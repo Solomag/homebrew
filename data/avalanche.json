@@ -22,5 +22,6 @@
       "https://archive.org/download/avalanche-v-5.7z/AVAL01070_00001.jpg"
     ],
     "icon": "icons/avalanche.png"
-  }
+  },
+  "description": "Updated version of Stick Avalanche for PSP. You dodge spikes and collect balls."
 }

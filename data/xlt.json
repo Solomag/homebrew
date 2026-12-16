@@ -23,5 +23,6 @@
     ],
     "icon": "icons/xlt.png"
   },
+  "description": "Light launcher for PSP on ARK custom firmware (ARK-4 or ARK-5). It scans the Memory Stick for games, music, videos and pictures, takes in-game screenshots and tracks play time per game.",
   "source": "https://github.com/boubounokefalos/xlt-tool"
 }
