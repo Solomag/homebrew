@@ -14,14 +14,6 @@
       "size": 14671163,
       "sha256": "9503f3b13181d584b35ae4885024393f811d82677f63baca80a3c2a3ddda3546",
       "eboot_md5": "ff46cade99d0d468b70446c776928ac8"
-    },
-    {
-      "tag": "1.2",
-      "url": "https://archive.org/download/wilimini/WiliMini-v1.2.zip",
-      "published_at": "2026-10-30",
-      "size": 10643730,
-      "sha256": "9574ae57089e2e0d21e1e42b57881a9b8cd518e61124bd04f058512447310eec",
-      "eboot_md5": "4f5c02d366188b008863e1e2a92758dd"
     }
   ],
   "tags": [],
