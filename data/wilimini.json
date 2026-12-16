@@ -14,6 +14,375 @@
       "size": 14671163,
       "sha256": "9503f3b13181d584b35ae4885024393f811d82677f63baca80a3c2a3ddda3546",
       "eboot_md5": "ff46cade99d0d468b70446c776928ac8"
+    },
+    {
+      "tag": "v3.11.3",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.11.3/WiliMini-v3.11.3.zip",
+      "published_at": "2026-12-10",
+      "size": 14668584,
+      "sha256": "07cc67f741bac010c7723cfa4aae231b6138da013cfc0274d8ae602f059a25cd",
+      "eboot_md5": "1c2f939cb238f3ce523a5c8efb55d3a5",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.11.2...v3.11.3"
+    },
+    {
+      "tag": "v3.11.2",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.11.2/WiliMini-v3.11.2.zip",
+      "published_at": "2026-12-10",
+      "size": 14668230,
+      "sha256": "f284c2155a1838f2ed9828e5469ed808c19fb54b056b379894272575b00ccae0",
+      "eboot_md5": "45f2145e6952f03899b8714c956b7ad0",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.11.1...v3.11.2"
+    },
+    {
+      "tag": "v3.11.1",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.11.1/WiliMini-v3.11.1.zip",
+      "published_at": "2026-12-07",
+      "size": 14668352,
+      "sha256": "1b5eeca3c02870d1f279be898977ff036bff1651cebb5875319090aa58d8e813",
+      "eboot_md5": "5142c450709841fb03e14a421f0ce558",
+      "changelog": "## What's Changed\n* fix(tv-out): resolve sceDve_driver exports from sceDisplay_Service by @xeonliu in https://github.com/wilimini/WiliMini/pull/57\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.11...v3.11.1"
+    },
+    {
+      "tag": "v3.11",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.11/WiliMini-v3.11.zip",
+      "published_at": "2026-12-05",
+      "size": 14669255,
+      "sha256": "55299a6da276b1233dec6ddf008b52f8e782e878cd5886adbc84efce604dddb3",
+      "eboot_md5": "6e593589b50b1f2854d8fdb2ee3a5055",
+      "changelog": "## What's Changed\n* feat(tv-out): full-screen 720x480 TV-out for UI & native video playback by @xeonliu in https://github.com/wilimini/WiliMini/pull/55\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.10...v3.11"
+    },
+    {
+      "tag": "v3.10",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.10/WiliMini-v3.10.zip",
+      "published_at": "2026-12-05",
+      "size": 14658589,
+      "sha256": "58c88cf1a31cf1340a3f1319611d5765a163e336dcafdd26b33bff678a8bfcc8",
+      "eboot_md5": "c22a1031687f16f4eeaf5f251c37b938",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.9.4...v3.10"
+    },
+    {
+      "tag": "v3.9.4",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.9.4/WiliMini-v3.9.4.zip",
+      "published_at": "2026-12-04",
+      "size": 14650589,
+      "sha256": "615e1e32308a3f06cc613a5e68f5d825c28415695f900fa6c97eb2779cc8fd23",
+      "eboot_md5": "b85c8ac93606d8b22145fe5efb7edbb1",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.9.3...v3.9.4"
+    },
+    {
+      "tag": "v3.9.3",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.9.3/WiliMini-v3.9.3.zip",
+      "published_at": "2026-12-04",
+      "size": 14647053,
+      "sha256": "e2b146cd0056441ccdd3900cbbf270f8be9cfcc372bad656420925044ba441b2",
+      "eboot_md5": "c97de29a83a3382aa53c0c6d2237a57e",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.9.2...v3.9.3"
+    },
+    {
+      "tag": "v3.9.2",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.9.2/WiliMini-v3.9.2.zip",
+      "published_at": "2026-12-04",
+      "size": 14645575,
+      "sha256": "49dee040cd950a6841dfdbcf4cdc9584663d4459a2460778fee15d1924c96e83",
+      "eboot_md5": "e92d7b5b0da4bc0aa1f800de2e744766",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.9.1...v3.9.2"
+    },
+    {
+      "tag": "v3.9.1",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.9.1/WiliMini-v3.9.1.zip",
+      "published_at": "2026-12-04",
+      "size": 14233507,
+      "sha256": "c779831068ed21926c47623d0e2969910f426f39ac234be335bb3d8a62c8666d",
+      "eboot_md5": "044b21fc5aee66eafc22132853b2e32e",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.9...v3.9.1"
+    },
+    {
+      "tag": "v3.9",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.9/WiliMini-v3.9.zip",
+      "published_at": "2026-12-03",
+      "size": 14232073,
+      "sha256": "8d79b926a8ea50aa7095ba9679a5d5fb7a8d21533dc47796b77d92be8bad6e69",
+      "eboot_md5": "679d5d9cf8c2e491cceb8ff9d32d3954",
+      "changelog": "## What's Changed\n* Add video collection browsing, detail tab bar, and seek flicker fix by @xeonliu in https://github.com/wilimini/WiliMini/pull/54\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.8...v3.9"
+    },
+    {
+      "tag": "v3.8",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.8/WiliMini-v3.8.zip",
+      "published_at": "2026-12-03",
+      "size": 14210996,
+      "sha256": "40597cdfcd15119bd8733a57f655ef0d9714d82b143c84f631e8a42f19c13dff",
+      "eboot_md5": "ff75ff6c27228580a27972eacad44a2e",
+      "changelog": "## What's Changed\n* feat(client): resolve package root dynamically and use relative paths by @xeonliu in https://github.com/wilimini/WiliMini/pull/52\n* feat(updater): move backups to backup/ subdir via fast FAT rename by @xeonliu in https://github.com/wilimini/WiliMini/pull/53\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.7.1...v3.8"
+    },
+    {
+      "tag": "v3.7.1",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.7.1/WiliMini-v3.7.1.zip",
+      "published_at": "2026-12-02",
+      "size": 14217195,
+      "sha256": "5a2245527625bba514bcd7b99f203c83aaaeb3d75feacb0e67088d2cde58f07a",
+      "eboot_md5": "ef9ec1c011eab544e988e082615427a8",
+      "changelog": "## What's Changed\n* fix(ui): sync scroll and grid parity across sliding window shifts by @xeonliu in https://github.com/wilimini/WiliMini/pull/51\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.7...v3.7.1"
+    },
+    {
+      "tag": "v3.7",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.7/WiliMini-v3.7.zip",
+      "published_at": "2026-12-02",
+      "size": 14209160,
+      "sha256": "3e35f6893cb33c8ca6f5ad90bf0366319498607a6c5d76e046575d105a441e01",
+      "eboot_md5": "ef6ae604da89d8d64ada49f4d0bab1f0",
+      "changelog": "## What's Changed\n* perf(ui): add 2-page sliding window pagination and comment layout cache by @xeonliu in https://github.com/wilimini/WiliMini/pull/49\n* feat(ui): add Apple HIG & Aero themes, Material default, status bar & dynamic feed by @xeonliu in https://github.com/wilimini/WiliMini/pull/50\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.6...v3.7"
+    },
+    {
+      "tag": "v3.6",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.6/WiliMini-v3.6.zip",
+      "published_at": "2026-12-02",
+      "size": 14138745,
+      "sha256": "aa6365c0cc3463482a62ca08e5b05295afe7eb822d9b041b942a027bff13e3c8",
+      "eboot_md5": "fdbd7f63112dcda817db459e26c6f2c1",
+      "changelog": "## What's Changed\n* feat: PSP-1000 slim profile (BILI_EXTENDED_FEATURES) and playback speed (0.5x\u20132.0x) by @xeonliu in https://github.com/wilimini/WiliMini/pull/48\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.5...v3.6"
+    },
+    {
+      "tag": "v3.5",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.5/WiliMini-v3.5.zip",
+      "published_at": "2026-12-02",
+      "size": 14156003,
+      "sha256": "ddf482d26563261ff4c2a25f078618568692be84d006ad2302daa929ec461fe0",
+      "eboot_md5": "0d36cd8fc11be14c3e8a53290460195a",
+      "changelog": "PGC index filter and Material Design 2 theme\r\n\r\n## What's Changed\r\n* Add the WiliMini PSP menu background by @xeonliu in https://github.com/wilimini/WiliMini/pull/43\r\n* ci: fix stale ME-start check, add bisect packages, report unknown ME images by @xeonliu in https://github.com/wilimini/WiliMini/pull/47\r\n* feat(pgc): PGC module tabs and multi-criteria index filter by @xeonliu in https://github.com/wilimini/WiliMini/pull/45\r\n* feat(ui): Material Design 2 theme with M2 states and motion by @xeonliu in https://github.com/wilimini/WiliMini/pull/46\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.4...v3.5\n\n## What's Changed\n* Add the WiliMini PSP menu background by @xeonliu in https://github.com/wilimini/WiliMini/pull/43\n* ci: fix stale ME-start check, add bisect packages, report unknown ME images by @xeonliu in https://github.com/wilimini/WiliMini/pull/47\n* feat(pgc): PGC module tabs and multi-criteria index filter by @xeonliu in https://github.com/wilimini/WiliMini/pull/45\n* feat(ui): Material Design 2 theme with M2 states and motion by @xeonliu in https://github.com/wilimini/WiliMini/pull/46\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.4...v3.5"
+    },
+    {
+      "tag": "v3.4",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.4/WiliMini-v3.4.zip",
+      "published_at": "2026-12-01",
+      "size": 13960682,
+      "sha256": "8d6814407d6cb5cf5412922071bea656429cc3aa0b8bb45c8a9566130ddb81ac",
+      "eboot_md5": "2f14798b47aa92a7faea1d55f32a95f4",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.3...v3.4"
+    },
+    {
+      "tag": "v3.3",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.3/WiliMini-v3.3.zip",
+      "published_at": "2026-12-01",
+      "size": 13959996,
+      "sha256": "e55ea986fabfcdd2a76e47243dcac44d28af09d523a30c8a8a501a630eabf839",
+      "eboot_md5": "6b82328f74be28da22872de61a5e1400",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.2...v3.3"
+    },
+    {
+      "tag": "v3.2",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.2/WiliMini-v3.2.zip",
+      "published_at": "2026-11-30",
+      "size": 13954976,
+      "sha256": "558568f8f056e9be8425c72ca52a46354461acbb100ed287fb469c5f7d9550c5",
+      "eboot_md5": "216cb9cc2a8dfcad26c6f27d7de64f3e",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.1...v3.2"
+    },
+    {
+      "tag": "v3.1",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.1/WiliMini-v3.1.zip",
+      "published_at": "2026-11-25",
+      "size": 13913186,
+      "sha256": "cd59fa327527aba87c03d3edb440585110955ba6559c182738b5681dfaaa33ab",
+      "eboot_md5": "0adbab7d31033f63a407e2df7a0be58c",
+      "changelog": "## What's Changed\n* fix(net): resume range downloads from current offset after mid-stream disconnect by @xeonliu in https://github.com/wilimini/WiliMini/pull/41\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v3.0...v3.1"
+    },
+    {
+      "tag": "v3.0",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v3.0/WiliMini-v3.0.zip",
+      "published_at": "2026-11-25",
+      "size": 13911636,
+      "sha256": "1e7ca62d0de823c300e4dc5a09de99e0c062db2db79ada900c7790756ebc664d",
+      "eboot_md5": "2462fbf548952bd01893dcd3f8d6905b",
+      "changelog": "\u663e\u8457\u63d0\u5347\u753b\u8d28\u548c\u5e27\u7387\uff01\r\n\r\n\u4f7f\u7528GE\u8fdb\u884c\u8272\u5f69\u7a7a\u95f4\u8f6c\u6362\r\n\u5e76\u884c\u5316SC+ME\u89e3\u7801\u6d41\u7a0b\r\n\r\n## What's Changed\r\n* SC+ME+GE 3-core native video pipeline (whole-frame ME H.264 recon + GE YUV presenter) by @xeonliu in https://github.com/wilimini/WiliMini/pull/38\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.14...v3.0\n\n## What's Changed\n* SC+ME+GE 3-core native video pipeline (whole-frame ME H.264 recon + GE YUV presenter) by @xeonliu in https://github.com/wilimini/WiliMini/pull/38\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.14...v3.0"
+    },
+    {
+      "tag": "v2.14",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.14/WiliMini-v2.14.zip",
+      "published_at": "2026-11-24",
+      "size": 13862384,
+      "sha256": "788b315729c6793e3ea8da3d98e0020ad6eef8e505c35857ed8990a615894d4d",
+      "eboot_md5": "b0e54cabbad711dcd4bc38ebbad05c66",
+      "changelog": "\u6d41\u5f0f\u5904\u7406HTTP\u8bf7\u6c42\u548cJSON\u89e3\u6790\uff0c\u9632\u6b62\u756a\u5267\u96c6\u6570\u8fc7\u591a\u5bfc\u81f4OOM\r\n\r\n## What's Changed\r\n* fix: handle oversized API JSON responses via storage spill and SAX streaming by @xeonliu in https://github.com/wilimini/WiliMini/pull/37\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.13...v2.14\n\n## What's Changed\n* fix: handle oversized API JSON responses via storage spill and SAX streaming by @xeonliu in https://github.com/wilimini/WiliMini/pull/37\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.13...v2.14"
+    },
+    {
+      "tag": "v2.13",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.13/WiliMini-v2.13.zip",
+      "published_at": "2026-11-16",
+      "size": 13787848,
+      "sha256": "5b6b542eec2a526ec29b86dbb055208aa8235029554955d46ec8256cb8c13a56",
+      "eboot_md5": "4fc163702c48b5b788250be0c0ffc5eb",
+      "changelog": "\u66f4\u65b0\u6309\u94ae\u56fe\u6807\r\n\u4f18\u5316\u4f11\u7720\u903b\u8f91\r\n\r\n## What's Changed\r\n* Handle sleep-related I/O failures and stop video before suspend by @xeonliu in https://github.com/wilimini/WiliMini/pull/36\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.12...v2.13\n\n## What's Changed\n* Handle sleep-related I/O failures and stop video before suspend by @xeonliu in https://github.com/wilimini/WiliMini/pull/36\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.12...v2.13"
+    },
+    {
+      "tag": "v2.12",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.12/WiliMini-v2.12.zip",
+      "published_at": "2026-11-11",
+      "size": 13764902,
+      "sha256": "d5180ce6ca94c4450a9c99c7e1f62c065dcdb2a0fe995554bba545e77c0f34a8",
+      "eboot_md5": "4561df019008ba9b1eabaeb1134eb7e6",
+      "changelog": "\u4fee\u590d\u78c1\u8d34\u4e3b\u9898\u4e0b\u53cc\u680f\u754c\u9762\u5de6\u53f3\u6309\u952e\u65e0\u6cd5\u4f7f\u7528\u7684\u95ee\u9898\r\n\u5c06START\u6309\u952e\u4e3b\u9875\u529f\u80fd\u4fee\u6539\u4e3a\u6253\u5f00\u4e91\u7aef\u5185\u5bb9\uff0c\u5176\u4ed6\u754c\u9762\u7b49\u540c\u4e8e\u786e\u8ba4\u952e\u3002\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.11...v2.12\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.11...v2.12"
+    },
+    {
+      "tag": "v2.11",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.11/WiliMini-v2.11.zip",
+      "published_at": "2026-11-10",
+      "size": 13764094,
+      "sha256": "92667465ea51faf13d0423b21ea9316f409c4000bd4ccba95e9e978d154eb868",
+      "eboot_md5": "6f04d5c0d17f36662e09485c94394106",
+      "changelog": "\u66f4\u65b0\u5b57\u5e55\u83b7\u53d6\u903b\u8f91\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.10...v2.11\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.10...v2.11"
+    },
+    {
+      "tag": "v2.10",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.10/WiliMini-v2.10.zip",
+      "published_at": "2026-11-10",
+      "size": 13755476,
+      "sha256": "ef10d219e675aebb71b569c590aaebb4884ddfa6a88a623dfe5030c8ae3f416a",
+      "eboot_md5": "6f9c90e953ef1e24427aa0f1689e8b6e",
+      "changelog": "\u66f4\u65b0\u542c\u89c6\u9891\u52a8\u6548\r\n\r\n## What's Changed\r\n* Add animated lyrics to the PSP music player by @xeonliu in https://github.com/wilimini/WiliMini/pull/33\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.9...v2.10\n\n## What's Changed\n* Add animated lyrics to the PSP music player by @xeonliu in https://github.com/wilimini/WiliMini/pull/33\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.9...v2.10"
+    },
+    {
+      "tag": "v2.9",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.9/WiliMini-v2.9.zip",
+      "published_at": "2026-11-10",
+      "size": 12515009,
+      "sha256": "41997d6cb50061ee14b5313f30f8ae0df6e61e8fe018a508805d5223dbc3d045",
+      "eboot_md5": "edfa41bab3278e06eac957f9f52b1f60",
+      "changelog": "## What's Changed\r\n* ci: build and test in cached container images by @xeonliu in https://github.com/wilimini/WiliMini/pull/31\r\n* Music mode: audio-only player with queue and lyrics (WIP, plan) by @xeonliu in https://github.com/wilimini/WiliMini/pull/32\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.8...v2.9\n\n## What's Changed\n* ci: build and test in cached container images by @xeonliu in https://github.com/wilimini/WiliMini/pull/31\n* Music mode: audio-only player with queue and lyrics (WIP, plan) by @xeonliu in https://github.com/wilimini/WiliMini/pull/32\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.8...v2.9"
+    },
+    {
+      "tag": "v2.8",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.8/WiliMini-v2.8.zip",
+      "published_at": "2026-11-08",
+      "size": 12458624,
+      "sha256": "ae4c51f56bed63bce6d3d681a5ecf9391bc3c508324cdf1d7f3bdff7c29cfbee",
+      "eboot_md5": "006e6476887f3fd6c4c3268f9c6f8ffd",
+      "changelog": "\u9632\u6b62\u89c6\u9891\u64ad\u653e\u671f\u95f4\u5c4f\u5e55\u53d8\u6697\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.7...v2.8\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.7...v2.8"
+    },
+    {
+      "tag": "v2.7",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.7/WiliMini-v2.7.zip",
+      "published_at": "2026-11-08",
+      "size": 12458482,
+      "sha256": "3a75eb312c52e6587ee8a01d886dd1cd694ff2fcb03d4dc54dcf4e9b80a128ef",
+      "eboot_md5": "a19190e6a709a7b01fb78a3faabf3609",
+      "changelog": "## What's Changed\r\n* Add update core, SHA256SUMS release asset and Codeberg mirror workflow by @xeonliu in https://github.com/wilimini/WiliMini/pull/27\r\n* Self-update from GitHub/Codeberg releases (issue #26, milestones 2\u20135) by @xeonliu in https://github.com/wilimini/WiliMini/pull/28\r\n* Remove Static Buffer in Loader by @xeonliu in https://github.com/wilimini/WiliMini/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.6...v2.7\n\n## What's Changed\n* Add update core, SHA256SUMS release asset and Codeberg mirror workflow by @xeonliu in https://github.com/wilimini/WiliMini/pull/27\n* Self-update from GitHub/Codeberg releases (issue #26, milestones 2\u20135) by @xeonliu in https://github.com/wilimini/WiliMini/pull/28\n* Remove Static Buffer in Loader by @xeonliu in https://github.com/wilimini/WiliMini/pull/29\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.6...v2.7"
+    },
+    {
+      "tag": "v2.6",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.6/WiliMini-v2.6.zip",
+      "published_at": "2026-11-07",
+      "size": 12337388,
+      "sha256": "d6ac0d8b46cf873f0414f0ade3eb43d116dedabb99b3dd8843e9887c38fa33ec",
+      "eboot_md5": "a7e75c8c6eec9055c23113ba815c59ca",
+      "changelog": "## What's Changed\r\n* Draw the whole UI with the GE and decode covers off the UI thread by @xeonliu in https://github.com/wilimini/WiliMini/pull/24\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.5...v2.6\n\n## What's Changed\n* Draw the whole UI with the GE and decode covers off the UI thread by @xeonliu in https://github.com/wilimini/WiliMini/pull/24\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.5...v2.6"
+    },
+    {
+      "tag": "v2.5",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.5/WiliMini-v2.5.zip",
+      "published_at": "2026-11-05",
+      "size": 12319754,
+      "sha256": "f73589a4b369b9820f22e0955fb8315ff4517667aa0128b754885a894daf7ad7",
+      "eboot_md5": "b7dfbd1b9b42775bf253417ce789db94",
+      "changelog": "v2.4\r\n\u652f\u6301\u8fde\u70b9L/R\r\n\u652f\u6301\u4e2d\u6587\u8f93\u5165\u6cd5\r\n\r\nv2.5\r\n\u90e8\u5206\u89e3\u51b3\u89c6\u9891\u64ad\u653e\u65f6\u7ecf\u5e38\u6b7b\u673a\u7684\u95ee\u9898\r\n\r\n## What's Changed\r\n* Fix the pinyin keyboard smoke test on CI by @xeonliu in https://github.com/wilimini/WiliMini/pull/21\r\n* Fix audio probe, RGB565 presentation and overlay HTTP churn by @xeonliu in https://github.com/wilimini/WiliMini/pull/22\r\n* fix(player): prevent audio clock publication from blocking playback by @xeonliu in https://github.com/wilimini/WiliMini/pull/23\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.4...v2.5\r\n\r\n## What's Changed\r\n* Fix the pinyin keyboard smoke test on CI by @xeonliu in https://github.com/wilimini/WiliMini/pull/21\r\n* Fix audio probe, RGB565 presentation and overlay HTTP churn by @xeonliu in https://github.com/wilimini/WiliMini/pull/22\r\n* fix(player): prevent audio clock publication from blocking playback by @xeonliu in https://github.com/wilimini/WiliMini/pull/23\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.4...v2.5"
+    },
+    {
+      "tag": "v2.3",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.3/WiliMini-v2.3.zip",
+      "published_at": "2026-11-02",
+      "size": 10798087,
+      "sha256": "f93bc7fb7fcd1d4d78c5df35ea128ec98917d39d93c7d781e064fb0bacab7945",
+      "eboot_md5": "7455cb9a8d48d768321b1768e8a51acf",
+      "changelog": "\u4e3aPSP-1000\u8fdb\u4e00\u6b65\u964d\u4f4e\u5185\u5b58\u5360\u7528\r\n\u63d0\u4f9bMetro\u78c1\u8d34\u4e3b\u9898\r\n\r\n## What's Changed\r\n* Add Tiles and Metro home styles (Settings \u2192 Home style) by @xeonliu in https://github.com/wilimini/WiliMini/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.2...v2.3\n\n## What's Changed\n* Add Tiles and Metro home styles (Settings \u2192 Home style) by @xeonliu in https://github.com/wilimini/WiliMini/pull/17\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.2...v2.3"
+    },
+    {
+      "tag": "v2.2",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.2/WiliMini-v2.2.zip",
+      "published_at": "2026-11-01",
+      "size": 10680168,
+      "sha256": "a42f6588f2867dcca731fda2b294b52d64f8113778ebe738409792d2a0e5f92c",
+      "eboot_md5": "7601df681f908c6cd3dfe23a908dac77",
+      "changelog": "\u652f\u6301RGB565\u50cf\u7d20\u683c\u5f0f\r\n\r\n## What's Changed\r\n* Force-exit on HOME during playback so a stalled teardown cannot trap the user by @xeonliu in https://github.com/wilimini/WiliMini/pull/15\r\n* Add configurable playback pixel format by @xeonliu in https://github.com/wilimini/WiliMini/pull/16\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.1...v2.2\n\n## What's Changed\n* Force-exit on HOME during playback so a stalled teardown cannot trap the user by @xeonliu in https://github.com/wilimini/WiliMini/pull/15\n* Add configurable playback pixel format by @xeonliu in https://github.com/wilimini/WiliMini/pull/16\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.1...v2.2"
+    },
+    {
+      "tag": "v2.1",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.1/WiliMini-v2.1.zip",
+      "published_at": "2026-11-01",
+      "size": 10675084,
+      "sha256": "bbcbf3300cca3825a53a7ef8983ea83d029344ffe9357fe10df627ca91d11550",
+      "eboot_md5": "1c4ca5e5610656951016606e8ba4d2be",
+      "changelog": "\u7f13\u5b58TLS\u8fde\u63a5\u548cDNS\u7ed3\u679c\u4f18\u5316\u7f51\u7edc\u52a0\u8f7d\u901f\u5ea6\r\n\u6539\u5584\u65e5\u5fd7\u7cfb\u7edf\r\n\r\n## What's Changed\r\n* perf: persist WBI key, share DNS/TLS cache, overlap DASH startup by @xeonliu in https://github.com/wilimini/WiliMini/pull/14\r\n* Add leveled per-channel logger and use it in client main and loader by @xeonliu in https://github.com/wilimini/WiliMini/pull/13\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.0...v2.1\n\n## What's Changed\n* perf: persist WBI key, share DNS/TLS cache, overlap DASH startup by @xeonliu in https://github.com/wilimini/WiliMini/pull/14\n* Add leveled per-channel logger and use it in client main and loader by @xeonliu in https://github.com/wilimini/WiliMini/pull/13\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v2.0...v2.1"
+    },
+    {
+      "tag": "v2.0",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v2.0/WiliMini-v2.0.zip",
+      "published_at": "2026-10-31",
+      "size": 10658868,
+      "sha256": "788efdf1d23cb3fbc56dfbe31f9684c19b8fbebb6fe59e53819f11e0833be6d6",
+      "eboot_md5": "435bd89fbe3930ac557f7c1445ba9edc",
+      "changelog": "- **\u652f\u6301PSP-1000**\r\n\r\n## What's Changed\r\n* Codex/custom core backend by @xeonliu in https://github.com/wilimini/WiliMini/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v1.2...v2.0\n\n## What's Changed\n* Codex/custom core backend by @xeonliu in https://github.com/wilimini/WiliMini/pull/12\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v1.2...v2.0"
+    },
+    {
+      "tag": "v1.2",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v1.2/WiliMini-v1.2.zip",
+      "published_at": "2026-10-30",
+      "size": 10643730,
+      "sha256": "9574ae57089e2e0d21e1e42b57881a9b8cd518e61124bd04f058512447310eec",
+      "eboot_md5": "4f5c02d366188b008863e1e2a92758dd",
+      "changelog": "- \u652f\u6301\u8fdb\u5ea6\u6761\u3001\u6682\u505c\u7b49\u529f\u80fd\r\n- \u652f\u6301\u5b57\u5e55\u548c\u5f39\u5e55\r\n- \u652f\u6301\u6e05\u6670\u5ea6\u8c03\u8282\r\n- \u4f18\u5316\u89c6\u9891\u64ad\u653e\u901f\u5ea6\r\n\r\n## What's Changed\r\n* Optimize PSP H.264 playback path by @xeonliu in https://github.com/wilimini/WiliMini/pull/7\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v1.1...v1.2\n\n## What's Changed\n* Optimize PSP H.264 playback path by @xeonliu in https://github.com/wilimini/WiliMini/pull/7\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v1.1...v1.2"
+    },
+    {
+      "tag": "v1.1",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v1.1/WiliMini-v1.1.zip",
+      "published_at": "2026-10-30",
+      "size": 10486252,
+      "sha256": "eb9c92be2ba880bd4cf94dd2ce872948c37d7540d8b506fa70d2c4b958651753",
+      "eboot_md5": "4f5c02d366188b008863e1e2a92758dd",
+      "changelog": "**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v1.0...v1.1\r\n\r\n- \u652f\u6301 X/O \u5207\u6362\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v1.0...v1.1"
+    },
+    {
+      "tag": "v1.0",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v1.0/WiliMini-v1.0.zip",
+      "published_at": "2026-10-29",
+      "size": 10472708,
+      "sha256": "2923942f99712a7ceb2f3a55630002c86d73d326512b440d999f4dd9cc5b1e94",
+      "eboot_md5": "4f5c02d366188b008863e1e2a92758dd",
+      "changelog": "## What's Changed\r\n* Add PSP-1000 support and PPSSPP playback backends by @xeonliu in https://github.com/wilimini/WiliMini/pull/6\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v0.4...v1.0\n\n## What's Changed\n* Add PSP-1000 support and PPSSPP playback backends by @xeonliu in https://github.com/wilimini/WiliMini/pull/6\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v0.4...v1.0"
+    },
+    {
+      "tag": "v0.4",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v0.4/WiliMini-v0.4.zip",
+      "published_at": "2026-10-28",
+      "size": 10472533,
+      "sha256": "13c9383bb40924b060996fdb6d91497883a29e542e6bbfefcd7f8299454ba9cc",
+      "eboot_md5": "59e7e53f619883e550ebecc783c96f8c",
+      "changelog": "- \u652f\u6301 PSP Go \u5185\u7f6e\u50a8\u5b58\u8def\u5f84\r\n- \u4f18\u5316 LR \u80a9\u952e\u9875\u9762\u5207\u6362\u903b\u8f91\r\n\r\n## What's Changed\r\n* Feat/psp go path by @xeonliu in https://github.com/wilimini/WiliMini/pull/4\r\n* feat: unify UI navigation stack and restore Discover tab switching by @xeonliu in https://github.com/wilimini/WiliMini/pull/5\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v0.3...v0.4"
+    },
+    {
+      "tag": "v0.3",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v0.3/WiliMini-v0.3.zip",
+      "published_at": "2026-10-28",
+      "size": 10435017,
+      "sha256": "40cb744c9f3edd2eb0617d7d6c445083053c7ad7426d22fcbc4345a385688af3",
+      "eboot_md5": "bf43f6ab2728c7c9ae888dc8b7a0649e",
+      "changelog": "## What's Changed\r\n* Reduce PSP-1000 memory usage and add guarded IMG ME bridge support by @xeonliu in https://github.com/wilimini/WiliMini/pull/3\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v0.2...v0.3\n\n## What's Changed\n* Reduce PSP-1000 memory usage and add guarded IMG ME bridge support by @xeonliu in https://github.com/wilimini/WiliMini/pull/3\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v0.2...v0.3"
+    },
+    {
+      "tag": "v0.2",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v0.2/WiliMini-v0.2.zip",
+      "published_at": "2026-10-28",
+      "size": 7798869,
+      "sha256": "17fd76a768062e7bfbfb273019382e3e8d1c9ebc7699bd5f6bec6e2ee332e3d0",
+      "eboot_md5": "aaa7a935b2508184184bdd6c21029dd4",
+      "changelog": "## What's Changed\r\n* Improve PPSSPP workflow and remove obsolete UI test paths by @xeonliu in https://github.com/wilimini/WiliMini/pull/2\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v0.1...v0.2\n\n## What's Changed\n* Improve PPSSPP workflow and remove obsolete UI test paths by @xeonliu in https://github.com/wilimini/WiliMini/pull/2\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v0.1...v0.2"
+    },
+    {
+      "tag": "v0.1",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v0.1/WiliMini-v0.1.zip",
+      "published_at": "2026-10-27",
+      "size": 7797029,
+      "sha256": "170ac89106a268157e807f5247fe4a26a9097c2cb25292e6b30f59b0a56b904c",
+      "eboot_md5": "6353223f41438322c8baee41839b2c90",
+      "changelog": "\u7b2c\u4e00\u4e2a\u7248\u672c\n\n## What's Changed\n* ci: build PSP packages and publish main tags by @xeonliu in https://github.com/wilimini/WiliMini/pull/1\n\n## New Contributors\n* @xeonliu made their first contribution in https://github.com/wilimini/WiliMini/pull/1\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/commits/v0.1"
     }
   ],
   "tags": [],
