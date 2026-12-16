@@ -22,5 +22,7 @@
       "https://archive.org/download/picodrivea14.7z/20210815203326.png"
     ],
     "icon": "icons/pico-drive.png"
-  }
+  },
+  "website": "https://notaz.gp2x.de/pico.php",
+  "source": "https://github.com/notaz/picodrive"
 }

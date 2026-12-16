@@ -22,5 +22,6 @@
       "https://archive.org/download/pikachu-volleyball-psp/PIKA02088_00000.png"
     ],
     "icon": "icons/pikachu_volleyball_psp.png"
-  }
+  },
+  "source": "https://github.com/athekat/Pikachu-Volleyball-PSP"
 }

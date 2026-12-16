@@ -22,5 +22,6 @@
       "https://archive.org/download/backrooms-psp-rebuilt-v-2.0/BACK02296_00000.png"
     ],
     "icon": "icons/backrooms_psp.png"
-  }
+  },
+  "source": "https://github.com/Zerd0n/backrooms-psp"
 }

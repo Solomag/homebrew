@@ -24,5 +24,7 @@
       "https://archive.org/download/phase-by-jormii/COMP01183_00000.png"
     ],
     "icon": "icons/phase.png"
-  }
+  },
+  "website": "https://jormii.itch.io/phase",
+  "source": "https://github.com/Jormii/BackAway"
 }

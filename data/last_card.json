@@ -24,5 +24,6 @@
       "https://archive.org/download/lastcard.7z/LAST00846_00000.png"
     ],
     "icon": "icons/last_card.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20081006105854/http://members.cox.net:80/mathfacts/"
 }

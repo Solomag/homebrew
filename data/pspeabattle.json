@@ -22,5 +22,6 @@
       "https://archive.org/download/pspea-battle/EBOO00649_00001.png"
     ],
     "icon": "icons/pspeabattle.png"
-  }
+  },
+  "source": "https://github.com/bubblechuk/PSPeaBattle"
 }

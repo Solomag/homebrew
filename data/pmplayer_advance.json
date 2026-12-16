@@ -22,5 +22,6 @@
       "https://archive.org/download/pmplayer-advance-3.1.5.7z/20221009154550.png"
     ],
     "icon": "icons/pmplayer_advance.png"
-  }
+  },
+  "website": "https://code.google.com/archive/p/pmplayer-advance/"
 }

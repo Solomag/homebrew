@@ -22,5 +22,6 @@
       "https://archive.org/download/paper-psp-v0.2/PAPE01227_00000.png"
     ],
     "icon": "icons/paper_psp.png"
-  }
+  },
+  "source": "https://github.com/jeromeberg/paper-psp"
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/gbadhoc-3.5.0/GBAD00905_00000.png"
     ],
     "icon": "icons/gbadhoc.png"
-  }
+  },
+  "source": "https://github.com/ShoshinFauteux/GBAdhoc"
 }

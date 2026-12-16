@@ -22,5 +22,8 @@
       "https://archive.org/download/freeboxRemote.7z/FREE01367_00000.jpg"
     ],
     "icon": "icons/freebox_remote.png"
-  }
+  },
+  "website": "http://mileskabal.com/psp/",
+  "source": "https://github.com/mileskabal/freebox-remote-psp",
+  "license": "CC-BY-NC-SA-3.0"
 }

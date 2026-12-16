@@ -24,5 +24,8 @@
       "https://archive.org/download/untitled_20221023/UNTI01257_00000.png"
     ],
     "icon": "icons/untitled.png"
-  }
+  },
+  "website": "https://korigamik.itch.io/untitled-psp",
+  "source": "https://github.com/KorigamiK/UntitledPSP",
+  "license": "MIT"
 }

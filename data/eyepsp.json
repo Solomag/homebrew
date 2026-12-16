@@ -24,5 +24,7 @@
       "https://archive.org/download/eyePSP.7z/EYEP00566_00000.png"
     ],
     "icon": "icons/eyepsp.png"
-  }
+  },
+  "website": "https://bensaraceno.com/eyepsp/",
+  "source": "https://github.com/bensaraceno/PSP"
 }

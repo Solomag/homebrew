@@ -22,5 +22,6 @@
       "https://archive.org/download/psposte-beta-7-fw-4x.-7z/20210802014917.png"
     ],
     "icon": "icons/psposte.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20081107233116/http://www.psposte.org/"
 }

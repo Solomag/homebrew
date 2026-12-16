@@ -22,5 +22,7 @@
       "https://archive.org/download/wordle-psp-v-0.0.2/WORD01315_00000.png"
     ],
     "icon": "icons/wordle_psp.png"
-  }
+  },
+  "source": "https://github.com/imRohan/wordle-psp",
+  "license": "GPL-3.0"
 }

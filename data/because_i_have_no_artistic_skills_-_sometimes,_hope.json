@@ -22,5 +22,7 @@
       "https://archive.org/download/bihnas-sometimes-hope.-7z/BIHN01891_00001.png"
     ],
     "icon": "icons/because_i_have_no_artistic_skills_-_sometimes,_hope.png"
-  }
+  },
+  "source": "https://github.com/PuKoren/bihnas-part2-sometimes-hope",
+  "license": "GPL-2.0"
 }

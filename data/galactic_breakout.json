@@ -24,5 +24,6 @@
       "https://archive.org/download/gbo-1.3.7z/20210725024500.png"
     ],
     "icon": "icons/galactic_breakout.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20080417015654/http://www.galacticbreakout.com:80/"
 }

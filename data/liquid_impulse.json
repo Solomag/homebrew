@@ -22,5 +22,7 @@
       "https://archive.org/download/li.-7z/LIHO00149_00003.png"
     ],
     "icon": "icons/liquid_impulse.png"
-  }
+  },
+  "source": "https://github.com/PuKoren/liquid-impulse",
+  "license": "MPL-2.0"
 }

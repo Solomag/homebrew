@@ -22,5 +22,6 @@
       "https://archive.org/download/autogaz-psp/AUTO01147_00000.png"
     ],
     "icon": "icons/autogaz.png"
-  }
+  },
+  "source": "https://github.com/egemenkus0/autogaz"
 }

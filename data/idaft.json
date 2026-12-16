@@ -22,5 +22,7 @@
       "https://archive.org/download/idaft.7z/IDAF00520_00000.png"
     ],
     "icon": "icons/idaft.png"
-  }
+  },
+  "source": "https://github.com/mileskabal/idaft-psp",
+  "license": "CC-BY-NC-SA-3.0"
 }

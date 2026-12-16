@@ -24,5 +24,6 @@
       "https://archive.org/download/xonergy.-7z/XONE00748_00000.png"
     ],
     "icon": "icons/xonergy.png"
-  }
+  },
+  "source": "https://github.com/team-zenyth/Xonergy"
 }

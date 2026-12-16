@@ -22,5 +22,6 @@
       "https://archive.org/download/pocketsend-psp/POCK01485_00000.png"
     ],
     "icon": "icons/pocketsend_psp.png"
-  }
+  },
+  "source": "https://github.com/caesarium25/PocketSend-PSP"
 }

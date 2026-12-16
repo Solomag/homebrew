@@ -22,5 +22,7 @@
       "https://archive.org/download/pspattern-0.43.7b/PSPA01146_00001.png"
     ],
     "icon": "icons/pspattern.png"
-  }
+  },
+  "website": "https://pspattern.hobbychop.com",
+  "source": "https://github.com/HobbyChop/PSPATTERN"
 }

@@ -22,5 +22,8 @@
       "https://archive.org/download/squaroPSP13.7z/SQUA01010_00000.jpg"
     ],
     "icon": "icons/squaro_psp.png"
-  }
+  },
+  "website": "http://mileskabal.com/psp/",
+  "source": "https://github.com/mileskabal/squaro-psp",
+  "license": "CC-BY-NC-SA-3.0"
 }

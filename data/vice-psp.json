@@ -22,5 +22,6 @@
       "https://archive.org/download/pspvice_3.2.5.7z/VICE00950_00010.png"
     ],
     "icon": "icons/vice-psp.png"
-  }
+  },
+  "website": "https://psp.akop.org/vice.htm"
 }

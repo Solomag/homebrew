@@ -22,5 +22,6 @@
       "https://archive.org/download/umd-region-changer/UMD_01728_00000.png"
     ],
     "icon": "icons/umd_region_changer.png"
-  }
+  },
+  "source": "https://github.com/PSP-Archive/UMD_Region_Changer"
 }

@@ -22,5 +22,8 @@
       "https://archive.org/download/gods-defense-0.4.1.7z/20210723135646.png"
     ],
     "icon": "icons/gods_defense.png"
-  }
+  },
+  "website": "https://code.google.com/archive/p/gods-defense",
+  "source": "https://github.com/dogo/gods-defense",
+  "license": "GPL-2.0"
 }

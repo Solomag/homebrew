@@ -24,5 +24,6 @@
       "https://archive.org/download/pspchess-game-v-1.0.0.7z/PSPC01510_00000.png"
     ],
     "icon": "icons/pspchessgame.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20090223233534/http://www.gefa.altervista.org:80/"
 }

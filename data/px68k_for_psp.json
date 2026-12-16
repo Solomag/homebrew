@@ -22,5 +22,7 @@
       "https://archive.org/download/px-68-k-for-psp-ver-0.10.7z/PX6800353_00000.jpg"
     ],
     "icon": "icons/px68k_for_psp.png"
-  }
+  },
+  "website": "http://hissorii.blog45.fc2.com/blog-entry-249.html",
+  "source": "https://github.com/hissorii/px68k"
 }

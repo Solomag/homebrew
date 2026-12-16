@@ -22,5 +22,6 @@
       "https://archive.org/download/memnashki-psp-v-1.0/MEMN01493_00000.png"
     ],
     "icon": "icons/memnashki_psp.png"
-  }
+  },
+  "source": "https://github.com/dntrnk/Memnashki-PSP"
 }

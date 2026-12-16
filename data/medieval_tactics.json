@@ -24,5 +24,7 @@
       "https://archive.org/download/medieval-tactics/MEDI01522_00000.png"
     ],
     "icon": "icons/medieval_tactics.png"
-  }
+  },
+  "website": "https://psjuan97.itch.io/medieval-tactics",
+  "source": "https://github.com/psjuan97/Stardust-Celeste"
 }

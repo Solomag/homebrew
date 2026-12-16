@@ -22,5 +22,7 @@
       "https://archive.org/download/battery-steve/BATT01250_00001.png"
     ],
     "icon": "icons/batterysteve.png"
-  }
+  },
+  "website": "https://the-sauna.icu/BatterySteve/",
+  "source": "https://github.com/PSP-Archive/BatterySteve"
 }

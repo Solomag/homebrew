@@ -22,5 +22,6 @@
       "https://archive.org/download/sssplayer-0.2.6/SSSP01159_00000.png"
     ],
     "icon": "icons/sssplayer.png"
-  }
+  },
+  "source": "https://github.com/SergioSSantiago/SSSPlayer"
 }

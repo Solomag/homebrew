@@ -22,5 +22,6 @@
       "https://archive.org/download/bounce-zero-v-1.1/BOUN01020_00000.png"
     ],
     "icon": "icons/bounce_zero.png"
-  }
+  },
+  "source": "https://github.com/amdray/bounce_zero"
 }

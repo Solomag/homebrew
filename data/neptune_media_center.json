@@ -22,5 +22,6 @@
       "https://archive.org/download/neptune-media-center/NEPT02010_00000.png"
     ],
     "icon": "icons/neptune_media_center.png"
-  }
+  },
+  "source": "https://github.com/hamzax1-1208/neptune-media-center"
 }

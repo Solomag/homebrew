@@ -22,5 +22,7 @@
       "https://archive.org/download/neverball-svn.7z/NEVE01343_00000.jpg"
     ],
     "icon": "icons/neverball.png"
-  }
+  },
+  "source": "https://github.com/libcg/neverball-svn-psp",
+  "license": "GPL-2.0"
 }

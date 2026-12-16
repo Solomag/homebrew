@@ -22,5 +22,6 @@
       "https://archive.org/download/rocket-man-1.0/ROCK01043_00001.png"
     ],
     "icon": "icons/rocketman_psp.png"
-  }
+  },
+  "source": "https://github.com/JamaicaNater/RocketManPSP"
 }

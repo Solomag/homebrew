@@ -22,5 +22,6 @@
       "https://archive.org/download/eSwan009.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/eswan.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20051220082617/http://dev-e.sakura.ne.jp:80/"
 }

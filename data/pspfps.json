@@ -22,5 +22,6 @@
       "https://archive.org/download/PSPFPS/BUIL00528_00000.png"
     ],
     "icon": "icons/pspfps.png"
-  }
+  },
+  "source": "https://github.com/CloudMracek/pspfps"
 }

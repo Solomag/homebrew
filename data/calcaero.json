@@ -22,5 +22,6 @@
       "https://archive.org/download/calc-aero.v-1.3.1/UCJS10041_00000.png"
     ],
     "icon": "icons/calcaero.png"
-  }
+  },
+  "source": "https://github.com/Kpavel325-404/CalcAero"
 }

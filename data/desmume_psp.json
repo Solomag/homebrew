@@ -24,5 +24,6 @@
       "https://archive.org/download/desmume-psp-20200927.7z/20210724182134.png"
     ],
     "icon": "icons/desmume_psp.png"
-  }
+  },
+  "source": "https://github.com/TheMrIron2/DeSmuME-PSP"
 }

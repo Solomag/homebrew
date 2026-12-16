@@ -25,5 +25,6 @@
       "https://archive.org/download/mk-64-portable-1.7/MK6401278_00001.png"
     ],
     "icon": "icons/mk64_portable.png"
-  }
+  },
+  "source": "https://github.com/beckerd/psp_mk64_portable"
 }

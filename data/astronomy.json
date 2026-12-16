@@ -22,5 +22,6 @@
       "https://archive.org/download/astronomy.7z/ASTR01004_00001.png"
     ],
     "icon": "icons/astronomy.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20071220002026/http://www.harpet-pg.nl:80/"
 }

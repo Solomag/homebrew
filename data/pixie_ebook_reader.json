@@ -22,5 +22,6 @@
       "https://archive.org/download/pixi-01600-00000/PIXI01600_00000.jpg"
     ],
     "icon": "icons/pixie_ebook_reader.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20050713030925/http://www.nightmode.org:80/pixie/"
 }

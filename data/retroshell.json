@@ -22,5 +22,6 @@
       "https://archive.org/download/retro-shell-psp-v-1.0.0-beta.-4/EBOO00649_00006.png"
     ],
     "icon": "icons/retroshell.png"
-  }
+  },
+  "source": "https://github.com/dadcapgamer/retroshellpsp"
 }

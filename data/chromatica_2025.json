@@ -22,5 +22,6 @@
       "https://archive.org/download/chromatica-2025/CHRO01265_00000.png"
     ],
     "icon": "icons/chromatica_2025.png"
-  }
+  },
+  "source": "https://github.com/BrekMartin/Chromatica-2025"
 }

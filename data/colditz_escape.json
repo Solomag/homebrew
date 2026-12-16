@@ -22,5 +22,7 @@
       "https://archive.org/download/colditz-escape.-7z/COLD01354_00000.jpg"
     ],
     "icon": "icons/colditz_escape.png"
-  }
+  },
+  "source": "https://github.com/aperture-software/colditz-escape",
+  "license": "GPL-3.0"
 }

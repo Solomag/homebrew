@@ -22,5 +22,6 @@
       "https://archive.org/download/audio-mechanica-2025/AUDI01778_00000.png"
     ],
     "icon": "icons/audio_mechanica_2025.png"
-  }
+  },
+  "source": "https://github.com/BrekMartin/Audio-Mechanica-2025"
 }

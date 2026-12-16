@@ -22,5 +22,6 @@
       "https://archive.org/download/hwident.-7z/HWID00531_00000.png"
     ],
     "icon": "icons/hw_ident.png"
-  }
+  },
+  "website": "https://web.archive.org/web/20070117232527/http://harleyg.net:80/hwident.html"
 }
