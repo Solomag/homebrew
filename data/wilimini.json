@@ -24,5 +24,10 @@
     "icon": "icons/wilimini.png"
   },
   "source": "https://github.com/wilimini/WiliMini",
+  "license": "GPLv3",
+  "languages": [
+    "zh",
+    "en"
+  ],
   "scan_releases": true
 }
