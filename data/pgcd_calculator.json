@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pgcd_calculator.png"
   },
+  "description": "Calculator for PSP that finds the greatest common divisor (PGCD) of two numbers without working through Euclid's algorithm by hand. Port of a PC program of the same name.",
   "website": "http://stifpsp.dev.free.fr/blog/"
 }

@@ -1,7 +1,7 @@
 {
   "name": "PSP Klappe",
   "id": "psp_klappe",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Film clapperboard application for PSP, with a counter, editable production title, selectable skins and a test pattern.",
   "author": "Lukas Meisterhofer (Fujah)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-klappe.-7z/PSP%2000880_00007.jpg"
     ],
     "icon": "icons/psp_klappe.png"
-  }
+  },
+  "description": "Film clapperboard application for PSP, with a counter, editable production title, selectable skins and a test pattern. Menu text is in German."
 }

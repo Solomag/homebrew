@@ -1,7 +1,7 @@
 {
   "name": "Newton Powered",
   "id": "newton_powered",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Physics puzzle game for PSP based on the Flash game Gravity Pods.",
   "author": "mr_haricot",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/newton-powered-v-0.2a-neoflash.-7z/NEWT02632_00001.png"
     ],
     "icon": "icons/newton_powered.png"
-  }
+  },
+  "description": "Physics puzzle game for PSP based on the Flash game Gravity Pods. Levels use attractive and repulsive planets and walls, and new levels can be added by editing a level file."
 }

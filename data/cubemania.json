@@ -24,5 +24,6 @@
       "https://archive.org/download/cube-mania.-7z/CUBE00869_00000.png"
     ],
     "icon": "icons/cubemania.png"
-  }
+  },
+  "description": "Collection of four logic puzzle games for PSP (FillUp, Matrix, Slide and PushIt), all played on a board made of cubes."
 }

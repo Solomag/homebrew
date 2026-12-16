@@ -1,7 +1,7 @@
 {
   "name": "Mudkip Adventures",
   "id": "mudkip_adventures",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Action game for PSP built around the Pokemon character Mudkip.",
   "author": "Alexander Berl (Raphael)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/mudkip_adventures.png"
   },
+  "description": "Action game for PSP built around the Pokemon character Mudkip. You keep wild Pokemon away from your collected food using attacks and by blocking their path. It was made in 72 hours as a test for the openTri engine.",
   "source": "https://github.com/albe/mudkip-adventures"
 }

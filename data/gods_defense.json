@@ -23,6 +23,7 @@
     ],
     "icon": "icons/gods_defense.png"
   },
+  "description": "Tower defense game for PSP with an ad-hoc multiplayer mode.",
   "website": "https://code.google.com/archive/p/gods-defense",
   "source": "https://github.com/dogo/gods-defense",
   "license": "GPL-2.0"

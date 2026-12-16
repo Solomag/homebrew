@@ -23,5 +23,6 @@
     ],
     "icon": "icons/unofficial_desmume_psp_useless_edition.png"
   },
+  "description": "Nintendo DS emulator for PSP, based on DeSmuME. It is very slow, usually under 3 FPS, and not playable at full speed.",
   "website": "https://desmume.sourceforge.net/"
 }

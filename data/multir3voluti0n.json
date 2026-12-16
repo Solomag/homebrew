@@ -1,7 +1,7 @@
 {
   "name": "Multir3voluti0n",
   "id": "multir3voluti0n",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility application for PSP with three functions: USB connection, a UMD loader and a file explorer.",
   "author": "tonetex",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/Multirevolution/MULT01634_00000.png"
     ],
     "icon": "icons/multir3voluti0n.png"
-  }
+  },
+  "description": "Utility application for PSP with three functions: USB connection, a UMD loader and a file explorer."
 }

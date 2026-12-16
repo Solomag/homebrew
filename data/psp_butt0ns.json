@@ -24,5 +24,6 @@
       "https://archive.org/download/psp-bu-tt-0n-s-v.-1.5.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/psp_butt0ns.png"
-  }
+  },
+  "description": "Button testing tool for PSP, written in Lua."
 }

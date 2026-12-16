@@ -1,7 +1,7 @@
 {
   "name": "Space Rocks 2",
   "id": "space_rocks_2",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space shooter for PSP, ported from the PC game Space Rocks.",
   "author": "Greg Tourville (XiGency)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/space-rocks.-7z/SPAC01006_00000.jpg"
     ],
     "icon": "icons/space_rocks_2.png"
-  }
+  },
+  "description": "Space shooter for PSP, ported from the PC game Space Rocks."
 }

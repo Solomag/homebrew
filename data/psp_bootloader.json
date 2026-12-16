@@ -1,7 +1,7 @@
 {
   "name": "PSP Bootloader",
   "id": "psp_bootloader",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Bootloader for PSP that boots kernel images such as uClinux on PSP.",
   "author": "LorianColtof",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_bootloader.png"
   },
+  "description": "Bootloader for PSP that boots kernel images such as uClinux on PSP. It offers a GRUB-style menu for choosing between several kernels, configured through a simple text file.",
   "source": "https://github.com/LorianColtof/PSP-Bootloader"
 }

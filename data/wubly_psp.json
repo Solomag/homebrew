@@ -22,5 +22,6 @@
       "https://archive.org/download/wubly-psp.-7z/WUBL00806_00002.jpg"
     ],
     "icon": "icons/wubly_psp.png"
-  }
+  },
+  "description": "Port of the PC game Wubly for PSP, a fast action game similar to Canabalt with Dance Dance Revolution elements mixed in."
 }

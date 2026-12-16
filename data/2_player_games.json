@@ -22,5 +22,6 @@
       "https://archive.org/download/2-player-games/2PLA01164_00001.png"
     ],
     "icon": "icons/2_player_games.png"
-  }
+  },
+  "description": "Port of the party game collection 2 Player Games: The Challenge for PSP. It has 24 minigames such as ping pong, air hockey, tank battle, checkers and chess, for two players on one PSP or one player against an AI."
 }

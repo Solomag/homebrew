@@ -22,5 +22,6 @@
       "https://archive.org/download/ngpsp.7z_202101/20210619051042.png"
     ],
     "icon": "icons/ngpsp.png"
-  }
+  },
+  "description": "Neo Geo Pocket emulator for PSP, based on NeoPop."
 }

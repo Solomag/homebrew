@@ -25,5 +25,6 @@
     ],
     "icon": "icons/pspbriscola.png"
   },
+  "description": "Port of the Italian card game Briscola for PSP, written in Lua. Includes a tutorial, two game modes, selectable tables, decks and music themes, and an in-game updater.",
   "website": "https://rinnegatamante.it"
 }

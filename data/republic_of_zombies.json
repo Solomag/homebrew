@@ -24,5 +24,6 @@
       "https://archive.org/download/republicof-zombies-vinicial-cfplus-en.-7z/ROZH00251_00001.png"
     ],
     "icon": "icons/republic_of_zombies.png"
-  }
+  },
+  "description": "First-person 3D survival shooter for PSP in the style of the Nazi Zombies mode in Call of Duty. It was made with Blender, the LTE game engine and PSPSDK."
 }

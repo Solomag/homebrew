@@ -1,7 +1,7 @@
 {
   "name": "AnisePSP",
   "id": "anisepsp",
-  "summary": "Port of the Anise visual novel engine, allowing classic Japanese bishoujo/dating-sim games (such as Doukyuusei) to run on the PSP. Requires game files. Recompiled from source in 2026.",
+  "summary": "Port of the Anise engine for Japanese visual novels and dating sims for PSP.",
   "author": "AmesianX",
   "ai_used": false,
   "requires_additional_files": true,
@@ -25,5 +25,6 @@
       "https://archive.org/download/anisepsp/ANIS00771_00000.png"
     ],
     "icon": "icons/anisepsp.png"
-  }
+  },
+  "description": "Port of the Anise visual novel engine, allowing classic Japanese bishoujo/dating-sim games (such as Doukyuusei) to run on the PSP. Requires game files. Recompiled from source in 2026."
 }

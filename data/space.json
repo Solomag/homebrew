@@ -1,7 +1,7 @@
 {
   "name": "Space",
   "id": "space",
-  "summary": "Homebrew game for PSP.",
+  "summary": "One-on-one shooter for PSP, made in Lua.",
   "author": "Blimpikel",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/space.-7z_202105/SPAC00492_00000.jpg"
     ],
     "icon": "icons/space.png"
-  }
+  },
+  "description": "One-on-one shooter for PSP, made in Lua. French-language."
 }

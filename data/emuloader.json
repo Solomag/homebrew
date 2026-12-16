@@ -1,7 +1,7 @@
 {
   "name": "EmuLoader",
   "id": "emuloader",
-  "summary": "Frontend for several emulators for PSP, also known as 'Hedda's Emu Pack'. The emulators contained in this package are out of date.",
+  "summary": "Frontend for a pack of several emulators for PSP.",
   "author": "PSPFreak.de Dev Team",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/emuloader.png"
   },
+  "description": "Frontend for several emulators for PSP, also known as 'Hedda's Emu Pack'. The emulators contained in this package are out of date.",
   "website": "https://web.archive.org/web/20101012011314/http://www.tokyodrift-dev.info:80/"
 }

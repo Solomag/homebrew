@@ -1,7 +1,7 @@
 {
   "name": "PSPUtilities",
   "id": "psputilities",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility app for PSP, in Spanish, that hides Memory Stick folders, tests console buttons and can pandorize the battery.",
   "author": "aleex.rg",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/PSPUtilities/PSPU01199_00000.png"
     ],
     "icon": "icons/psputilities.png"
-  }
+  },
+  "description": "Utility app for PSP, in Spanish, that hides Memory Stick folders, tests console buttons and can pandorize the battery."
 }

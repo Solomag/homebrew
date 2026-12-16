@@ -1,7 +1,7 @@
 {
   "name": "LuaChase",
   "id": "luachase",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple chasing game for PSP, written in Lua and based on code from evilmana.",
   "author": "ScottyBoyNow",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-chase-v-1-a.-7z/LUAC00974_00000.jpg"
     ],
     "icon": "icons/luachase.png"
-  }
+  },
+  "description": "Simple chasing game for PSP, written in Lua and based on code from evilmana."
 }

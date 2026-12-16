@@ -25,5 +25,6 @@
     ],
     "icon": "icons/dgen_lite.png"
   },
+  "description": "Sega Mega Drive (Genesis) emulator for PSP, a build of DGEN made to work on PSP-2000 models. It does not read zipped ROMs.",
   "website": "https://web.archive.org/web/20071024113801/http://takka.tfact.jp:80/blog/2007/10/dgen.html#comments"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/legacy.7z/PSPL01372_00001.jpg"
     ],
     "icon": "icons/psp_legacy.png"
-  }
+  },
+  "description": "Port of Doom Legacy, a Doom source port, to PSP. Supports Heretic and many Legacy features, based on Doom Legacy 1.42."
 }

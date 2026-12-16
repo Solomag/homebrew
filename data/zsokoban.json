@@ -22,5 +22,6 @@
       "https://archive.org/download/zsokoban.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/zsokoban.png"
-  }
+  },
+  "description": "Sokoban puzzle game for PSP, a redesigned port of Lsokoban to ONElua. It runs on PSP and PS Vita through ARK, TN and VHBL."
 }

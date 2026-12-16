@@ -1,7 +1,7 @@
 {
   "name": "TRIX",
   "id": "trix",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Rhythm-style action game for PSP based on The Matrix trilogy, written in Lua.",
   "author": "Zero.Wing",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/trixv-1.7z/TRIX00494_00001.png"
     ],
     "icon": "icons/trix.png"
-  }
+  },
+  "description": "Rhythm-style action game for PSP based on The Matrix trilogy, written in Lua."
 }

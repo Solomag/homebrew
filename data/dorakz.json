@@ -1,7 +1,7 @@
 {
   "name": "DORAKZ",
   "id": "dorakz",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for creating folders and cleaning caches and save data for PSP.",
   "author": "Damian Bevan",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/dorakz.png"
   },
+  "description": "Utility for PSP that creates standard folders, clears ISO and web browser caches, cleans the SAVEDATA folder and writes a 6.60 version file.",
   "website": "https://code.google.com/archive/p/dorakz/downloads"
 }

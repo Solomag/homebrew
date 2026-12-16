@@ -22,5 +22,6 @@
       "https://archive.org/download/0-pcmonitor.-7z/20210807041259.png"
     ],
     "icon": "icons/pcmonitor.png"
-  }
+  },
+  "description": "PC system monitor for PSP. A small server program on the computer sends CPU, RAM and network usage over WiFi, and the PSP shows it as graphs."
 }

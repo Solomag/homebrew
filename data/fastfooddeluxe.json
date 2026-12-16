@@ -1,7 +1,7 @@
 {
   "name": "FastFoodDeluxe",
   "id": "fastfooddeluxe",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of FastFood Deluxe for PSP, a fast food restaurant simulation.",
   "author": "Bumuckl",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fastfooddeluxe.png"
   },
+  "description": "Port of FastFood Deluxe for PSP, a fast food restaurant simulation. You manage stock, advertising and employees. It is available in French, German and English.",
   "website": "http://www.bumuckl.com/"
 }

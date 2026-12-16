@@ -22,5 +22,6 @@
       "https://archive.org/download/magic-number.-7z/MAGI01098_00000.png"
     ],
     "icon": "icons/the_magic_number.png"
-  }
+  },
+  "description": "Number-guessing game for PSP, written in Lua, that tries to work out which number you are thinking of."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Poly Calcul PSP",
   "id": "poly_calcul_psp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Basic calculator for PSP, in French.",
   "author": "K\u00e9nium",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/poly_calcul_psp.png"
   },
+  "description": "Basic calculator for PSP, in French.",
   "website": "https://keniumdev.blogspot.com/2008/04/nouvelle-version-de-poly-calcul-psp-v11.html"
 }

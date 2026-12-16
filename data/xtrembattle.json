@@ -1,7 +1,7 @@
 {
   "name": "XtremBattle",
   "id": "xtrembattle",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Fighting game for PSP in French featuring manga characters.",
   "author": "Sabbator",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/xbattle.7z/snap.png"
     ],
     "icon": "icons/xtrembattle.png"
-  }
+  },
+  "description": "Fighting game for PSP in French featuring manga characters. Only the single-player mode was playable."
 }

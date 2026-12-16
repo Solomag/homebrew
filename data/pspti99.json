@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspti99.png"
   },
+  "description": "Texas Instruments TI-99/4 emulator for PSP. Port of TI99Sim.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/294-PSPTI99-A-TI-994-Emulator-for-PSP-v1.0.3.html"
 }

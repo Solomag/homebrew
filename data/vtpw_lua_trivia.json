@@ -22,5 +22,6 @@
       "https://archive.org/download/vtpw.-7z/3.7101232_00000.jpg"
     ],
     "icon": "icons/vtpw_lua_trivia.png"
-  }
+  },
+  "description": "Moddable trivia game for PSP written in Lua, an enhanced version of PSP Trivia. It includes 100 questions from the U.S. citizenship test."
 }

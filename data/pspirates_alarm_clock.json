@@ -22,5 +22,6 @@
       "https://archive.org/download/pspirates-alarm-clock-v-0.2.7z/PSPI02202_00001.jpg"
     ],
     "icon": "icons/pspirates_alarm_clock.png"
-  }
+  },
+  "description": "Alarm clock for PSP that doubles as a video game."
 }

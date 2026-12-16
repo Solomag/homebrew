@@ -22,5 +22,6 @@
       "https://archive.org/download/pspcc.-7z/20210721131618.png"
     ],
     "icon": "icons/pspcc.png"
-  }
+  },
+  "description": "Multi-network chat client for PSP. Connects to MSN, AIM, ICQ, Yahoo and Google Talk at the same time, supports skins, and can play music while you chat."
 }

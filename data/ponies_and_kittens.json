@@ -1,7 +1,7 @@
 {
   "name": "Ponies and Kittens",
   "id": "ponies_and_kittens",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platformer for PSP.",
   "author": "HardHat, John-Paul Gignac",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ponies_and_kittens.png"
   },
+  "description": "Platformer for PSP.",
   "website": "http://www.adamcon.org/~dmwick/psp/"
 }

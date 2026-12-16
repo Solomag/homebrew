@@ -1,7 +1,7 @@
 {
   "name": "Slide and Live - Ultimate Attack",
   "id": "slide_and_live_-_ultimate_attack",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Motion game for PSP that can use the Go!Cam.",
   "author": "mcidclan",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/sal_ua.7z/20210724111645.png"
     ],
     "icon": "icons/slide_and_live_-_ultimate_attack.png"
-  }
+  },
+  "description": "Motion game for PSP that can use the Go!Cam. It has 12 levels with the camera and 20 without it."
 }

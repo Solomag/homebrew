@@ -1,7 +1,7 @@
 {
   "name": "Jolly 2 PSP",
   "id": "jolly_2_psp",
-  "summary": "PSP port of Jolly 2, a Five Nights at Freddy's fan-game originally created by IvanG. Programmed in Lua, it closely replicates the gameplay of the original PC version.",
+  "summary": "Port of the Jolly 2 Five Nights at Freddy's fan game for PSP.",
   "author": "maxdevpsp",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/jolly_2_psp.png"
   },
+  "description": "PSP port of Jolly 2, a Five Nights at Freddy's fan-game originally created by IvanG. Programmed in Lua, it closely replicates the gameplay of the original PC version.",
   "source": "https://github.com/maxdevpsp/jolly2psp",
   "license": "MIT"
 }

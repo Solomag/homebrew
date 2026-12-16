@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspdepon.png"
   },
+  "description": "Puzzle game for PSP inspired by Panel de Pon (Tetris Attack).",
   "website": "https://web.archive.org/web/20060616142052/http://www.geocities.jp/gozy_2005/psp/index.html"
 }

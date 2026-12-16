@@ -1,7 +1,7 @@
 {
   "name": "PSP XManager",
   "id": "psp_xmanager",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File manager for PSP built with LuaDEV and a text interface.",
   "author": "Xerpi",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspxmanagervbeta.7z/20210704133524.png"
     ],
     "icon": "icons/psp_xmanager.png"
-  }
+  },
+  "description": "File manager for PSP built with LuaDEV and a text interface. Includes a music player, an image viewer and Memory Stick file management."
 }

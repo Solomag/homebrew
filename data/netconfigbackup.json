@@ -22,5 +22,6 @@
       "https://archive.org/download/netc-01491-00000/NETC01491_00000.jpg"
     ],
     "icon": "icons/netconfigbackup.png"
-  }
+  },
+  "description": "Utility for PSP that backs up network settings and restores them later, or copies them to another PSP, so WEP keys do not have to be retyped."
 }

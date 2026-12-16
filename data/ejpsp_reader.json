@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ejpsp_reader.png"
   },
+  "description": "Text and image viewer for PSP. It reads Aozora Bunko formatted text files and can show JPEG and PNG images.",
   "website": "https://web.archive.org/web/20130708160658/http://www.geocities.jp/ejpspreader/"
 }

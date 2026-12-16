@@ -24,5 +24,6 @@
       "https://archive.org/download/file-assistant-3-xx.-7z/FILE01565_00000.jpg"
     ],
     "icon": "icons/file_assistant_for_psp.png"
-  }
+  },
+  "description": "Multimedia file browser for PSP. It can browse the memory stick, flash and UMD, as well as files on an FTP server over WiFi, and lets a computer update the memory stick over USB."
 }

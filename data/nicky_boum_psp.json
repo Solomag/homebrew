@@ -22,5 +22,6 @@
       "https://archive.org/download/nicky1_PSP.7z/NICK00929_00001.jpg"
     ],
     "icon": "icons/nicky_boum_psp.png"
-  }
+  },
+  "description": "Port of the 1992 platformer Nicky Boum for PSP, based on a cross-platform recreation of the game engine."
 }

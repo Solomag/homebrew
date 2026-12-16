@@ -22,5 +22,6 @@
       "https://archive.org/download/new-age-iqtest.-7z/NEWA01137_00000.jpg"
     ],
     "icon": "icons/new_age_iq_test.png"
-  }
+  },
+  "description": "Quiz game for PSP with 37 questions on new age topics."
 }

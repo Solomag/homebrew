@@ -1,7 +1,7 @@
 {
   "name": "ParKing",
   "id": "parking",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Parking game for PSP written in Lua.",
   "author": "taeKy",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/par-king.-7z/PARK00684_00000.png"
     ],
     "icon": "icons/parking.png"
-  }
+  },
+  "description": "Parking game for PSP written in Lua. You must park a vehicle in the right spot with precision, and a single collision counts against you."
 }

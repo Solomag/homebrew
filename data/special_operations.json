@@ -1,7 +1,7 @@
 {
   "name": "Special Operations",
   "id": "special_operations",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D Splinter Cell style platformer for PSP, with a level editor.",
   "author": "Nino van Hooff (The Underminer)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/spec-ops-for-fw-150.7z/pic_0001.png"
     ],
     "icon": "icons/special_operations.png"
-  }
+  },
+  "description": "2D Splinter Cell style platformer for PSP, with a level editor."
 }

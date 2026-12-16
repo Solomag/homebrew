@@ -23,5 +23,6 @@
     ],
     "icon": "icons/alpha_tris.png"
   },
+  "description": "Tic Tac Toe game for PSP, with Italian, English, Spanish and French language options.",
   "website": "http://alphad3vteam.ucoz.com/"
 }

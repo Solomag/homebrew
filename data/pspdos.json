@@ -1,7 +1,7 @@
 {
   "name": "PSPDos",
   "id": "pspdos",
-  "summary": "Homebrew app for PSP.",
+  "summary": "DOS-style console utility for PSP, written in Lua with a French interface.",
   "author": "Dark Sidious",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspdos.7z/PSPD00665_00000.png"
     ],
     "icon": "icons/pspdos.png"
-  }
+  },
+  "description": "DOS-style console utility for PSP, written in Lua with a French interface. Offers some basic DOS commands plus a few PSP-specific ones."
 }

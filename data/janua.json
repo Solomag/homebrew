@@ -1,7 +1,7 @@
 {
   "name": "Janua",
   "id": "janua",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Adventure puzzle game for PSP written in Lua, in which a heroine makes her way toward paradise.",
   "author": "Cau'XPROD",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/janua.7z/__SC01126_00000.jpg"
     ],
     "icon": "icons/janua.png"
-  }
+  },
+  "description": "Adventure puzzle game for PSP written in Lua, in which a heroine makes her way toward paradise."
 }

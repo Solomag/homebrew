@@ -22,5 +22,6 @@
       "https://archive.org/download/blox.-7z/20210723013752.png"
     ],
     "icon": "icons/blox.png"
-  }
+  },
+  "description": "Side-view 2D action game for PSP with Classic, Survival and Boss modes, built with OSLib. You collect upgrades and earn money to buy outfits and weapons while fighting enemies and the boss Praxus."
 }

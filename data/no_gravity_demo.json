@@ -1,7 +1,7 @@
 {
   "name": "No Gravity Demo",
   "id": "no_gravity_demo",
-  "summary": "Playable demo for No Gravity, created by the homebrew group Realtech VR. The full version was released in 2009 on PlayStation Network.",
+  "summary": "Playable demo of the game No Gravity for PSP.",
   "author": "Realtech VR",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/nogravitypspdemo.7z/20210805080241.png"
     ],
     "icon": "icons/no_gravity_demo.png"
-  }
+  },
+  "description": "Playable demo for No Gravity, created by the homebrew group Realtech VR. The full version was released in 2009 on PlayStation Network."
 }

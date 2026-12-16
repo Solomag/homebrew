@@ -1,7 +1,7 @@
 {
   "name": "Block",
   "id": "block",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Top-down robot puzzle game for PSP.",
   "author": "PsPmad",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspmad.7z_202103/PSPM00645_00001.jpg"
     ],
     "icon": "icons/block.png"
-  }
+  },
+  "description": "Top-down robot puzzle game for PSP."
 }

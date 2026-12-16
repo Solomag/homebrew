@@ -23,5 +23,6 @@
     ],
     "icon": "icons/nexamanga_psp.png"
   },
+  "description": "Manga and comic reader for PSP that reads folders and CBZ files of JPG and PNG pages. It offers a cover-grid library, bookmarks, split spreads and saved reading progress.",
   "source": "https://github.com/iricho/NexaManga_PSP"
 }

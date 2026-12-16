@@ -22,5 +22,6 @@
       "https://archive.org/download/abstract-os-v-alpha-0.1.7z/ABST00982_00000.png"
     ],
     "icon": "icons/abstractos.png"
-  }
+  },
+  "description": "Shell for PSP that launches a set of bundled applications and games."
 }

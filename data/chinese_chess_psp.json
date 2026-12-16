@@ -1,7 +1,7 @@
 {
   "name": "Chinese Chess PSP",
   "id": "chinese_chess_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Chinese chess (xiangqi) game for PSP.",
   "author": "TOPOC",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/chinesechess.7z/CHIN01269_00000.jpg"
     ],
     "icon": "icons/chinese_chess_psp.png"
-  }
+  },
+  "description": "Chinese chess (xiangqi) game for PSP."
 }

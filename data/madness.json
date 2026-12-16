@@ -1,7 +1,7 @@
 {
   "name": "MaDnEsS",
   "id": "madness",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP where you collect a required number of flying rocks in each level.",
   "author": "Kozine",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/ma-dn-es-s.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/madness.png"
-  }
+  },
+  "description": "Game for PSP where you collect a required number of flying rocks in each level."
 }

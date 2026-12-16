@@ -23,5 +23,6 @@
     ],
     "icon": "icons/celeste.png"
   },
+  "description": "Port of Celeste Classic for PSP, based on a 3DS and PC port.",
   "source": "https://github.com/aggressivepixels/ccleste"
 }

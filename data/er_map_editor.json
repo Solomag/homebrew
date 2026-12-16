@@ -1,7 +1,7 @@
 {
   "name": "ER Map Editor",
   "id": "er_map_editor",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Tile map editor for PSP.",
   "author": "Ravine Productions",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/erme.-7z/ERME00297_00000.jpg"
     ],
     "icon": "icons/er_map_editor.png"
-  }
+  },
+  "description": "Tile map editor for PSP. It supports custom tilesets and saves one map at a time."
 }

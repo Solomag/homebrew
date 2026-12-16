@@ -22,5 +22,6 @@
       "https://archive.org/download/biohazard2.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/biohazard_2.png"
-  }
+  },
+  "description": "Resident Evil-themed action minigame for PSP."
 }

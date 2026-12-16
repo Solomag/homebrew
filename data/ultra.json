@@ -1,7 +1,7 @@
 {
   "name": "Ultra",
   "id": "ultra",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP, made by a small team who handled the code, music and graphics separately.",
   "author": "Realtech VR",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ultra.png"
   },
+  "description": "Arcade game for PSP, made by a small team who handled the code, music and graphics separately.",
   "website": "https://web.archive.org/web/20081111135541/http://www.realtech-vr.com/ultra/index.html"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/mad-tv-tim-2001.7z/MAD-01013_00000.jpg"
     ],
     "icon": "icons/mad-tv.png"
-  }
+  },
+  "description": "Port of the freeware management game Mad-TV for PSP, in which you run a television station. It is based on the DOS version."
 }

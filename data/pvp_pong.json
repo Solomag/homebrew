@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pvp_pong.png"
   },
+  "description": "Pong game for PSP, written in Lua. It has player versus player play over a network and a selection of themes.",
   "website": "https://web.archive.org/web/20090419171715/http://www.blackshark.nukelol.com/"
 }

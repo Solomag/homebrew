@@ -1,7 +1,7 @@
 {
   "name": "Phil's Shooting Range",
   "id": "phil's_shooting_range",
-  "summary": "Homebrew game for PSP.",
+  "summary": "GTA-inspired shooting game for PSP written in Lua.",
   "author": "myschoo",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/psr.-7z/PSRH00245_00000.jpg"
     ],
     "icon": "icons/phil's_shooting_range.png"
-  }
+  },
+  "description": "GTA-inspired shooting game for PSP written in Lua. You aim a crosshair with the analog stick and shoot targets for points."
 }

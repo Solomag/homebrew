@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pmp_mod.png"
   },
+  "description": "Media player for PSP, a modified version of JiniCho's PMP player.",
   "website": "https://web.archive.org/web/20060706164326/http://jonny.leffe.dnsalias.com:80/"
 }

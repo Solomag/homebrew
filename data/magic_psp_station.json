@@ -22,5 +22,6 @@
       "https://archive.org/download/mps.-7z/MPSH00240_00000.jpg"
     ],
     "icon": "icons/magic_psp_station.png"
-  }
+  },
+  "description": "Magic: The Gathering player for PSP, with two-player hotseat or solitaire modes using any single card set. It supports changing and building decks and installing new sets."
 }

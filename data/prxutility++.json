@@ -25,5 +25,6 @@
       "https://archive.org/download/prxutility-7.0-install/PRXU02192_00000.png"
     ],
     "icon": "icons/prxutility++.png"
-  }
+  },
+  "description": "Plugin for PSP that shows battery time, CPU/bus speed, MAC address and motherboard model. It can also shut down, reboot or sleep the PSP and set brightness."
 }

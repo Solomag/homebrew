@@ -25,5 +25,6 @@
       "https://archive.org/download/xplora-2-03.7z/pic_0010.png"
     ],
     "icon": "icons/xplora.png"
-  }
+  },
+  "description": "Shell for PSP written entirely in C that gives the PSP a desktop-style operating system with many features."
 }

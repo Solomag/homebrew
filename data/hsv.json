@@ -1,7 +1,7 @@
 {
   "name": "Hsv",
   "id": "hsv",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Painting application for PSP, written in Lua.",
   "author": "ema",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/hsv.png"
   },
+  "description": "Painting application for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20121108073119/http://www.geocities.ws/lua_ema/"
 }

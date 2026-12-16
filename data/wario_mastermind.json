@@ -22,5 +22,6 @@
       "https://archive.org/download/wario-mastermind.-7z/WARI01299_00000.jpg"
     ],
     "icon": "icons/wario_mastermind.png"
-  }
+  },
+  "description": "Mastermind code-breaking game for PSP featuring Wario, a counterpart to the Game Boy Advance homebrew Luigi Mastermind."
 }

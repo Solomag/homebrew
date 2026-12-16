@@ -25,5 +25,6 @@
     ],
     "icon": "icons/sonymon.png"
   },
+  "description": "2D game for PSP inspired by Pokemon. You roam an open world, battle trainers, find new creatures and unlock secrets.",
   "website": "https://web.archive.org/web/20211017073059/https://www.moddb.com/games/sonymon-psp"
 }

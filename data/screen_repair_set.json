@@ -24,5 +24,6 @@
       "https://archive.org/download/srs-1.0.7z/SCRE01519_00000.jpg"
     ],
     "icon": "icons/screen_repair_set.png"
-  }
+  },
+  "description": "Screen test tool for PSP. It looks for stuck pixels and tries to repair them by flashing different colours."
 }

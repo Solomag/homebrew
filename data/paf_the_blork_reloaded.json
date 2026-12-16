@@ -1,7 +1,7 @@
 {
   "name": "Paf the Blork Reloaded",
   "id": "paf_the_blork_reloaded",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Whac-A-Mole style game for PSP written in Lua for young children, based on the Kid Paddle comics.",
   "author": "Joalb",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/paf_the_blork_reloaded.png"
   },
+  "description": "Whac-A-Mole style game for PSP written in Lua for young children, based on the Kid Paddle comics.",
   "website": "http://bidouillouzzz.blogspot.com/2014/01/paf-blork-reloaded-libere.html"
 }

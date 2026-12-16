@@ -1,7 +1,7 @@
 {
   "name": "Delta Force",
   "id": "delta_force",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Top-down zombie shooter for PSP.",
   "author": "dan369",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/delta-force.-7z/DELT01017_00002.jpg"
     ],
     "icon": "icons/delta_force.png"
-  }
+  },
+  "description": "Top-down zombie shooter for PSP."
 }

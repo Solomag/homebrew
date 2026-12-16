@@ -22,5 +22,6 @@
       "https://archive.org/download/bombBrusher.7z/BOMB01147_00002.png"
     ],
     "icon": "icons/bomb_brusher.png"
-  }
+  },
+  "description": "Minesweeper clone for PSP with four difficulty levels."
 }

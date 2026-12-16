@@ -25,5 +25,6 @@
       "https://archive.org/download/company-card-game-v-1.1.7z/COMP01922_00001.png"
     ],
     "icon": "icons/company.png"
-  }
+  },
+  "description": "Card game for PSP for two to four players using a 100-card deck. It has a story mode and an arcade mode with unlockable bonuses."
 }

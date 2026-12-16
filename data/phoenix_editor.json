@@ -1,7 +1,7 @@
 {
   "name": "Phoenix Editor",
   "id": "phoenix_editor",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Text and image editor for PSP made with PGE Lua.",
   "author": "Samy",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/phoenix_editor.png"
   },
+  "description": "Text and image editor for PSP made with PGE Lua.",
   "website": "http://samy-prog.blogspot.com/"
 }

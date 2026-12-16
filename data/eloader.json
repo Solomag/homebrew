@@ -22,5 +22,6 @@
       "https://archive.org/download/eLoader.7z/pic_0002.png"
     ],
     "icon": "icons/eloader.png"
-  }
+  },
+  "description": "Loader for PSP that runs homebrew built for the 1.50 kernel. It is meant for launching EBOOTs that are difficult to start otherwise."
 }

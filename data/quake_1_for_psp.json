@@ -23,5 +23,6 @@
     ],
     "icon": "icons/quake_1_for_psp.png"
   },
+  "description": "Port of id Software's Quake to PSP, based on the PSP Quake port by Peter Mackay and Chris Swindle.",
   "website": "https://sourceforge.net/projects/psp-quake/"
 }

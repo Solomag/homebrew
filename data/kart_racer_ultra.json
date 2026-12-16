@@ -24,5 +24,6 @@
       "https://archive.org/download/kart-racer-ultra.-7z/snap.png"
     ],
     "icon": "icons/kart_racer_ultra.png"
-  }
+  },
+  "description": "3D kart racing demo for PSP that placed second in a summer homebrew competition."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/chromium-psp.png"
   },
+  "description": "Port of the top-down arcade shooter Chromium B.S.U. for PSP.",
   "website": "http://royale.zerezo.com/psp"
 }

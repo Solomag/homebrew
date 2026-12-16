@@ -23,5 +23,6 @@
     ],
     "icon": "icons/half-life_psp.png"
   },
+  "description": "Half-Life for PSP built on the ADQuake engine. It contains part of the training level and the train level.",
   "website": "https://web.archive.org/web/20200323021953/https://www.moddb.com/games/half-life-psp"
 }

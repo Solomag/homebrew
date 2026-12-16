@@ -1,7 +1,7 @@
 {
   "name": "PSP Mug Hunt",
   "id": "psp_mug_hunt",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Duck Hunt variant for PSP where you shoot mosquitoes.",
   "author": "XccessX",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/mug-hunt.-7z/LUAP01126_00001.png"
     ],
     "icon": "icons/psp_mug_hunt.png"
-  }
+  },
+  "description": "Duck Hunt variant for PSP where you shoot mosquitoes. Also has a clay shooting option and a gore mode. Runs on Lua Player 0.14."
 }

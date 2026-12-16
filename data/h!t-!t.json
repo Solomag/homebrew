@@ -22,5 +22,6 @@
       "https://archive.org/download/h-t-t.-7z/H%21T-00351_00001.png"
     ],
     "icon": "icons/h!t-!t.png"
-  }
+  },
+  "description": "Aim-and-hit game for PSP, made as a simple first project."
 }

@@ -1,7 +1,7 @@
 {
   "name": "PSPKing Spammer Game",
   "id": "pspking_spammer_game",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shooting game for PSP, written in Lua.",
   "author": "Noir",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspking-spammer-game.-7z/PSPK01929_00000.jpg"
     ],
     "icon": "icons/pspking_spammer_game.png"
-  }
+  },
+  "description": "Shooting game for PSP, written in Lua."
 }

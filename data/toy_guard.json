@@ -1,7 +1,7 @@
 {
   "name": "Toy Guard",
   "id": "toy_guard",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Quality control game for PSP.",
   "author": "Francisco Mu\u00f1oz",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/toy-guard.-7z/TOYG00815_00000.jpg"
     ],
     "icon": "icons/toy_guard.png"
-  }
+  },
+  "description": "Quality control game for PSP. You work in a toy factory and must catch broken and dangerous toys while letting good ones pass. Levels continue until you lose."
 }

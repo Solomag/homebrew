@@ -23,6 +23,7 @@
     ],
     "icon": "icons/psp_daft_punk.png"
   },
+  "description": "Soundboard toy for PSP adapted from the iDaft Flash game. Play 16 samples to build the Daft Punk song Harder, Better, Faster, Stronger.",
   "website": "http://mileskabal.com/psp/",
   "source": "https://github.com/mileskabal/idaft-psp",
   "license": "CC-BY-NC-SA-3.0"

@@ -22,5 +22,6 @@
       "https://archive.org/download/snes-9-x-yoshihiro-optimized.-7z/SNES02715_00000.jpg"
     ],
     "icon": "icons/snes9x_unofficial.png"
-  }
+  },
+  "description": "Unofficial Super Nintendo emulator for PSP built on Snes9x, with its own memory allocation, a ROM browser from an SMS emulator and a memory leak fixed. Several previously broken games, such as Dragon Ball Z 2 and 3, run in it."
 }

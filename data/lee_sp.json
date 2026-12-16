@@ -1,7 +1,7 @@
 {
   "name": "Lee SP",
   "id": "lee_sp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D fighting game for PSP featuring characters from the manga Naruto.",
   "author": "SliverFox",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/lee-sp.-7z/LEES00705_00000.png"
     ],
     "icon": "icons/lee_sp.png"
-  }
+  },
+  "description": "2D fighting game for PSP featuring characters from the manga Naruto."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Evolution War",
   "id": "evolution_war",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tower defense and survival game for PSP written in Lua, with a French interface.",
   "author": "Streaper2",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/streaper-2s-evolution-war.-7z/STRE02266_00000.jpg"
     ],
     "icon": "icons/evolution_war.png"
-  }
+  },
+  "description": "Tower defense and survival game for PSP written in Lua, with a French interface."
 }

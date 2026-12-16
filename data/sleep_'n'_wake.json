@@ -26,5 +26,6 @@
     ],
     "icon": "icons/sleep_'n'_wake.png"
   },
+  "description": "Sleep timer and alarm for PSP. It plays your music quietly as you fall asleep and wakes you with music at the system volume, with a snooze mode. Works on custom firmware 3.xx and 4.xx.",
   "website": "https://web.archive.org/web/20090213153830/http://mk2k.net:80/serendipity/index.php?/archives/19-SleepnWake-PSP-1.99b-MULTi-8.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/luatris.png"
   },
+  "description": "Tetris clone for PSP, written in Lua. It needs LuaPlayer 0.7b7 or newer.",
   "website": "https://web.archive.org/web/20060321055639/http://haggar.pocketheaven.com/index.php?file=2"
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/px68k_for_psp.png"
   },
+  "description": "Sharp X68000 emulator for PSP. Port of PX68K, which also runs on Android, iOS, Raspberry Pi and macOS.",
   "website": "http://hissorii.blog45.fc2.com/blog-entry-249.html",
   "source": "https://github.com/hissorii/px68k"
 }

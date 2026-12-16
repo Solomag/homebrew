@@ -22,5 +22,6 @@
       "https://archive.org/download/to-the-topv-0.2.7z/JEUL00646_00000.jpg"
     ],
     "icon": "icons/to_the_top.png"
-  }
+  },
+  "description": "Small platform game for PSP where you try to reach the top of a mountain."
 }

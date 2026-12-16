@@ -1,7 +1,7 @@
 {
   "name": "PSP Redneck",
   "id": "psp_redneck",
-  "summary": "Displays a list of \"redneck\" jokes and facts on the PSP screen. Users can cycle through them sequentially or view them at random.",
+  "summary": "App that displays redneck jokes and facts for PSP.",
   "author": "Sektor",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psp_redneck.png"
   },
+  "description": "Displays a list of \"redneck\" jokes and facts on the PSP screen. Users can cycle through them sequentially or view them at random.",
   "website": "https://gtamp.com/PSP/lua.php"
 }

@@ -1,7 +1,7 @@
 {
   "name": "The Block King",
   "id": "the_block_king",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small Lua game for PSP that keeps a block score.",
   "author": "Neodudeman",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/block-king.-7z/LUAP01126_00001.jpg"
     ],
     "icon": "icons/the_block_king.png"
-  }
+  },
+  "description": "Small Lua game for PSP that keeps a block score."
 }

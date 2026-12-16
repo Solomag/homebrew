@@ -23,5 +23,6 @@
     ],
     "icon": "icons/aozora_bunko_reader_[\u9752\u7a7a\u6587\u5eab\u30ea\u30fc\u30c0\u30fc_].png"
   },
+  "description": "Japanese vertical-text reader for PSP for the Aozora Bunko library of public domain books. It supports bookmarks and is inspired by RubyReader.",
   "website": "https://web.archive.org/web/20060213145114/http://www.geocities.jp:80/ee61070jp/"
 }

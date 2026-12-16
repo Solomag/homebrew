@@ -22,5 +22,6 @@
       "https://archive.org/download/dd2.7z/DD2H00250_00000.jpg"
     ],
     "icon": "icons/dodgin'_diamond_ii.png"
-  }
+  },
+  "description": "Port of the arcade shooter Dodgin' Diamond 2 for PSP, a one or two-player game with low-resolution top-down scrolling, energy-based play and several weapons."
 }

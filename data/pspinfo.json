@@ -22,5 +22,6 @@
       "https://archive.org/download/pspinfo.-7z/PSPI00639_00000.jpg"
     ],
     "icon": "icons/pspinfo.png"
-  }
+  },
+  "description": "System information tool for PSP. Shows CPU and bus frequencies, lets you change the clock speed, and detects the firmware version."
 }

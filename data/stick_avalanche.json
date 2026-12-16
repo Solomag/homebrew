@@ -1,7 +1,7 @@
 {
   "name": "Stick Avalanche",
   "id": "stick_avalanche",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple Lua game for PSP where you dodge falling spikes and score a point for each one avoided.",
   "author": "MaSt3r_ShAk3",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/stick-avalanche-v-2b.-7z/LUAP01126_00001.png"
     ],
     "icon": "icons/stick_avalanche.png"
-  }
+  },
+  "description": "Simple Lua game for PSP where you dodge falling spikes and score a point for each one avoided. Speed rises as spikes land."
 }

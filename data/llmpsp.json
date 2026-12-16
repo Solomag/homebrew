@@ -25,5 +25,6 @@
     ],
     "icon": "icons/llmpsp.png"
   },
+  "description": "Chat application for PSP that runs the tiny Falcon-H1 90M language model, with an on-screen keyboard. You must supply the model file separately.",
   "source": "https://github.com/thatblend/LLMPSP"
 }

@@ -1,7 +1,7 @@
 {
   "name": "Laserix 2",
   "id": "laserix_2",
-  "summary": "Puzzle game for PSP. This version of the game was reworked to run on the Phoenix Game Engine, for compatibility with modern firmware.",
+  "summary": "Puzzle game running on the Phoenix Game Engine for PSP.",
   "author": "fafenstein, retrobits",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/laserix_2.png"
   },
+  "description": "Puzzle game for PSP. This version of the game was reworked to run on the Phoenix Game Engine, for compatibility with modern firmware.",
   "website": "http://degling.free.fr/LASERIX/indexUK.html"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-hero/PSP-00686_00000.png"
     ],
     "icon": "icons/psp_hero.png"
-  }
+  },
+  "description": "Rhythm game for PSP and PPSSPP inspired by Guitar Hero and Clone Hero. Features a 3D note highway and plays Clone Hero .chart files with Opus, Ogg Vorbis or MP3 audio."
 }

@@ -1,7 +1,7 @@
 {
   "name": "FruitsDay",
   "id": "fruitsday",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP, originally developed for mobile devices.",
   "author": "Miroslaw Zielinski",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fruitsday.png"
   },
+  "description": "Arcade game for PSP, originally developed for mobile devices.",
   "website": "https://web.archive.org/web/20081217065042/http://www.zielok.com/?action=onegame&game=fruitsday"
 }

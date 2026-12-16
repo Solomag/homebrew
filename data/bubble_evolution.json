@@ -1,7 +1,7 @@
 {
   "name": "Bubble Evolution",
   "id": "bubble_evolution",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small Lua game for PSP, with French text.",
   "author": "Pilout, Marc6310",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/bublle-evolution.-7z/BUBL01659_00002.png"
     ],
     "icon": "icons/bubble_evolution.png"
-  }
+  },
+  "description": "Small Lua game for PSP, with French text."
 }

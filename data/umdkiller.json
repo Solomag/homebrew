@@ -23,5 +23,6 @@
     ],
     "icon": "icons/umdkiller.png"
   },
+  "description": "UMD dumper for PSP that copies discs you own to the Memory Stick as backups. It should also work with video and audio UMDs.",
   "website": "https://web.archive.org/web/20120524150144/http://avanaboy-console.com/psp/umdkiller.html"
 }

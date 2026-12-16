@@ -1,7 +1,7 @@
 {
   "name": "Button Mashing Advanced",
   "id": "button_mashing_advanced",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua button-mashing fight game for PSP against five AI opponents.",
   "author": "Spiritbeast",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/bm-advanced.-7z/LUAP01126_00001.jpg"
     ],
     "icon": "icons/button_mashing_advanced.png"
-  }
+  },
+  "description": "Lua button-mashing fight game for PSP against five AI opponents. You build up rage with button presses and release it to damage the enemy, who does the same to you."
 }

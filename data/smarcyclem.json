@@ -23,5 +23,6 @@
     ],
     "icon": "icons/smarcyclem.png"
   },
+  "description": "Emulator for the Smart Cycle Physical Learning Arcade System for PSP. It runs at full speed most of the time and needs no BIOS files. One game, Letter Creek, has a major sound problem.",
   "website": "http://crait.ueuo.com/"
 }

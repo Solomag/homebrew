@@ -1,7 +1,7 @@
 {
   "name": "Button Masher Endurance",
   "id": "button_masher_endurance",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player Lua game for PSP.",
   "author": "PopcOrn DeVil, Dillon",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/button-masher-endurance.-7z/LUAP01292_00000.png"
     ],
     "icon": "icons/button_masher_endurance.png"
-  }
+  },
+  "description": "Two-player Lua game for PSP. Players sit at opposite ends of the console and hammer buttons to drain each other's 2000-point score to zero. It needs LuaPlayer."
 }

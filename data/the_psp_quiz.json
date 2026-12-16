@@ -24,5 +24,6 @@
       "https://archive.org/download/thepspquiz.-7z/THEP00797_00000.jpg"
     ],
     "icon": "icons/the_psp_quiz.png"
-  }
+  },
+  "description": "Trivia game for PSP with questions about the PSP console, based on The Quiz Music."
 }

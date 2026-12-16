@@ -1,7 +1,7 @@
 {
   "name": "PSP-Mahjong",
   "id": "psp-mahjong",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Mahjong solitaire game for PSP.",
   "author": "Sauron le noir",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/mahjong.7z/MAHJ00740_00000.jpg"
     ],
     "icon": "icons/psp-mahjong.png"
-  }
+  },
+  "description": "Mahjong solitaire game for PSP."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/gearbound-v-0.5.0-psp/GEAR01355_00000.png"
     ],
     "icon": "icons/gearbound.png"
-  }
+  },
+  "description": "3D robot action game for PSP. You rebuild your machine from salvaged parts and fight with shooting, melee and dodging while reclaiming a ruined city. It has a large set of swappable parts and a test range."
 }

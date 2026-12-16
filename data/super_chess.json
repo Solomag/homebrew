@@ -24,5 +24,6 @@
       "https://archive.org/download/super-chess.-7z/20210724112319.png"
     ],
     "icon": "icons/super_chess.png"
-  }
+  },
+  "description": "Chess game for PSP, written in Lua, for two players on the same PSP. Spanish-language."
 }

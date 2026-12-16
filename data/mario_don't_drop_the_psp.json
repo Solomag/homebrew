@@ -1,7 +1,7 @@
 {
   "name": "Mario Don't Drop the PSP",
   "id": "mario_don't_drop_the_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small catching game for PSP in which you catch falling PSPs.",
   "author": "DreaDNoughT, Kid101skater",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/mddp_v3.5.7z/MARI02693_00000.jpg"
     ],
     "icon": "icons/mario_don't_drop_the_psp.png"
-  }
+  },
+  "description": "Small catching game for PSP in which you catch falling PSPs."
 }

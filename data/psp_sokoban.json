@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_sokoban.png"
   },
+  "description": "Sokoban puzzle game for PSP with 30 levels and a level editor, ported from a game tutorial.",
   "website": "https://web.archive.org/web/20081213013916/http://antoine77340.free.fr/"
 }

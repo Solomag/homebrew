@@ -22,5 +22,6 @@
       "https://archive.org/download/3-d-tic-tac-toe.-7z/pic_0004.png"
     ],
     "icon": "icons/3d_tic_tac_toe.png"
-  }
+  },
+  "description": "3D Tic Tac Toe for PSP, written in Lua with an isometric tiling system. It has 3x3x3 and 4x4x4 boards and a fairly capable computer opponent."
 }

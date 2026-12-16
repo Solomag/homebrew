@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspx48.png"
   },
+  "description": "HP 48GX calculator emulator for PSP. Port of X48.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/229-PSPX48-a-HP48-Calculator-emulator-v1.1.0-SLIM.html"
 }

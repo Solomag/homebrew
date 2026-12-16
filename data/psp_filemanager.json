@@ -1,7 +1,7 @@
 {
   "name": "PSP FileManager",
   "id": "psp_filemanager",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File manager for PSP.",
   "author": "Cpasjuste, Dbase",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_filemanager.png"
   },
+  "description": "File manager for PSP. Copies, moves, deletes and replaces files, launches BOOT.BIN, DATA.PSP and some EBOOT files, and includes an FTP server and UMD ripping module.",
   "source": "https://github.com/PSP-Archive/PSP-File-Manager"
 }

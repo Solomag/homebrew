@@ -22,5 +22,6 @@
       "https://archive.org/download/caballo-copas.-7z/CABA01283_00000.jpg"
     ],
     "icon": "icons/caballo_de_copas.png"
-  }
+  },
+  "description": "Card game for PSP similar to Hearts, with Spanish text, up to four players and a rules section."
 }

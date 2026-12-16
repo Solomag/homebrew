@@ -1,7 +1,7 @@
 {
   "name": "PSPMyAdmin",
   "id": "pspmyadmin",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Proof-of-concept SQL file parser for PSP, named after phpMyAdmin.",
   "author": "JustChris",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspmyadmin_v1_0.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/pspmyadmin.png"
-  }
+  },
+  "description": "Proof-of-concept SQL file parser for PSP, named after phpMyAdmin."
 }

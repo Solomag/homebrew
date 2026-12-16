@@ -23,6 +23,7 @@
     ],
     "icon": "icons/numpty_physics.png"
   },
+  "description": "Port of the drawing physics puzzle game Numpty Physics for PSP, built on Box2D. You draw shapes to solve each level.",
   "website": "http://rock88dev.blogspot.com/2012/02/numpty-physics-for-psp-first-public.html",
   "source": "https://github.com/rock88/numpty-physics-for-psp",
   "license": "GPL-3.0"

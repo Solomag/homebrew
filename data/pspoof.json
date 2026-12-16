@@ -1,7 +1,7 @@
 {
   "name": "PSPoof",
   "id": "pspoof",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File transfer tool for PSP that sends any file to another PSP through the Photo Sharing feature.",
   "author": "Cleatus of Troy AL, modsyn",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspoof.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/pspoof.png"
-  }
+  },
+  "description": "File transfer tool for PSP that sends any file to another PSP through the Photo Sharing feature. Splits large files into 2MB pieces and rejoins them on the other side."
 }

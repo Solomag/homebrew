@@ -1,7 +1,7 @@
 {
   "name": "Comando Suicida",
   "id": "comando_suicida",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Old-school shooter for PSP where you destroy invading troops.",
   "author": "Eskema",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/comandos-1.5.7z/COMA01063_00000.jpg"
     ],
     "icon": "icons/comando_suicida.png"
-  }
+  },
+  "description": "Old-school shooter for PSP where you destroy invading troops."
 }

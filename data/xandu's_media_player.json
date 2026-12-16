@@ -25,5 +25,6 @@
       "https://archive.org/download/xmpbeta.-7z/20221011130113.png"
     ],
     "icon": "icons/xandu's_media_player.png"
-  }
+  },
+  "description": "Music player for PSP styled after the iPod. It plays MP3, WAV, OGG, MOD, S3M and IT files, with ID3 tags, album art and lyrics."
 }

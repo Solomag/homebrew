@@ -24,5 +24,6 @@
       "https://archive.org/download/silveredge.-7z/SILV01034_00000.png"
     ],
     "icon": "icons/silveredge.png"
-  }
+  },
+  "description": "Bullet-curtain shooter for PSP where you weave through dense enemy fire."
 }

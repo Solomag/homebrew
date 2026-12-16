@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-httpd_06.7z/PSP-00676_00001.jpg"
     ],
     "icon": "icons/psp-httpd.png"
-  }
+  },
+  "description": "Web server for PSP that runs over WiFi in infrastructure mode, so you can browse the PSP's files from a computer, phone or another browser-equipped device on the network."
 }

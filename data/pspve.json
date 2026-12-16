@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspve.png"
   },
+  "description": "Vectrex emulator for PSP. Port of VecX.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/321-PSPVE-A-Vectrex-emulator-for-PSP-v1.0.2.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_tic_tac_toe.png"
   },
+  "description": "Two-player tic-tac-toe game for PSP, written in Lua. Requires Lua Player.",
   "website": "https://web.archive.org/web/20071015131108/http://cools.biaklan.com:80/tictac.html"
 }

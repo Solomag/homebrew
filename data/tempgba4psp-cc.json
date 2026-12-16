@@ -23,5 +23,6 @@
     ],
     "icon": "icons/tempgba4psp-cc.png"
   },
+  "description": "Game Boy Advance emulator for PSP, based on TempGBA4PSP-mod. It adds color correction, Chinese file name support and a switch for reading the save type from the ROM.",
   "source": "https://github.com/lakent/TempGBA4PSP-cc"
 }

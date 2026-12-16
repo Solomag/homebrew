@@ -22,5 +22,6 @@
       "https://archive.org/download/tmco-01690-00000/EBOO00649_00000.png"
     ],
     "icon": "icons/time_machine_configurator.png"
-  }
+  },
+  "description": "Configuration tool for PSP that edits the config file of Dark_Alex's Time Machine. It works on the console, so no PC is needed."
 }

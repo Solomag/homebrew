@@ -1,7 +1,7 @@
 {
   "name": "SmashGpsp",
   "id": "smashgpsp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Beat 'em up for PSP based on Super Smash Bros. for the N64, ported from the GP32 version.",
   "author": "mATkEUpON",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/smash-gpsp.-7z/SMAS02284_00000.jpg"
     ],
     "icon": "icons/smashgpsp.png"
-  }
+  },
+  "description": "Beat 'em up for PSP based on Super Smash Bros. for the N64, ported from the GP32 version. Includes an editor for characters, stages and music."
 }

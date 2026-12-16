@@ -1,7 +1,7 @@
 {
   "name": "SokobanLP",
   "id": "sokobanlp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Sokoban puzzle game for PSP, written in Lua.",
   "author": "nzero",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/sokobanlp.png"
   },
+  "description": "Sokoban puzzle game for PSP, written in Lua. You push diamonds onto the goal squares.",
   "website": "https://web.archive.org/web/20060508131115/http://psplua.com/modules/mydownloads/singlefile.php?cid=13&lid=210"
 }

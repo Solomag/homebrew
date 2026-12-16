@@ -23,5 +23,6 @@
     ],
     "icon": "icons/wificontroller.png"
   },
+  "description": "Turns the PSP into a game controller for a Windows PC over Wi-Fi. A server on the PC uses PPJoy to create a virtual joystick, which the PSP program talks to.",
   "website": "https://web.archive.org/web/20070109083156/http://imk.cx:80/psp/wificontroller/"
 }

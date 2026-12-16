@@ -1,7 +1,7 @@
 {
   "name": "FindFault [\u5927\u5bb6\u6765/\u627eca]",
   "id": "findfault_[\u5927\u5bb6\u6765_\u627eca]",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Spot-the-difference game for PSP, in Chinese, built with the libnge2 library.",
   "author": "Topoc",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/topoc-find-faultr-1.-7z/TOPO01654_00001.jpg"
     ],
     "icon": "icons/findfault_[\u5927\u5bb6\u6765_\u627eca].png"
-  }
+  },
+  "description": "Spot-the-difference game for PSP, in Chinese, built with the libnge2 library."
 }

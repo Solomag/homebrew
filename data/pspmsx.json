@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspmsx.png"
   },
+  "description": "MSX, MSX2 and MSX2+ emulator for PSP. Port of fMSX.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/368-PSPMSX-MSX-Emulator-for-PSP-v1.5.1-Irda-Joy.html"
 }

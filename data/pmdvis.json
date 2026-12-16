@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pmdvis.png"
   },
+  "description": "Player for PMD music files from the PC-98 that synthesizes the YM2608 FM sound chip in real time on the Media Engine. It has a piano roll visualizer, per-channel mute and solo, and WAV export. It needs custom firmware, and an optional YM2608 rhythm ROM that you supply.",
   "source": "https://github.com/kan8223-dotcom/psp-pmdvis"
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/minicraft.png"
   },
+  "description": "Port of Notch's Minicraft for PSP, a top-down Zelda-like game. You chop trees, craft weapons, fight monsters and dive into the dungeon to defeat the Air Wizard.",
   "website": "https://konchunas.github.io/minicraft-psp/",
   "source": "https://github.com/konchunas/minicraft-psp"
 }

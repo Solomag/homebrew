@@ -22,5 +22,6 @@
       "https://archive.org/download/simpsons-battleship.-7z/SIMP01900_00001.png"
     ],
     "icon": "icons/the_simpsons_battleship.png"
-  }
+  },
+  "description": "Battleship clone for PSP in which you play against Homer. It has Easy and Hard difficulty levels and was written in Lua."
 }

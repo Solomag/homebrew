@@ -22,5 +22,6 @@
       "https://archive.org/download/pianosp2.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/pianostationportable.png"
-  }
+  },
+  "description": "Mini piano for PSP with seven basic keys (A to G) and three drum sounds."
 }

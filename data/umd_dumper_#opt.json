@@ -1,7 +1,7 @@
 {
   "name": "UMD Dumper #Opt",
   "id": "umd_dumper_#opt",
-  "summary": "Homebrew app for PSP.",
+  "summary": "UMD dumper for PSP that copies a game disc to the Memory Stick.",
   "author": "Team n:exp",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/umd_dumper_#opt.png"
   },
+  "description": "UMD dumper for PSP that copies a game disc to the Memory Stick. It is an unstable alpha with all configuration options disabled, so use it at your own risk.",
   "website": "https://web.archive.org/web/20060117060824/http://n-exp.com:80/d/home.ja.html"
 }

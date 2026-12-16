@@ -24,5 +24,6 @@
       "https://archive.org/download/batt-inf.-7z/20215183507.png"
     ],
     "icon": "icons/psp_battinf.png"
-  }
+  },
+  "description": "Battery information viewer for PSP. Shows battery details such as voltage, which can reveal a defective battery: a reading under 3.5 V at full charge indicates a fault."
 }

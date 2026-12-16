@@ -1,7 +1,7 @@
 {
   "name": "Boxed In",
   "id": "boxed_in",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle shooter for PSP, written in Lua.",
   "author": "mathfacts",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/boxed_in.png"
   },
+  "description": "Puzzle shooter for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20080514015159/http://members.cox.net:80/mathfacts/"
 }

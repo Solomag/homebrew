@@ -24,5 +24,6 @@
       "https://archive.org/download/cdogsPSP.7z/20210613173629.png"
     ],
     "icon": "icons/c-dogspsp.png"
-  }
+  },
+  "description": "Port of C-Dogs (Cyberdogs 2) for PSP, a top-down Gauntlet-style shooter."
 }

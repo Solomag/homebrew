@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ir_wave_recorder.png"
   },
+  "description": "Infrared signal recorder and player for PSP, using the IrDA port. It stores up to 240 signals and works on the PSP-1000 only.",
   "website": "https://web.archive.org/web/20160827204241/http://stear.c.ooco.jp:80/psp/indx.htm"
 }

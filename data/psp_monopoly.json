@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-monopoly.-7z/PSP%2001136_00000.jpg"
     ],
     "icon": "icons/psp_monopoly.png"
-  }
+  },
+  "description": "Two-player Monopoly clone for PSP, for human players only with no computer opponent."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pspkickv-3.00.7z/PSPK00940_00000.jpg"
     ],
     "icon": "icons/pspkick.png"
-  }
+  },
+  "description": "Sample-based drum machine for PSP with 12 slots. Saves creations to the Memory Stick as AIFF files."
 }

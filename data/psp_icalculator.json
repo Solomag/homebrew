@@ -22,5 +22,6 @@
       "https://archive.org/download/pspicalc10.7z/ICAL01139_00000.jpg"
     ],
     "icon": "icons/psp_icalculator.png"
-  }
+  },
+  "description": "Calculator for PSP, modified from Frank Buss's calculator example that ships with Lua Player."
 }

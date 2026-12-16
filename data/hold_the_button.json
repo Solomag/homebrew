@@ -23,5 +23,6 @@
     ],
     "icon": "icons/hold_the_button.png"
   },
+  "description": "Button-holding game for PSP written in Lua, in which you see how long you can hold the button.",
   "website": "http://zeroxorxdiexskater.weebly.com/hold-the-button.html"
 }

@@ -1,7 +1,7 @@
 {
   "name": "PSP Super Portable Calendar",
   "id": "psp_super_portable_calendar",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Personal organizer and calendar for PSP to help manage daily schedules.",
   "author": "The Reefbarman",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pSPCBeta2.7z/__SC00941_00000.jpg"
     ],
     "icon": "icons/psp_super_portable_calendar.png"
-  }
+  },
+  "description": "Personal organizer and calendar for PSP to help manage daily schedules."
 }

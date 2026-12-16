@@ -23,5 +23,6 @@
     ],
     "icon": "icons/nesterj_psp_for_cn.png"
   },
+  "description": "NES and Famicom emulator for PSP, a modified NesterJ 1.12 with added support for the CN mapper.",
   "website": "http://tensai.ysepan.com/"
 }

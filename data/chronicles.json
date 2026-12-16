@@ -24,5 +24,6 @@
       "https://archive.org/download/chronicles.-7z/CHRO01034_00002.jpg"
     ],
     "icon": "icons/chronicles.png"
-  }
+  },
+  "description": "3D first-person action-adventure for PSP. You fight ghosts and goblins with a sword and move from level to level toward the exit. Built with the Tedge game engine."
 }

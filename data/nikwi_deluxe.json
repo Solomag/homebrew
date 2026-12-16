@@ -24,5 +24,6 @@
       "https://archive.org/download/nikwi_deluxe_psp.7z/NIKW01722_00000.jpg"
     ],
     "icon": "icons/nikwi_deluxe.png"
-  }
+  },
+  "description": "Platformer for PSP, a port of the Linux game Nikwi Deluxe. You guide a boy through 30 levels of a candy world."
 }

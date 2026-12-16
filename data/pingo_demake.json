@@ -22,5 +22,6 @@
       "https://archive.org/download/pingo-demake.-7z/NPEZ99991_00000.jpg"
     ],
     "icon": "icons/pingo_demake.png"
-  }
+  },
+  "description": "PSP port of the PS Vita puzzle game Pingo, where you paint the whole level in as few steps as possible. It only includes the first world."
 }

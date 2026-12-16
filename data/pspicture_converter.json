@@ -22,5 +22,6 @@
       "https://archive.org/download/pspicture-converter.-7z/LUAP01126_00000.png"
     ],
     "icon": "icons/pspicture_converter.png"
-  }
+  },
+  "description": "Image converter for PSP, written in Lua. Converts between PNG, JPG, BMP and TGA formats."
 }

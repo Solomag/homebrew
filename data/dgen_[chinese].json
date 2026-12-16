@@ -23,5 +23,6 @@
     ],
     "icon": "icons/dgen_[chinese].png"
   },
+  "description": "Sega Mega Drive (Genesis) emulator for PSP, a Chinese version of DGEN with ad hoc wireless support.",
   "website": "https://syn-k.sakura.ne.jp/dgen_psp/"
 }

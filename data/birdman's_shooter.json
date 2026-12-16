@@ -24,5 +24,6 @@
       "https://archive.org/download/birdmans-shooter.-7z/BIRD01588_00000.jpg"
     ],
     "icon": "icons/birdman's_shooter.png"
-  }
+  },
+  "description": "Galaga-style arcade shooter for PSP, written in C."
 }

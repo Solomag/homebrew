@@ -24,5 +24,6 @@
       "https://archive.org/download/lua-tool-by-shaplayer.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/lua_tool.png"
-  }
+  },
+  "description": "Multi-utility collection for PSP, written in Lua. It bundles a button tester, system information menu, USB menu, file browser, UMD ripper, analog stick tester, pixel fixer and ad hoc tester."
 }

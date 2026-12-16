@@ -1,7 +1,7 @@
 {
   "name": "LoteriaMX",
   "id": "loteriamx",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Spanish adaptation of the traditional Mexican card game Loteria for PSP.",
   "author": "Sting18",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/loteria-mx.-7z/LOTE00885_00000.jpg"
     ],
     "icon": "icons/loteriamx.png"
-  }
+  },
+  "description": "Spanish adaptation of the traditional Mexican card game Loteria for PSP."
 }

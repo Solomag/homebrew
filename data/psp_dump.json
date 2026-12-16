@@ -22,5 +22,6 @@
       "https://archive.org/download/pspdump/PSPD00873_00001.jpg"
     ],
     "icon": "icons/psp_dump.png"
-  }
+  },
+  "description": "Firmware dump tool for PSP that runs only on firmware 1.00. It accesses system memory directly and can permanently damage the console, so use it with care."
 }

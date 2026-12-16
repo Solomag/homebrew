@@ -1,7 +1,7 @@
 {
   "name": "Nazi Zombies Portable: Reboot",
   "id": "nazi_zombies_portable_reboot",
-  "summary": "3D shooter game for PSP. Created by: Blubswillrule: Coding, Models, GFX, Sounds, Music Ju[s]tice: Maps, Models, GFX Jukki: Coding Biodude: Sounds Dr_Mabuse1981: Sounds Naievil: Coding, NX Maintaining MotoLegacy: Coding, GFX, Music Derped_Crusader: Models, GFX",
+  "summary": "3D zombie shooter for PSP.",
   "author": "Blubswillrule, Ju[s]tice, Jukki, Biodude, Dr_Mabuse1981, Naievil, MotoLegacy, Derped_Crusader",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/nazi_zombies_portable_reboot.png"
   },
+  "description": "3D shooter game for PSP. Created by: Blubswillrule: Coding, Models, GFX, Sounds, Music Ju[s]tice: Maps, Models, GFX Jukki: Coding Biodude: Sounds Dr_Mabuse1981: Sounds Naievil: Coding, NX Maintaining MotoLegacy: Coding, GFX, Music Derped_Crusader: Models, GFX",
   "website": "https://nzp.gay",
   "source": "https://github.com/nzp-team/vril-engine",
   "license": "GPL-2.0"

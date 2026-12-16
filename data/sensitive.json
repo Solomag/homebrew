@@ -23,5 +23,6 @@
     ],
     "icon": "icons/sensitive.png"
   },
+  "description": "Remake of the public domain Commodore 64 game Sensitive for PSP, with all-new music.",
   "website": "https://www.jamiefuller.com/coding.php"
 }

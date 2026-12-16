@@ -1,7 +1,7 @@
 {
   "name": "Avalanche",
   "id": "avalanche",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Updated version of Stick Avalanche for PSP.",
   "author": "Mast3r_Shak3, Beverage",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/avalanche-v-5.7z/AVAL01070_00001.jpg"
     ],
     "icon": "icons/avalanche.png"
-  }
+  },
+  "description": "Updated version of Stick Avalanche for PSP. You dodge spikes and collect balls."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Picture This",
   "id": "picture_this",
-  "summary": "A timed spot-the-difference puzzle game where players must find and mark 8 discrepancies between two images. It supports the use of user-created image packs.",
+  "summary": "Timed spot-the-difference puzzle game for PSP.",
   "author": "Mathfacts",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/picture_this.png"
   },
+  "description": "A timed spot-the-difference puzzle game where players must find and mark 8 discrepancies between two images. It supports the use of user-created image packs.",
   "website": "https://web.archive.org/web/20080514015159/http://members.cox.net:80/mathfacts/"
 }

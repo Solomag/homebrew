@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp2600.png"
   },
+  "description": "Atari 2600 emulator for PSP, a port of Stella.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/categories/31-Atari-2600"
 }

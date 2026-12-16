@@ -22,5 +22,6 @@
       "https://archive.org/download/goldeneye.-7z/EBOO00649_00001.jpg"
     ],
     "icon": "icons/goldeneye_007.png"
-  }
+  },
+  "description": "GoldenEye 007 total conversion for DoomPSP that replaces the skins, textures, monsters, weapons, sounds, music and levels."
 }

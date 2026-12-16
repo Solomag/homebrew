@@ -22,5 +22,6 @@
       "https://archive.org/download/asteroids.-7z_202103/ASTE00942_00000.jpg"
     ],
     "icon": "icons/asteroids.png"
-  }
+  },
+  "description": "Asteroids clone for PSP. You shoot asteroids while avoiding collisions with them."
 }

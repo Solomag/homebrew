@@ -23,5 +23,6 @@
     ],
     "icon": "icons/mstoms.png"
   },
+  "description": "File copy utility for PSP that copies files from one Memory Stick to another without a PC. Use it with care and keep backups of your data.",
   "website": "https://abcang.net/"
 }

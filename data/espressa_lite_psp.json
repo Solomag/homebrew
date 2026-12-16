@@ -1,7 +1,7 @@
 {
   "name": "Espressa Lite PSP",
   "id": "espressa_lite_psp",
-  "summary": "Drawing and simple image editing application built on LuaPlayer. Features an adjustable canvas, a customizable color palette loaded from an external config file, multiple brush shapes with adjustable sizes up to 50, pixel-precise cursor movement, and PNG screenshot saving.",
+  "summary": "Drawing and simple image editing app built on LuaPlayer for PSP.",
   "author": "Devloaf",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/espressa_lite_psp.png"
   },
+  "description": "Drawing and simple image editing application built on LuaPlayer. Features an adjustable canvas, a customizable color palette loaded from an external config file, multiple brush shapes with adjustable sizes up to 50, pixel-precise cursor movement, and PNG screenshot saving.",
   "source": "https://github.com/Devloaf/Espressa-Lite-PSP"
 }

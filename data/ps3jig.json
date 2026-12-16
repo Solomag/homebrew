@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ps3jig.png"
   },
+  "description": "Makes the PSP act as the Sony PS3 service jig stick over USB, used with leaked lv2diag files to downgrade PS3 consoles on firmware 3.55 or lower. Do not run it on firmware 3.56.",
   "website": "http://brandonw.net/psp/ps3jig/"
 }

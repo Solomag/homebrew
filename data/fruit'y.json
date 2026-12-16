@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fruit'y.png"
   },
+  "description": "Puzzle game for PSP inspired by Gem'X, which was seen on the Amiga, Commodore 64 and Atari ST.",
   "website": "https://www.retroguru.com/fruity/"
 }

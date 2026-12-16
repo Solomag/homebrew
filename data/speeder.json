@@ -1,7 +1,7 @@
 {
   "name": "Speeder",
   "id": "speeder",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple space game for PSP where you fly and dodge asteroids.",
   "author": "gibbocool",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/speederbhKh.7z/SPEE00712_00000.jpg"
     ],
     "icon": "icons/speeder.png"
-  }
+  },
+  "description": "Simple space game for PSP where you fly and dodge asteroids. Keeps a high score for each difficulty level."
 }

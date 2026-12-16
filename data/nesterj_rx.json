@@ -22,5 +22,6 @@
       "https://archive.org/download/nester-j-112-rx/UCJS10041_00000.png"
     ],
     "icon": "icons/nesterj_rx.png"
-  }
+  },
+  "description": "NES emulator for PSP based on NesterJ 1.12. It is a signed build that runs on official firmware, reads ZIP-compressed ROMs and can take screenshots."
 }

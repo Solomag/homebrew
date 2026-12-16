@@ -1,7 +1,7 @@
 {
   "name": "Setgool",
   "id": "setgool",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D side-scrolling shooter for PSP with two selectable spaceships, bosses and many enemies.",
   "author": "Pirata Nervo",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/setgoolv-30-cfingles.-7z/snap.png"
     ],
     "icon": "icons/setgool.png"
-  }
+  },
+  "description": "2D side-scrolling shooter for PSP with two selectable spaceships, bosses and many enemies."
 }

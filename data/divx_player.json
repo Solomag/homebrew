@@ -22,5 +22,6 @@
       "https://archive.org/download/div-x-fw-1.5-tim-2001.7z/DIV-01329_00000.jpg"
     ],
     "icon": "icons/divx_player.png"
-  }
+  },
+  "description": "Video and audio player for PSP that plays AVI, MPEG, MOV and WMV video and MP3, WAV, WMA and other audio without conversion."
 }

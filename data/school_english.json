@@ -22,5 +22,6 @@
       "https://archive.org/download/school-english.-7z/SCHO01330_00000.jpg"
     ],
     "icon": "icons/school_english.png"
-  }
+  },
+  "description": "English learning application for PSP with a Spanish interface. It covers basic grammar and vocabulary with a few lessons."
 }

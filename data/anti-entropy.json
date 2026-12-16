@@ -25,5 +25,6 @@
     ],
     "icon": "icons/anti-entropy.png"
   },
+  "description": "Visual novel for PSP, a port of the Chinese Honkai Impact 3 story Anti-Entropy about the group's origins and founders.",
   "website": "https://history-exe.github.io/"
 }

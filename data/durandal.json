@@ -25,5 +25,6 @@
     ],
     "icon": "icons/durandal.png"
   },
+  "description": "Port of Durandal, a Honkai Impact 3 visual novel, to PSP. It covers lore about Durandal and the origins of her powers, in Chinese.",
   "website": "https://history-exe.github.io/"
 }

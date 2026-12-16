@@ -23,5 +23,6 @@
     ],
     "icon": "icons/chromatica_2025.png"
   },
+  "description": "Chromatic instrument tuner for PSP that listens through the PSP-3000's built-in microphone. It shows the nearest note and a sharp/flat indicator across 50 cents either way, and should work on other models with a headset microphone.",
   "source": "https://github.com/BrekMartin/Chromatica-2025"
 }

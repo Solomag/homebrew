@@ -24,5 +24,6 @@
       "https://archive.org/download/pspaintv-003.7z/PSPA00936_00000.jpg"
     ],
     "icon": "icons/pspaint.png"
-  }
+  },
+  "description": "Painting program for PSP. A simple experiment with old-school graphics algorithms."
 }

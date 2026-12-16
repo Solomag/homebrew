@@ -1,7 +1,7 @@
 {
   "name": "LuaFoot",
   "id": "luafoot",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language two-player football game for PSP that plays like Pong, written in Lua.",
   "author": "Nono4012, Valer",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/luafoot.png"
   },
+  "description": "French-language two-player football game for PSP that plays like Pong, written in Lua.",
   "website": "https://web.archive.org/web/20081113135411/http://devsgen.com/index.php?option=com_content&task=view&id=21&Itemid=1"
 }

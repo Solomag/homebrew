@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_dungeons_3d.png"
   },
+  "description": "First-person shooter and 3D engine for PSP. It began as a dungeon and maze game and includes its own map editor for Windows and Mac.",
   "website": "https://web.archive.org/web/20150919192731/http://www.moddb.com/company/charnold"
 }

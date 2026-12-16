@@ -22,5 +22,6 @@
       "https://archive.org/download/conker-mini.-7z/pic_0000.png"
     ],
     "icon": "icons/conker_mini.png"
-  }
+  },
+  "description": "Lua version of Rareware's Conker's Bad Fur Day for PSP with four levels."
 }

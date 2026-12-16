@@ -23,5 +23,6 @@
     ],
     "icon": "icons/crimson_fields_psp.png"
   },
+  "description": "Port of Crimson Fields for PSP, a turn-based tactical war game in the style of Battle Isle. It has missions with varied objectives, custom maps and campaigns, and play against another person.",
   "website": "https://crimson.seul.org/"
 }

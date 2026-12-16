@@ -1,7 +1,7 @@
 {
   "name": "Block Dude",
   "id": "block_dude",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of the TI-83 puzzle game Block Dude for PSP.",
   "author": "cools",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/block-dude-v.-1.7z/BLOC00909_00000.jpg"
     ],
     "icon": "icons/block_dude.png"
-  }
+  },
+  "description": "Remake of the TI-83 puzzle game Block Dude for PSP."
 }

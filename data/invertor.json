@@ -1,7 +1,7 @@
 {
   "name": "Invertor",
   "id": "invertor",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Logic puzzle game for PSP, similar to Lights Out.",
   "author": "miinaturvat",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/invertor.7z/INVE00889_00000.png"
     ],
     "icon": "icons/invertor.png"
-  }
+  },
+  "description": "Logic puzzle game for PSP, similar to Lights Out."
 }

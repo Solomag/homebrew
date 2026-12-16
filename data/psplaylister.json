@@ -22,5 +22,6 @@
       "https://archive.org/download/psplaylister-v-4.7z/pic_0000.png"
     ],
     "icon": "icons/psplaylister.png"
-  }
+  },
+  "description": "Playlist manager for PSP for organizing music, videos and photos. Can import SensMe channels into XMB music playlists."
 }

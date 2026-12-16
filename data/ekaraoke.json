@@ -1,7 +1,7 @@
 {
   "name": "eKaraoke",
   "id": "ekaraoke",
-  "summary": "Karaoke app for the PSP that plays MP3 music while displaying synchronized lyrics from LRC files. Users place music in ms0:/MUSIC and matching LRC lyric files in ms0:/LRC to sing along with timed on-screen lyrics.",
+  "summary": "Karaoke app that plays MP3s with synchronized LRC lyrics for PSP.",
   "author": "J3r3mie",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/eKaraoke.7z/pic_0000.png"
     ],
     "icon": "icons/ekaraoke.png"
-  }
+  },
+  "description": "Karaoke app for the PSP that plays MP3 music while displaying synchronized lyrics from LRC files. Users place music in ms0:/MUSIC and matching LRC lyric files in ms0:/LRC to sing along with timed on-screen lyrics."
 }

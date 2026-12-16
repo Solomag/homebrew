@@ -22,5 +22,6 @@
       "https://archive.org/download/basilisk-iipsp.-7z/snap.png"
     ],
     "icon": "icons/basilisk_ii_psp.png"
-  }
+  },
+  "description": "Port of the Basilisk II emulator of 68k Macintosh computers for PSP. It supports keyboard and mouse input and external file systems."
 }

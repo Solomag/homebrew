@@ -23,5 +23,6 @@
     ],
     "icon": "icons/jooleem_psp.png"
   },
+  "description": "Puzzle game for PSP based on Jooleem, in which you clear marbles by selecting squares. Bonuses, hint penalties and the timer were adjusted so it plays well without a mouse.",
   "website": "https://web.archive.org/web/20081119135159/http://www.clankick.com/"
 }

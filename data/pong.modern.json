@@ -22,5 +22,6 @@
       "https://archive.org/download/pong.MODERN.7z/PONG00935_00001.png"
     ],
     "icon": "icons/pong.modern.png"
-  }
+  },
+  "description": "Pong variant for PSP with new rules, modes and styling."
 }

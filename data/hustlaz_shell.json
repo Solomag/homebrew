@@ -1,7 +1,7 @@
 {
   "name": "Hustlaz Shell",
   "id": "hustlaz_shell",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Early shell for PSP with a built-in MP3 player and a loader for homebrew applications.",
   "author": "2.6CRACKED!, Rikardo_92, PSP-KID",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/hustlaz-shell.-7z/20210627171913.png"
     ],
     "icon": "icons/hustlaz_shell.png"
-  }
+  },
+  "description": "Early shell for PSP with a built-in MP3 player and a loader for homebrew applications. It was later renamed DesireShell."
 }

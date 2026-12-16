@@ -22,5 +22,6 @@
       "https://archive.org/download/gmefor-pspv-0.1.zm-9.7z/GMEF01382_00000.jpg"
     ],
     "icon": "icons/gamemusicemu.png"
-  }
+  },
+  "description": "Port of the Game Music Emu library to PSP, which plays console music formats such as GBS, VGM, GYM, SPC and NSF."
 }

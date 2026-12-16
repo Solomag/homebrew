@@ -22,5 +22,6 @@
       "https://archive.org/download/pspani.7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/pspanimator.png"
-  }
+  },
+  "description": "Paint program for PSP, written in Lua, that works with frames and can play them back as an animation."
 }

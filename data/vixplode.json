@@ -1,7 +1,7 @@
 {
   "name": "Vixplode",
   "id": "vixplode",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of VixPlode for PSP, a strategy game originally written for the Commodore 64.",
   "author": "Joseph Sciascia",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/vixplode.-7z/VIXP00619_00000.jpg"
     ],
     "icon": "icons/vixplode.png"
-  }
+  },
+  "description": "Port of VixPlode for PSP, a strategy game originally written for the Commodore 64. Rules are shown in the game, and it targets 6.xx firmware."
 }

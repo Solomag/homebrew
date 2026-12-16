@@ -1,7 +1,7 @@
 {
   "name": "AntiNibbles",
   "id": "antinibbles",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Reverse Snake game for PSP.",
   "author": "Elad_THC",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/antinibbles.png"
   },
+  "description": "Reverse Snake game for PSP. You steer around the screen and survive as long as possible while avoiding the dots and your own trail.",
   "website": "https://web.archive.org/web/20090727130650/http://geocities.com/elad_thc/"
 }

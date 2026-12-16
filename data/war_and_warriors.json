@@ -22,5 +22,6 @@
       "https://archive.org/download/war-and-warriors.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/war_and_warriors.png"
-  }
+  },
+  "description": "Game for PSP in which you must carry supplies to the front line before time runs out. Getting hit slows you down, and medkits restore your health."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/british-bulldog.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/british_bulldog.png"
-  }
+  },
+  "description": "Simple dodging game for PSP, written in Lua."
 }

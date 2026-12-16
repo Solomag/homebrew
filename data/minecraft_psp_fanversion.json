@@ -22,5 +22,6 @@
       "https://archive.org/download/minecraft-psp-2.0.7fan-beta/snap.png"
     ],
     "icon": "icons/minecraft_psp_fanversion.png"
-  }
+  },
+  "description": "Mod of Minecraft PSP Edition. It comes with a converter by Woolio that turns .schematic files exported from a PC Minecraft world into a format the game can load."
 }

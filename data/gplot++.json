@@ -23,5 +23,6 @@
     ],
     "icon": "icons/gplot++.png"
   },
+  "description": "Function plotter for PSP, written in C++. It plots up to four functions at once with smooth zooming and panning, and parses expressions with common functions and operators.",
   "source": "https://github.com/libcg/gPlot"
 }

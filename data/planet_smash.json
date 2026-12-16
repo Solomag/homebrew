@@ -1,7 +1,7 @@
 {
   "name": "Planet Smash",
   "id": "planet_smash",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Shoot 'em up for PSP with a rotating 360 degree view rather than a fixed scroll direction.",
   "author": "Jamie Fuller",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/planet-smash.-7z/PLAN01572_00000.jpg"
     ],
     "icon": "icons/planet_smash.png"
-  }
+  },
+  "description": "Shoot 'em up for PSP with a rotating 360 degree view rather than a fixed scroll direction. It uses pre-rendered spaceships and a soundtrack by Danceaway."
 }

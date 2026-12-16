@@ -1,7 +1,7 @@
 {
   "name": "Shoot Lapin",
   "id": "shoot_lapin",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Rayman Raving Rabbids fan game for PSP.",
   "author": "gorglucks",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/shoot_lapin.png"
   },
+  "description": "Rayman Raving Rabbids fan game for PSP.",
   "website": "https://web.archive.org/web/20110207133457/http://www.gorglucks.com:80/"
 }

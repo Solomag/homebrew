@@ -24,5 +24,6 @@
       "https://archive.org/download/py-player.-7z/PYPL00822_00001.png"
     ],
     "icon": "icons/pyplayer.png"
-  }
+  },
+  "description": "Python script player for PSP, based on pspython and modelled on Lua Player. It has a file browser that lists directories and .py scripts, and returns to its main screen when a script exits."
 }

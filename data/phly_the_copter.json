@@ -1,7 +1,7 @@
 {
   "name": "Phly The Copter",
   "id": "phly_the_copter",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of the online game Fly The Copter for PSP, made with OSLib.",
   "author": "PearLBLacK",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/phly-the-copter-v-2.0.7z/PHLY01713_00000.png"
     ],
     "icon": "icons/phly_the_copter.png"
-  }
+  },
+  "description": "Clone of the online game Fly The Copter for PSP, made with OSLib."
 }

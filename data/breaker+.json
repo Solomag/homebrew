@@ -22,5 +22,6 @@
       "https://archive.org/download/breaker.-7z/BREA00743_00000.png"
     ],
     "icon": "icons/breaker+.png"
-  }
+  },
+  "description": "Breakout and Pong hybrid for PSP with some additional twists, written in C++."
 }

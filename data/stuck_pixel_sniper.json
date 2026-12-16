@@ -1,7 +1,7 @@
 {
   "name": "Stuck Pixel Sniper",
   "id": "stuck_pixel_sniper",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Stuck pixel fixer for PSP that targets just the affected pixel instead of flashing the whole screen in colors.",
   "author": "Cmbeke",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/stuck-pixel-sniper.-7z/STUC01725_00000.png"
     ],
     "icon": "icons/stuck_pixel_sniper.png"
-  }
+  },
+  "description": "Stuck pixel fixer for PSP that targets just the affected pixel instead of flashing the whole screen in colors. You can change the background color to make the pixel easier to select."
 }

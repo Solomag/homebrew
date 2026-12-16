@@ -22,5 +22,6 @@
       "https://archive.org/download/puzzlechallenge_v20.7z/pic_0000.png"
     ],
     "icon": "icons/puzzle_challenge.png"
-  }
+  },
+  "description": "Falling-block puzzle game for PSP in the style of Pokemon Puzzle League and Super Tetris Attack. It can be played against the computer or against another player over ad hoc."
 }

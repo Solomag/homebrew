@@ -1,7 +1,7 @@
 {
   "name": "Update Killers",
   "id": "update_killers",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tag game for PSP written in Lua, in which two characters rebel against Sony's firmware updates.",
   "author": "Kiwidoggie",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/update-killers.-7z/UPDA01369_00000.jpg"
     ],
     "icon": "icons/update_killers.png"
-  }
+  },
+  "description": "Tag game for PSP written in Lua, in which two characters rebel against Sony's firmware updates. A custom edition lets you make your own mods."
 }

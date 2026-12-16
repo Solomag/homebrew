@@ -22,5 +22,6 @@
       "https://archive.org/download/pi-pa-ti-penguin-v-2.0.7z/PIPA01571_00000.jpg"
     ],
     "icon": "icons/pipati_penguin.png"
-  }
+  },
+  "description": "Rock, paper, scissors game for PSP."
 }

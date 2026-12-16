@@ -22,5 +22,6 @@
       "https://archive.org/download/shadow-warrior-psp.-7z/SHAD01663_00000.jpg"
     ],
     "icon": "icons/shadow_warrior.png"
-  }
+  },
+  "description": "Port of the first-person shooter Shadow Warrior to PSP. It contains mature content."
 }

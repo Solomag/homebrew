@@ -24,5 +24,6 @@
       "https://archive.org/download/luminex.-7z/LUMI00546_00000.jpg"
     ],
     "icon": "icons/luminex.png"
-  }
+  },
+  "description": "Lumines-style puzzle game for PSP. Falling blocks are arranged to form same-coloured squares. The images are PNG files you can swap, and the source is included."
 }

@@ -1,7 +1,7 @@
 {
   "name": "SquareForce",
   "id": "squareforce",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D space shooter for PSP in which you build and design your own spaceship from scratch.",
   "author": "Akabane87",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
       "https://archive.org/download/square-force.-7z/SQUA01120_00001.png"
     ],
     "icon": "icons/squareforce.png"
-  }
+  },
+  "description": "2D space shooter for PSP in which you build and design your own spaceship from scratch. The demo is in English and French, and the project is open for translation."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/vote-tabel.-7z/VOTE00966_00000.png"
     ],
     "icon": "icons/vote_table.png"
-  }
+  },
+  "description": "Lua function for PSP that displays voting results for up to three options as a table, given vote counts and labels."
 }

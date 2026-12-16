@@ -22,5 +22,6 @@
       "https://archive.org/download/psplzma100.7z/PSPL01288_00000.png"
     ],
     "icon": "icons/psplzma.png"
-  }
+  },
+  "description": "7z (LZMA) compression tool for PSP. Port of the LZMA SDK."
 }

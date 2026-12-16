@@ -1,7 +1,7 @@
 {
   "name": "Musical Blind Test",
   "id": "musical_blind_test",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Music quiz game for PSP.",
   "author": "Sk4rT4l",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/psp_musical_blind_test_v0.2.7z/PSP_02700_00000.jpg"
     ],
     "icon": "icons/musical_blind_test.png"
-  }
+  },
+  "description": "Music quiz game for PSP. It picks five tracks from the MUSIC folder on the Memory Stick and plays one at random for you to identify, so at least five music files are required."
 }

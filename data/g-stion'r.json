@@ -22,5 +22,6 @@
       "https://archive.org/download/g-stion-r-v-5.7z_202101/G-ST00965_00000.png"
     ],
     "icon": "icons/g-stion'r.png"
-  }
+  },
+  "description": "Multi-utility application for PSP written in Lua, with a French interface."
 }

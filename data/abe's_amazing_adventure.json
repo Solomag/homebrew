@@ -24,5 +24,6 @@
       "https://archive.org/download/abe.7z/20210808142752.png"
     ],
     "icon": "icons/abe's_amazing_adventure.png"
-  }
+  },
+  "description": "Port of a homebrew scrolling platformer for PSP. You jump around, collect keys and explore an ancient pyramid."
 }

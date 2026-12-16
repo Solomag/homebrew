@@ -1,7 +1,7 @@
 {
   "name": "PSPlayerMT",
   "id": "psplayermt",
-  "summary": "FFMPEG-based media player for the PSP capable of playing a wide variety of video and audio formats, such as AVI, MKV, MP4, and MP3, at full 480x272 resolution. It overclocks the PSP to 333MHz and utilizes VFPU optimizations and custom buffering to handle high-bitrate playback.",
+  "summary": "FFMPEG-based video and audio player for PSP.",
   "author": "kkman (nugi2222)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psplayermt.png"
   },
+  "description": "FFMPEG-based media player for the PSP capable of playing a wide variety of video and audio formats, such as AVI, MKV, MP4, and MP3, at full 480x272 resolution. It overclocks the PSP to 333MHz and utilizes VFPU optimizations and custom buffering to handle high-bitrate playback.",
   "website": "https://web.archive.org/web/20060516034158/http://ruliweb2.dreamwiz.com:80/ruliboard/read.htm?main=psp&table=util_psp&page=1&num=2142&find=name&ftext=kkman&left=j&time=0"
 }

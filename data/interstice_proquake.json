@@ -1,7 +1,7 @@
 {
   "name": "Interstice ProQuake",
   "id": "interstice_proquake",
-  "summary": "A modification of the ProQuake/Kurok Sony PSP engine focusing on hardware rendering optimization & mod support functionality. This package includes the shareware version of Quake.",
+  "summary": "ProQuake-based Quake engine with rendering optimizations and mod support for PSP.",
   "author": "MotoLegacy",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/interstice_proquake.png"
   },
+  "description": "A modification of the ProQuake/Kurok Sony PSP engine focusing on hardware rendering optimization & mod support functionality. This package includes the shareware version of Quake.",
   "source": "https://github.com/MotoLegacy/Interstice-ProQuake",
   "license": "GPL-2.0"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/foggba.png"
   },
+  "description": "Game Boy Advance emulator for PSP. It supports ROMs in .gba or .zip form, save states, cheats and overlays.",
   "source": "https://github.com/masorub/FogGBA"
 }

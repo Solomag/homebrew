@@ -22,5 +22,6 @@
       "https://archive.org/download/pspdar.-7z/20210808084154.png"
     ],
     "icon": "icons/dungeons_assault_run.png"
-  }
+  },
+  "description": "Simple first-person shooter for PSP, built on the author's PSP Dungeons Engine."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/1mhzreader.-7z/1MHZ01011_00000.jpg"
     ],
     "icon": "icons/1mhz_chinese_reader.png"
-  }
+  },
+  "description": "E-book and text reader for PSP, derived from cnreader. It runs the CPU and bus at 1 MHz to save battery, opens larger files than the original, and accepts many text and source-code types such as HTML, XML, C and Java."
 }

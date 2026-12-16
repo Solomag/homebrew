@@ -1,7 +1,7 @@
 {
   "name": "2P Pong",
   "id": "2p_pong",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player Pong game for PSP, written in Lua.",
   "author": "Spiderjames",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/2-p-pong.-7z/LPM300335_00001.jpg"
     ],
     "icon": "icons/2p_pong.png"
-  }
+  },
+  "description": "Two-player Pong game for PSP, written in Lua. It was made for a summer homebrew coding competition."
 }

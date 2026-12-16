@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspwrite.png"
   },
+  "description": "Text editor for PSP that edits plain text files in DOS or UNIX mode, with an on-screen keyboard or IR keyboard.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/357-PSPWrite-A-Text-Editor-for-PSP-v1.2.1-bug-fix.html"
 }

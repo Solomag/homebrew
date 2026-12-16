@@ -22,5 +22,6 @@
       "https://archive.org/download/superpongv1.10/vlcsnap-2021-04-19-04h33m07s651.png"
     ],
     "icon": "icons/super_pong.png"
-  }
+  },
+  "description": "Pong game for PSP. You can add extra balls during play and switch between several backgrounds."
 }

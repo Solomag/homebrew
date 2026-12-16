@@ -1,7 +1,7 @@
 {
   "name": "BeatQuest",
   "id": "beatquest",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Dance Dance Revolution-style rhythm game for PSP with an animated robot dancing to the music.",
   "author": "PSPdemon, Zion",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/beat-quest.-7z/BEAT00910_00001.jpg"
     ],
     "icon": "icons/beatquest.png"
-  }
+  },
+  "description": "Dance Dance Revolution-style rhythm game for PSP with an animated robot dancing to the music."
 }

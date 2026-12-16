@@ -1,7 +1,7 @@
 {
   "name": "Lunar Lander",
   "id": "lunar_lander",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Remake of the Lunar Lander arcade game for PSP.",
   "author": "Thepixelatedpoo",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/lunarlander_v05.7z/SNAP.png"
     ],
     "icon": "icons/lunar_lander.png"
-  }
+  },
+  "description": "Remake of the Lunar Lander arcade game for PSP. You steer a craft through low gravity and try to touch down safely on the landing pad."
 }

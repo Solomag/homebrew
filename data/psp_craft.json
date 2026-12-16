@@ -22,5 +22,6 @@
       "https://archive.org/download/pspcraftx.7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/psp_craft.png"
-  }
+  },
+  "description": "Unfinished Minecraft-inspired minigame for PSP. The menu options do not work and there is no gameplay yet."
 }

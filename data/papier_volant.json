@@ -1,7 +1,7 @@
 {
   "name": "Papier Volant",
   "id": "papier_volant",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP in which you steer a falling paper airplane and dodge clouds.",
   "author": "Dark_thib",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/papier_volant.png"
   },
+  "description": "Game for PSP in which you steer a falling paper airplane and dodge clouds.",
   "website": "https://web.archive.org/web/20100325031316/http://teambuddies.webnode.com/"
 }

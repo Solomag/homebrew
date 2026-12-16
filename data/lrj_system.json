@@ -22,5 +22,6 @@
       "https://archive.org/download/lrj-system-v-1.2.7z/LRJ%2001204_00000.jpg"
     ],
     "icon": "icons/lrj_system.png"
-  }
+  },
+  "description": "Lua shell for PSP with an MP3 player, an image viewer and a file explorer."
 }

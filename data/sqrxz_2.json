@@ -1,7 +1,7 @@
 {
   "name": "SQRXZ 2",
   "id": "sqrxz_2",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Freeware jump and run platformer for PSP that demands fast reflexes and is very frustrating.",
   "author": "Retroguru",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/sqrxz_2.png"
   },
+  "description": "Freeware jump and run platformer for PSP that demands fast reflexes and is very frustrating. Based on the original Sqrxz.",
   "website": "https://www.sqrxz.de/sqrxz-2/"
 }

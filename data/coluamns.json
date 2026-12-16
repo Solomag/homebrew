@@ -23,5 +23,6 @@
     ],
     "icon": "icons/coluamns.png"
   },
+  "description": "Clone of Sega's Columns match-3 puzzle game for PSP, written in Lua. Requires Lua Player 0.7b7 or newer.",
   "website": "https://web.archive.org/web/20060321055636/http://haggar.pocketheaven.com/index.php?file=3"
 }

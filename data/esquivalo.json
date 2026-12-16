@@ -1,7 +1,7 @@
 {
   "name": "Esquivalo",
   "id": "esquivalo",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small dodging game for PSP.",
   "author": "Dioni0396, PSPrekiem",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/esquivalo.-7z/ESQU00986_00000.jpg"
     ],
     "icon": "icons/esquivalo.png"
-  }
+  },
+  "description": "Small dodging game for PSP. You avoid bouncing balls."
 }

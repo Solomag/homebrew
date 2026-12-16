@@ -1,7 +1,7 @@
 {
   "name": "Alcohol Engine",
   "id": "alcohol_engine",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Blood alcohol calculator for PSP.",
   "author": "Dark_World",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/alcohol-engine.-7z/ALCO01336_00000.jpg"
     ],
     "icon": "icons/alcohol_engine.png"
-  }
+  },
+  "description": "Blood alcohol calculator for PSP. It estimates your level from the drinks consumed (beer, wine, spirits), weight and sex."
 }

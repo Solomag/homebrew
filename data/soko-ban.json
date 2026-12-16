@@ -1,7 +1,7 @@
 {
   "name": "Soko-Ban",
   "id": "soko-ban",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Sokoban clone for PSP where you push boxes onto marked spots, with levels stored as text maps.",
   "author": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0422\u0440\u0443\u043d\u043e\u0432 (da-nie)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/sokoban.-7z_202107/SOKO00717_00002.png"
     ],
     "icon": "icons/soko-ban.png"
-  }
+  },
+  "description": "Sokoban clone for PSP where you push boxes onto marked spots, with levels stored as text maps. Russian-language."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/spoofix-v-0.1/SPOO01069_00000.png"
     ],
     "icon": "icons/spoofix.png"
-  }
+  },
+  "description": "Utility for PSP that fixes the 'system version is 9.90, no need to update' message on 5.50 GEN-D firmwares. It backs up version.txt to the Memory Stick and replaces it with the unspoofed one."
 }

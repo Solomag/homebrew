@@ -24,5 +24,6 @@
       "https://archive.org/download/31945-the-war-is-now-v-1.1.0.7z/194501422_00000.jpg"
     ],
     "icon": "icons/1945_the_war_is_now.png"
-  }
+  },
+  "description": "Clone of the arcade vertical shoot 'em up 1945 for PSP. You fly a plane and shoot down waves of enemy aircraft."
 }

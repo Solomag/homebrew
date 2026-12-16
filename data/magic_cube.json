@@ -22,5 +22,6 @@
       "https://archive.org/download/magic-cube.-7z/MAGI00864_00000.png"
     ],
     "icon": "icons/magic_cube.png"
-  }
+  },
+  "description": "French-language 3D logic puzzle for PSP, written in Lua and inspired by the Flash game 3D Logic."
 }

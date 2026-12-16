@@ -22,5 +22,6 @@
       "https://archive.org/download/playpiano.7z/PLAY00942_00001.jpg"
     ],
     "icon": "icons/play!_piano.png"
-  }
+  },
+  "description": "Piano app for PSP written in Lua."
 }

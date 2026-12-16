@@ -1,7 +1,7 @@
 {
   "name": "Pro Foosball",
   "id": "pro_foosball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Table football (foosball) game for PSP.",
   "author": "Madcupid",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/pro-foosball.-7z/PRO%2000867_00000.jpg"
     ],
     "icon": "icons/pro_foosball.png"
-  }
+  },
+  "description": "Table football (foosball) game for PSP."
 }

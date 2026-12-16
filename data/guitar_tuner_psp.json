@@ -24,5 +24,6 @@
       "https://archive.org/download/guitar-tuner-psp.-7z/GTPS00398_00000.jpg"
     ],
     "icon": "icons/guitar_tuner_psp.png"
-  }
+  },
+  "description": "Guitar tuner for PSP. You pick a tuning from the menu and follow the on-screen instructions, with buttons that play each reference tone."
 }

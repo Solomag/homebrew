@@ -25,5 +25,6 @@
       "https://archive.org/download/tanke-px.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/tankepx.png"
-  }
+  },
+  "description": "Remake of the classic maze shooter Tank for PSP, with a Tetris theme."
 }

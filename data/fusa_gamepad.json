@@ -23,6 +23,7 @@
     ],
     "icon": "icons/fusa_gamepad.png"
   },
+  "description": "Gamepad application for PSP that turns it into a USB gamepad for PC and PS3 when connected by cable.",
   "website": "https://foosa.do.am/",
   "source": "https://github.com/andy-man/psp-fusa-gamepad",
   "license": "GPL-3.0"

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/littlegptracker.png"
   },
+  "description": "Music tracker for portable consoles including PSP, with an interface like LSDj. Supports 8 monophonic channels and MIDI output.",
   "website": "https://littlegptracker.com/",
   "source": "https://github.com/Mdashdotdashn/LittleGPTracker"
 }

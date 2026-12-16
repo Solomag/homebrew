@@ -23,6 +23,7 @@
     ],
     "icon": "icons/apollo_save_tool.png"
   },
+  "description": "Save manager for PSP. It lets you download, unlock, patch and resign save-game files on the console.",
   "website": "https://www.bucanero.com.ar/2020/02/07/apollo-save-tool-released/",
   "source": "https://github.com/bucanero/apollo-psp",
   "license": "GPL-3.0"

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/snes9xtyl.png"
   },
+  "description": "Super Nintendo emulator for PSP, also known as SnesPSP TYL. Based on the SNES module from Little John Palm and Snes9x.",
   "website": "http://yoyofr92.free.fr/psp/snespsp.html"
 }

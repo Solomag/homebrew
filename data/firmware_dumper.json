@@ -1,7 +1,7 @@
 {
   "name": "Firmware Dumper",
   "id": "firmware_dumper",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Firmware dumper for PSP.",
   "author": "calcium (MobileHackerz)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/firmware_dumper.png"
   },
+  "description": "Firmware dumper for PSP.",
   "website": "https://mobilehackerz.jp/contents/Software/PSP/Others"
 }

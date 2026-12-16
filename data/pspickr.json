@@ -25,6 +25,7 @@
     ],
     "icon": "icons/pspickr.png"
   },
+  "description": "Color-picking game for PSP, a re-creation of an existing game made for a PSP game jam.",
   "source": "https://github.com/joel16/PSPickr",
   "license": "MIT"
 }

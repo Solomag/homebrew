@@ -22,5 +22,6 @@
       "https://archive.org/download/music-quiz.-7z/MUSI00938_00000.jpg"
     ],
     "icon": "icons/music_quiz.png"
-  }
+  },
+  "description": "Music quiz game for PSP, a remake of an iPod game of the same name."
 }

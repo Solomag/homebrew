@@ -25,5 +25,6 @@
     ],
     "icon": "icons/usb_server.png"
   },
+  "description": "Networking tool for PSP that tunnels the PSP's internet traffic to a PC, or uses the PSP as a PC Wi-Fi adapter. The PC side is a Java program and is unfinished.",
   "website": "http://netgameorb.blogspot.com"
 }

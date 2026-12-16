@@ -22,5 +22,6 @@
       "https://archive.org/download/pic_0001_202102/pic_0001.png"
     ],
     "icon": "icons/macfixer.png"
-  }
+  },
+  "description": "Utility for PSP that restores the console's MAC address to its correct value, useful after swapping the Wi-Fi board or editing the address by hand. Requires M33 or OE custom firmware and does not run on 1.50."
 }

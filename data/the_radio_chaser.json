@@ -23,5 +23,6 @@
     ],
     "icon": "icons/the_radio_chaser.png"
   },
+  "description": "Platformer with a level editor for PSP. It is also playable on PC, web, DS and Wii.",
   "website": "https://trinth.itch.io/the-radio-chaser"
 }

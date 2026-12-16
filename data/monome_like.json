@@ -1,7 +1,7 @@
 {
   "name": "Monome like",
   "id": "monome_like",
-  "summary": "Grid sequencer for the PSP. Users toggle cells on two grids to create patterns, adjust playback speed, and synchronize grids together.",
+  "summary": "Grid sequencer inspired by the Monome for PSP.",
   "author": "Antoine Letouzey, Romuald Genevois",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/monome_15052008.7z/MONO01151_00000.png"
     ],
     "icon": "icons/monome_like.png"
-  }
+  },
+  "description": "Grid sequencer for the PSP. Users toggle cells on two grids to create patterns, adjust playback speed, and synchronize grids together."
 }

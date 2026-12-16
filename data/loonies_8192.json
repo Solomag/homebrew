@@ -23,5 +23,6 @@
     ],
     "icon": "icons/loonies_8192.png"
   },
+  "description": "Small retro puzzle game for PSP that once fit in 8 KiB, also ported to many other platforms.",
   "website": "https://thp.itch.io/loonies-8192"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/inthebin.-7z/INTH00593_00000.jpg"
     ],
     "icon": "icons/in_the_bin_psp_client.png"
-  }
+  },
+  "description": "Client for PSP that uploads saved game data to the In The Bin website. It needs firmware 1.0 or 1.5 and saved data from supported games."
 }

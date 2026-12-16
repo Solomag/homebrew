@@ -23,5 +23,6 @@
     ],
     "icon": "icons/colem_psp.png"
   },
+  "description": "ColecoVision emulator for PSP, ported from ColEm. You need to supply ColecoVision game files.",
   "website": "https://psp.akop.org/colem.htm"
 }

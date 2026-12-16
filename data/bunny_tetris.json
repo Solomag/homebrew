@@ -22,5 +22,6 @@
       "https://archive.org/download/bunny-tetris.-7z/200701953_00000.jpg"
     ],
     "icon": "icons/bunny_tetris.png"
-  }
+  },
+  "description": "Tetris clone for PSP with high scores, a pause function, instructions and MOD tracker music."
 }

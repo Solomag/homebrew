@@ -24,5 +24,6 @@
       "https://archive.org/download/sloynik-v-1.1.7z/__SC01344_00000.jpg"
     ],
     "icon": "icons/sloynik.png"
-  }
+  },
+  "description": "Dictionary reader for PSP that opens StarDict-format dictionaries."
 }

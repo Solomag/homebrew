@@ -22,5 +22,6 @@
       "https://archive.org/download/alientetris.-7z/ALIE00836_00000.jpg"
     ],
     "icon": "icons/hackah_(alien_tetris).png"
-  }
+  },
+  "description": "Block-stacking game for PSP, a port of the PC game HaCKeR with an alien theme. You can replace the music with your own WAV files."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Age of Nations",
   "id": "age_of_nations",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Basic real-time strategy game for PSP, written in Lua with graphics from Age of Empires.",
   "author": "Roland Yonaba (SeanPaul223)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -26,5 +26,6 @@
     ],
     "icon": "icons/age_of_nations.png"
   },
+  "description": "Basic real-time strategy game for PSP, written in Lua with graphics from Age of Empires. The source code is free to use.",
   "website": "https://web.archive.org/web/20090227040116/http://roland.xtreemhost.com:80/?"
 }

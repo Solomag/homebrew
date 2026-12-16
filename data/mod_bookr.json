@@ -22,5 +22,6 @@
       "https://archive.org/download/bookr-flam-sd-6719-1.0.629-4xx/BOOK02276_00000.png"
     ],
     "icon": "icons/mod_bookr.png"
-  }
+  },
+  "description": "Text and book reader for PSP, a modified version of Bookr with Russian-language notes. It supports HTML files and bookmarks, and can display vertically."
 }

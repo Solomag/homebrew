@@ -22,5 +22,6 @@
       "https://archive.org/download/elf-story/ELFS01445_00000.png"
     ],
     "icon": "icons/elf_story_[\u7cbe\u7075\u7269\u8bed].png"
-  }
+  },
+  "description": "Side-scrolling action platformer for PSP, in Chinese. It has multiple weapons, skills and a two-player campaign over WLAN using two PSPs."
 }

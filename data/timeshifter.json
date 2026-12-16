@@ -1,7 +1,7 @@
 {
   "name": "TimeShifter",
   "id": "timeshifter",
-  "summary": "2D homebrew game where players control a particle navigating through fields of hostile entities using a unique time-stopping mechanic. It features two gameplay modes, objective-based navigation and capture-the-flag.",
+  "summary": "2D particle-navigation game with a time-based mechanic for PSP.",
   "author": "Akabane87",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/time-shifter-psp.-7z/TIME01367_00000.png"
     ],
     "icon": "icons/timeshifter.png"
-  }
+  },
+  "description": "2D homebrew game where players control a particle navigating through fields of hostile entities using a unique time-stopping mechanic. It features two gameplay modes, objective-based navigation and capture-the-flag."
 }

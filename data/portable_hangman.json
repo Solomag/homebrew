@@ -22,5 +22,6 @@
       "https://archive.org/download/hangman.7z/HANG00730_00000.jpg"
     ],
     "icon": "icons/portable_hangman.png"
-  }
+  },
+  "description": "Hangman game for PSP."
 }

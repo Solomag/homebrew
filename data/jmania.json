@@ -22,5 +22,6 @@
       "https://archive.org/download/jmania.-7z/LUAP01126_00001.jpg"
     ],
     "icon": "icons/jmania.png"
-  }
+  },
+  "description": "StepMania port for PSP, written in Lua, with a song selector, backgrounds, banners, mods and an evaluation screen. It reads .DWI songs and has no sound support."
 }

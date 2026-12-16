@@ -23,5 +23,6 @@
     ],
     "icon": "icons/amiga2go.png"
   },
+  "description": "Amiga 500 emulator for PSP. You supply your own Kickstart 1.3 ROM, and it loads ADF, ADZ and HDF disk images.",
   "source": "https://github.com/vecttrz/amiga2go"
 }

@@ -1,7 +1,7 @@
 {
   "name": "Truth or Shuffle",
   "id": "truth_or_shuffle",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Spin the bottle game for PSP in the style of Truth or Dare.",
   "author": "Xandu",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/to-s.-7z/TOSH00278_00000.jpg"
     ],
     "icon": "icons/truth_or_shuffle.png"
-  }
+  },
+  "description": "Spin the bottle game for PSP in the style of Truth or Dare. You hold Circle to spin an iPod Shuffle."
 }

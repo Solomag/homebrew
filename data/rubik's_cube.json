@@ -24,5 +24,6 @@
       "https://archive.org/download/rubiks-cube.-7z_20210327/RUBI01007_00000.jpg"
     ],
     "icon": "icons/rubik's_cube.png"
-  }
+  },
+  "description": "Rubik's Cube simulator for PSP with a full menu and background music. It has alternative modes such as a dice-style skin."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/snes9x_euphoria.png"
   },
+  "description": "Super Nintendo emulator for PSP that runs most games at full speed. It continues Snes9xTyl, which descends from earlier Snes9x-based work.",
   "website": "https://code.google.com/archive/p/snes9x-euphoria"
 }

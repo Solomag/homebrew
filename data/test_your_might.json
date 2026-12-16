@@ -1,7 +1,7 @@
 {
   "name": "Test Your Might",
   "id": "test_your_might",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Button-mashing game for PSP based on the Mortal Kombat mini game of the same name.",
   "author": "Dragula96",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/test_your_might.png"
   },
+  "description": "Button-mashing game for PSP based on the Mortal Kombat mini game of the same name. You must break the object in front of you before the computer opponent breaks theirs, across 35 levels.",
   "website": "https://web.archive.org/web/20070701095450mp_/http://www.laredowebmasters.com/psp/games/tym/"
 }

@@ -1,7 +1,7 @@
 {
   "name": "Bmp Loader",
   "id": "bmp_loader",
-  "summary": "Homebrew app for PSP.",
+  "summary": "BMP image viewer for PSP.",
   "author": "z-rwt",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/bmploader01.7z/BMPL01047_00000.jpg"
     ],
     "icon": "icons/bmp_loader.png"
-  }
+  },
+  "description": "BMP image viewer for PSP. It displays 8-bit and 24-bit files from the Memory Stick, though untested cases may fail."
 }

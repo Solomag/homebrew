@@ -1,7 +1,7 @@
 {
   "name": "Biography of U.S. Presidents",
   "id": "biography_of_u.s._presidents",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Reference application for PSP with short biographies of U.S. presidents, listed in order of election and shown with portraits.",
   "author": "SuperbatXS",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/biography-of-u.-s.-presidents.-7z/BIOG02559_00000.jpg"
     ],
     "icon": "icons/biography_of_u.s._presidents.png"
-  }
+  },
+  "description": "Reference application for PSP with short biographies of U.S. presidents, listed in order of election and shown with portraits. The early release covers only the first 24 presidents."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Key[s]Tester",
   "id": "key[s]tester",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Button tester for PSP that checks the buttons and analog stick.",
   "author": "Yoti",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/keys-tester-v-41.7z/KEY(01438_00000.jpg"
     ],
     "icon": "icons/key[s]tester.png"
-  }
+  },
+  "description": "Button tester for PSP that checks the buttons and analog stick."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/quizitycoon.png"
   },
+  "description": "Small quiz game for PSP about animals, using images from Zoo Tycoon 2. The interface is in French.",
   "website": "https://web.archive.org/web/20100429025506/http://www.fullpsp.sitew.com:80/"
 }

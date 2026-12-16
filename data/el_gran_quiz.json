@@ -24,5 +24,6 @@
       "https://archive.org/download/el-gran-quiz-v-1.85.7z/ELGR01348_00000.jpg"
     ],
     "icon": "icons/el_gran_quiz.png"
-  }
+  },
+  "description": "Trivia game for PSP, in Spanish, based on a Spanish television quiz show. It tests general knowledge."
 }

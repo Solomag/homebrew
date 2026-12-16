@@ -1,7 +1,7 @@
 {
   "name": "pspKax",
   "id": "pspkax",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP written in C, based on the Flash game Kax 2003.",
   "author": "Germano Fabio (Gefa)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspkax.png"
   },
+  "description": "Puzzle game for PSP written in C, based on the Flash game Kax 2003.",
   "website": "https://web.archive.org/web/20080918095030/http://gefa.altervista.org:80/pspKax/pspkax.php"
 }

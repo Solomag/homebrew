@@ -25,5 +25,6 @@
     ],
     "icon": "icons/sonic_robo_blast_2.png"
   },
+  "description": "Unfinished port of Sonic Robo Blast 2 for PSP, a 3D open-source Sonic the Hedgehog fan game built on a modified Doom Legacy engine.",
   "website": "https://www.srb2.org"
 }

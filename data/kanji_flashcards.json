@@ -1,7 +1,7 @@
 {
   "name": "Kanji Flashcards",
   "id": "kanji_flashcards",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Kanji flash card program for PSP, showing random cards in the manner of a hiragana or katakana quiz.",
   "author": "karurosu",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/kanji-flashcards/KANJ01544_00000.png"
     ],
     "icon": "icons/kanji_flashcards.png"
-  }
+  },
+  "description": "Kanji flash card program for PSP, showing random cards in the manner of a hiragana or katakana quiz. It needs about 6350 files copied to the Memory Stick."
 }

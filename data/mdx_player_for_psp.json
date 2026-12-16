@@ -23,5 +23,6 @@
     ],
     "icon": "icons/mdx_player_for_psp.png"
   },
+  "description": "Player for MDX music files for PSP.",
   "website": "https://web.archive.org/web/20111221150031/http://clogging.web.fc2.com/psp/"
 }

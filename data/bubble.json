@@ -22,5 +22,6 @@
       "https://archive.org/download/bubble.7z/BUBB00620_00000.png"
     ],
     "icon": "icons/bubble.png"
-  }
+  },
+  "description": "Tile-matching game for PSP similar to Super Collapse or SameGame. You select touching bubbles of the same colour and earn more points for bigger groups."
 }

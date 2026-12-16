@@ -23,5 +23,6 @@
     ],
     "icon": "icons/smoove.png"
   },
+  "description": "Pixel, tile and sprite editor for PSP that reads, writes and edits PNG files. Needs LuaPlayer, tested with version 0.16.",
   "website": "https://web.archive.org/web/20080714081752/http://smoove-psp.node3000.com/"
 }

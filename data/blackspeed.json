@@ -23,5 +23,6 @@
     ],
     "icon": "icons/blackspeed.png"
   },
+  "description": "Memory Stick Pro Duo benchmark for PSP. It measures raw read and write speed independent of the file system and fragmentation, and boils the result down to a single performance index normalised to 100.",
   "website": "https://web.archive.org/web/20100102131035/http://www.xquaker.com/projects_bs.html"
 }

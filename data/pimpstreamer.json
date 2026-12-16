@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pimpstreamer.png"
   },
+  "description": "Video and audio streamer from a Windows PC to PSP over WiFi. It can stream avi, mpeg, wmv and similar formats in real time without converting them first.",
   "website": "https://web.archive.org/web/20080915122804/http://www.pimpware.org/?p=97"
 }

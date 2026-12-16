@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ndsudoku.png"
   },
+  "description": "Sudoku game for PSP, written in Python with the Nanodesktop library.",
   "website": "https://web.archive.org/web/20091031064621/http://www.gefa.altervista.org/index.php?mod=02_I_miei_progetti"
 }

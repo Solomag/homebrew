@@ -25,5 +25,6 @@
     ],
     "icon": "icons/micro_zig_zag_racer.png"
   },
+  "description": "Recreation of the NES 2D car racing game Road Fighter for PSP.",
   "website": "https://boujackluadeveloper.wordpress.com/2011/05/21/micro-zig-zag-racer-vbeta"
 }

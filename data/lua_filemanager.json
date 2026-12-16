@@ -1,7 +1,7 @@
 {
   "name": "Lua FileManager",
   "id": "lua_filemanager",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Lightweight file manager for PSP written in Lua, with copy, cut, paste and delete, and read-only access to disc and flash.",
   "author": "mallchin",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/lua_filemanager.png"
   },
+  "description": "Lightweight file manager for PSP written in Lua, with copy, cut, paste and delete, and read-only access to disc and flash.",
   "website": "https://web.archive.org/web/20070526104746/http://www.mallchin.com/luafm/"
 }

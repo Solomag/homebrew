@@ -22,5 +22,6 @@
       "https://archive.org/download/furikup.-7z/FURI00742_00000.jpg"
     ],
     "icon": "icons/furikup.png"
-  }
+  },
+  "description": "SIP phone for PSP using Voice-over-IP. It makes and receives calls over WiFi and works with a Go!Cam, Talkman microphone or headset."
 }

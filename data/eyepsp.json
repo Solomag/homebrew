@@ -25,6 +25,7 @@
     ],
     "icon": "icons/eyepsp.png"
   },
+  "description": "Laser pointer tracking application for PSP. It detects the movement of a laser pointer through a camera, so it needs a ChottoShot/GoCam.",
   "website": "https://bensaraceno.com/eyepsp/",
   "source": "https://github.com/bensaraceno/PSP"
 }

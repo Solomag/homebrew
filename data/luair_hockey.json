@@ -23,5 +23,6 @@
     ],
     "icon": "icons/luair_hockey.png"
   },
+  "description": "Air hockey game for PSP, written in Lua and based on Pong and hockey. It has a two-player mode.",
   "website": "http://zeroxorxdiexskater.weebly.com/luair-hockey.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/iz80tvgame.png"
   },
+  "description": "Z80 TV Game emulator for PSP.",
   "source": "https://github.com/taka-tuos/iZ80TVGame"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/cavestory-4end-psp.7z/CAVE01784_00000.jpg"
     ],
     "icon": "icons/cave_story_with_a_fourth_ending.png"
-  }
+  },
+  "description": "Cave Story mod for PSP that adds a fourth ending, ported using Cave Story PSP as a base."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/speed_puzzle.png"
   },
+  "description": "Sliding puzzle game for PSP, written in C/C++ and inspired by Sam Loyd's Teaser. The readme is in French.",
   "website": "https://web.archive.org/web/20081113135647/http://www.devsgen.com/index.php?option=com_content&task=view&id=22&Itemid=1"
 }

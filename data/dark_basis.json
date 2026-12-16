@@ -23,5 +23,6 @@
     ],
     "icon": "icons/dark_basis.png"
   },
+  "description": "Maze game for PSP, written in Lua, where you must find the right exit to reach the next level.",
   "website": "https://web.archive.org/web/20080306073353/http://www.mourioche.com:80/"
 }

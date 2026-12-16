@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_irc.png"
   },
+  "description": "IRC client for PSP, based on Danzel's IRC engine. Chat in text-based IRC channels over Wi-Fi.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/352-PSPIRC-IRC-Client-for-PSP-v1.1.6.html"
 }

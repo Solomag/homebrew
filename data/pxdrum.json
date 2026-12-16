@@ -22,5 +22,6 @@
       "https://archive.org/download/pxdrum_release2.7z/PXDR01554_00000.jpg"
     ],
     "icon": "icons/pxdrum.png"
-  }
+  },
+  "description": "Pattern-based drum sequencer for PSP that uses sampled drum sets. It also runs on Linux, Windows and other systems supported by SDL."
 }

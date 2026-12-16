@@ -23,5 +23,6 @@
     ],
     "icon": "icons/sopran.png"
   },
+  "description": "Web browser for PSP meant to replace the built-in one. Has tabbed browsing, a Danzeff on-screen keyboard and a template engine for its design.",
   "website": "http://www.bumuckl.com/"
 }

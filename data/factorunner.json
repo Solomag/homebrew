@@ -1,7 +1,7 @@
 {
   "name": "Factorunner",
   "id": "factorunner",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platformer for PSP with high difficulty.",
   "author": "xSlendiX",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/factorunner_psp/FACT01625_00000.png"
     ],
     "icon": "icons/factorunner.png"
-  }
+  },
+  "description": "Platformer for PSP with high difficulty. It has auto-jump and can be played with the d-pad or analog stick."
 }

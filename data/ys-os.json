@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ys-os.png"
   },
+  "description": "Lua shell for PSP with multiprocessing management.",
   "website": "https://web.archive.org/web/20070112055817/http://yossistarz.googlepages.com/ys-os"
 }

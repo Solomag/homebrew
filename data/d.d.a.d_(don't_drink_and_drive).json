@@ -1,7 +1,7 @@
 {
   "name": "d.d.a.d (Don't Drink and Drive)",
   "id": "d.d.a.d_(don't_drink_and_drive)",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D driving game for PSP, made with Lua Euphoria.",
   "author": "Ollin",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/d.d.a.d.7z/D.D.00535_00000.jpg"
     ],
     "icon": "icons/d.d.a.d_(don't_drink_and_drive).png"
-  }
+  },
+  "description": "2D driving game for PSP, made with Lua Euphoria."
 }

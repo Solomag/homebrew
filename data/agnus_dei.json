@@ -25,5 +25,6 @@
     ],
     "icon": "icons/agnus_dei.png"
   },
+  "description": "Crossover visual novel for PSP with characters from ZIGZAG's earlier titles. It runs on the ONScripter engine.",
   "website": "https://web.archive.org/web/20080412025730/http://dejavu.visualnews.net:80/"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/iconaute.png"
   },
+  "description": "Utility for PSP that changes the Memory Stick logo shown when the PSP is connected to a PC over USB. It comes in English and French.",
   "source": "https://github.com/Applelo/Iconaute"
 }

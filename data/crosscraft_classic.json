@@ -23,6 +23,7 @@
     ],
     "icon": "icons/crosscraft_classic.png"
   },
+  "description": "Recreation of Minecraft Java Edition Classic for PSP, written in C++ without the original code or copyrighted assets.",
   "source": "https://github.com/CrossCraft/CrossCraft-Classic",
   "license": "MPL-2.0"
 }

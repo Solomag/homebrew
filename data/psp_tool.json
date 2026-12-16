@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-tool.-7z/pic_0000.png"
     ],
     "icon": "icons/psp_tool.png"
-  }
+  },
+  "description": "Multi-purpose management tool for PSP. Began as an IPL extractor and now includes diagnostics such as system information and motherboard detection."
 }

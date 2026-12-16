@@ -1,7 +1,7 @@
 {
   "name": "NeoPspFetch",
   "id": "neopspfetch",
-  "summary": "System information tool that displays firmware and battery details alongside text-based art, running on official and custom firmware.",
+  "summary": "System information tool in the style of neofetch for PSP.",
   "author": "Wyped",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/neopspfetch.png"
   },
+  "description": "System information tool that displays firmware and battery details alongside text-based art, running on official and custom firmware.",
   "source": "https://github.com/Wyped/NeoPspFetch",
   "license": "MIT"
 }

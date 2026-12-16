@@ -1,7 +1,7 @@
 {
   "name": "PSP Catarom FX",
   "id": "psp_catarom_fx",
-  "summary": "Comiket catalog viewing software for PSP. Requires files from the Comiket CD-ROM catalog Disc B (C80) or DVD-ROM catalog (C81) to work.",
+  "summary": "Comiket catalog viewer for PSP.",
   "author": "Motoonsen",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_catarom_fx.png"
   },
+  "description": "Comiket catalog viewing software for PSP. Requires files from the Comiket CD-ROM catalog Disc B (C80) or DVD-ROM catalog (C81) to work.",
   "website": "https://web.archive.org/web/20120121100125/http://akiba.geocities.jp/pspfx/"
 }

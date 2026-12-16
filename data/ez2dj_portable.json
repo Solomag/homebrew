@@ -22,5 +22,6 @@
       "https://archive.org/download/ez-2-dj.-7z/EZ2D01130_00000.jpg"
     ],
     "icon": "icons/ez2dj_portable.png"
-  }
+  },
+  "description": "Rhythm game for PSP, a customized version of JzBMSPlayer themed after EZ2DJ. Long notes are not supported."
 }

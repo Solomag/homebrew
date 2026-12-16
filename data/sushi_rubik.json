@@ -25,5 +25,6 @@
     ],
     "icon": "icons/sushi_rubik.png"
   },
+  "description": "Virtual Rubik's Cube puzzle for PSP. The puzzle is solved when each face of the cube is one solid color.",
   "website": "http://teamsushi.org/category/psp"
 }

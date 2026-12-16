@@ -1,7 +1,7 @@
 {
   "name": "StarSlalom",
   "id": "starslalom",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Unofficial JetSlalom clone for PSP with a StarFox twist, a 3D flying game where you avoid all obstacles.",
   "author": "Nielkie",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/star-slalom-.-7z/STAR01071_00000.jpg"
     ],
     "icon": "icons/starslalom.png"
-  }
+  },
+  "description": "Unofficial JetSlalom clone for PSP with a StarFox twist, a 3D flying game where you avoid all obstacles. Uses the old LuaPlayer 0.16, so it needs the 1.5 kernel."
 }

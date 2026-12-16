@@ -22,5 +22,6 @@
       "https://archive.org/download/buss-para-psp.-7z/BUSS01044_00000.jpg"
     ],
     "icon": "icons/buzz_para_psp.png"
-  }
+  },
+  "description": "Trivia quiz game for PSP with multiple-choice questions grouped by subject, such as science. It includes an English question set."
 }

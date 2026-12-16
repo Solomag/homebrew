@@ -24,5 +24,6 @@
       "https://archive.org/download/mgscc.-7z/MGSC00365_00000.jpg"
     ],
     "icon": "icons/metal_gear_classic_collection.png"
-  }
+  },
+  "description": "Unofficial fan-made Metal Gear game for PSP. It is designed for PRO CFW 6.30 or newer and needs about 14 MB of free space on the Memory Stick."
 }

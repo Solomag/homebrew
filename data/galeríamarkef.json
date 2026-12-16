@@ -1,7 +1,7 @@
 {
   "name": "Galer\u00edaMarkef",
   "id": "galer\u00edamarkef",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Photo gallery application for PSP, with a Spanish interface.",
   "author": "markef",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/gm-3_20210822/GM3H00199_00000.png"
     ],
     "icon": "icons/galer\u00edamarkef.png"
-  }
+  },
+  "description": "Photo gallery application for PSP, with a Spanish interface."
 }

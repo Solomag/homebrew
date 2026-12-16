@@ -25,5 +25,6 @@
     ],
     "icon": "icons/last_card.png"
   },
+  "description": "Card game for PSP adapted from UNO.",
   "website": "https://web.archive.org/web/20081006105854/http://members.cox.net:80/mathfacts/"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/gomoku_portable_[\u4e94\u76ee\u4e26\u3079_portable].png"
   },
+  "description": "Gomoku (five-in-a-row) game for PSP for one or two players.",
   "website": "https://web.archive.org/web/20120102213723/http://addpadding.seesaa.net:80/"
 }

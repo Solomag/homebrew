@@ -24,5 +24,6 @@
       "https://archive.org/download/puzzlesquare2.7z/PUZZ01389_00000.jpg"
     ],
     "icon": "icons/puzzle_square.png"
-  }
+  },
+  "description": "Picture puzzle game for PSP where you reassemble images. It is available in Spanish and English."
 }

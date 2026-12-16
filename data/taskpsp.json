@@ -22,5 +22,6 @@
       "https://archive.org/download/ta-sk-psp.-7z/TASK01023_00000.jpg"
     ],
     "icon": "icons/taskpsp.png"
-  }
+  },
+  "description": "System status viewer for PSP, written in Lua and similar to a task manager. It shows free RAM, battery life, time, temperature and voltage, charging status and WiFi connection."
 }

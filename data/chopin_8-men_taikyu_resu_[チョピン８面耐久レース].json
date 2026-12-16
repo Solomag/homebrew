@@ -1,7 +1,7 @@
 {
   "name": "Chopin 8-men taikyu resu [\u30c1\u30e7\u30d4\u30f3\uff18\u9762\u8010\u4e45\u30ec\u30fc\u30b9]",
   "id": "chopin_8-men_taikyu_resu_[\u30c1\u30e7\u30d4\u30f3\uff18\u9762\u8010\u4e45\u30ec\u30fc\u30b9]",
-  "summary": "Homebrew game for PSP.",
+  "summary": "3D maze game for PSP in which you reach a flag-marked goal before time runs out.",
   "author": "Ichicat",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/chopin_8-men_taikyu_resu_[\u30c1\u30e7\u30d4\u30f3\uff18\u9762\u8010\u4e45\u30ec\u30fc\u30b9].png"
   },
+  "description": "3D maze game for PSP in which you reach a flag-marked goal before time runs out. It has eight stages.",
   "website": "https://web.archive.org/web/20091111223237/http://pspd.ichicat.com:80/"
 }

@@ -1,7 +1,7 @@
 {
   "name": "SlammerBall",
   "id": "slammerball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP where you play a ball that cannot stop moving.",
   "author": "MasterQ",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/slammer-ball.-7z/SLAM01100_00000.png"
     ],
     "icon": "icons/slammerball.png"
-  }
+  },
+  "description": "Arcade game for PSP where you play a ball that cannot stop moving. You change direction to collect green targets while avoiding walls and obstacles. Three difficulties, each with its own high scores."
 }

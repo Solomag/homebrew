@@ -1,7 +1,7 @@
 {
   "name": "MazeGen3D",
   "id": "mazegen3d",
-  "summary": "Homebrew game for PSP.",
+  "summary": "First-person 3D maze explorer for PSP.",
   "author": "Highsight",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/maze-gen-3-d.-7z/LUAP01449_00000.png"
     ],
     "icon": "icons/mazegen3d.png"
-  }
+  },
+  "description": "First-person 3D maze explorer for PSP. You can generate a random maze or load a custom one."
 }

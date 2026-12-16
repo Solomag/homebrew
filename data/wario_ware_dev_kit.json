@@ -1,7 +1,7 @@
 {
   "name": "Wario Ware Dev Kit",
   "id": "wario_ware_dev_kit",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Development kit for PSP for making mini-games for a Wario Ware PSP game.",
   "author": "Sam (youresam)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/wario-ware-dev-kit.-7z/WWDK00445_00000.png"
     ],
     "icon": "icons/wario_ware_dev_kit.png"
-  }
+  },
+  "description": "Development kit for PSP for making mini-games for a Wario Ware PSP game. It works as a kind of emulator for testing the mini-games, not the game itself."
 }

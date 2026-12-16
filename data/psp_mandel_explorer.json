@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-mandel-explorer.-7z/PSP%2001749_00000.jpg"
     ],
     "icon": "icons/psp_mandel_explorer.png"
-  }
+  },
+  "description": "Mandelbrot set explorer for PSP. Zoom and pan around the fractal, adjust detail, change and animate the palette, and save the view as a BMP."
 }

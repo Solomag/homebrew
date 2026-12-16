@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_wifile_transfer.png"
   },
+  "description": "FTP-based file transfer tool for PSP that moves files wirelessly between PC and PSP on firmware 3.0 OE and later. Supports WPA encryption and DHCP.",
   "website": "https://web.archive.org/web/20070224004318/http://www.gamedev-br.net:80/pspwifiletransfer/"
 }

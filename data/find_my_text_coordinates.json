@@ -22,5 +22,6 @@
       "https://archive.org/download/find-my-text-coordinates.-7z/FIND02247_00000.jpg"
     ],
     "icon": "icons/find_my_text_coordinates.png"
-  }
+  },
+  "description": "Utility for PSP Lua programmers, written in Lua. It helps you choose the X and Y position of printed text on the screen."
 }

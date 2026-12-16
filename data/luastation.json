@@ -23,5 +23,6 @@
     ],
     "icon": "icons/luastation.png"
   },
+  "description": "French-language Lua shell for PSP, built on an earlier project called LuaProg. It combines a text editor, an image editor and a hexadecimal editor, and includes documentation, so you can learn Lua and develop entirely on the console.",
   "website": "http://samy-prog.blogspot.com/"
 }

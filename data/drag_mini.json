@@ -22,5 +22,6 @@
       "https://archive.org/download/drag-mini.-7z/20210625111537.png"
     ],
     "icon": "icons/drag_mini.png"
-  }
+  },
+  "description": "Drag racing game for PSP based on real car physics, where two vehicles race from a standing start over a set distance."
 }

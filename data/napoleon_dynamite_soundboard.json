@@ -22,5 +22,6 @@
       "https://archive.org/download/ndsb.-7z/NDSB00295_00000.jpg"
     ],
     "icon": "icons/napoleon_dynamite_soundboard.png"
-  }
+  },
+  "description": "Soundboard for PSP with sound clips from Napoleon Dynamite, written in Lua."
 }

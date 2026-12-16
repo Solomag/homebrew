@@ -23,5 +23,6 @@
     ],
     "icon": "icons/rrootage.png"
   },
+  "description": "Port of Kenta Cho's abstract shooter rRootage to PSP. It has four game modes.",
   "website": "http://www.asahi-net.or.jp/~cs8k-cyu/windows/rr_e.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/peejay.png"
   },
+  "description": "Small Java virtual machine for PSP that runs graphical MIDP applets (midlets). It lets Java programmers access the PSP video and audio hardware.",
   "website": "https://web.archive.org/web/20090520003842/http://www.pimpware.org/?p=84"
 }

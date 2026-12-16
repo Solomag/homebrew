@@ -22,5 +22,6 @@
       "https://archive.org/download/a-place-beyond-psp-v-0.9/A-PL01851_00000.png"
     ],
     "icon": "icons/a_place_beyond_psp.png"
-  }
+  },
+  "description": "Exploration game for PSP, adapted from a web game. You walk through about 31 locations such as forest, cabin, lake and cave, finding chimes and doors on a journey toward a finale. It includes an optional cheat menu."
 }

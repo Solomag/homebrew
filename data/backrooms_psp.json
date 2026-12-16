@@ -1,7 +1,7 @@
 {
   "name": "Backrooms PSP",
   "id": "backrooms_psp",
-  "summary": "First-person horror game where players navigate Level 0 and the Poolrooms to activate relays and escape while evading a pursuing enemy.",
+  "summary": "First-person horror game set in the Backrooms for PSP.",
   "author": "Zerd0n",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/backrooms_psp.png"
   },
+  "description": "First-person horror game where players navigate Level 0 and the Poolrooms to activate relays and escape while evading a pursuing enemy.",
   "source": "https://github.com/Zerd0n/backrooms-psp"
 }

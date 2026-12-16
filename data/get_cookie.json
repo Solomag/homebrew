@@ -25,5 +25,6 @@
     ],
     "icon": "icons/get_cookie.png"
   },
+  "description": "Platformer for PSP in which you guide a white cat to collect biscuits while avoiding water. Jumps follow an unusual L-shaped path.",
   "website": "https://web.archive.org/web/20190717111113/http://darkzero.altervista.org/wordpress/psp-getcookie-contest-neoflash/"
 }

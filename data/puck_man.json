@@ -23,5 +23,6 @@
     ],
     "icon": "icons/puck_man.png"
   },
+  "description": "Pac-Man clone for PSP.",
   "website": "https://samy-prog.blogspot.com/2010/12/puck-man.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/marathon_infinity.png"
   },
+  "description": "Port of the Aleph One engine for PSP, running the first-person shooter Marathon Infinity. Saving, loading, sound and low and high resolution graphics work, but multiplayer, replays and music do not. Runs on 1.50 firmware and needs the original game data.",
   "website": "https://web.archive.org/web/20150428045155/http://www.barrysoft.it/blog/ports/marathon-infinity-psp"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/air-crack-psp.-7z/AIRC01056_00000.png"
     ],
     "icon": "icons/aircrack-psp.png"
-  }
+  },
+  "description": "Port of the Wi-Fi key cracking tool aircrack-ptw for PSP, based on AircrackDS. It scans access points, detects security types including WPA, has a packet sniffer and can decrypt WEP capture files."
 }

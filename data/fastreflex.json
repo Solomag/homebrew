@@ -1,7 +1,7 @@
 {
   "name": "FastReflex",
   "id": "fastreflex",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Small reflex game for PSP in which you jump and hit targets before time runs out.",
   "author": "Supermagicien",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fastreflex.png"
   },
+  "description": "Small reflex game for PSP in which you jump and hit targets before time runs out. It has a French interface.",
   "website": "https://web.archive.org/web/20100429025506/http://www.fullpsp.sitew.com:80/"
 }

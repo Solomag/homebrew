@@ -1,7 +1,7 @@
 {
   "name": "GB File Selecter",
   "id": "gb_file_selecter",
-  "summary": "App to select roms for what later became the RIN emualtor, which originally did not have a menu. Also known as \"GB File Selector\".",
+  "summary": "ROM selection menu for the RIN Game Boy emulator for PSP.",
   "author": "calcium",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/gbfile-selecter-004.7z/GBFI01492_00000.png"
     ],
     "icon": "icons/gb_file_selecter.png"
-  }
+  },
+  "description": "App to select roms for what later became the RIN emualtor, which originally did not have a menu. Also known as \"GB File Selector\"."
 }

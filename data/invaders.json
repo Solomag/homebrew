@@ -22,5 +22,6 @@
       "https://archive.org/download/inv.-7z/INVH00237_00002.png"
     ],
     "icon": "icons/invaders.png"
-  }
+  },
+  "description": "Galaga-style shooter for PSP in which you shoot enemy ships. It has a hiscore table and save/load, written in C++ with OSLib."
 }

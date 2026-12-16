@@ -1,7 +1,7 @@
 {
   "name": "Anime Wars",
   "id": "anime_wars",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Mod of Super Mario War for PSP that replaces the characters with over 30 anime figures.",
   "author": "Sp3ct0r",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/anime-wars.-7z/ANIM00935_00000.jpg"
     ],
     "icon": "icons/anime_wars.png"
-  }
+  },
+  "description": "Mod of Super Mario War for PSP that replaces the characters with over 30 anime figures. It includes modes such as capture the flag."
 }

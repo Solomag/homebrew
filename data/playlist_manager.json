@@ -22,5 +22,6 @@
       "https://archive.org/download/playlist-manager.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/playlist_manager.png"
-  }
+  },
+  "description": "Playlist editor and music player for PSP. It creates, edits and deletes playlists as .m3u files saved in the chosen music folder, and has its own built-in player."
 }

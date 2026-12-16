@@ -1,7 +1,7 @@
 {
   "name": "Apotris PSP",
   "id": "apotris_psp",
-  "summary": "Native PSP port of Apotris 4.1.0 by Akouzoukos and contributors, the block-stacking game originally made for the Game Boy Advance.",
+  "summary": "Port of Apotris, a block-stacking puzzle game for PSP.",
   "author": "dadcapgamer",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/apotris_psp.png"
   },
+  "description": "Native PSP port of Apotris 4.1.0 by Akouzoukos and contributors, the block-stacking game originally made for the Game Boy Advance.",
   "source": "https://github.com/dadcapgamer/apotrisPSP",
   "license": "AGPL-3.0"
 }

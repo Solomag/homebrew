@@ -1,7 +1,7 @@
 {
   "name": "Xump",
   "id": "xump",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP, a multi-platform title with new graphics, levels and music over its 2005 original.",
   "author": "Retroguru",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/xump.png"
   },
+  "description": "Puzzle game for PSP, a multi-platform title with new graphics, levels and music over its 2005 original.",
   "website": "https://www.retroguru.com/xump/"
 }

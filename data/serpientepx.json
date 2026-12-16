@@ -25,5 +25,6 @@
       "https://archive.org/download/serpiente-px.-7z/SERP01111_00000.jpg"
     ],
     "icon": "icons/serpientepx.png"
-  }
+  },
+  "description": "Snake clone for PSP, available in English and Spanish."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/comando-suicida-2-en.-7z/COMA01608_00000.png"
     ],
     "icon": "icons/comando_suicida_2.png"
-  }
+  },
+  "description": "Shooter for PSP where you play a soldier defending a base from invaders. Artillery strikes become available now and then, your best score is saved after each level, and you can add your own music."
 }

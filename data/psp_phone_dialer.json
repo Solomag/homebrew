@@ -1,7 +1,7 @@
 {
   "name": "PSP Phone Dialer",
   "id": "psp_phone_dialer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Phone dialer that plays touch-tone sounds for PSP.",
   "author": "dragula96",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspdialer.7z/PSP_01300_00000.png"
     ],
     "icon": "icons/psp_phone_dialer.png"
-  }
+  },
+  "description": "Phone dialer for PSP that stores numbers and plays touch-tone sounds through the speakers, to dial a nearby phone when its microphone is held close."
 }

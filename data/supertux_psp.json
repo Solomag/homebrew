@@ -22,5 +22,6 @@
       "https://archive.org/download/supertux.7z/SUPE00912_00000.jpg"
     ],
     "icon": "icons/supertux_psp.png"
-  }
+  },
+  "description": "Port of SuperTux for PSP, a jump and run platformer inspired by Super Mario Bros. The first milestone release has nine enemies and over 26 levels."
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/pspchess.png"
   },
+  "description": "Chess game for PSP, based on Boo's Chess Engine.",
   "website": "https://web.archive.org/web/20190919131217/http://bowron.us/pspchess/",
   "source": "https://github.com/cwbowron/pspchess"
 }

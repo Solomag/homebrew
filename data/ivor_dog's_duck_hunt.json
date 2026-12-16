@@ -1,7 +1,7 @@
 {
   "name": "Ivor Dog's Duck Hunt",
   "id": "ivor_dog's_duck_hunt",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Aim-and-shoot duck hunting game for PSP, written in C.",
   "author": "Ivor Dog",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/duck-hunt.-7z_202103/DUCK00806_00000.png"
     ],
     "icon": "icons/ivor_dog's_duck_hunt.png"
-  }
+  },
+  "description": "Aim-and-shoot duck hunting game for PSP, written in C. You aim with the analog stick and must keep your accuracy above 70 percent. Separate builds exist for 1.5 and for 1.0/2.0 to 2.71 firmware."
 }

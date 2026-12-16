@@ -1,7 +1,7 @@
 {
   "name": "TrailblazePSP",
   "id": "trailblazepsp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Image viewer for PSP that displays and manipulates PNG images in 3D, with screenshot support.",
   "author": "dangee",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/trailblazepsp.png"
   },
+  "description": "Image viewer for PSP that displays and manipulates PNG images in 3D, with screenshot support.",
   "website": "https://web.archive.org/web/20100714114809/http://dangee.net/tblaz1.html"
 }

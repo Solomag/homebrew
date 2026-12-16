@@ -1,7 +1,7 @@
 {
   "name": "The World To Reverse - Flanca",
   "id": "the_world_to_reverse_-_flanca",
-  "summary": "Hallucinate, the world within: a spite-filled girl, a cruel white room, an unspeakable crime. Flanca, the world without: the boy backstage, the forgotten bouquet, the man in black, the painter. A pair of powerful, uncompromising, and unconventional short stories.",
+  "summary": "Visual novel about a girl in a white room for PSP.",
   "author": "17",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/the_world_to_reverse_-_flanca.png"
   },
+  "description": "Hallucinate, the world within: a spite-filled girl, a cruel white room, an unspeakable crime. Flanca, the world without: the boy backstage, the forgotten bouquet, the man in black, the painter. A pair of powerful, uncompromising, and unconventional short stories.",
   "website": "https://apothes.is/hosted/at2006/theworldtoreverse.html"
 }

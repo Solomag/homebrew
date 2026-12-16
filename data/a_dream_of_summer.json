@@ -1,7 +1,7 @@
 {
   "name": "A Dream Of Summer",
   "id": "a_dream_of_summer",
-  "summary": "Toshiki, the realist. Mizuna, the girl he met on the roof. And BROY, the school band whose members surround them. It's the summer of their third year, and Toshiki must face not only the school festival, but also a promise that he may never be able to fulfill. [From Deja Vu ]",
+  "summary": "English-translated visual novel about a school band for PSP.",
   "author": "milkcat",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/a_dream_of_summer.png"
   },
+  "description": "Toshiki, the realist. Mizuna, the girl he met on the roof. And BROY, the school band whose members surround them. It's the summer of their third year, and Toshiki must face not only the school festival, but also a promise that he may never be able to fulfill. [From Deja Vu ]",
   "website": "https://web.archive.org/web/20090923170510/http://deja-vu.mangasos.com:80/projects-adreamofsummer.html"
 }

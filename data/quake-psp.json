@@ -23,5 +23,6 @@
     ],
     "icon": "icons/quake-psp.png"
   },
+  "description": "Port of id Software's Quake to PSP, based on Pocket Quake. You need to supply the game data files.",
   "website": "https://web.archive.org/web/20070216010828/http://home.comcast.net/~shernandez1337/"
 }

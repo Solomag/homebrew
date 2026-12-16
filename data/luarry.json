@@ -1,7 +1,7 @@
 {
   "name": "Luarry",
   "id": "luarry",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Spanish-language action game for PSP.",
   "author": "Kiketoreador, P22, Dark_Cloud, guillermo_cornielle",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
       "https://archive.org/download/luarry.-7z/snap.png"
     ],
     "icon": "icons/luarry.png"
-  }
+  },
+  "description": "Spanish-language action game for PSP. You earn money and reputation through a series of minigames to impress the girl of your dreams."
 }

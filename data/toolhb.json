@@ -22,5 +22,6 @@
       "https://archive.org/download/tool-hb-1.1.7z/pic_0000.png"
     ],
     "icon": "icons/toolhb.png"
-  }
+  },
+  "description": "EBOOT editing tool for PSP that changes an EBOOT's title, ICON0 and PIC1 and can extract the images."
 }

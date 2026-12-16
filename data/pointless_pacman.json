@@ -1,7 +1,7 @@
 {
   "name": "Pointless Pacman",
   "id": "pointless_pacman",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D Pac-Man clone for PSP written in C.",
   "author": "Brek Martin (Art)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pointless-pacman.-7z/POIN01585_00015.png"
     ],
     "icon": "icons/pointless_pacman.png"
-  }
+  },
+  "description": "2D Pac-Man clone for PSP written in C."
 }

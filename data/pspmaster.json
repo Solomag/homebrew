@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspmaster.png"
   },
+  "description": "Sega Master System and Game Gear emulator for PSP.",
   "website": "https://web.archive.org/web/20220704082601/http://pspmaster.krnl.net/"
 }

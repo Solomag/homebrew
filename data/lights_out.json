@@ -1,7 +1,7 @@
 {
   "name": "Lights Out",
   "id": "lights_out",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of the Tiger Electronics puzzle Lights Out for PSP.",
   "author": "Jeff Zemla",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/lights-out.-7z_202103/__SC01530_00000.jpg"
     ],
     "icon": "icons/lights_out.png"
-  }
+  },
+  "description": "Clone of the Tiger Electronics puzzle Lights Out for PSP. Pressing a light toggles it and its four neighbors, and the aim is to turn them all off; the minimum move count is shown."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/how.-7z/HOWH00302_00002.png"
     ],
     "icon": "icons/how.png"
-  }
+  },
+  "description": "Port of the game How by Mick Inel for PSP."
 }

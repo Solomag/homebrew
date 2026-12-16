@@ -24,5 +24,6 @@
       "https://archive.org/download/feeling.-7z/FEEL00698_00000.png"
     ],
     "icon": "icons/feeling.png"
-  }
+  },
+  "description": "Puzzle game for PSP, written in C++. It is open source."
 }

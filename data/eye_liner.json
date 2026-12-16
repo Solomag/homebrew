@@ -1,7 +1,7 @@
 {
   "name": "Eye Liner",
   "id": "eye_liner",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade puzzle game for PSP.",
   "author": "Realtech VR",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/eye_liner.png"
   },
+  "description": "Arcade puzzle game for PSP. It requires 3.40 OE or 3.71 OE custom firmware, or a 1.50 or 2.71 setup with the included files.",
   "website": "https://web.archive.org/web/20080703155619/http://www.realtech-vr.com/eyeliner/index.html"
 }

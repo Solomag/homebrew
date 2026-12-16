@@ -1,7 +1,7 @@
 {
   "name": "Capture the Flag",
   "id": "capture_the_flag",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Capture the Flag game for PSP, written in Lua.",
   "author": "Freshmilk",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/ctfv-0.1.7z/__SC01113_00000.jpg"
     ],
     "icon": "icons/capture_the_flag.png"
-  }
+  },
+  "description": "Capture the Flag game for PSP, written in Lua."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/scogger.png"
   },
+  "description": "Puzzle game for PSP. Port of the original Nintendo DS game with the same levels.",
   "website": "https://scognito.wordpress.com/2008/03/02/scogger-psp-02-is-out/"
 }

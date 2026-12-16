@@ -1,7 +1,7 @@
 {
   "name": "Dissidia Clocker",
   "id": "dissidia_clocker",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility that sets the system clock and resets it to midnight for PSP.",
   "author": "suloku",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/clocker.7z/20210611190139.png"
     ],
     "icon": "icons/dissidia_clocker.png"
-  }
+  },
+  "description": "Utility for PSP that sets the system date and time and can reset the clock to midnight, which helps keep the bonus day in Dissidia Final Fantasy. Also available as a plugin."
 }

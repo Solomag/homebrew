@@ -23,5 +23,6 @@
     ],
     "icon": "icons/lua_textreader.png"
   },
+  "description": "Text file viewer for PSP, written in Lua. It does not wrap long lines, and its switch between UNIX and PC line endings is not entirely reliable.",
   "website": "https://web.archive.org/web/20060321055439/http://haggar.pocketheaven.com/index.php?files=2"
 }

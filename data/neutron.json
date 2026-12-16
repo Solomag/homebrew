@@ -1,7 +1,7 @@
 {
   "name": "Neutron",
   "id": "neutron",
-  "summary": "Tron-style light cycle game where the action takes place on the exterior surface of a 3D cube. Single-player only, pitting the player against a basic AI opponent.",
+  "summary": "Tron-style light cycle game on the surface of a cube for PSP.",
   "author": "Josep Florit (notboolean)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/neutron_psp_v1.7z/20220127231239.png"
     ],
     "icon": "icons/neutron.png"
-  }
+  },
+  "description": "Tron-style light cycle game where the action takes place on the exterior surface of a 3D cube. Single-player only, pitting the player against a basic AI opponent."
 }

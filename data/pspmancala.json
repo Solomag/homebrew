@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspmancala.png"
   },
+  "description": "Mancala board game for PSP, using the Awari variant. Two-player turn-based strategy.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/407-PSPMancala-Mancala-Game-for-the-PSP-v1.1.0.html"
 }

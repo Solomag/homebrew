@@ -1,7 +1,7 @@
 {
   "name": "PSP Mario - The New Worlds",
   "id": "psp_mario_-_the_new_worlds",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Open source clone of the original Super Mario Bros. for PSP, with a level editor.",
   "author": "dan369",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspmario-the-new-worldsv-003.7z/snap002.bmp.png"
     ],
     "icon": "icons/psp_mario_-_the_new_worlds.png"
-  }
+  },
+  "description": "Open source clone of the original Super Mario Bros. for PSP, with a level editor."
 }

@@ -26,6 +26,7 @@
     ],
     "icon": "icons/simon_says.png"
   },
+  "description": "Memory game for PSP based on Simon Says, with three difficulty levels. Built on the Phoenix Game Engine.",
   "source": "https://github.com/sharkwouter/simonsays-psp",
   "license": "MIT",
   "languages": [

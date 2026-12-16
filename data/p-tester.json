@@ -23,5 +23,6 @@
     ],
     "icon": "icons/p-tester.png"
   },
+  "description": "Diagnostic tool for PSP with tests for keys, screen, sound, battery and the UMD drive.",
   "website": "https://web.archive.org/web/20120306032147/http://www.avanaboy-console.com/psp/releases.html"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/big_luaplayer.png"
   },
+  "description": "Lua interpreter for PSP for writing and running Lua scripts to make games and apps. It bundles libraries for controls, ad-hoc networking, dialogs, WAV sound, timers, TrueType fonts, 2D and 3D graphics and VFPU math.",
   "website": "https://code.google.com/archive/p/my-project-big-luaplayer-for-psp/"
 }

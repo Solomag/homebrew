@@ -1,7 +1,7 @@
 {
   "name": "River",
   "id": "river",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple reflex game for PSP written in Lua, aimed mainly at young children.",
   "author": "Zouzzz",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/river.png"
   },
+  "description": "Simple reflex game for PSP written in Lua, aimed mainly at young children.",
   "website": "http://bidouillouzzz.blogspot.com/2015/12/psp-psvita-river-libere.html"
 }

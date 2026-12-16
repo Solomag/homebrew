@@ -1,7 +1,7 @@
 {
   "name": "NAND Manager",
   "id": "nand_manager",
-  "summary": "Homebrew app for PSP.",
+  "summary": "NAND backup and restore tool for PSP, run from the XMB on 3.xx-based custom firmware.",
   "author": "Minerva",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/nand-manager-v-0.51/20211228173809.png"
     ],
     "icon": "icons/nand_manager.png"
-  }
+  },
+  "description": "NAND backup and restore tool for PSP, run from the XMB on 3.xx-based custom firmware. It is compatible with Pandora and Universal Unbricker dump files, and misuse can brick the console."
 }

@@ -1,7 +1,7 @@
 {
   "name": "VortexPSP",
   "id": "vortexpsp",
-  "summary": "Top-down space game where you pilot a ship with inertia-based controls to retrieve rescue pods and return them to a teleport before time runs out. Features randomized levelpacks and Amiga-style module music.",
+  "summary": "Top-down space game with inertia-based rescue missions for PSP.",
   "author": "Mach One",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/vortexpsp.png"
   },
+  "description": "Top-down space game where you pilot a ship with inertia-based controls to retrieve rescue pods and return them to a teleport before time runs out. Features randomized levelpacks and Amiga-style module music.",
   "website": "https://web.archive.org/web/20060415153923/http://www.mach-one.hu:80/"
 }

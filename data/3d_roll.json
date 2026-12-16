@@ -24,5 +24,6 @@
       "https://archive.org/download/3-d-roll/20210808065421.png"
     ],
     "icon": "icons/3d_roll.png"
-  }
+  },
+  "description": "3D arcade platform game for PSP. You guide a small ball as it falls and gets stopped by ascending bars. Made for a 2011 homebrew competition."
 }

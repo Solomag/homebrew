@@ -22,5 +22,6 @@
       "https://archive.org/download/smbpv-0.1.7z/LUAP01292_00001.jpg"
     ],
     "icon": "icons/super_mario_bros._portable.png"
-  }
+  },
+  "description": "Lua recreation of the first level of Super Mario Bros. for PSP."
 }

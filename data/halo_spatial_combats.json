@@ -1,7 +1,7 @@
 {
   "name": "HALO: Spatial combatS",
   "id": "halo_spatial_combats",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Halo-themed space shooter for PSP written in Lua, based on the SpaceRocks game.",
   "author": "Seb117",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/fthalo.-7z/FTHA00542_00001.jpg"
     ],
     "icon": "icons/halo_spatial_combats.png"
-  }
+  },
+  "description": "Halo-themed space shooter for PSP written in Lua, based on the SpaceRocks game."
 }

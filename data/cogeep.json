@@ -22,5 +22,6 @@
       "https://archive.org/download/cogeep.7z/COGE00627_00001.png"
     ],
     "icon": "icons/cogeep.png"
-  }
+  },
+  "description": "3D shooter for PSP made for a speed-coding contest."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Lua Periodic Table",
   "id": "lua_periodic_table",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Periodic table for PSP, written in Lua.",
   "author": "Xandu",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/luaperiodic-table.-7z/LUA%2001909_00000.jpg"
     ],
     "icon": "icons/lua_periodic_table.png"
-  }
+  },
+  "description": "Periodic table for PSP, written in Lua. Selecting an element shows a list of its main properties and a picture of it. A few elements are missing."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/noodle_box!.png"
   },
+  "description": "Puzzle game for PSP that plays like a mix of Snake and Tetris.",
   "website": "https://aramallo.itch.io/noodle-box"
 }

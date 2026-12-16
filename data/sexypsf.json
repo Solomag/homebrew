@@ -22,5 +22,6 @@
       "https://archive.org/download/sexypsf.-7z/SEXY01957_00000.png"
     ],
     "icon": "icons/sexypsf.png"
-  }
+  },
+  "description": "Port of the sexyPSF player for PSP that plays PlayStation PSF music files. It adds PSP remote support, pause and next/previous track."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-pac-man.-7z/LUA-00940_00000.jpg"
     ],
     "icon": "icons/lua-pac-man.png"
-  }
+  },
+  "description": "Pac-Man clone for PSP written in Lua."
 }

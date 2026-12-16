@@ -22,5 +22,6 @@
       "https://archive.org/download/dang-01293-00000/DANG01293_00001.png"
     ],
     "icon": "icons/dangerous_asp!.png"
-  }
+  },
+  "description": "ASCII snake game for PSP for one or two players on the same console. Written in C/C++."
 }

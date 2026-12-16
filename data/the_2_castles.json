@@ -1,7 +1,7 @@
 {
   "name": "The 2 Castles",
   "id": "the_2_castles",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Strategy game for PSP about a battle between two countries in a city called Sanvia.",
   "author": "Predricted",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/the-2-castles.-7z/pic_0001.png"
     ],
     "icon": "icons/the_2_castles.png"
-  }
+  },
+  "description": "Strategy game for PSP about a battle between two countries in a city called Sanvia."
 }

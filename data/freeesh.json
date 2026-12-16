@@ -1,7 +1,7 @@
 {
   "name": "Freeesh",
   "id": "freeesh",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Arcade game for PSP.",
   "author": "Realtech VR",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/freeesh.png"
   },
+  "description": "Arcade game for PSP.",
   "website": "http://www.realtech-vr.com/home/freeesh"
 }

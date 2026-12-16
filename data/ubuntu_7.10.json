@@ -22,5 +22,6 @@
       "https://archive.org/download/ubuntu-7.10-psp-edition.-7z/20210604092554.png"
     ],
     "icon": "icons/ubuntu_7.10.png"
-  }
+  },
+  "description": "French-language Lua shell for PSP that imitates the Ubuntu 7.10 desktop. It bundles small programs such as a paint tool, a text reader, a minesweeper clone and a Tux game."
 }

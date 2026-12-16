@@ -25,5 +25,6 @@
     ],
     "icon": "icons/air_hockey_psp.png"
   },
+  "description": "Air hockey game for PSP, with a two-player mode on one PSP. French, English and Spanish versions are included.",
   "website": "https://keniumdev.blogspot.com/2008/07/nouvel-homebrew-air-hockey-psp-v10.html"
 }

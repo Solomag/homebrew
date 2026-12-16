@@ -1,7 +1,7 @@
 {
   "name": "Solapy",
   "id": "solapy",
-  "summary": "Six-episode adventure RPG programmed in Lua. It follows an Aye-Aye lemur through a dark, story-driven campaign involving demons, death, and resurrection, featuring 2D platforming and puzzle-solving gameplay.",
+  "summary": "Six-episode Lua adventure RPG starring an Aye-Aye lemur for PSP.",
   "author": "Blaster's Death",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/solapy.png"
   },
+  "description": "Six-episode adventure RPG programmed in Lua. It follows an Aye-Aye lemur through a dark, story-driven campaign involving demons, death, and resurrection, featuring 2D platforming and puzzle-solving gameplay.",
   "website": "https://web.archive.org/web/20110626015621/http://www.solapy.sitew.com:80/"
 }

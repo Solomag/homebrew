@@ -1,7 +1,7 @@
 {
   "name": "Balloon Invasion",
   "id": "balloon_invasion",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the tower defense game Balloon Invasion for PSP.",
   "author": "Team Cheytac (James Cutter, TH3_H!TCH3R)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/ballon-invasion.-7z/BALL01534_00000.png"
     ],
     "icon": "icons/balloon_invasion.png"
-  }
+  },
+  "description": "Port of the tower defense game Balloon Invasion for PSP. You shoot incoming balloons and spend points on upgrades."
 }

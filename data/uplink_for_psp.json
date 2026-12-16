@@ -22,5 +22,6 @@
       "https://archive.org/download/uplink-psp.-7z/20210724161326.png"
     ],
     "icon": "icons/uplink_for_psp.png"
-  }
+  },
+  "description": "Port of the PC game Uplink: Hacker Elite for PSP, written in Lua for LuaPlayerHm. You play a freelance hacker taking contracts such as breaking into security systems and stealing data. The game text is in French."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-action-replay-converter.-7z/20210719190252.png"
     ],
     "icon": "icons/psp_action_replay_converter.png"
-  }
+  },
+  "description": "Cheat code converter for PSP. Converts Action Replay (PSPAR) cheat code files to the nitePR format, with a Windows companion program for CWCheat conversion."
 }

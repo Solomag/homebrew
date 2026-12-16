@@ -23,5 +23,6 @@
     ],
     "icon": "icons/civpsp.png"
   },
+  "description": "Turn-based 4X strategy game for the PSP-1000, played on a fixed 64x48 map. You found cities, research 30 technologies and build armies, and can win through conquest, science, diplomacy or score against three rival civilizations.",
   "source": "https://github.com/ShadowinFlight/CIVPSP"
 }

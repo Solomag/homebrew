@@ -25,5 +25,6 @@
       "https://archive.org/download/carro-px-1.2.7z/CARR00851_00001.jpg"
     ],
     "icon": "icons/carropx.png"
-  }
+  },
+  "description": "Remake of the retro handheld racing game for PSP, where you switch lanes to avoid cars and obstacles. It is part of the JuegosPX series."
 }

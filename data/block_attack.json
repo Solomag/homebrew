@@ -22,5 +22,6 @@
       "https://archive.org/download/block-attack.-7z/BLOC01091_00001.jpg"
     ],
     "icon": "icons/block_attack.png"
-  }
+  },
+  "description": "Arcade game for PSP where you dodge enemy blocks and collect life blocks. It keeps high scores and lets you change the colours of the player, enemies and lives."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Tricked Out Snowboarding",
   "id": "tricked_out_snowboarding",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Freestyle snowboarding game for PSP with no timers or races.",
   "author": "cubiCPixel",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/tricked-out.-7z/TRIC01022_00001.jpg"
     ],
     "icon": "icons/tricked_out_snowboarding.png"
-  }
+  },
+  "description": "Freestyle snowboarding game for PSP with no timers or races."
 }

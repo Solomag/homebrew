@@ -23,5 +23,6 @@
     ],
     "icon": "icons/chess_clock_aka_game_clock_psp.png"
   },
+  "description": "Analogue chess clock simulation for PSP with two linked clocks, each with hands, a flag and an activity wheel. The flags use 2D physics, and timing is only approximate.",
   "website": "https://web.archive.org/web/20090215121237/http://mk2k.net:80/serendipity/index.php?/categories/2-PSP"
 }

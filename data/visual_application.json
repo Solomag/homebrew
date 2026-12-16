@@ -22,5 +22,6 @@
       "https://archive.org/download/visual-application-0.3.7z/VISU01768_00000.jpg"
     ],
     "icon": "icons/visual_application.png"
-  }
+  },
+  "description": "Set of programs for PSP built with the Nanodesktop library: a calculator, a WAV/MP3 player, a simple voice synthesizer and OCR software."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Pssxp",
   "id": "pssxp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Snowboarding game for PSP, written in Lua.",
   "author": "Buddy4point0, DimentionT",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pssxp.-7z/PSSX00542_00000.jpg"
     ],
     "icon": "icons/pssxp.png"
-  }
+  },
+  "description": "Snowboarding game for PSP, written in Lua. It has an endless mode with bonus power-ups, unlockable content and analog stick support."
 }

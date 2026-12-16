@@ -25,5 +25,6 @@
     ],
     "icon": "icons/djsp.png"
   },
+  "description": "Audio-visual MP3 player for PSP with ten visualizers, cross-fading between them and a 10-band equalizer.",
   "website": "https://web.archive.org/web/20051103222149/http://www.andyfung.net:80/djsp/"
 }

@@ -1,7 +1,7 @@
 {
   "name": "UMD Region Changer",
   "id": "umd_region_changer",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Region-change utility for PSP that lets a UMD from another region be played.",
   "author": "Brennen Murphy (krazynez)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/umd_region_changer.png"
   },
+  "description": "Region-change utility for PSP that lets a UMD from another region be played. Run it with the UMD door open, then close the door once the XMB has loaded. It does not support Game Categories Lite.",
   "source": "https://github.com/PSP-Archive/UMD_Region_Changer"
 }

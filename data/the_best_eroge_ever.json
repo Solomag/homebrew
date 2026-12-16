@@ -1,7 +1,7 @@
 {
   "name": "The Best Eroge Ever",
   "id": "the_best_eroge_ever",
-  "summary": "A 5 minute eroge parody that covers everything from Jun Maeda to Hyakugojyuuichi. It's the best eroge ever. * Note that this game is not actually an eroge. It does contain offensive language and content, but nothing 18+",
+  "summary": "Short eroge parody visual novel for PSP.",
   "author": "Moogy",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/the_best_eroge_ever.png"
   },
+  "description": "A 5 minute eroge parody that covers everything from Jun Maeda to Hyakugojyuuichi. It's the best eroge ever. * Note that this game is not actually an eroge. It does contain offensive language and content, but nothing 18+",
   "website": "https://web.archive.org/web/20071103105934/http://www.tsukuru.info:80/tbee/"
 }

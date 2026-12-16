@@ -25,5 +25,6 @@
       "https://archive.org/download/avec-gps-v-8.7z/pic_0001.jpg"
     ],
     "icon": "icons/avec_gps.png"
-  }
+  },
+  "description": "GPS vector map viewer for PSP. It reads Polish-format map files and can show your position using a GPS device on the serial port or a PSP-290 USB GPS."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Tingle Tactics",
   "id": "tingle_tactics",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua Zelda minigame for PSP based on Tingle Tactics DX.",
   "author": "Vaza",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/tingle-tactics.-7z/LPM300335_00001.jpg"
     ],
     "icon": "icons/tingle_tactics.png"
-  }
+  },
+  "description": "Lua Zelda minigame for PSP based on Tingle Tactics DX."
 }

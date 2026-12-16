@@ -1,7 +1,7 @@
 {
   "name": "PSP Cheat Hacker",
   "id": "psp_cheat_hacker",
-  "summary": "Cheat device for the PSP. It allows users to apply cheat codes, adjust CPU clock speeds, perform memory dumps to reverse engineer games, and utilize external game loaders to boot newer titles.",
+  "summary": "Cheat device with code support, CPU clock control and memory dumps for PSP.",
   "author": "\u306d\u3053\u304b\u3076 (Nekokabu)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_cheat_hacker.png"
   },
+  "description": "Cheat device for the PSP. It allows users to apply cheat codes, adjust CPU clock speeds, perform memory dumps to reverse engineer games, and utilize external game loaders to boot newer titles.",
   "website": "http://nekokabu.s7.xrea.com/"
 }

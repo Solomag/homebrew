@@ -1,7 +1,7 @@
 {
   "name": "Rayman PSP",
   "id": "rayman_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "2D platform game for PSP based on Rayman, written in Lua.",
   "author": "Tryolivier, Psplay",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/rayman_v1.7z/RAYM00910_00000.png"
     ],
     "icon": "icons/rayman_psp.png"
-  }
+  },
+  "description": "2D platform game for PSP based on Rayman, written in Lua. It has a French interface and only a tutorial stage."
 }

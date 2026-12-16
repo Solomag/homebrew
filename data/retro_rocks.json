@@ -23,5 +23,6 @@
     ],
     "icon": "icons/retro_rocks.png"
   },
+  "description": "Asteroids-style multidirectional shooter for PSP. You shoot rocks that split into smaller ones and avoid a UFO, with adjustable gameplay options and a saved high score.",
   "website": "https://web.archive.org/web/20080514015159/http://members.cox.net:80/mathfacts/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/psys-p-info-1.15b.-7z/PSYS01234_00000.jpg"
     ],
     "icon": "icons/psysp_info.png"
-  }
+  },
+  "description": "System information viewer for PSP, written in Lua and similar to a task manager. It shows battery status, charger state and free space, and also includes a calculator, several skins and colour schemes."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/tlaftmp-3.7z/TLAF00587_00000.png"
     ],
     "icon": "icons/tlaftmp3.png"
-  }
+  },
+  "description": "MP3 player for PSP with six selectable visualizers, written in Lua."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/sabf.-7z/SABF00284_00000.png"
     ],
     "icon": "icons/super_amazing_blocks_of_fun.png"
-  }
+  },
+  "description": "Tetris clone for PSP."
 }

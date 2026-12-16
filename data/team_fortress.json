@@ -1,7 +1,7 @@
 {
   "name": "Team Fortress",
   "id": "team_fortress",
-  "summary": "Team Fortress mod on Quake port for PSP.\u00a0\u00a0 The PAK0.PAK and PAK1.PAK files from the full version of Quake are required. Copy both files to the ID1 folder. Note: controls for this mod are quite complicated. Check out the Readme for details.",
+  "summary": "Team Fortress mod for the Quake port for PSP.",
   "author": "CyberDemon",
   "ai_used": false,
   "requires_additional_files": true,
@@ -24,5 +24,6 @@
       "https://archive.org/download/team-fortress-1.3.7z/TEAM01393_00002.png"
     ],
     "icon": "icons/team_fortress.png"
-  }
+  },
+  "description": "Team Fortress mod on Quake port for PSP.\u00a0\u00a0 The PAK0.PAK and PAK1.PAK files from the full version of Quake are required. Copy both files to the ID1 folder. Note: controls for this mod are quite complicated. Check out the Readme for details."
 }

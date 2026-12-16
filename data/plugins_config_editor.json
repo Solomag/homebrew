@@ -23,5 +23,6 @@
     ],
     "icon": "icons/plugins_config_editor.png"
   },
+  "description": "Editor for the plugin configuration files on custom firmware (vsh.txt, game.txt, pops.txt and game150.txt).",
   "website": "https://web.archive.org/web/20080203123636/http://sowhat.sokowonantoka.com/"
 }

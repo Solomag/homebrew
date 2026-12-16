@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_mame4all.png"
   },
+  "description": "Port of the MAME arcade emulator to PSP, based on MAME4All for GP2X. You must supply your own arcade ROMs.",
   "website": "http://ttyman.free.fr/?cat=4"
 }

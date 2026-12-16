@@ -26,5 +26,6 @@
       "https://archive.org/download/pspbillards.-7z/PSPB01056_00001.png"
     ],
     "icon": "icons/pspbilliards.png"
-  }
+  },
+  "description": "Billiards game for PSP where you aim and shoot balls with the analog stick or D-pad."
 }

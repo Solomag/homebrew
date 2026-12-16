@@ -1,7 +1,7 @@
 {
   "name": "Stop at 1000",
   "id": "stop_at_1000",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP based on an arcade machine, in which you must stop a running counter at exactly 1000.",
   "author": "Light_AleX",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/stop-at-1000.7z/pic_0001.png"
     ],
     "icon": "icons/stop_at_1000.png"
-  }
+  },
+  "description": "Game for PSP based on an arcade machine, in which you must stop a running counter at exactly 1000."
 }

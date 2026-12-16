@@ -22,5 +22,6 @@
       "https://archive.org/download/lamecraft-medievilcraft.-7z/LAME02318_00001.jpg"
     ],
     "icon": "icons/medievilcraft.png"
-  }
+  },
+  "description": "Mod of Lamecraft, a Minecraft-style block building game for PSP, with medieval-style blocks."
 }

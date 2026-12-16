@@ -1,7 +1,7 @@
 {
   "name": "Orbz",
   "id": "orbz",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platform jumping game for PSP written in Lua, based on a PC game made with Game Maker.",
   "author": "Mako, DJShrimpy",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/orbz.-7z/__SC00916_00000.jpg"
     ],
     "icon": "icons/orbz.png"
-  }
+  },
+  "description": "Platform jumping game for PSP written in Lua, based on a PC game made with Game Maker."
 }

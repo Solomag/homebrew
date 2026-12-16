@@ -1,7 +1,7 @@
 {
   "name": "ColorPlay",
   "id": "colorplay",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Stuck-pixel repair utility that cycles through colors for PSP.",
   "author": "Ben Saraceno (caliFrag)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/colorPlay.7z/snap.png"
     ],
     "icon": "icons/colorplay.png"
-  }
+  },
+  "description": "Pixel repair utility for PSP that cycles through every red/green/blue color combination to try to free stuck pixels or revive dead ones. You can run the full 16 million colors or limit the range."
 }

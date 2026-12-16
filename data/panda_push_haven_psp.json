@@ -23,6 +23,7 @@
     ],
     "icon": "icons/panda_push_haven_psp.png"
   },
+  "description": "Sokoban puzzle game for PSP written in Rust. It runs fully offline and was previously named PandaSokoban.",
   "website": "https://qdmware.itch.io/panda-push-haven",
   "source": "https://github.com/AndrewAltimit/rust-psp"
 }

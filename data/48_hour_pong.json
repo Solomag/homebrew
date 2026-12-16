@@ -23,5 +23,6 @@
     ],
     "icon": "icons/48_hour_pong.png"
   },
+  "description": "3D Pong game for PSP, made by its author over a single weekend.",
   "website": "https://web.archive.org/web/20070126021622/http://insomniac.0x89.org/index.php?id=60"
 }

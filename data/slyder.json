@@ -22,5 +22,6 @@
       "https://archive.org/download/slyder-0.01a.-7z/SLYD01010_00000.jpg"
     ],
     "icon": "icons/slyder.png"
-  }
+  },
+  "description": "Small sliding game demo for PSP."
 }

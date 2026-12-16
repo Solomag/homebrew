@@ -1,7 +1,7 @@
 {
   "name": "Circles",
   "id": "circles",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Lua shooter for PSP in which you aim a crosshair with the analog stick and use bullets and grenades.",
   "author": "modsyn",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-circles.-7z/PSP_01079_00000.jpg"
     ],
     "icon": "icons/circles.png"
-  }
+  },
+  "description": "Lua shooter for PSP in which you aim a crosshair with the analog stick and use bullets and grenades. It needs a recent LuaPlayer."
 }

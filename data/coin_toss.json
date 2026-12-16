@@ -1,7 +1,7 @@
 {
   "name": "Coin Toss",
   "id": "coin_toss",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Coin toss simulator for PSP, written in Lua.",
   "author": "The Undead",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/coin-toss.-7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/coin_toss.png"
-  }
+  },
+  "description": "Coin toss simulator for PSP, written in Lua."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Cuthbert in the Abyss",
   "id": "cuthbert_in_the_abyss",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP made for a speed-coding contest.",
   "author": "240-185",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/cuthbert_in_the_abyss.png"
   },
+  "description": "Game for PSP made for a speed-coding contest.",
   "website": "https://web.archive.org/web/20190721231839/http://latelier240.fr/"
 }

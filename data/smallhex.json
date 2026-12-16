@@ -22,5 +22,6 @@
       "https://archive.org/download/smallHex.7z/SMAL00830_00000.jpg"
     ],
     "icon": "icons/smallhex.png"
-  }
+  },
+  "description": "Hex editor for PSP, easy to use."
 }

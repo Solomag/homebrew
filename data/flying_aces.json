@@ -22,5 +22,6 @@
       "https://archive.org/download/flying-aces-v-1.0.7z/FLYI01290_00001.png"
     ],
     "icon": "icons/flying_aces.png"
-  }
+  },
+  "description": "2D shooter for PSP with two levels and a high score table."
 }

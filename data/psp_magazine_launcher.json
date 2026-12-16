@@ -1,7 +1,7 @@
 {
   "name": "PSP Magazine Launcher",
   "id": "psp_magazine_launcher",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Magazine reader for PSP with music playback while reading.",
   "author": "Kevin Thomas (dTMSr)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/pmag-01.7z/PMAG00454_00000.jpg"
     ],
     "icon": "icons/psp_magazine_launcher.png"
-  }
+  },
+  "description": "Magazine reader for PSP with music playback while reading. Remembers your page across standby and uses a configuration file per magazine, which the app can generate."
 }

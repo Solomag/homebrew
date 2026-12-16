@@ -25,6 +25,7 @@
     ],
     "icon": "icons/psp_just_monika.png"
   },
+  "description": "Small port of the post-story Monika segment from Doki Doki Literature Club to PSP, where you can talk to Monika.",
   "source": "https://github.com/IridescentRose/PSP-Just-Monika",
   "license": "MIT"
 }

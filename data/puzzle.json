@@ -1,7 +1,7 @@
 {
   "name": "Puzzle",
   "id": "puzzle",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Sliding puzzle game for PSP, written in Lua.",
   "author": "Fazerick",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/puzzle.7z/PUZZ00682_00000.jpg"
     ],
     "icon": "icons/puzzle.png"
-  }
+  },
+  "description": "Sliding puzzle game for PSP, written in Lua."
 }

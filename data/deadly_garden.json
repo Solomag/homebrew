@@ -24,5 +24,6 @@
       "https://archive.org/download/deadly-garden.-7z_202101/DEAD01220_00000.png"
     ],
     "icon": "icons/deadly_garden.png"
-  }
+  },
+  "description": "Port of the tower-defense game Plants vs Zombies for PSP, with the first 20 levels of the original."
 }

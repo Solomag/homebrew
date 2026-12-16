@@ -1,7 +1,7 @@
 {
   "name": "Battlegrounds",
   "id": "battlegrounds",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Early deathmatch-style game for PSP.",
   "author": "Alex Wickes (Xfacter)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/battlegrounds.-7z/BATT01374_00000.jpg"
     ],
     "icon": "icons/battlegrounds.png"
-  }
+  },
+  "description": "Early deathmatch-style game for PSP. You fly around scrolling backgrounds and shoot enemies with basic AI, and it can play MP3s."
 }

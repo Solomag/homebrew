@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspplus4.png"
   },
+  "description": "Commodore Plus/4 emulator for PSP. Standalone version of PSPVice.",
   "website": "https://web.archive.org/web/20080701210752/http://perso.numericable.fr:80/~ckckck/C64_PSPVice.html"
 }

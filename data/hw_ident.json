@@ -1,7 +1,7 @@
 {
   "name": "HW Ident",
   "id": "hw_ident",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for PSP that shows hardware information based on the NAND ID and PS code.",
   "author": "harleyg",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/hw_ident.png"
   },
+  "description": "Utility for PSP that shows hardware information based on the NAND ID and PS code. It also saves the data to a file on the Memory Stick.",
   "website": "https://web.archive.org/web/20070117232527/http://harleyg.net:80/hwident.html"
 }

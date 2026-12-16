@@ -24,5 +24,6 @@
       "https://archive.org/download/naruto-ultimate-ninja-battle.-7z/NARU02666_00000.png"
     ],
     "icon": "icons/naruto_ultimate_ninja_battle.png"
-  }
+  },
+  "description": "Naruto fighting game for PSP, written in LuaPlayerPlus. It is a sequel to Naruto Ninja Battle and is based on Batalla Ninja 2.5."
 }

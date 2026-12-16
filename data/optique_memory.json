@@ -1,7 +1,7 @@
 {
   "name": "Optique Memory",
   "id": "optique_memory",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Memory game for PSP written in Lua.",
   "author": "Pilout",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/optique-memory.-7z/OPTI01408_00000.jpg"
     ],
     "icon": "icons/optique_memory.png"
-  }
+  },
+  "description": "Memory game for PSP written in Lua. You study images as they scroll past and then answer questions about them."
 }

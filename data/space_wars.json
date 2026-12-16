@@ -1,7 +1,7 @@
 {
   "name": "Space Wars",
   "id": "space_wars",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player space shooter for PSP, playable against the computer or a friend on the same PSP.",
   "author": "mathfacts",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/space_wars.png"
   },
+  "description": "Two-player space shooter for PSP, playable against the computer or a friend on the same PSP.",
   "website": "https://web.archive.org/web/20080514015159/http://members.cox.net:80/mathfacts/"
 }

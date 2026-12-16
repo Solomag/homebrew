@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspseq.png"
   },
+  "description": "Music composition app for PSP with real-time synthesis, sample playback, effects modules and a step sequencer for arranging loops into songs.",
   "website": "http://dspmusic.org/psp/"
 }

@@ -1,7 +1,7 @@
 {
   "name": "Shooting Star Hill",
   "id": "shooting_star_hill",
-  "summary": "There\u2019s one at every school \u2013 the quiet, aloof girl that nobody really wants to get to know. But this one catches Chihiro\u2019s eye when he discovers she's a fan of the cult British science fiction films he loves... and that really leaves him with very few options. [From insani ]",
+  "summary": "Visual novel about a quiet, aloof schoolgirl for PSP.",
   "author": "Ebi Shuumai II",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/shooting_star_hill.png"
   },
+  "description": "There\u2019s one at every school \u2013 the quiet, aloof girl that nobody really wants to get to know. But this one catches Chihiro\u2019s eye when he discovers she's a fan of the cult British science fiction films he loves... and that really leaves him with very few options. [From insani ]",
   "website": "https://web.archive.org/web/20071121224421/http://vndb.org:80/v59"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/helltaker_psp.png"
   },
+  "description": "Fan-made demake of Helltaker for PSP, with its own engine written in C. It includes all chapters, the boss fight, both endings and the Examtaker bonus chapter, and targets ARK-4 and ARK-5.",
   "source": "https://github.com/surelynotvain/helltaker-psp"
 }

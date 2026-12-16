@@ -22,5 +22,6 @@
       "https://archive.org/download/1.0-h-00143-00000/20211229235616.png"
     ],
     "icon": "icons/psp_pacman.png"
-  }
+  },
+  "description": "Pac-Man clone for PSP, with analog stick support, bonus fruit and an extra life every 10,000 points."
 }

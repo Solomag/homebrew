@@ -23,6 +23,7 @@
     ],
     "icon": "icons/pspattern.png"
   },
+  "description": "Music tracker for PSP in which you build songs from patterns of notes. Includes a sampler, a five-engine synthesiser, a drum kit, delay and reverb, and MIDI in and out through the PSP-MIDI adapter; fork of LittleGPTracker, requires custom firmware.",
   "website": "https://pspattern.hobbychop.com",
   "source": "https://github.com/HobbyChop/PSPATTERN"
 }

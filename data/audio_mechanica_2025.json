@@ -1,7 +1,7 @@
 {
   "name": "Audio Mechanica 2025",
   "id": "audio_mechanica_2025",
-  "summary": "Live audio effects processor for guitar with bit crusher, flanger, and distortion. Requires a headphone remote for external input.",
+  "summary": "Live guitar effects processor with bit crusher, flanger and distortion for PSP.",
   "author": "Brek Martin (Art)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/audio_mechanica_2025.png"
   },
+  "description": "Live audio effects processor for guitar with bit crusher, flanger, and distortion. Requires a headphone remote for external input.",
   "source": "https://github.com/BrekMartin/Audio-Mechanica-2025"
 }

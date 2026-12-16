@@ -23,6 +23,7 @@
     ],
     "icon": "icons/neverball.png"
   },
+  "description": "Port of the Neverball and Neverputt games for PSP, with some textures shrunk to save memory. Neverputt needs Neverball's data to work, and not all features are working.",
   "source": "https://github.com/libcg/neverball-svn-psp",
   "license": "GPL-2.0"
 }

@@ -1,7 +1,7 @@
 {
   "name": "Fall Ball",
   "id": "fall_ball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple game for PSP in which you steer a falling ball through holes.",
   "author": "TokyoDrift, Xan",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/fall-ball.-7z/pic_0003.png"
     ],
     "icon": "icons/fall_ball.png"
-  }
+  },
+  "description": "Simple game for PSP in which you steer a falling ball through holes."
 }

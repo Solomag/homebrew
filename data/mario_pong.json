@@ -22,5 +22,6 @@
       "https://archive.org/download/mario-po-ng.-7z/MARI01034_00001.png"
     ],
     "icon": "icons/mario_pong.png"
-  }
+  },
+  "description": "Two-player Pong game for PSP with a Mario theme and French text."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/beatbox.png"
   },
+  "description": "Drum machine for PSP with four different sound sets.",
   "source": "https://github.com/Babkock/Beatbox"
 }

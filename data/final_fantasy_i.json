@@ -25,5 +25,6 @@
     ],
     "icon": "icons/final_fantasy_i.png"
   },
+  "description": "Side-scrolling arcade-style recreation of the NES Final Fantasy I for PSP, built with OpenBOR.",
   "website": "https://web.archive.org/web/20100123043440/http://sites.google.com:80/site/nickypbor/demo"
 }

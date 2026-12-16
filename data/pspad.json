@@ -1,7 +1,7 @@
 {
   "name": "PSPad",
   "id": "pspad",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Text editor for PSP for writing and editing .txt files, with button-based character input.",
   "author": "Zypo",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspad.-7z/PSPA00440_00000.png"
     ],
     "icon": "icons/pspad.png"
-  }
+  },
+  "description": "Text editor for PSP for writing and editing .txt files, with button-based character input."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Ultrasound",
   "id": "ultrasound",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Ultrasound tone generator for repelling mosquitoes for PSP.",
   "author": "Hakuryu188",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/ultrasound.-7z/ULTR01073_00000.png"
     ],
     "icon": "icons/ultrasound.png"
-  }
+  },
+  "description": "Ultrasound generator for PSP with three modes: a 22 kHz tone meant to repel mosquitoes, an 18 kHz tone only younger people can hear, and a loud ultrasonic siren."
 }

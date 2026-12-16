@@ -25,5 +25,6 @@
     ],
     "icon": "icons/breakout.png"
   },
+  "description": "Remake of Atari Breakout for PSP, with Spanish text.",
   "website": "https://web.archive.org/web/20150520071623/http://www.dashhacks.com/downloads/viewcategory/46-psp-homebrew-game-competition-2013.html"
 }

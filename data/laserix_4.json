@@ -1,7 +1,7 @@
 {
   "name": "Laserix 4",
   "id": "laserix_4",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP based on the flash game Laserix by Jason Storhed.",
   "author": "Sunny",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/laserix_4.png"
   },
+  "description": "Puzzle game for PSP based on the flash game Laserix by Jason Storhed.",
   "website": "http://www.idev-world.de"
 }

@@ -1,7 +1,7 @@
 {
   "name": "Pixel R\u00e9veil",
   "id": "pixel_r\u00e9veil",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Lua utility for PSP that tries to revive stuck pixels by rapidly cycling the screen through red, green and blue.",
   "author": "pspflashsystem",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pixel-reveil.-7z/PIXE00944_00000.png"
     ],
     "icon": "icons/pixel_r\u00e9veil.png"
-  }
+  },
+  "description": "Lua utility for PSP that tries to revive stuck pixels by rapidly cycling the screen through red, green and blue. It cannot fix dead black pixels or white ones."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/3darcade-pspdemo.-7z/3DAR01391_00000.jpg"
     ],
     "icon": "icons/3d_arcadepsp.png"
-  }
+  },
+  "description": "Frontend for PSP modelled on the PC program 3D Arcade: you walk through a 3D room full of arcade cabinets and consoles to pick what to play. It also has a desktop-style cursor interface with a file explorer and media player."
 }

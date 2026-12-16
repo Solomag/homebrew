@@ -22,5 +22,6 @@
       "https://archive.org/download/pmc.-7z_202102/PSPM01729_00000.jpg"
     ],
     "icon": "icons/psp_media_center.png"
-  }
+  },
+  "description": "Music player for PSP supporting several audio formats including OGG and tracker music through MikMod. Offers playlist loop or advance mode."
 }

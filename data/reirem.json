@@ -23,5 +23,6 @@
     ],
     "icon": "icons/reirem.png"
   },
+  "description": "Irem arcade emulator for PSP, derived from FinalBurn Neo. No ROMs are included, and use is non-commercial only.",
   "source": "https://github.com/Reyanon/ReiREM"
 }

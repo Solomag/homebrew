@@ -25,5 +25,6 @@
       "https://archive.org/download/mapViewer.7z/pic_0002.png"
     ],
     "icon": "icons/map_this!.png"
-  }
+  },
+  "description": "Map viewer for PSP with a built-in GPS navigator, so a connected GPS receiver can show your position on downloadable maps."
 }

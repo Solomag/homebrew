@@ -22,5 +22,6 @@
       "https://archive.org/download/s9xTYLmecm_custom/20221021002253.png"
     ],
     "icon": "icons/snes9xtyl_mecm_custom.png"
-  }
+  },
+  "description": "Custom Super Nintendo emulator for PSP, derived from Snes9xTYL. A faster variant that merges later changes and is closer to the mod versions. The readme quotes the author's notes in Japanese."
 }

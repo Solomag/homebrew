@@ -25,5 +25,6 @@
     ],
     "icon": "icons/autographer.png"
   },
+  "description": "Math helper for PSP for algebra and a little geometry. It has volume and surface area formulas and a quick polynomial solver.",
   "website": "https://code.google.com/archive/p/autographer/downloads"
 }

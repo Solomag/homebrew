@@ -22,5 +22,6 @@
       "https://archive.org/download/crash-bandicoot-v-2.7z/CRAS01612_00001.png"
     ],
     "icon": "icons/crash_bandicoot.png"
-  }
+  },
+  "description": "Crash Bandicoot fan game for PSP, written in Lua, in French."
 }

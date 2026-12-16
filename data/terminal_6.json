@@ -1,7 +1,7 @@
 {
   "name": "Terminal 6",
   "id": "terminal_6",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle adventure game for PSP.",
   "author": "Blaster's Death, Daminor26",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/terminal-6.7z/pic_0004.png"
     ],
     "icon": "icons/terminal_6.png"
-  }
+  },
+  "description": "Puzzle adventure game for PSP."
 }

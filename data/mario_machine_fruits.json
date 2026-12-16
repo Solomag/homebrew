@@ -1,7 +1,7 @@
 {
   "name": "Mario Machine Fruits",
   "id": "mario_machine_fruits",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Spanish-language slot machine game for PSP with a Mario theme.",
   "author": "zombieSkull",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/mario-fruits.-7z/MARI01141_00000.jpg"
     ],
     "icon": "icons/mario_machine_fruits.png"
-  }
+  },
+  "description": "Spanish-language slot machine game for PSP with a Mario theme."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/beaverz.png"
   },
+  "description": "Game for PSP, originally made with the HGE engine and ported to the console.",
   "website": "https://web.archive.org/web/20110812140133/http://kennybsp.blogspot.com/2008/04/psp-homebrew.html"
 }

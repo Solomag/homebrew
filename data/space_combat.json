@@ -22,5 +22,6 @@
       "https://archive.org/download/space-combat.-7z/SPAC01122_00002.png"
     ],
     "icon": "icons/space_combat.png"
-  }
+  },
+  "description": "Space shooter for PSP, made in Lua with Spanish-language text."
 }

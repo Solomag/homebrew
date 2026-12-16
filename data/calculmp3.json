@@ -23,5 +23,6 @@
     ],
     "icon": "icons/calculmp3.png"
   },
+  "description": "Scientific calculator for PSP that can also play MP3 files from the music folder.",
   "website": "https://web.archive.org/web/20090312035237/http://mrafenne.e-monsite.com/rubrique,calculmp3-v3,270936.html"
 }

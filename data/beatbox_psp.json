@@ -22,5 +22,6 @@
       "https://archive.org/download/beat-box-psp-v-beta-3.7z/BB%20P01276_00000.jpg"
     ],
     "icon": "icons/beatbox_psp.png"
-  }
+  },
+  "description": "Beatboxer simulator for PSP, written in Lua, with a simple graphical interface."
 }

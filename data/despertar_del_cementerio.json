@@ -22,5 +22,6 @@
       "https://archive.org/download/25335-dc-8/20221010190946.png"
     ],
     "icon": "icons/despertar_del_cementerio.png"
-  }
+  },
+  "description": "Tool for PSP that installs custom firmware based on 5.00 M33-4, using the official Sony 5.00 update file you provide."
 }

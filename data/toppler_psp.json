@@ -25,5 +25,6 @@
     ],
     "icon": "icons/toppler_psp.png"
   },
+  "description": "Port of Nebulous, also known as Tower Toppler, for PSP.",
   "website": "https://toppler.sourceforge.net/"
 }

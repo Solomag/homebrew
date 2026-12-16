@@ -23,6 +23,7 @@
     ],
     "icon": "icons/esnake.png"
   },
+  "description": "Snake game for PSP written in Lua. It runs slowly as the snake grows, and also works in PPSSPP.",
   "source": "https://github.com/Pedro-Beirao/esnake",
   "license": "GPL-3.0"
 }

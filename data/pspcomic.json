@@ -23,6 +23,7 @@
     ],
     "icon": "icons/pspcomic.png"
   },
+  "description": "Comic book reader for PSP.",
   "website": "https://web.archive.org/web/20080911013235/http://archaemic.awardspace.com:80/psp/?",
   "source": "https://github.com/yoshi314/pspcomic",
   "license": "GPL-2.0"

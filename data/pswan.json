@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pswan.png"
   },
+  "description": "WonderSwan emulator for PSP. It is open source and based on OSwan.",
   "website": "https://web.archive.org/web/20060205022932/http://www.geocities.jp:80/kmg00010/"
 }

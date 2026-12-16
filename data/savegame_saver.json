@@ -1,7 +1,7 @@
 {
   "name": "SaveGame Saver",
   "id": "savegame_saver",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Backup tool for PSP that saves and restores your SAVEDATA folder.",
   "author": "fede94boss",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/savegame_saver.png"
   },
+  "description": "Backup tool for PSP that saves and restores your SAVEDATA folder. It was made with Lua Player Plus.",
   "website": "https://web.archive.org/web/20121231010622/http://taketheball.altervista.org/"
 }

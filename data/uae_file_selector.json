@@ -22,5 +22,6 @@
       "https://archive.org/download/uae-file-selector/UAE_01626_00000.png"
     ],
     "icon": "icons/uae_file_selector.png"
-  }
+  },
+  "description": "File selector for the PSP port of the UAE Amiga emulator. You pick a game file in it, and the emulator loads that file the next time it starts."
 }

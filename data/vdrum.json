@@ -22,5 +22,6 @@
       "https://archive.org/download/vdrum.-7z/VDRU00494_00000.jpg"
     ],
     "icon": "icons/vdrum.png"
-  }
+  },
+  "description": "Open source drum kit simulator for PSP. Each drum is played with its own button rather than on a timeline like PSP Rhythm and PSP Kick."
 }

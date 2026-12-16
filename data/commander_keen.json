@@ -23,5 +23,6 @@
     ],
     "icon": "icons/commander_keen.png"
   },
+  "description": "Port of CloneKeen, an open-source Commander Keen clone, for PSP. Based on CloneKeen 8.3.",
   "website": "https://web.archive.org/web/20060423020830/http://www.teamemergencyexit.com/"
 }

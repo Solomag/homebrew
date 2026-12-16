@@ -22,5 +22,6 @@
       "https://archive.org/download/da-beta-v-0.1.7z/20210723015443.png"
     ],
     "icon": "icons/diamondsion_assault.png"
-  }
+  },
+  "description": "2D side-scrolling shooter for PSP made with LuaDEV. A PC version also exists."
 }

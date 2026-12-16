@@ -22,5 +22,6 @@
       "https://archive.org/download/heroes-empire.-7z/HERO01327_00001.png"
     ],
     "icon": "icons/heroe's_empire.png"
-  }
+  },
+  "description": "Real-time strategy game for PSP inspired by Age of Empires, written in Lua. It is unfinished."
 }

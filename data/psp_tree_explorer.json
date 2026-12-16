@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_tree_explorer.png"
   },
+  "description": "File manager for PSP with a Windows-style interface and Japanese text.",
   "website": "https://web.archive.org/web/20121013084157/http://yuh0q223.jp.net:80/Psp.aspx"
 }

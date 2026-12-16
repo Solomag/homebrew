@@ -1,7 +1,7 @@
 {
   "name": "New UMD Dumper",
   "id": "new_umd_dumper",
-  "summary": "Homebrew app for PSP.",
+  "summary": "UMD dumper for PSP that extracts UMD discs as ISO image files.",
   "author": "Tsukasa Ooi (lS[UMD/2kdlSU])",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/umddump.-7z/UMDD00540_00000.jpg"
     ],
     "icon": "icons/new_umd_dumper.png"
-  }
+  },
+  "description": "UMD dumper for PSP that extracts UMD discs as ISO image files."
 }

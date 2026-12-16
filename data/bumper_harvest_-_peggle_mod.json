@@ -22,5 +22,6 @@
       "https://archive.org/download/bumper-harvest-pegglemod.-7z/BUMP02377_00000.jpg"
     ],
     "icon": "icons/bumper_harvest_-_peggle_mod.png"
-  }
+  },
+  "description": "Peggle-style mod of Bumper Harvest for PSP, with changed images and adjusted peg values and extra balls."
 }

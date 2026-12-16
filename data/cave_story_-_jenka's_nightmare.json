@@ -22,5 +22,6 @@
       "https://archive.org/download/jncavestorypsp.7z/JNCA01547_00000.jpg"
     ],
     "icon": "icons/cave_story_-_jenka's_nightmare.png"
-  }
+  },
+  "description": "Cave Story mod for PSP, ported using Cave Story PSP as a base."
 }

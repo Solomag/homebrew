@@ -25,5 +25,6 @@
     ],
     "icon": "icons/galactic_breakout.png"
   },
+  "description": "Breakout clone for PSP with bricks that have different properties and 13 bonuses to collect.",
   "website": "https://web.archive.org/web/20080417015654/http://www.galacticbreakout.com:80/"
 }

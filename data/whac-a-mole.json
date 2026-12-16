@@ -1,7 +1,7 @@
 {
   "name": "Whac-a-Mole",
   "id": "whac-a-mole",
-  "summary": "Homebrew game for PSP.",
+  "summary": "3D Whac-A-Mole game for PSP.",
   "author": "kenny.bsp",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/mole.7z/MOLE00429_00001.png"
     ],
     "icon": "icons/whac-a-mole.png"
-  }
+  },
+  "description": "3D Whac-A-Mole game for PSP."
 }

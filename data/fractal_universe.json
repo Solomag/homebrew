@@ -22,5 +22,6 @@
       "https://archive.org/download/fractal-universe.-7z/FRAC01582_00000.jpg"
     ],
     "icon": "icons/fractal_universe.png"
-  }
+  },
+  "description": "Mandelbrot set fractal explorer for PSP. It has an overlay viewfinder window to zoom into the set."
 }

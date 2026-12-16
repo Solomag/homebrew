@@ -1,7 +1,7 @@
 {
   "name": "Simple Doom/Duke File Selector",
   "id": "simple_doom_duke_file_selector",
-  "summary": "Homebrew app for PSP.",
+  "summary": "File selector for the PSP Doom port.",
   "author": "Cpasjuste",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/sdfs_20211008/SDFS00432_00000.png"
     ],
     "icon": "icons/simple_doom_duke_file_selector.png"
-  }
+  },
+  "description": "File selector for the PSP Doom port. It lets you pick which WAD file to load from the Memory Stick, for Doom 2, Heretic or Duke levels. You supply the WADs yourself and the Doom port must already be installed."
 }

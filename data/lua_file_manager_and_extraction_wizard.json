@@ -1,7 +1,7 @@
 {
   "name": "Lua File Manager and Extraction Wizard",
   "id": "lua_file_manager_and_extraction_wizard",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Lua file manager for PSP with a GUI for extracting zip files.",
   "author": "corytheidiot",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/extraction-gui.-7z/20210611185021.png"
     ],
     "icon": "icons/lua_file_manager_and_extraction_wizard.png"
-  }
+  },
+  "description": "Lua file manager for PSP with a GUI for extracting zip files."
 }

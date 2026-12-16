@@ -22,5 +22,6 @@
       "https://archive.org/download/kwizz-psp-1.2.7z/KWIZ00995_00000.jpg"
     ],
     "icon": "icons/kwizz_psp.png"
-  }
+  },
+  "description": "Quiz game for PSP with questions about the PSP world, in French and English versions."
 }

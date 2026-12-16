@@ -25,5 +25,6 @@
     ],
     "icon": "icons/psp_drone.png"
   },
+  "description": "Remote control application for PSP that flies a Parrot-style drone over Wi-Fi. Can perform flips in all directions on the v2 drone and trigger LED and movement animations.",
   "source": "https://github.com/DSMarine/PSPDrone05Rel"
 }

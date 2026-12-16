@@ -1,7 +1,7 @@
 {
   "name": "PSP Simple Calculator",
   "id": "psp_simple_calculator",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Basic calculator for PSP as a native EBOOT, so it does not need Lua Player.",
   "author": "the_darkside_986",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-simple-calc-1.0-beta.-7z/PSP 01883_00000.jpg"
     ],
     "icon": "icons/psp_simple_calculator.png"
-  }
+  },
+  "description": "Basic calculator for PSP as a native EBOOT, so it does not need Lua Player."
 }

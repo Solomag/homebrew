@@ -23,5 +23,6 @@
     ],
     "icon": "icons/gamingtool.png"
   },
+  "description": "Collection of games and utilities for PSP, written in Lua. The interface is in French.",
   "website": "https://web.archive.org/web/20260517102827/http://www.loicdu28.e3b.org/"
 }

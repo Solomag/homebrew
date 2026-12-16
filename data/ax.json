@@ -22,5 +22,6 @@
       "https://archive.org/download/ax2.37.7z/20210724190844.png"
     ],
     "icon": "icons/ax.png"
-  }
+  },
+  "description": "Download manager for PSP that fetches homebrew, themes, plugins and saves without a computer. It also has a plugin manager, Memory Stick browser and news reader, but downloading no longer works."
 }

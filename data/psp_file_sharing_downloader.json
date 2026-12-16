@@ -24,5 +24,6 @@
       "https://archive.org/download/pspfsdita.-7z/20210613203159.png"
     ],
     "icon": "icons/psp_file_sharing_downloader.png"
-  }
+  },
+  "description": "Download manager for PSP that fetches files over Wi-Fi from a list of URLs, including file-sharing hosts such as Rapidshare. The interface is in Italian."
 }

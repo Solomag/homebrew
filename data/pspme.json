@@ -22,5 +22,6 @@
       "https://archive.org/download/pspME-bin-0.2.1/PSPM01127_00000.png"
     ],
     "icon": "icons/pspme.png"
-  }
+  },
+  "description": "Java ME emulator for PSP, based on phoneME, for running MIDP applications. Lets you browse for JAR files on the Memory Stick."
 }

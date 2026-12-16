@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_millionaire_[spanish].png"
   },
+  "description": "Quiz game for PSP based on the TV show Who Wants to Be a Millionaire, written in Lua. This is the Spanish version.",
   "website": "http://www.evilmana.com/"
 }

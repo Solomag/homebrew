@@ -1,7 +1,7 @@
 {
   "name": "Bruce Lua",
   "id": "bruce_lua",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Fast-paced 2D beat-em-up for PSP, written in Lua.",
   "author": "PSPKOR",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/bruce-lua.-7z/BRUC00819_00000.jpg"
     ],
     "icon": "icons/bruce_lua.png"
-  }
+  },
+  "description": "Fast-paced 2D beat-em-up for PSP, written in Lua. You play Bruce Lee against Ryu, who has basic AI, with a training mode, scoring and a side-scrolling background."
 }

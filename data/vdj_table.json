@@ -22,5 +22,6 @@
       "https://archive.org/download/vdjtable.-7z/VDJT00716_00000.jpg"
     ],
     "icon": "icons/vdj_table.png"
-  }
+  },
+  "description": "DJ table simulator for PSP inspired by VDrum. You play built-in beats and sounds with the buttons to pretend to be a DJ."
 }

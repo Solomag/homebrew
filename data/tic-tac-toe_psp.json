@@ -22,5 +22,6 @@
       "https://archive.org/download/tic-tac-toe.-7z/TICT00864_00001.jpg"
     ],
     "icon": "icons/tic-tac-toe_psp.png"
-  }
+  },
+  "description": "Port of Tic-Tac-Toe to PSP, written with SDL."
 }

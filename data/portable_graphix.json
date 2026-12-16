@@ -23,5 +23,6 @@
     ],
     "icon": "icons/portable_graphix.png"
   },
+  "description": "Drawing app for PSP that lets you draw and save graphics.",
   "website": "https://web.archive.org/web/20080407043732/http://www.totalhomebrews.power-heberg.com/JDourlens/homebrew/portablegraphix/index.html"
 }

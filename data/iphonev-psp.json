@@ -24,5 +24,6 @@
       "https://archive.org/download/iphone-v-psp/IPHO00985_00000.png"
     ],
     "icon": "icons/iphonev-psp.png"
-  }
+  },
+  "description": "Shell application for PSP that recreates the iPhone interface."
 }

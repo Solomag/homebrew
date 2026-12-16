@@ -1,7 +1,7 @@
 {
   "name": "2Run",
   "id": "2run",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language two-player racing game for PSP.",
   "author": "Arthur42asse",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/2-run.-7z/2RUN00392_00000.jpg"
     ],
     "icon": "icons/2run.png"
-  }
+  },
+  "description": "French-language two-player racing game for PSP. Each player controls a runner and presses buttons as fast as possible to get ahead."
 }

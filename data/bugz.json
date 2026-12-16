@@ -1,7 +1,7 @@
 {
   "name": "Bugz",
   "id": "bugz",
-  "summary": "Bugz is a puzzle game where players trigger chain reactions to pop bugs across seventeen levels. It includes an online high score table and supports custom MP3 soundtracks.",
+  "summary": "Chain-reaction puzzle game about popping bugs for PSP.",
   "author": "David Perry (InsertWittyName)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/bugz.7z/BUGZ00440_00003.png"
     ],
     "icon": "icons/bugz.png"
-  }
+  },
+  "description": "Bugz is a puzzle game where players trigger chain reactions to pop bugs across seventeen levels. It includes an online high score table and supports custom MP3 soundtracks."
 }

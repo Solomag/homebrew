@@ -25,5 +25,6 @@
     ],
     "icon": "icons/runaway_car.png"
   },
+  "description": "3D car racing game for PSP, written in Lua.",
   "website": "https://code.google.com/archive/p/runawaycar-psp"
 }

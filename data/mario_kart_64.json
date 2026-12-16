@@ -23,5 +23,6 @@
     ],
     "icon": "icons/mario_kart_64.png"
   },
+  "description": "Kart racing game for PSP, written in Lua and based on Mario Kart 64, with a large cast of Nintendo characters.",
   "source": "https://github.com/Yonaba/mario-kart"
 }

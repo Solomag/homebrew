@@ -1,7 +1,7 @@
 {
   "name": "LuaBreakout",
   "id": "luabreakout",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space Invaders-style shooter for PSP, written in Lua.",
   "author": "Marc Weisser (mc99)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/breakout.7z_202107/LUAP01292_00000.png"
     ],
     "icon": "icons/luabreakout.png"
-  }
+  },
+  "description": "Space Invaders-style shooter for PSP, written in Lua. A wall of coloured blocks descends and you shoot them down before they get too close."
 }

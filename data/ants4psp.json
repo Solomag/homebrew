@@ -23,5 +23,6 @@
     ],
     "icon": "icons/ants4psp.png"
   },
+  "description": "Card game for PSP based on the PC game Ants (also called Castle Wars). Cards you can play are marked, and the computer's cards are shown after each turn.",
   "website": "https://web.archive.org/web/20080228151342/http://joppy.awardspace.com/programs.html"
 }

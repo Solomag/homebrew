@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fmsx_for_psp.png"
   },
+  "description": "MSX home computer emulator for PSP, based on fMSX 3.0.",
   "website": "https://web.archive.org/web/20050727004155/http://osakanapsp.hp.infoseek.co.jp:80/"
 }

@@ -1,7 +1,7 @@
 {
   "name": "PSP Tower Defense",
   "id": "psp_tower_defense",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tower defense game for PSP based on Desktop Tower Defence.",
   "author": "TacticalPenguin",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/psptdv-0.1.7z/20210620071555.png"
     ],
     "icon": "icons/psp_tower_defense.png"
-  }
+  },
+  "description": "Tower defense game for PSP based on Desktop Tower Defence."
 }

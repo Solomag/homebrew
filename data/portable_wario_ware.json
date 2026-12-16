@@ -22,5 +22,6 @@
       "https://archive.org/download/wario-ware.-7z/WARI00977_00001.png"
     ],
     "icon": "icons/portable_wario_ware.png"
-  }
+  },
+  "description": "WarioWare-inspired minigame collection for PSP written in Lua, in French. It includes ten minigames."
 }

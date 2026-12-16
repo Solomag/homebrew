@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psplink.png"
   },
+  "description": "Loader and debugging tool for PSP homebrew development. Provides a shell over SIO, USB or Wi-Fi, USB file transfer, a debugger and a GDB server.",
   "source": "https://github.com/173210/psplink"
 }

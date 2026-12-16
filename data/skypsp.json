@@ -25,6 +25,7 @@
     ],
     "icon": "icons/skypsp.png"
   },
+  "description": "Webcam suite for PSP made of two apps. Using the Go!Cam, it uploads a picture to an FTP server of your choice every half second.",
   "website": "https://bensaraceno.com/skypsp/",
   "source": "https://github.com/bensaraceno/PSP"
 }

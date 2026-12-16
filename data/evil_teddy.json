@@ -1,7 +1,7 @@
 {
   "name": "Evil Teddy",
   "id": "evil_teddy",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Action game for PSP in which you play an evil bear causing chaos on a farm.",
   "author": "Alchemy Studios",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/evil-teddy.-7z/EVIL00906_00000.jpg"
     ],
     "icon": "icons/evil_teddy.png"
-  }
+  },
+  "description": "Action game for PSP in which you play an evil bear causing chaos on a farm."
 }

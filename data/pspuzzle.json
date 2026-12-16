@@ -22,5 +22,6 @@
       "https://archive.org/download/eboo-00649-00000/PSPU01176_00000.png"
     ],
     "icon": "icons/pspuzzle.png"
-  }
+  },
+  "description": "Sliding 15-tile puzzle game for PSP with animated tiles, random puzzles and a timer."
 }

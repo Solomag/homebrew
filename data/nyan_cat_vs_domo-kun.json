@@ -23,5 +23,6 @@
     ],
     "icon": "icons/nyan_cat_vs_domo-kun.png"
   },
+  "description": "Shoot 'em up for PSP in which you fly Nyan Cat through space against Domo-kun enemies. Domos use six attack types that unlock as your score rises.",
   "source": "https://github.com/McL0v1n-therealone/nyan-cat-vs-domo-kun"
 }

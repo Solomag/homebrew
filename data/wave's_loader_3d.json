@@ -22,5 +22,6 @@
       "https://archive.org/download/3-d.-7z/3DHO00119_00000.jpg"
     ],
     "icon": "icons/wave's_loader_3d.png"
-  }
+  },
+  "description": "3D model viewer for PSP that loads OBJ files. Some OBJ files will not load, for example files larger than about 1.2 MB."
 }

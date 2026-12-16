@@ -22,5 +22,6 @@
       "https://archive.org/download/zahlo-mania.-7z/ZAHL00996_00001.jpg"
     ],
     "icon": "icons/zahlomania.png"
-  }
+  },
+  "description": "Numerology app for PSP in German. You enter a name and optionally a birth date, and it calculates the supposed hidden character traits from the digit sums."
 }

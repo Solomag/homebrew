@@ -22,5 +22,6 @@
       "https://archive.org/download/run-forever.-7z/RUN%2001070_00005.png"
     ],
     "icon": "icons/run_forever.png"
-  }
+  },
+  "description": "Small rhythm-style running game demo for PSP with a French interface. You press the right button at the right time to jump obstacles and score points."
 }

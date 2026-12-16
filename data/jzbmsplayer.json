@@ -23,5 +23,6 @@
     ],
     "icon": "icons/jzbmsplayer.png"
   },
+  "description": "Japanese BMS player for PSP, for playing BMS rhythm-game chart files with streamed audio and key sounds.",
   "website": "https://web.archive.org/web/20051231092953/http://pspsoftware.ddo.jp:80/wiki/?JzBMSPlayer"
 }

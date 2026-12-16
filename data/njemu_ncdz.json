@@ -22,5 +22,6 @@
       "https://archive.org/download/njemu-ncdz/NCDZ00303_00000.png"
     ],
     "icon": "icons/njemu_ncdz.png"
-  }
+  },
+  "description": "Neo Geo CDZ emulator for PSP. It needs your own CD images plus the neocd.bin BIOS and the Neo Geo LO ROM."
 }

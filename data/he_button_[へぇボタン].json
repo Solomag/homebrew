@@ -1,7 +1,7 @@
 {
   "name": "He Button [\u3078\u3047\u30dc\u30bf\u30f3]",
   "id": "he_button_[\u3078\u3047\u30dc\u30bf\u30f3]",
-  "summary": "Simple novelty homebrew app that plays the iconic \"Hee!\" sound effect from a Japanese trivia TV show whenever you press a button.",
+  "summary": "Novelty app that plays the Japanese 'Hee!' sound effect for PSP.",
   "author": "calcium",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/he_button_[\u3078\u3047\u30dc\u30bf\u30f3].png"
   },
+  "description": "Simple novelty homebrew app that plays the iconic \"Hee!\" sound effect from a Japanese trivia TV show whenever you press a button.",
   "website": "https://web.archive.org/web/20050516014358/http://www.nurs.or.jp:80/~calcium/wearable/"
 }

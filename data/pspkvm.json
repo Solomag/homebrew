@@ -22,5 +22,6 @@
       "https://archive.org/download/pspkvm.7z/20210613174817.png"
     ],
     "icon": "icons/pspkvm.png"
-  }
+  },
+  "description": "Java ME emulator for PSP, based on phoneME, for running MIDP applications."
 }

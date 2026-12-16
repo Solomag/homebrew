@@ -23,5 +23,6 @@
     ],
     "icon": "icons/kitty_book_portable.png"
   },
+  "description": "Text file reader for PSP supporting normal, Unicode and Unicode BE files. It shows text in TrueType fonts with adjustable size, and offers a bitmap font alternative.",
   "website": "https://web.archive.org/web/20051107091027/http://spaces.msn.com:80/members/KittyBookPSP/"
 }

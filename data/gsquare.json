@@ -25,5 +25,6 @@
       "https://archive.org/download/gSquare.7z/GSQU01596_00000.png"
     ],
     "icon": "icons/gsquare.png"
-  }
+  },
+  "description": "Platformer for PSP in which you change the direction of gravity to solve over 40 levels and rescue a princess. Levels include ice, lasers, cannons and breakable blocks."
 }

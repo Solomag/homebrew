@@ -23,5 +23,6 @@
     ],
     "icon": "icons/castaway_psp.png"
   },
+  "description": "Atari ST emulator for PSP. The ST was a 16/32-bit home computer from the mid-1980s, and the emulator is also available on other platforms.",
   "website": "https://web.archive.org/web/20071111174749/http://www.codejedi.com:80/shadowplan/castaway.html"
 }

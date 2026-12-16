@@ -1,7 +1,7 @@
 {
   "name": "PSP Adhoc Messenger",
   "id": "psp_adhoc_messenger",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Ad hoc chat program for PSP.",
   "author": "Mickael2054",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/pspadhoc-messenger.-7z/20210718192422.png"
     ],
     "icon": "icons/psp_adhoc_messenger.png"
-  }
+  },
+  "description": "Ad hoc chat program for PSP. Keeps a timestamped list of conversations, plays a sound on new messages and shows when someone connects or disconnects."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/i-phone-simulator-vt-2.7z/iphone.jpg"
     ],
     "icon": "icons/iphone_simulator.png"
-  }
+  },
+  "description": "Lua shell for PSP with a full iPhone-style interface."
 }

@@ -24,5 +24,6 @@
       "https://archive.org/download/descent-psp.-7z/DESC00710_00002.png"
     ],
     "icon": "icons/descent_for_psp.png"
-  }
+  },
+  "description": "Port of D1X-Rebirth, a Descent source port, for PSP. You need the original Descent game files."
 }

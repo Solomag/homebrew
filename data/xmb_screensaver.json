@@ -22,5 +22,6 @@
       "https://archive.org/download/xmb-screensaver-v-2.7z/XMB_01710_00000.jpg"
     ],
     "icon": "icons/xmb_screensaver.png"
-  }
+  },
+  "description": "Plugin for PSP that launches a screensaver EBOOT after about 3.5 minutes without activity in the XMB. The timer resets on button presses, video or music playback, and USB connections."
 }

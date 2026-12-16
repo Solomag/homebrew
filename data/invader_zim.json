@@ -1,7 +1,7 @@
 {
   "name": "Invader Zim",
   "id": "invader_zim",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling avoider game for PSP written in Lua.",
   "author": "Shockzone Games",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/invader-zim.-7z/INVA01112_00001.png"
     ],
     "icon": "icons/invader_zim.png"
-  }
+  },
+  "description": "Side-scrolling avoider game for PSP written in Lua. It is an abandoned beta with a single level."
 }

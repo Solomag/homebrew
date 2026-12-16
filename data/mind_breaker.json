@@ -1,7 +1,7 @@
 {
   "name": "Mind Breaker",
   "id": "mind_breaker",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language Mastermind-style code-breaking game for PSP.",
   "author": "Cyril92",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspmind-breakerv-1.0.7z/PSPM01596_00000.jpg"
     ],
     "icon": "icons/mind_breaker.png"
-  }
+  },
+  "description": "French-language Mastermind-style code-breaking game for PSP."
 }

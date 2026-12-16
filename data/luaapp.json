@@ -1,7 +1,7 @@
 {
   "name": "LuaApp",
   "id": "luaapp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "French-language Lua tutorial app for PSP.",
   "author": "CristianoH",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/lua-app.-7z/LUAA00515_00000.png"
     ],
     "icon": "icons/luaapp.png"
-  }
+  },
+  "description": "French-language Lua tutorial app for PSP. It has lessons on the basics, on printing a message to the screen and on displaying an image, plus a set of useful LuaPlayer functions."
 }

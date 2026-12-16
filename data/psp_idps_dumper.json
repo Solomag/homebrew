@@ -1,7 +1,7 @@
 {
   "name": "PSP IDPS Dumper",
   "id": "psp_idps_dumper",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Tool that dumps the console IDPS for PSP.",
   "author": "Yoti",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/psp_idps_dumper.png"
   },
+  "description": "Tool for PSP and PS Vita that finds and dumps the console's IDPS, its unique identifier, which also carries information about the model.",
   "source": "https://github.com/Yoti/psp_idpsdump",
   "license": "GPL-3.0"
 }

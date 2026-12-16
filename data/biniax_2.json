@@ -25,6 +25,7 @@
     ],
     "icon": "icons/biniax_2.png"
   },
+  "description": "Port of the Biniax 2 puzzle game for PSP. You move one element across a field of element pairs, taking pairs that contain your element, and try to survive as the board scrolls. It has timed, tactical and two-player modes.",
   "website": "http://www.biniax.com/",
   "source": "https://github.com/PSP-Archive/BINIAX2PSP",
   "license": "Zlib"

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/abombniball.png"
   },
+  "description": "Port of a game by Martin Donlon for PSP, itself based on a game of the same name from an ST Format cover disk.",
   "website": "https://web.archive.org/web/20060414135422/http://freakdave.xbox-scene.com:80/abx.html"
 }

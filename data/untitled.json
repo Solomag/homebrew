@@ -1,7 +1,7 @@
 {
   "name": "Untitled",
   "id": "untitled",
-  "summary": "You can move around in a 2D plane and you can also see you point of view. The catch is that not all walls are solid, some are glitched and you can walk through them.",
+  "summary": "2D game with a point-of-view wall mechanic for PSP.",
   "author": "KorigamiK",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,6 +25,7 @@
     ],
     "icon": "icons/untitled.png"
   },
+  "description": "You can move around in a 2D plane and you can also see you point of view. The catch is that not all walls are solid, some are glitched and you can walk through them.",
   "website": "https://korigamik.itch.io/untitled-psp",
   "source": "https://github.com/KorigamiK/UntitledPSP",
   "license": "MIT"

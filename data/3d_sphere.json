@@ -22,5 +22,6 @@
       "https://archive.org/download/3-d-sphere.-7z/pic_0000.jpg"
     ],
     "icon": "icons/3d_sphere.png"
-  }
+  },
+  "description": "Image viewer tech demo for PSP. It shows 14 images mapped inside a 3D sphere that you can rotate to look around the whole panorama."
 }

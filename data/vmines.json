@@ -23,5 +23,6 @@
     ],
     "icon": "icons/vmines.png"
   },
+  "description": "Minesweeper clone for PSP with two modes: clear the field, or cross it from corner to corner. The first move is always safe, and an OGG file placed next to the EBOOT plays as music.",
   "website": "https://vmines.sourceforge.net/"
 }

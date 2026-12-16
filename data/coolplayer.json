@@ -1,7 +1,7 @@
 {
   "name": "CoolPlayer",
   "id": "coolplayer",
-  "summary": "Audio player for PSP. The player supports a wide range of audio formats, including APE, FLAC, WavPack (WV), AAC/M4A, MP3, and other formats.",
+  "summary": "Audio player supporting formats such as APE, FLAC and WavPack for PSP.",
   "author": "cooleyes",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/cool-player.-7z/20210806120256.png"
     ],
     "icon": "icons/coolplayer.png"
-  }
+  },
+  "description": "Audio player for PSP. The player supports a wide range of audio formats, including APE, FLAC, WavPack (WV), AAC/M4A, MP3, and other formats."
 }

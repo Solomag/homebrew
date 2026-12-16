@@ -1,7 +1,7 @@
 {
   "name": "Dragon Fighter",
   "id": "dragon_fighter",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple map and player engine for PSP.",
   "author": "Gary Schilling (Gary13579)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/dragon_fighter.png"
   },
+  "description": "Simple map and player engine for PSP.",
   "website": "https://web.archive.org/web/20060614023643/http://psp.indocron.org/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/no-na-me-pa-in-t.-7z/NONA01178_00000.jpg"
     ],
     "icon": "icons/noname-paint.png"
-  }
+  },
+  "description": "Simple paint program for PSP. You change colors and brush size, and can save and load one image."
 }

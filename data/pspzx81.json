@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspzx81.png"
   },
+  "description": "Sinclair ZX81 emulator for PSP. Port of the Unix emulator XZ81.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/288-PSPZX81-A-Sinclair-ZX81-emulator-for-PSP-v1.2.0-final.html"
 }

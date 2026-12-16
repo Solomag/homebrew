@@ -22,5 +22,6 @@
       "https://archive.org/download/ubuntu-12.7z/UBUN00774_00000.png"
     ],
     "icon": "icons/ubuntu_12_psp.png"
-  }
+  },
+  "description": "Ubuntu-inspired shell for PSP, written from scratch in Lua. It can play music and browse files, and is not affiliated with the Ubuntu project."
 }

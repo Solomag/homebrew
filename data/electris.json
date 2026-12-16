@@ -25,5 +25,6 @@
     ],
     "icon": "icons/electris.png"
   },
+  "description": "Falling-block puzzle game for PSP written in Lua. Blocks must be arranged to close circuits, which then clear from the board.",
   "website": "https://web.archive.org/web/20081007111349/http://www.studiokagato.com:80/g_electris.php"
 }

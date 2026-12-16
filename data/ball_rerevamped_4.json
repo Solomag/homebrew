@@ -22,5 +22,6 @@
       "https://archive.org/download/ball-re-revamped-4.7z/BALL01498_00000.jpg"
     ],
     "icon": "icons/ball_rerevamped_4.png"
-  }
+  },
+  "description": "Unofficial clone of the Flash game Ball Revamped 4 for PSP, a gravity-based ball game with 29 levels and no saving."
 }

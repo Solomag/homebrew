@@ -1,7 +1,7 @@
 {
   "name": "flAstro",
   "id": "flastro",
-  "summary": "Precision spaceship landing game where players must safely touch down on colored pads while managing fuel, gravity, and terrain. It features three difficulty settings, wind mechanics on higher levels, and unlockables for skilled play.",
+  "summary": "Precision spaceship landing game for PSP.",
   "author": "Flatmush, Ryalla",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/flAstroGBAX.7z/FLAS01021_00002.png"
     ],
     "icon": "icons/flastro.png"
-  }
+  },
+  "description": "Precision spaceship landing game where players must safely touch down on colored pads while managing fuel, gravity, and terrain. It features three difficulty settings, wind mechanics on higher levels, and unlockables for skilled play."
 }

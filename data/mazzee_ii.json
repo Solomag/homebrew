@@ -1,7 +1,7 @@
 {
   "name": "Mazzee II",
   "id": "mazzee_ii",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Maze game for PSP that also has a PC version, with a teleport move and a pause function.",
   "author": "Leo M. Cabrera",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/mazzee.-7z/MAZZ00620_00000.jpg"
     ],
     "icon": "icons/mazzee_ii.png"
-  }
+  },
+  "description": "Maze game for PSP that also has a PC version, with a teleport move and a pause function."
 }

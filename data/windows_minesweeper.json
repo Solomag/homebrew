@@ -1,7 +1,7 @@
 {
   "name": "Windows Minesweeper",
   "id": "windows_minesweeper",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Minesweeper clone for PSP written in Lua, which needs LuaPlayer 0.11 or later to run.",
   "author": "SiGi",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/win-minesweeper-psp.-7z/WINM01701_00000.png"
     ],
     "icon": "icons/windows_minesweeper.png"
-  }
+  },
+  "description": "Minesweeper clone for PSP written in Lua, which needs LuaPlayer 0.11 or later to run."
 }

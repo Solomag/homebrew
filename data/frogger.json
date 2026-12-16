@@ -23,5 +23,6 @@
     ],
     "icon": "icons/frogger.png"
   },
+  "description": "Frogger clone for PSP. It plays MP3 files from a music folder and has adjustable car speed.",
   "website": "https://web.archive.org/web/20070415051101/http://www.pspsmm.com:80/portal.php?topic_id=434"
 }

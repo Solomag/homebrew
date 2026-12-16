@@ -23,5 +23,6 @@
     ],
     "icon": "icons/dustbound.png"
   },
+  "description": "Survival and crafting game for PSP in which you place a campfire, bedroll and furniture to set up camp, and forge equipment at smithies.",
   "source": "https://github.com/andrewcirincione/Dustbound-PSP"
 }

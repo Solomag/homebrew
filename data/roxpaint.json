@@ -23,5 +23,6 @@
     ],
     "icon": "icons/roxpaint.png"
   },
+  "description": "Paint program for PSP, written in Lua and modelled on MS Paint.",
   "website": "https://web.archive.org/web/20080926213303/http://roxfox.t35.com/RP.html"
 }

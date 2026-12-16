@@ -1,7 +1,7 @@
 {
   "name": "The Way",
   "id": "the_way",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Memory game for PSP.",
   "author": "PSPfreak2007",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/the-way.-7z/THE_00561_00001.jpg"
     ],
     "icon": "icons/the_way.png"
-  }
+  },
+  "description": "Memory game for PSP. A route is shown briefly at the start of each stage, and you then have to find the exit by the same route. It is available in German and English."
 }

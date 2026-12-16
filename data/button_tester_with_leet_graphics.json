@@ -22,5 +22,6 @@
       "https://archive.org/download/leetbuttontester.7z/LEET01757_00000.jpg"
     ],
     "icon": "icons/button_tester_with_leet_graphics.png"
-  }
+  },
+  "description": "Button tester for PSP with 3D graphics."
 }

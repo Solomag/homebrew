@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_uae4all.png"
   },
+  "description": "Amiga emulator for PSP based on UAE4ALL for Dreamcast and GP2X. You must supply your own Amiga disk images.",
   "website": "http://ttyman.free.fr/?p=16"
 }

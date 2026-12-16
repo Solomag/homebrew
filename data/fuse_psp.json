@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fuse_psp.png"
   },
+  "description": "ZX Spectrum emulator for PSP, a port of the Free Unix Spectrum Emulator.",
   "website": "https://psp.akop.org/fuse.htm"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/ftsudoku.-7z/20210607052130.png"
     ],
     "icon": "icons/luasudoku.png"
-  }
+  },
+  "description": "Sudoku game for PSP, written in Lua, with menus in French, English, Italian, German, Spanish and Portuguese. It has selectable difficulty levels, a timer and a choice of backgrounds."
 }

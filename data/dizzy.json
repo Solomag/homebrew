@@ -1,7 +1,7 @@
 {
   "name": "Dizzy",
   "id": "dizzy",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platform game for PSP based on the Dizzy series, with a from-scratch engine and graphics taken from the official games.",
   "author": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0422\u0440\u0443\u043d\u043e\u0432 (Da-nie)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/dizzy.png"
   },
+  "description": "Platform game for PSP based on the Dizzy series, with a from-scratch engine and graphics taken from the official games.",
   "source": "https://github.com/da-nie/Dizzy-PSP-Game",
   "license": "MIT"
 }

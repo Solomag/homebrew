@@ -22,5 +22,6 @@
       "https://archive.org/download/metroid_life003.7z/METR01414_00002.png"
     ],
     "icon": "icons/metroid_life.png"
-  }
+  },
+  "description": "Version of Conway's Game of Life for PSP in which every cell is a Metroid."
 }

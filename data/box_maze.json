@@ -1,7 +1,7 @@
 {
   "name": "Box Maze",
   "id": "box_maze",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tiny maze game for PSP written in Lua, using no external images and a script of only about 5 KB.",
   "author": "andyauff",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/boxMaze.7z/BOXM00726_00000.jpg"
     ],
     "icon": "icons/box_maze.png"
-  }
+  },
+  "description": "Tiny maze game for PSP written in Lua, using no external images and a script of only about 5 KB. It works on both PSP Phat and Slim models."
 }

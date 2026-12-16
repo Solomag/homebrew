@@ -1,7 +1,7 @@
 {
   "name": "Impact",
   "id": "impact",
-  "summary": "Puzzle game where you control two objects simultaneously, one with standard controls and the other inverted. You must navigate both around walls and speed-altering tiles, with a mapmaker included for custom levels.",
+  "summary": "Puzzle game controlling two objects with normal and inverted controls for PSP.",
   "author": "Slicer4ever",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/impact.-7z/IMPA00446_00000.jpg"
     ],
     "icon": "icons/impact.png"
-  }
+  },
+  "description": "Puzzle game where you control two objects simultaneously, one with standard controls and the other inverted. You must navigate both around walls and speed-altering tiles, with a mapmaker included for custom levels."
 }

@@ -26,5 +26,6 @@
     ],
     "icon": "icons/psp_connect_4.png"
   },
+  "description": "Connect 4 game for PSP.",
   "website": "http://www.adamcon.org/~dmwick/psp/"
 }

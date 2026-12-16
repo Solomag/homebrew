@@ -25,5 +25,6 @@
     ],
     "icon": "icons/zomereid_how_it_was_before_psp.png"
   },
+  "description": "Visual novel for PSP made with AG VN Engine Portable, telling the story before the events of Zomereid.",
   "website": "https://semiror-78.itch.io/zomereid-how-it-was-before-psp"
 }

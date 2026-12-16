@@ -24,5 +24,6 @@
       "https://archive.org/download/punani.-7z/pic_0001.png"
     ],
     "icon": "icons/punani.png"
-  }
+  },
+  "description": "EBOOT handler for PSP that can extract, create and run EBOOT files. It also includes a file browser and a screenshot function."
 }

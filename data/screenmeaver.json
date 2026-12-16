@@ -23,5 +23,6 @@
     ],
     "icon": "icons/screenmeaver.png"
   },
+  "description": "Screen tester for PSP.",
   "website": "https://the-sauna.icu/ScreenMeaver/"
 }

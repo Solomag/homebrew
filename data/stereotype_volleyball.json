@@ -1,7 +1,7 @@
 {
   "name": "Stereotype Volleyball",
   "id": "stereotype_volleyball",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Modified Slime Volleyball PSP with graphics inspired by the TV show Mind of Mencia.",
   "author": "Hippie",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/stereotype-volleyball.-7z/LPM300335_00000.jpg"
     ],
     "icon": "icons/stereotype_volleyball.png"
-  }
+  },
+  "description": "Modified Slime Volleyball PSP with graphics inspired by the TV show Mind of Mencia."
 }

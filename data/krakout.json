@@ -1,7 +1,7 @@
 {
   "name": "KrakOut",
   "id": "krakout",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Unofficial port of Krakout for PSP, the 1987 ZX Spectrum Breakout-style game.",
   "author": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0422\u0440\u0443\u043d\u043e\u0432 (Da-nie)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/krakout.png"
   },
+  "description": "Unofficial port of Krakout for PSP, the 1987 ZX Spectrum Breakout-style game. It comes with tools to build levels and convert sound files.",
   "source": "https://github.com/da-nie/PSPKrakout"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/multi-die.png"
   },
+  "description": "Dice and coin utility for PSP. It can act as a coin or as a die with many sides, such as the 22-sided dice used in tabletop role-playing games.",
   "website": "http://crait.ueuo.com/"
 }

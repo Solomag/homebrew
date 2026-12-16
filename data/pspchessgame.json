@@ -25,5 +25,6 @@
     ],
     "icon": "icons/pspchessgame.png"
   },
+  "description": "Chess game for PSP written in Python, using Steve Osborne's chess engine.",
   "website": "https://web.archive.org/web/20090223233534/http://www.gefa.altervista.org:80/"
 }

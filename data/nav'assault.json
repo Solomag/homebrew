@@ -22,5 +22,6 @@
       "https://archive.org/download/nav-assault.-7z/NAVA01026_00000.jpg"
     ],
     "icon": "icons/nav'assault.png"
-  }
+  },
+  "description": "Battleship clone for PSP with three game modes, written in Lua."
 }

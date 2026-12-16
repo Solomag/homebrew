@@ -23,5 +23,6 @@
     ],
     "icon": "icons/eswan.png"
   },
+  "description": "WonderSwan and WonderSwan Color emulator for PSP.",
   "website": "https://web.archive.org/web/20051220082617/http://dev-e.sakura.ne.jp:80/"
 }

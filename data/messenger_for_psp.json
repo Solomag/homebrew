@@ -1,7 +1,7 @@
 {
   "name": "Messenger for PSP",
   "id": "messenger_for_psp",
-  "summary": "Messaging client for the PSP that connects to a self-hosted Stoat API server. It supports browsing servers, channels, and direct/group messages, sending text and photos, replying with emoji reactions, viewing profiles, and managing friends. It also includes voice calls using direct IPv4 UDP with per-person volume and mute controls, using the PSP 3000's built-in microphone.",
+  "summary": "Messaging client for Stoat servers for PSP.",
   "author": "stepigor",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/messenger-for-psp/MSGP00001_00000.png"
     ],
     "icon": "icons/messenger_for_psp.png"
-  }
+  },
+  "description": "Messaging client for the PSP that connects to a self-hosted Stoat API server. It supports browsing servers, channels, and direct/group messages, sending text and photos, replying with emoji reactions, viewing profiles, and managing friends. It also includes voice calls using direct IPv4 UDP with per-person volume and mute controls, using the PSP 3000's built-in microphone."
 }

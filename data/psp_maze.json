@@ -1,7 +1,7 @@
 {
   "name": "PSP Maze",
   "id": "psp_maze",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Rogue-like maze game for PSP.",
   "author": "Raion",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_maze.png"
   },
+  "description": "Rogue-like maze game for PSP.",
   "website": "https://web.archive.org/web/20060619114950/http://ix2y-tnb.asablo.jp/blog/cat/pspsoft/"
 }

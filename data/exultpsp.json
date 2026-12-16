@@ -1,7 +1,7 @@
 {
   "name": "ExultPSP",
   "id": "exultpsp",
-  "summary": "Port of Exult v1.2, a framework that allows to play Ultima VII. It requires files from the original game(s), Black Gate/Forge of Virtue and/or Serpent Isle/Silver Seed.",
+  "summary": "Port of the Exult engine for playing Ultima VII for PSP.",
   "author": "PhantomFighter",
   "ai_used": false,
   "requires_additional_files": true,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/exultpsp.png"
   },
+  "description": "Port of Exult v1.2, a framework that allows to play Ultima VII. It requires files from the original game(s), Black Gate/Forge of Virtue and/or Serpent Isle/Silver Seed.",
   "website": "https://web.archive.org/web/20141120205322/http://thefoodsucks.com/portfolio/exult-psp/"
 }

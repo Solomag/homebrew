@@ -22,5 +22,6 @@
       "https://archive.org/download/genpsp0_01_11.7z/GENP01086_00000.jpg"
     ],
     "icon": "icons/generator_psp.png"
-  }
+  },
+  "description": "Sega Mega Drive/Genesis emulator for PSP, ported from Generator. It sets the PSP CPU to 333MHz."
 }

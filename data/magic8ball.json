@@ -22,5 +22,6 @@
       "https://archive.org/download/magic-8-ball.-7z/MAGI00916_00000.jpg"
     ],
     "icon": "icons/magic8ball.png"
-  }
+  },
+  "description": "Magic 8 Ball toy for PSP. Ask a yes or no question, shake the ball and wait for it to show an answer."
 }

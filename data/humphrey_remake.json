@@ -22,5 +22,6 @@
       "https://archive.org/download/humphrey_202207/HUMP00850_00001.png"
     ],
     "icon": "icons/humphrey_remake.png"
-  }
+  },
+  "description": "PSP port of the retro platform game Humphrey Remake. You move with the D-pad and jump with any button."
 }

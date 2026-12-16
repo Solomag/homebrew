@@ -1,7 +1,7 @@
 {
   "name": "Red Hoody 2",
   "id": "red_hoody_2",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Platform demo for PSP, a parody of Crank II High Voltage.",
   "author": "Alexandre Salvatore",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/red_hoody_2.png"
   },
+  "description": "Platform demo for PSP, a parody of Crank II High Voltage. It was made with Euphoria Lua Player.",
   "website": "http://indexed.free.fr/pf-wordpress/?p=464"
 }

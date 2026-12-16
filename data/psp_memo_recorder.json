@@ -1,7 +1,7 @@
 {
   "name": "PSP Memo Recorder",
   "id": "psp_memo_recorder",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Audio recording demo for PSP.",
   "author": "lteixeira",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/eboo-00649-00000_20210218/EBOO00649_00000.jpg"
     ],
     "icon": "icons/psp_memo_recorder.png"
-  }
+  },
+  "description": "Audio recording demo for PSP. Records 60 seconds of sound into RAM and plays it back. Needs the PSP remote with a headset."
 }

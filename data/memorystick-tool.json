@@ -22,5 +22,6 @@
       "https://archive.org/download/memory-stick-tool.-7z/MEMO01795_00000.jpg"
     ],
     "icon": "icons/memorystick-tool.png"
-  }
+  },
+  "description": "Memory Stick repair utility for PSP that aims to revive corrupted cards, with extras such as dumping the card's MBR. FAT32 formatting is unfinished, so use it with caution."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Orbid",
   "id": "orbid",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Survival game for PSP in which you are an orb that eats smaller orbs and avoids larger ones, similar to the Flash game flOw.",
   "author": "Slasher, Madsoul",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/orbid.-7z/ORBI00496_00002.png"
     ],
     "icon": "icons/orbid.png"
-  }
+  },
+  "description": "Survival game for PSP in which you are an orb that eats smaller orbs and avoids larger ones, similar to the Flash game flOw."
 }

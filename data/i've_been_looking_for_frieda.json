@@ -1,7 +1,7 @@
 {
   "name": "I've Been Looking for Frieda",
   "id": "i've_been_looking_for_frieda",
-  "summary": "Tongue-in-cheek surfing game where you play as David Hasselhoff. Navigate waves to reach the beach while dodging hazards like sharks and completing objectives such as eliminating Surf-Nazis.",
+  "summary": "Humorous surfing game for PSP.",
   "author": "PsPmad",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspmad.7z/PSPM01343_00002.jpg"
     ],
     "icon": "icons/i've_been_looking_for_frieda.png"
-  }
+  },
+  "description": "Tongue-in-cheek surfing game where you play as David Hasselhoff. Navigate waves to reach the beach while dodging hazards like sharks and completing objectives such as eliminating Surf-Nazis."
 }

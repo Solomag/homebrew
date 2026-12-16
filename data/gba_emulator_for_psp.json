@@ -22,5 +22,6 @@
       "https://archive.org/download/pspgba.-7z/PSPG00445_00003.jpg"
     ],
     "icon": "icons/gba_emulator_for_psp.png"
-  }
+  },
+  "description": "Early Game Boy Advance emulator for PSP, built on the source of an earlier PSP GBA emulator. It is an early attempt and is limited."
 }

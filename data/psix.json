@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psix.png"
   },
+  "description": "Shell for PSP with an eboot and UMD launcher, an audio player with playlists and a skinned interface. Customizable backgrounds, CPU speed control and a photo viewer are only in a paid Pro version.",
   "website": "https://web.archive.org/web/20060613061441/http://www.psixonline.com/"
 }

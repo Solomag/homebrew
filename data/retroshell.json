@@ -23,5 +23,6 @@
     ],
     "icon": "icons/retroshell.png"
   },
+  "description": "Multi-system emulator frontend for PSP using libretro-based cores such as Game Boy, GBA, NES, SNES and PC Engine. It needs custom firmware and your own ROMs, and some cores need BIOS files.",
   "source": "https://github.com/dadcapgamer/retroshellpsp"
 }

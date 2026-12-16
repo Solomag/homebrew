@@ -23,5 +23,6 @@
     ],
     "icon": "icons/mille_bornes.png"
   },
+  "description": "PSP adaptation of the French card game Mille Bornes, written in C.",
   "website": "https://web.archive.org/web/20130703075212/http://latelier240.fr"
 }

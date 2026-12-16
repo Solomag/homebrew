@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspssh.png"
   },
+  "description": "SSH client for PSP that works with current OpenSSH servers. Uses modern algorithms, stores hosts and remembered host keys on the device, and provides an 80-column terminal.",
   "source": "https://github.com/cobanov/pspssh"
 }

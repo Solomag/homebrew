@@ -23,5 +23,6 @@
     ],
     "icon": "icons/njemu_mvs.png"
   },
+  "description": "Neo Geo MVS arcade emulator for PSP. It needs your own ROMs and the neogeo.zip BIOS.",
   "website": "https://fjtrujy.github.io/NJEMU/"
 }

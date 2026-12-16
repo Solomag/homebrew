@@ -24,5 +24,6 @@
       "https://archive.org/download/go-fall.-7z/20220123134101.png"
     ],
     "icon": "icons/go!fall.png"
-  }
+  },
+  "description": "Augmented reality minigame for PSP that needs the Go!Cam camera and custom firmware. You move a sheet of paper with a red line to catch falling objects you create. Play in a bright room."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/kakuro_nichiyou.png"
   },
+  "description": "Kakuro puzzle game for PSP, written in C++ with the JGE++ engine. Kakuro is a Japanese number puzzle similar to Sudoku, and the game includes 234 hand-picked puzzles.",
   "website": "https://web.archive.org/web/20090213153821/http://mk2k.net:80/serendipity/index.php?/archives/18-Kakuro-Nichiyou-PSP-1.2.html"
 }

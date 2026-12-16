@@ -22,5 +22,6 @@
       "https://archive.org/download/justanotherpaintapp.7z/JUST02068_00000.png"
     ],
     "icon": "icons/just_another_paint_app.png"
-  }
+  },
+  "description": "Paint program for PSP, written in Lua, with drawing and background color options controlled by button combinations."
 }

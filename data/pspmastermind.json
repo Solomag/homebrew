@@ -1,7 +1,7 @@
 {
   "name": "pspMastermind",
   "id": "pspmastermind",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Mastermind code-breaking game for PSP, written in Lua with a French interface.",
   "author": "Chicky",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspMastermind.7z/PSPM01383_00000.jpg"
     ],
     "icon": "icons/pspmastermind.png"
-  }
+  },
+  "description": "Mastermind code-breaking game for PSP, written in Lua with a French interface."
 }

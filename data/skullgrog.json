@@ -26,5 +26,6 @@
     ],
     "icon": "icons/skullgrog.png"
   },
+  "description": "Survival shooter for PSP where you fight off zombies and collect bonuses, with gameplay and graphics inspired by the Thing Thing series. Includes an ad hoc one-on-one mode.",
   "source": "https://github.com/5pilow/SkullGrog"
 }

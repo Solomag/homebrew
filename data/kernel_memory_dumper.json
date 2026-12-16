@@ -1,7 +1,7 @@
 {
   "name": "Kernel Memory Dumper",
   "id": "kernel_memory_dumper",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Kernel memory dumping tool for PSP, with source.",
   "author": "TyRaNiD",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/kdumper_20050607/KDUM01259_00000.png"
     ],
     "icon": "icons/kernel_memory_dumper.png"
-  }
+  },
+  "description": "Kernel memory dumping tool for PSP, with source. It enters kernel mode and writes memory and boot ROM regions to files."
 }

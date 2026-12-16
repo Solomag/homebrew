@@ -23,6 +23,7 @@
     ],
     "icon": "icons/pspuissance_4.png"
   },
+  "description": "Connect 4 game for PSP written in Lua.",
   "source": "https://github.com/guyver2/PSP_connect_4",
   "license": "GPL-3.0"
 }

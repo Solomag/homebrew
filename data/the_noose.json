@@ -1,7 +1,7 @@
 {
   "name": "The Noose",
   "id": "the_noose",
-  "summary": "My older sister killed me. My younger sister hung me. I killed my older sister. This was... everything her dead brother wrote in his diary. He'd said he'd be right back, but he never returned. Shortly after, they found his bloody hat. [From Deja Vu ]",
+  "summary": "Horror visual novel for PSP.",
   "author": "ZIGZAG",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/the_noose.png"
   },
+  "description": "My older sister killed me. My younger sister hung me. I killed my older sister. This was... everything her dead brother wrote in his diary. He'd said he'd be right back, but he never returned. Shortly after, they found his bloody hat. [From Deja Vu ]",
   "website": "https://web.archive.org/web/20071217145244/http://www.grey-space.net:80/starchanchan/vn/projects-noose.html"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/flipside-psp/FLIP01439_00000.png"
     ],
     "icon": "icons/flipside.png"
-  }
+  },
+  "description": "Two-player racing game for PSP in which you flip the car in mid-air. You race three AI opponents in single player or play over WLAN using two PSPs."
 }

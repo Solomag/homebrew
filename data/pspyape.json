@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspyape.png"
   },
+  "description": "Commodore Plus/4 (C-264) emulator for PSP. Port of Yape, based on the SDL version of that emulator.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/148-PSPYape-A-Commodore-Plus4-Emulator-for-PSP-v1.0.3.html"
 }

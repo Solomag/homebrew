@@ -24,5 +24,6 @@
       "https://archive.org/download/ps-pixel-v-2.0.7z/PSPI01003_00000.png"
     ],
     "icon": "icons/pspixel.png"
-  }
+  },
+  "description": "Pixel art sketching program for PSP."
 }

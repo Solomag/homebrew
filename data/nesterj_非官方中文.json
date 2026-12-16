@@ -22,5 +22,6 @@
       "https://archive.org/download/nester-p.-7z/NEST00705_00000.png"
     ],
     "icon": "icons/nesterj_\u975e\u5b98\u65b9\u4e2d\u6587.png"
-  }
+  },
+  "description": "Unofficial Chinese-language enhanced build of the NesterJ NES emulator for PSP, with extra mapper support and 7z archive support."
 }

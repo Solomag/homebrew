@@ -23,5 +23,6 @@
     ],
     "icon": "icons/antitetris.png"
   },
+  "description": "Reproduction of the Game Boy Tetris for PSP, built on a physics engine.",
   "website": "https://tardigrade-nx.github.io/2008/antitetris/"
 }

@@ -1,7 +1,7 @@
 {
   "name": "MVSPSP",
   "id": "mvspsp",
-  "summary": "NeoGeo MVS/AES emulator for PSP. Early builds are known as NGEPSP. Versions 2.3.1 and 2.2.5 were released at the same time. 2.3.1 is the development build, 2.2.5 the stable one.",
+  "summary": "NeoGeo MVS/AES emulator for PSP.",
   "author": "NJ",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/mvspsp.png"
   },
+  "description": "NeoGeo MVS/AES emulator for PSP. Early builds are known as NGEPSP. Versions 2.3.1 and 2.2.5 were released at the same time. 2.3.1 is the development build, 2.2.5 the stable one.",
   "website": "https://web.archive.org/web/20071029170153/http://nj-emu.tfact.jp:80/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/tetris-jp.-7z/EBOO00649_00000.jpg"
     ],
     "icon": "icons/tetris.jp.png"
-  }
+  },
+  "description": "Tetris game for PSP without sound. It runs on firmware 1.0."
 }

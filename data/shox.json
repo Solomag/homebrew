@@ -1,7 +1,7 @@
 {
   "name": "Shox",
   "id": "shox",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple action game for PSP in which you steer a blue square and dodge obstacles.",
   "author": "c5cha7",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/shox.-7z/SHOX00322_00000.jpg"
     ],
     "icon": "icons/shox.png"
-  }
+  },
+  "description": "Simple action game for PSP in which you steer a blue square and dodge obstacles. It starts with one obstacle block and gets harder. This early test build may not run on firmware 2.00 or later."
 }

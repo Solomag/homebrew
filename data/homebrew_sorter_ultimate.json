@@ -1,7 +1,7 @@
 {
   "name": "Homebrew Sorter Ultimate",
   "id": "homebrew_sorter_ultimate",
-  "summary": "Organizational utility for PSP that lets you manage your home screen. You can use it to create and sort folders, alphabetize apps, hide items, and transfer files between storage devices.",
+  "summary": "Utility for creating and sorting home screen folders for PSP.",
   "author": "Wade Murdock (wad11656)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/homebrew_sorter_ultimate.png"
   },
+  "description": "Organizational utility for PSP that lets you manage your home screen. You can use it to create and sort folders, alphabetize apps, hide items, and transfer files between storage devices.",
   "source": "https://github.com/wad11656/Homebrew-Sorter-Ultimate"
 }

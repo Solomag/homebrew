@@ -1,7 +1,7 @@
 {
   "name": "Claxor",
   "id": "claxor",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Simple physics puzzle game for PSP, written in Lua.",
   "author": "Freshmilk",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/claxor.-7z/pic_0002.png"
     ],
     "icon": "icons/claxor.png"
-  }
+  },
+  "description": "Simple physics puzzle game for PSP, written in Lua."
 }

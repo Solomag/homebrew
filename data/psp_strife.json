@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-strife.7z/PSP-01037_00000.png"
     ],
     "icon": "icons/psp_strife.png"
-  }
+  },
+  "description": "Port of the first-person game Strife to PSP and PS Vita, based on the Chocolate Strife engine. On Vita, requires a custom firmware in the PSP emulator."
 }

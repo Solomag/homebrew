@@ -1,7 +1,7 @@
 {
   "name": "Bitmap Hunter",
   "id": "bitmap_hunter",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Bitmap finder and editor for customising firmware graphics for PSP.",
   "author": "Brek Martin (Art)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/bitmap-hunter.-7z/BITM01267_00000.jpg"
     ],
     "icon": "icons/bitmap_hunter.png"
-  }
+  },
+  "description": "Bitmap finder and editor for PSP, used to customise graphics in the firmware files of other devices such as GPS units and music players. You scroll through a file byte by byte until an image lines up, then paint over pixels."
 }

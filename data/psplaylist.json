@@ -1,7 +1,7 @@
 {
   "name": "PSPlaylist",
   "id": "psplaylist",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Karaoke-style audio player for PSP with three modes and four interface languages.",
   "author": "Moikop",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/psplaylist.-7z/PSPL01013_00000.png"
     ],
     "icon": "icons/psplaylist.png"
-  }
+  },
+  "description": "Karaoke-style audio player for PSP with three modes and four interface languages. Can display lyrics from text files alongside MP3s."
 }

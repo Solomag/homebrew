@@ -25,5 +25,6 @@
     ],
     "icon": "icons/desmume_psp.png"
   },
+  "description": "Port of the DeSmuME Nintendo DS emulator for PSP. It is very basic and unoptimized.",
   "source": "https://github.com/TheMrIron2/DeSmuME-PSP"
 }

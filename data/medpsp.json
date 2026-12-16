@@ -23,5 +23,6 @@
     ],
     "icon": "icons/medpsp.png"
   },
+  "description": "Medical symptom reference for PSP that suggests possible causes. Its database covers 540 symptoms and over 4,000 diseases or chemicals, each linked to up to ten symptoms.",
   "website": "https://web.archive.org/web/20090110221850/http://www.harpet-pg.nl:80/"
 }

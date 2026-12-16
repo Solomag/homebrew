@@ -22,5 +22,6 @@
       "https://archive.org/download/jum52_11_PSP.7z/JUM500966_00000.jpg"
     ],
     "icon": "icons/jum52.png"
-  }
+  },
+  "description": "Atari 5200 emulator for PSP."
 }

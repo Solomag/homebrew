@@ -1,7 +1,7 @@
 {
   "name": "Trucmuche",
   "id": "trucmuche",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Hidden object game for PSP adapted from a newspaper puzzle.",
   "author": "Cau'XPROD",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/trucmuche.png"
   },
+  "description": "Hidden object game for PSP adapted from a newspaper puzzle. It has 50 puzzles with 150 hidden objects to find.",
   "website": "https://web.archive.org/web/20080908062311/http://cauxprod.ifrance.com/"
 }

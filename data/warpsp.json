@@ -1,7 +1,7 @@
 {
   "name": "warPSP",
   "id": "warpsp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Wi-Fi network scanner for PSP, a proof of concept for wardriving based on WifiSniffer.",
   "author": "Ben Saraceno (caliFrag)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/warpsp.png"
   },
+  "description": "Wi-Fi network scanner for PSP, a proof of concept for wardriving based on WifiSniffer. It repeatedly scans for nearby networks.",
   "website": "https://bensaraceno.com/warpsp/",
   "source": "https://github.com/bensaraceno/PSP"
 }

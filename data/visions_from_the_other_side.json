@@ -1,7 +1,7 @@
 {
   "name": "Visions From The Other Side",
   "id": "visions_from_the_other_side",
-  "summary": "For reasons completely unknown, Chisato Mikogami kills herself. She comes back as a ghost and wanders the earth, meeting the many interesting spirits and ghosts that make up the afterlife. Like Fishman, a fish spirit with a grudge against Chisato; Chisato's crazy sister who experiments on her, Chiyu; and their insanely powerful Mom. [From V-N.net ]",
+  "summary": "Visual novel about a girl who returns as a ghost for PSP.",
   "author": "Treasures",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/visions_from_the_other_side.png"
   },
+  "description": "For reasons completely unknown, Chisato Mikogami kills herself. She comes back as a ghost and wanders the earth, meeting the many interesting spirits and ghosts that make up the afterlife. Like Fishman, a fish spirit with a grudge against Chisato; Chisato's crazy sister who experiments on her, Chiyu; and their insanely powerful Mom. [From V-N.net ]",
   "website": "https://web.archive.org/web/20060821173619/http://nanakagi.hp.infoseek.co.jp:80/chisato/"
 }

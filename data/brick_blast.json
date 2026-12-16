@@ -22,5 +22,6 @@
       "https://archive.org/download/brick-blast/BRIC01331_00000.png"
     ],
     "icon": "icons/brick_blast.png"
-  }
+  },
+  "description": "Block-clearing puzzle game for PSP on an 8x8 grid. You place sets of three pieces to clear rows and columns, with a coin system for reviving a failed run. It runs on PSP-1000 hardware and PPSSPP."
 }

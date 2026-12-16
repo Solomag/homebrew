@@ -22,5 +22,6 @@
       "https://archive.org/download/luamines6.7z/LUAM00916_00000.jpg"
     ],
     "icon": "icons/luamines.png"
-  }
+  },
+  "description": "Lumines clone for PSP, written in Lua. A stripped-down Lite edition exists with a smaller file size."
 }

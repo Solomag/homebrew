@@ -1,7 +1,7 @@
 {
   "name": "Galaxy Player",
   "id": "galaxy_player",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Multimedia application for PSP with an MP3 player, a JPEG and PNG photo gallery and a file manager.",
   "author": "UserXY",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/galaxy_player.png"
   },
+  "description": "Multimedia application for PSP with an MP3 player, a JPEG and PNG photo gallery and a file manager.",
   "website": "https://web.archive.org/web/20071030051702/http://www.coders-galaxy.ch.vu:80/"
 }

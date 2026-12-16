@@ -25,5 +25,6 @@
     ],
     "icon": "icons/ddlc-love.png"
   },
+  "description": "Unofficial port of the visual novel Doki Doki Literature Club to PSP, written in Lua and running on OneLua. Not suitable for children who are easily disturbed.",
   "source": "https://github.com/LukeZGD/DDLC-LOVE"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_guitar.png"
   },
+  "description": "Guitar simulator for PSP, written in Lua. Offers electric, acoustic and banjo modes, with regular, chord and palm-mute sounds for the electric guitar.",
   "website": "https://web.archive.org/web/20071029045056/http://www.freewebs.com:80/sousanator/"
 }

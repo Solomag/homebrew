@@ -1,7 +1,7 @@
 {
   "name": "MicroPython PSP",
   "id": "micropython_psp",
-  "summary": "Port of MicroPython 1.29 to the PSP. It provides tools to interact with the system's hardware, enabling scripts to read controller inputs, draw 60 FPS graphics, play audio, and connect to Wi-Fi.",
+  "summary": "Port of the MicroPython interpreter for PSP.",
   "author": "thirdr",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/micropython_psp.png"
   },
+  "description": "Port of MicroPython 1.29 to the PSP. It provides tools to interact with the system's hardware, enabling scripts to read controller inputs, draw 60 FPS graphics, play audio, and connect to Wi-Fi.",
   "source": "https://github.com/thirdr/micropython-psp"
 }

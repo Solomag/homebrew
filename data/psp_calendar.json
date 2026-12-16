@@ -22,5 +22,6 @@
       "https://archive.org/download/calendar-v-0-3.7z/CALE01201_00000.jpg"
     ],
     "icon": "icons/psp_calendar.png"
-  }
+  },
+  "description": "Japanese calendar application for PSP. Lets you view dates and manage your schedule."
 }

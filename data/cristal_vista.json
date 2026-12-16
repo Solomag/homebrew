@@ -25,5 +25,6 @@
     ],
     "icon": "icons/cristal_vista.png"
   },
+  "description": "Spanish-language Windows Vista lookalike shell for PSP, later reworked into Cristal Sky.",
   "website": "http://www.cristalvista.at.ua"
 }

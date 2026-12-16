@@ -22,5 +22,6 @@
       "https://archive.org/download/tetrispsp.-7z/TETR00718_00000.jpg"
     ],
     "icon": "icons/tetris_for_psp.png"
-  }
+  },
+  "description": "Tetris game for PSP, tested only on firmware 1.0 and 1.50."
 }

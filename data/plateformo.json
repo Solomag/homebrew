@@ -1,7 +1,7 @@
 {
   "name": "Plateformo",
   "id": "plateformo",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle platformer for PSP written in Lua, in French.",
   "author": "Alexandre Rimbot (Kinow)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/plateformo.-7z/PLAT01049_00000.png"
     ],
     "icon": "icons/plateformo.png"
-  }
+  },
+  "description": "Puzzle platformer for PSP written in Lua, in French."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/jump-luigi-jump.-7z/JUMP01330_00003.jpg"
     ],
     "icon": "icons/jump_luigi_jump.png"
-  }
+  },
+  "description": "Platformer for PSP in which you play Gunnar, a sheep with a gun, who must collect at least half the fruit in each level to escape a shepherd's gauntlet. It supports modding."
 }

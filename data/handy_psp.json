@@ -23,5 +23,6 @@
     ],
     "icon": "icons/handy_psp.png"
   },
+  "description": "Atari Lynx emulator for PSP, a port of the Handy emulator written in C and C++.",
   "website": "http://psp.akop.org/handy.htm"
 }

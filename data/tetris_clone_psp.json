@@ -23,5 +23,6 @@
     ],
     "icon": "icons/tetris_clone_psp.png"
   },
+  "description": "NES-style Tetris clone for PSP with a top score table.",
   "source": "https://github.com/An0n1mity/tetris-clone-psp"
 }

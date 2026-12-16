@@ -25,5 +25,6 @@
     ],
     "icon": "icons/polyon_hockey.png"
   },
+  "description": "Neon-styled sports game for PSP that mixes tennis and air hockey, in French.",
   "source": "https://github.com/team-zenyth/Polyon-Hockey"
 }

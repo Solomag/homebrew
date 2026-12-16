@@ -25,5 +25,6 @@
     ],
     "icon": "icons/strato-naut.png"
   },
+  "description": "Open-world space survival game for PSP, written in Lua for a game jam.",
   "website": "https://anashalideen.itch.io/strato-naut"
 }

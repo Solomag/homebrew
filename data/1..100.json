@@ -1,7 +1,7 @@
 {
   "name": "1..100",
   "id": "1..100",
-  "summary": "Lua puzzle game where the objective is to fill a 10x10 grid with numbers 1 to 100 in ascending order. You can only place numbers by moving 3 spaces orthogonally or 2 spaces diagonally.",
+  "summary": "Lua number-placement puzzle game on a 10x10 grid for PSP.",
   "author": "Julien Seligmann (Bobthetouriste)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/1..100.7z/1..100286_00000.jpg"
     ],
     "icon": "icons/1..100.png"
-  }
+  },
+  "description": "Lua puzzle game where the objective is to fill a 10x10 grid with numbers 1 to 100 in ascending order. You can only place numbers by moving 3 spaces orthogonally or 2 spaces diagonally."
 }

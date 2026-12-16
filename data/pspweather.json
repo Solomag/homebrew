@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspweather.png"
   },
+  "description": "Network app for PSP that shows local weather conditions.",
   "website": "https://mcdongle.blogspot.com/"
 }

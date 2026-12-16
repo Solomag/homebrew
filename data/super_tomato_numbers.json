@@ -22,5 +22,6 @@
       "https://archive.org/download/supertomatonumbers.-7z/SUPE01407_00002.png"
     ],
     "icon": "icons/super_tomato_numbers.png"
-  }
+  },
+  "description": "Top-down 2D puzzle game for PSP, written in C++ with a custom sprite and tile library."
 }

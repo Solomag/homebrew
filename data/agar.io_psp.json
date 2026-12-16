@@ -1,7 +1,7 @@
 {
   "name": "Agar.io PSP",
   "id": "agar.io_psp",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Fan-made port of the online game Agar.io for PSP.",
   "author": "SJRNoodles",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/agar.io_psp.png"
   },
+  "description": "Fan-made port of the online game Agar.io for PSP.",
   "source": "https://github.com/SJRNoodles/AgarioPSP"
 }

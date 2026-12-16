@@ -1,7 +1,7 @@
 {
   "name": "PSP CheatUp",
   "id": "psp_cheatup",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Cheat manager for PSP.",
   "author": "raing3",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_cheatup.png"
   },
+  "description": "Cheat manager for PSP. Downloads cheat databases for CWCheat and NitePR, lists available cheats by game and region, and supports alternative cheat mirrors.",
   "website": "https://web.archive.org/web/20100217173534/http://cheatup.co.cc:80/"
 }

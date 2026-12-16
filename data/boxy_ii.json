@@ -23,5 +23,6 @@
     ],
     "icon": "icons/boxy_ii.png"
   },
+  "description": "Lumines clone for PSP with several game modes, separate high scores per mode, music playback and animated skins.",
   "website": "http://development.ghoti.nl/"
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/wordle_psp.png"
   },
+  "description": "Native port of the daily word game Wordle for PSP.",
   "source": "https://github.com/imRohan/wordle-psp",
   "license": "GPL-3.0"
 }

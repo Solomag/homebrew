@@ -22,5 +22,6 @@
       "https://archive.org/download/dumbbell.7z/DUMB00839_00000.jpg"
     ],
     "icon": "icons/dumbbell.png"
-  }
+  },
+  "description": "Port of Thunderpalace's Snake-style game Dumbbell for PSP."
 }

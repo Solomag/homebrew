@@ -28,5 +28,6 @@
     ],
     "icon": "icons/psp_maps.png"
   },
+  "description": "Map viewer for PSP that downloads tiles over Wi-Fi from Google Maps, Virtual Earth, Yahoo! Maps or OpenStreetMap. Supports address search and a disk cache.",
   "website": "http://royale.zerezo.com/psp"
 }

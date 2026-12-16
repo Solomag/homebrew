@@ -1,7 +1,7 @@
 {
   "name": "Alchemist",
   "id": "alchemist",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP, written for Lua Player.",
   "author": "ade.se",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/alchemist.-7z/20220113143815.png"
     ],
     "icon": "icons/alchemist.png"
-  }
+  },
+  "description": "Puzzle game for PSP, written for Lua Player. It has a built-in tutorial, sound, a clock, a battery indicator and themeable graphics."
 }

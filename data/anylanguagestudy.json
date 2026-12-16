@@ -25,5 +25,6 @@
       "https://archive.org/download/any-language-study-v-0.6.7z/pic_0000.jpg"
     ],
     "icon": "icons/anylanguagestudy.png"
-  }
+  },
+  "description": "Language study application for PSP, for Japanese words, grammar and characters. It includes vocabulary lists for Chinese, Korean and other languages, and you can create your own lists."
 }

@@ -1,7 +1,7 @@
 {
   "name": "PS-CoverFlow",
   "id": "ps-coverflow",
-  "summary": "Homebrew app for PSP.",
+  "summary": "MP3 player for PSP with a Cover Flow interface, written in Lua.",
   "author": "animefreak345",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/ps-cover-flow-v-3.7z/PS-C01328_00000.jpg"
     ],
     "icon": "icons/ps-coverflow.png"
-  }
+  },
+  "description": "MP3 player for PSP with a Cover Flow interface, written in Lua."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/vorbo-psp-006.7z/VORB01131_00000.jpg"
     ],
     "icon": "icons/vorbo.png"
-  }
+  },
+  "description": "Ogg/Vorbis file player for PSP, companion to the network streaming player Vorbo. It supports many sample rates in mono and stereo, but no other formats."
 }

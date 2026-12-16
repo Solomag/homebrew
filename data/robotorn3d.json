@@ -24,5 +24,6 @@
       "https://archive.org/download/rt-3-d-06anonymoustipster.-7z/ROBO00748_00000.jpg"
     ],
     "icon": "icons/robotorn3d.png"
-  }
+  },
+  "description": "First-person shooter for PSP with several weapons, a save feature and a built-in level editor."
 }

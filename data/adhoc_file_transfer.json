@@ -25,5 +25,6 @@
     ],
     "icon": "icons/adhoc_file_transfer.png"
   },
+  "description": "File transfer tool for PSP. It sends files directly between two PSPs over an ad hoc WiFi connection.",
   "website": "https://web.archive.org/web/20080511054136/http://www.geocities.jp:80/minerva4096/"
 }

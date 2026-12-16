@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-royal-casino-v-1-en.-7z/PSP%2002033_00000.jpg"
     ],
     "icon": "icons/psp_royal_casino.png"
-  }
+  },
+  "description": "Casino game for PSP written in Lua, combining blackjack, poker and a slot machine. The menu is translated into English from French."
 }

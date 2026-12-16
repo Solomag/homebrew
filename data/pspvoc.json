@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspvoc.png"
   },
+  "description": "Vocabulary trainer for PSP, written in Lua. Lets you add words and load your own vocabulary files.",
   "website": "https://web.archive.org/web/20240710025848/http://nanosoft.de.ki/"
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/love-calculator-pspv-2.7z/LOVE01819_00000.jpg"
     ],
     "icon": "icons/love_calculator_psp.png"
-  }
+  },
+  "description": "Novelty application for PSP that estimates your chance of dating someone from two names, in French and English."
 }

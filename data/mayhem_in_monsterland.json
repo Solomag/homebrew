@@ -23,5 +23,6 @@
     ],
     "icon": "icons/mayhem_in_monsterland.png"
   },
+  "description": "Remake of the Commodore 64 platform game Mayhem in Monsterland for PSP.",
   "website": "https://web.archive.org/web/20070716170353/http://30dbs.nfshost.com:80/mayhem/"
 }

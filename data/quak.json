@@ -25,5 +25,6 @@
     ],
     "icon": "icons/quak.png"
   },
+  "description": "First-person shooter demo for PSP, a single-player demo of Quak Arena with 3D graphics and a shotgun.",
   "website": "http://slasher.team-duck.com/Site/Games"
 }

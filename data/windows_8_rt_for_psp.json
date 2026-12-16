@@ -22,5 +22,6 @@
       "https://archive.org/download/projectsmyrna-dogaozkaraca-Win8forpspv1.2/EBOO00926_00000.png"
     ],
     "icon": "icons/windows_8_rt_for_psp.png"
-  }
+  },
+  "description": "PSP shell styled after Windows 8 RT, with a lock screen, start menu and apps. It is still a work in progress."
 }

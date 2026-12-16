@@ -22,5 +22,6 @@
       "https://archive.org/download/pspoken/PSPO01524_00000.png"
     ],
     "icon": "icons/pspoken.png"
-  }
+  },
+  "description": "Audiobook player for PSP and PS Vita. Plays DRM-free M4B files with chapters and covers, remembers your place in each book, and has an optional kernel module for PSP screen dimming."
 }

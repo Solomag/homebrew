@@ -22,5 +22,6 @@
       "https://archive.org/download/sipwe.-7z/SIPW00392_00001.jpg"
     ],
     "icon": "icons/space_invaders_portable.png"
-  }
+  },
+  "description": "Arcade-style Space Invaders shooter for PSP that supports custom themes you can make yourself."
 }

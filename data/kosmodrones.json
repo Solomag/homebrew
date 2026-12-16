@@ -1,7 +1,7 @@
 {
   "name": "Kosmodrones",
   "id": "kosmodrones",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Game for PSP in the spirit of Amiga classics like Turboraketti and Gravity Force.",
   "author": "Abhoth, Luke Lok, Frode Frank",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/kosmodrones.png"
   },
+  "description": "Game for PSP in the spirit of Amiga classics like Turboraketti and Gravity Force.",
   "website": "https://www.kosmodrones.com/"
 }

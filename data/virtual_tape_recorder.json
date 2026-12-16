@@ -22,5 +22,6 @@
       "https://archive.org/download/virtual-tape-recorder-v-5b.-7z/__SC02748_00001.jpg"
     ],
     "icon": "icons/virtual_tape_recorder.png"
-  }
+  },
+  "description": "Digital audio recorder and player for PSP on firmware 1.50, with voice activation and a basic ASCII waveform monitor. Recording needs a headset with a microphone, such as the PSP headset remote."
 }

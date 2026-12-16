@@ -1,7 +1,7 @@
 {
   "name": "Eliminated",
   "id": "eliminated",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Space shooter for PSP written in Lua, with a French interface.",
   "author": "Emeric Baveux (Emeric0101)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/eliminated.-7z/20210623205310.png"
     ],
     "icon": "icons/eliminated.png"
-  }
+  },
+  "description": "Space shooter for PSP written in Lua, with a French interface."
 }

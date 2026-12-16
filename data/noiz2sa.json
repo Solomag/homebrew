@@ -25,5 +25,6 @@
     ],
     "icon": "icons/noiz2sa.png"
   },
+  "description": "Port of the abstract 2D shooter Noiz2sa for PSP.",
   "website": "http://www.asahi-net.or.jp/~cs8k-cyu/windows/noiz2sa_e.html"
 }

@@ -23,6 +23,7 @@
     ],
     "icon": "icons/batterysteve.png"
   },
+  "description": "Battery capacity tester for PSP. It requires custom firmware (ARK-4 preferred) and about 11 MB of free Memory Stick space.",
   "website": "https://the-sauna.icu/BatterySteve/",
   "source": "https://github.com/PSP-Archive/BatterySteve"
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/heartlight_deluxe_psp.png"
   },
+  "description": "Remake of the classic game Heartlight for PSP, written in C with SDL.",
   "website": "https://web.archive.org/web/20080416101713/http://www.mk2k.net:80/serendipity/index.php?/archives/8-Heartlight-Deluxe-PSP-1.0-Backlog.html"
 }

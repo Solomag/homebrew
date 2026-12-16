@@ -1,7 +1,7 @@
 {
   "name": "BeastieBox",
   "id": "beastiebox",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Beastie Boys beat box for PSP.",
   "author": "Dman49",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/beastie-box-v-1.3.7z/BEAS01357_00001.png"
     ],
     "icon": "icons/beastiebox.png"
-  }
+  },
+  "description": "Beastie Boys beat box for PSP. You jam along with the group's loops."
 }

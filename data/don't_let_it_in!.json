@@ -1,7 +1,7 @@
 {
   "name": "Don't Let It In!",
   "id": "don't_let_it_in!",
-  "summary": "You're studying for your final exams one late night. Suddenly a burst of thunder claps and the rain pours down, and you can hear the sound of something scratching at the windows... Quickly now, you must close the windows, or else the beast will arrive. But you know that in this infinite hell, eventually you will fall.",
+  "summary": "Horror visual novel about a stormy night of studying for PSP.",
   "author": "Nathan Bourgeois (IridescentRose)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/don't_let_it_in!.png"
   },
+  "description": "You're studying for your final exams one late night. Suddenly a burst of thunder claps and the rain pours down, and you can hear the sound of something scratching at the windows... Quickly now, you must close the windows, or else the beast will arrive. But you know that in this infinite hell, eventually you will fall.",
   "website": "https://iridescentrose1337.itch.io/dont-let-it-in"
 }

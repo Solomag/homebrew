@@ -1,7 +1,7 @@
 {
   "name": "SonicBoomPSP",
   "id": "sonicboompsp",
-  "summary": "Homebrew app for PSP.",
+  "summary": "App for PSP that plays a high-pitched tone that mostly only people under about 20 can hear.",
   "author": "Pen Hacks",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/sonic-boom-psp-beta.-7z/SONI01592_00000.jpg"
     ],
     "icon": "icons/sonicboompsp.png"
-  }
+  },
+  "description": "App for PSP that plays a high-pitched tone that mostly only people under about 20 can hear."
 }

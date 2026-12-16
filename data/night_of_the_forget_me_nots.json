@@ -1,7 +1,7 @@
 {
   "name": "Night Of The Forget Me Nots",
   "id": "night_of_the_forget_me_nots",
-  "summary": "Makoto is on her way to the drama club\u2019s spring retreat when she gets lost in the woods, so she\u2019s pretty glad to meet up with another lost kid. Taking him under her wing, she heads for the old school where the retreat is going to take place, blissfully unaware of what lies in wait... [From Eien Ni Hen ]",
+  "summary": "Visual novel about a drama club retreat for PSP.",
   "author": "Jewel Box",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/night-of-the-forget-me-nots.-7z/NIGH02567_00000.jpg"
     ],
     "icon": "icons/night_of_the_forget_me_nots.png"
-  }
+  },
+  "description": "Makoto is on her way to the drama club\u2019s spring retreat when she gets lost in the woods, so she\u2019s pretty glad to meet up with another lost kid. Taking him under her wing, she heads for the old school where the retreat is going to take place, blissfully unaware of what lies in wait... [From Eien Ni Hen ]"
 }

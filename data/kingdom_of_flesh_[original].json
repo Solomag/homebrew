@@ -25,6 +25,7 @@
     ],
     "icon": "icons/kingdom_of_flesh_[original].png"
   },
+  "description": "Top-down 2D game for PSP mixing RPG elements with open-world sandbox play. It was made for a game jam and the project was cancelled.",
   "website": "https://iridescentrose1337.itch.io/kingdom-of-flesh-old",
   "source": "https://github.com/IridescentRose/KOF-Original",
   "license": "GPL-3.0"

@@ -1,7 +1,7 @@
 {
   "name": "Todo Espa\u00f1ol",
   "id": "todo_espa\u00f1ol",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Spanish learning application for PSP, written in Lua, with vocabulary lists.",
   "author": "andyauff",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/todo-espanol.-7z/TODO01128_00000.jpg"
     ],
     "icon": "icons/todo_espa\u00f1ol.png"
-  }
+  },
+  "description": "Spanish learning application for PSP, written in Lua, with vocabulary lists."
 }

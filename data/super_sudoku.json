@@ -22,5 +22,6 @@
       "https://archive.org/download/super-sudoku-v-1.7z/pic_0000.jpg"
     ],
     "icon": "icons/super_sudoku.png"
-  }
+  },
+  "description": "Sudoku game for PSP with a 3D menu."
 }

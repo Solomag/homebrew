@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspggo.png"
   },
+  "description": "Go game for PSP with a graphical interface. Port of GNU Go.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/230-PSPGGO-GO-Game-for-the-PSP-v1.1.0-SLIM.html"
 }

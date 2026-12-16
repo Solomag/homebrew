@@ -1,7 +1,7 @@
 {
   "name": "Road Blocks",
   "id": "road_blocks",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP based on the ice puzzles in Pokemon.",
   "author": "Auraomega",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/road-blocks-demo.-7z/EBOO00649_00002.jpg"
     ],
     "icon": "icons/road_blocks.png"
-  }
+  },
+  "description": "Puzzle game for PSP based on the ice puzzles in Pokemon. You slide a ball until it hits a block and try to reach the square."
 }

@@ -25,5 +25,6 @@
     ],
     "icon": "icons/quartal.png"
   },
+  "description": "First-person puzzle game for PSP based on Portal, built on the Kurok engine. You create portals with a gun to get through levels.",
   "website": "https://web.archive.org/web/20121210003435/http://www.moddb.com/games/quartal/downloads/quartal-beta-25"
 }

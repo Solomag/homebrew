@@ -25,5 +25,6 @@
     ],
     "icon": "icons/hex-a-hop.png"
   },
+  "description": "Port of the puzzle game Hex-a-Hop for PSP, played on hexagonal tiles.",
   "website": "https://hexahop.sourceforge.net/"
 }

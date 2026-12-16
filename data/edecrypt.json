@@ -1,7 +1,7 @@
 {
   "name": "EDecrypt",
   "id": "edecrypt",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Decryption tool for PSP, based on the PSARDumper sources.",
   "author": "mc707",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/edecrypt.-7z/EDEC00800_00000.jpg"
     ],
     "icon": "icons/edecrypt.png"
-  }
+  },
+  "description": "Decryption tool for PSP, based on the PSARDumper sources. It decrypts encrypted files copied to the memory stick, and can optionally patch them for M33 custom firmware."
 }

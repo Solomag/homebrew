@@ -22,5 +22,6 @@
       "https://archive.org/download/stick-figure-badminton-2/BADM01651_00002.png"
     ],
     "icon": "icons/stick_figure_badminton_2.png"
-  }
+  },
+  "description": "Stick figure badminton game for PSP with a single-player mode and a two-player exhibition match between two PSPs over WLAN. Two control styles are available. Install notes are in Chinese."
 }

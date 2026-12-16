@@ -22,5 +22,6 @@
       "https://archive.org/download/archipong_alpha_0.5.7z/ARCH01810_00000.jpg"
     ],
     "icon": "icons/archipong.png"
-  }
+  },
+  "description": "Classic Pong game for PSP, where paddles stop the ball from leaving the screen."
 }

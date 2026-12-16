@@ -23,5 +23,6 @@
     ],
     "icon": "icons/fceu-psp.png"
   },
+  "description": "Open source port of the FCEUltra Nintendo Entertainment System emulator for PSP.",
   "website": "https://web.archive.org/web/20120803003756/http://www.brunofreitas.com:80/node/28"
 }

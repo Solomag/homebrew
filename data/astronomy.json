@@ -23,5 +23,6 @@
     ],
     "icon": "icons/astronomy.png"
   },
+  "description": "Astronomy program for PSP. It shows the Julian day, positions of the sun, moon, planets and comets, eclipses, moon phases, equinoxes and a star chart.",
   "website": "https://web.archive.org/web/20071220002026/http://www.harpet-pg.nl:80/"
 }

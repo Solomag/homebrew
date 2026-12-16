@@ -1,7 +1,7 @@
 {
   "name": "The Police Competition",
   "id": "the_police_competition",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Action game for PSP.",
   "author": "Rubenelportero",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/the-police-competition.-7z/THEP02056_00000.jpg"
     ],
     "icon": "icons/the_police_competition.png"
-  }
+  },
+  "description": "Action game for PSP."
 }

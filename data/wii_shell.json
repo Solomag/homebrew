@@ -22,5 +22,6 @@
       "https://archive.org/download/wii-shell-v-0.2.7z/WII%2001127_00000.png"
     ],
     "icon": "icons/wii_shell.png"
-  }
+  },
+  "description": "Shell for PSP styled after the Wii menu."
 }

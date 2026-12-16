@@ -1,7 +1,7 @@
 {
   "name": "Moonshine",
   "id": "moonshine",
-  "summary": "This is the story of the unnamed protagonist \u2014 who finds himself suddenly without a means to support himself due to factors completely outside his control. This is the story of an entire generation \u2014 that finds itself attempting to navigate the treacherous abyss that lies in between childhood and true adulthood. This is the story of a nation \u2014 that finds itself struggling to come to terms with a lost decade and a rapidly-changing social climate. This is a story of these things and more. This is a story of us all. [From al|together 2008 ]",
+  "summary": "Visual novel about a man left without income for PSP.",
   "author": "Sakura Mint",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/moonshine.png"
   },
+  "description": "This is the story of the unnamed protagonist \u2014 who finds himself suddenly without a means to support himself due to factors completely outside his control. This is the story of an entire generation \u2014 that finds itself attempting to navigate the treacherous abyss that lies in between childhood and true adulthood. This is the story of a nation \u2014 that finds itself struggling to come to terms with a lost decade and a rapidly-changing social climate. This is a story of these things and more. This is a story of us all. [From al|together 2008 ]",
   "website": "http://altogether.insani.org/2008/4.html"
 }

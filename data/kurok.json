@@ -23,5 +23,6 @@
     ],
     "icon": "icons/kurok.png"
   },
+  "description": "First-person shooter for PSP based on a modified Quake engine port, set in a modern world with fictional elements and dinosaurs.",
   "website": "http://www.bladebattles.com/kurok/"
 }

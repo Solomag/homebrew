@@ -1,7 +1,7 @@
 {
   "name": "Magic: The Life Counter",
   "id": "magic_the_life_counter",
-  "summary": "Homebrew app for PSP.",
+  "summary": "French-language life point counter for Magic: The Gathering on PSP, supporting up to four players.",
   "author": "Dragula96, stifpsp",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/magic-lc.-7z/MAGI00624_00000.png"
     ],
     "icon": "icons/magic_the_life_counter.png"
-  }
+  },
+  "description": "French-language life point counter for Magic: The Gathering on PSP, supporting up to four players."
 }

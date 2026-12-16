@@ -23,5 +23,6 @@
     ],
     "icon": "icons/caprice32.png"
   },
+  "description": "Amstrad CPC emulator for PSP, ported from Caprice32. It emulates the 8-bit home computer line sold from 1984 to 1990 and is written in C/C++.",
   "website": "https://psp.akop.org/caprice32.htm"
 }

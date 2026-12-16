@@ -23,5 +23,6 @@
     ],
     "icon": "icons/neopop_psp.png"
   },
+  "description": "Neo Geo Pocket and Pocket Color emulator for PSP, a port of NeoPop.",
   "website": "https://psp.akop.org/neopop.htm"
 }

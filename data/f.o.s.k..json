@@ -22,5 +22,6 @@
       "https://archive.org/download/024-f.-o.-s.-k.-7z/LUAP01126_00000.jpg"
     ],
     "icon": "icons/f.o.s.k..png"
-  }
+  },
+  "description": "Text input and editing tool for PSP written in Lua. It supports analog stick cursor movement, find, delete and ASCII character display."
 }

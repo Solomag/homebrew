@@ -1,7 +1,7 @@
 {
   "name": "To Hide",
   "id": "to_hide",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Utility for PSP that hides and unhides content on the XMB.",
   "author": "sebas_94",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/to-hidev-40b-cfplus-esp.-7z/TO H00605_00000.png"
     ],
     "icon": "icons/to_hide.png"
-  }
+  },
+  "description": "Utility for PSP that hides and unhides content on the XMB. It can also start automatically with an included plugin."
 }

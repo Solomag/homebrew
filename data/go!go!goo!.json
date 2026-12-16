@@ -1,7 +1,7 @@
 {
   "name": "Go!Go!Goo!",
   "id": "go!go!goo!",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Action puzzle game for PSP with a single-player mode and two-player cooperative and versus modes.",
   "author": "BennyRebirth, Dalk",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/go!go!goo!.png"
   },
+  "description": "Action puzzle game for PSP with a single-player mode and two-player cooperative and versus modes.",
   "website": "https://web.archive.org/web/20101023083815/http://bennyrebirth.palib.info/index.php3"
 }

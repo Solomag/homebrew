@@ -23,5 +23,6 @@
     ],
     "icon": "icons/t-darlinko.png"
   },
+  "description": "Tetris-based puzzle game for PSP, also available on PC. It was the first game built on the USpeed Game Engine.",
   "website": "http://u.speed.free.fr/index.php?do=game&id=1"
 }

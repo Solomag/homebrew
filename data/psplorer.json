@@ -22,5 +22,6 @@
       "https://archive.org/download/psplorer.-7z/PSPL00791_00000.png"
     ],
     "icon": "icons/psplorer.png"
-  }
+  },
+  "description": "File explorer for PSP with extra functions, including a hex editor and transfers over Wi-Fi or ad-hoc."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/quake_arena_arcade.png"
   },
+  "description": "Port of the Quake I: Arena mod for PSP, which brings Quake 3 weapons, armour and gameplay style to Quake. It runs on a modified Kurok engine.",
   "website": "https://web.archive.org/web/20090705135949/http://rsp.h14.ru/psp/q1a/"
 }

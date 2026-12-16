@@ -1,7 +1,7 @@
 {
   "name": "PSP Air Hockey (Marvin Hockey)",
   "id": "psp_air_hockey_(marvin_hockey)",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Air hockey game for PSP, written in Lua.",
   "author": "Carlos Aldana, djslick",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/marvin-hockey.-7z/MARV01232_00000.jpg"
     ],
     "icon": "icons/psp_air_hockey_(marvin_hockey).png"
-  }
+  },
+  "description": "Air hockey game for PSP, written in Lua."
 }

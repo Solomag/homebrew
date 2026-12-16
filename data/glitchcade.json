@@ -25,5 +25,6 @@
     ],
     "icon": "icons/glitchcade.png"
   },
+  "description": "Simple arcade game for PSP made for a PSP game jam.",
   "website": "https://cafehaine.itch.io/glitchcade"
 }

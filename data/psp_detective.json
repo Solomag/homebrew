@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_detective.png"
   },
+  "description": "System information tool for PSP. Shows motherboard details and peripheral information such as the Baryon version, which pspident does not display. Runs on custom firmwares except 3.60 and 3.7x.",
   "source": "https://github.com/galaxyhaxz/psp-detect"
 }

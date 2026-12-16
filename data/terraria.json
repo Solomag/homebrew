@@ -1,7 +1,7 @@
 {
   "name": "Terraria",
   "id": "terraria",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of Terraria for PSP, written in Lua.",
   "author": "DirecT",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/terraria-test-release.-7z/TERR01947_00000.png"
     ],
     "icon": "icons/terraria.png"
-  }
+  },
+  "description": "Port of Terraria for PSP, written in Lua. Early test release."
 }

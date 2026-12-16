@@ -25,5 +25,6 @@
     ],
     "icon": "icons/basecamp_lua_tennis.png"
   },
+  "description": "German-language Lua compilation for PSP. It contains a Pong-style tennis game with a computer opponent and several small applications such as a paint program.",
   "website": "https://web.archive.org/web/20071012093038/http://basecamp-online.ch.vu:80/"
 }

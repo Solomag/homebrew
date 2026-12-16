@@ -1,7 +1,7 @@
 {
   "name": "TehPwn",
   "id": "tehpwn",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Cursor-catching game for PSP.",
   "author": "Slasher",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/teh-pwn-v.-01.7z/TEHP00827_00000.jpg"
     ],
     "icon": "icons/tehpwn.png"
-  }
+  },
+  "description": "Cursor-catching game for PSP. You score 10 points for each cursor you catch and lose 10 for each miss."
 }

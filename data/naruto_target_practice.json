@@ -1,7 +1,7 @@
 {
   "name": "Naruto Target Practice",
   "id": "naruto_target_practice",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Kunai throwing practice game for PSP set in the Naruto universe.",
   "author": "Dark_Wolf",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/naruto-target-practice-demo.-7z/NARU02544_00004.png"
     ],
     "icon": "icons/naruto_target_practice.png"
-  }
+  },
+  "description": "Kunai throwing practice game for PSP set in the Naruto universe."
 }

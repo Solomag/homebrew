@@ -23,5 +23,6 @@
     ],
     "icon": "icons/verbiran.png"
   },
+  "description": "Quiz for PSP in French that tests the simple past and past participle of irregular English verbs. The verb lists can be edited.",
   "website": "https://keniumdev.blogspot.com/2008/05/nouvel-homebrew-verbiran-v10.html"
 }

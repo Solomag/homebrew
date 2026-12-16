@@ -25,5 +25,6 @@
     ],
     "icon": "icons/dragons_of_rage_ex.png"
   },
+  "description": "Edited version of the OpenBOR beat-'em-up mod Dragons of Rage for PSP, with two extra characters and a harder mode. Includes a PSP OpenBOR build, and loading can take over a minute.",
   "website": "https://web.archive.org/web/20100127010739/http://sites.google.com:80/site/nickypbor/completed"
 }

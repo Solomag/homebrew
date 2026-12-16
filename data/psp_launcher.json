@@ -1,7 +1,7 @@
 {
   "name": "PSP Launcher",
   "id": "psp_launcher",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Small file browser and launcher for PSP.",
   "author": "Shazz",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/psplauncher-beta.-7z/LAUN01275_00000.png"
     ],
     "icon": "icons/psp_launcher.png"
-  }
+  },
+  "description": "Small file browser and launcher for PSP. Browses the Memory Stick, can enable USB mode without exiting, and runs most homebrew directly."
 }

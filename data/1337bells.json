@@ -1,7 +1,7 @@
 {
   "name": "1337bells",
   "id": "1337bells",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Port of the Flash game Winterbells for PSP.",
   "author": "ro0kie42",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/1337bells.-7z/pic_0001.png"
     ],
     "icon": "icons/1337bells.png"
-  }
+  },
+  "description": "Port of the Flash game Winterbells for PSP. You guide a stick figure as it jumps upward, and your score decides the rank and the ending animation."
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_digital_clock.png"
   },
+  "description": "Digital clock for PSP, built with gLib2D. Can also play MP3 files from the MUSIC folder on the Memory Stick.",
   "source": "https://github.com/daniemun/DigitalClock-PSP"
 }

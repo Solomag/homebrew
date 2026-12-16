@@ -1,7 +1,7 @@
 {
   "name": "Narcissu 2 Demo",
   "id": "narcissu_2_demo",
-  "summary": "Narcissu: Side 2nd's plot revolves around Setsumi, the heroine from the original visual novel, and the people and circumstances that formed her into the character presented in the first game. She will share the limelight with new characters, including Himeko, Yuka and Chihiro. [From Wikipedia ]",
+  "summary": "Demo of Narcissu Side 2nd, a visual novel for PSP.",
   "author": "Stage-nana & Regista & Sekai Project",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/narcissu_2_demo.png"
   },
+  "description": "Narcissu: Side 2nd's plot revolves around Setsumi, the heroine from the original visual novel, and the people and circumstances that formed her into the character presented in the first game. She will share the limelight with new characters, including Himeko, Yuka and Chihiro. [From Wikipedia ]",
   "website": "https://web.archive.org/web/20140908022238/http://vndb.org/r5109"
 }

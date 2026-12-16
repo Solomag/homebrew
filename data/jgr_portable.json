@@ -25,5 +25,6 @@
     ],
     "icon": "icons/jgr_portable.png"
   },
+  "description": "Unofficial native port of Jet Grind Radio for PSP. No game assets are included: you must prepare the data from your own Dreamcast GDI dump of the USA release (MK-51058, V1.005).",
   "source": "https://github.com/beckerd/psp_jgr_portable"
 }

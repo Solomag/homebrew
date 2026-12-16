@@ -23,6 +23,7 @@
     ],
     "icon": "icons/chronoswitch_downgrader.png"
   },
+  "description": "Firmware downgrader for PSP.",
   "website": "https://lolhax.org/",
   "source": "https://github.com/krazynez/Chronoswitch"
 }

@@ -1,7 +1,7 @@
 {
   "name": "DestroyDust",
   "id": "destroydust",
-  "summary": "Homebrew game for PSP.",
+  "summary": "French-language shooter for PSP inspired by Attack of the Mutants.",
   "author": "Cl\u00e9ment Slempkes (Shadow77340)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/destroydust.png"
   },
+  "description": "French-language shooter for PSP inspired by Attack of the Mutants.",
   "website": "https://web.archive.org/web/20081213013916/http://antoine77340.free.fr/"
 }

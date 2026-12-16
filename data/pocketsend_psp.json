@@ -1,7 +1,7 @@
 {
   "name": "PocketSend PSP",
   "id": "pocketsend_psp",
-  "summary": "App that lets the console wirelessly swap files with a phone or computer over Wi-Fi, acting like a local AirDrop. Implements the LocalSend v2 protocol.",
+  "summary": "Wireless file-transfer app for phones and computers for PSP.",
   "author": "caesarium25",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pocketsend_psp.png"
   },
+  "description": "App that lets the console wirelessly swap files with a phone or computer over Wi-Fi, acting like a local AirDrop. Implements the LocalSend v2 protocol.",
   "source": "https://github.com/caesarium25/PocketSend-PSP"
 }

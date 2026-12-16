@@ -23,5 +23,6 @@
     ],
     "icon": "icons/game&watch_fantasies.png"
   },
+  "description": "Puzzle platformer for PSP inspired by Game & Watch LCD games.",
   "website": "https://tardigrade-nx.github.io/2007/gamewatchfantasies/"
 }

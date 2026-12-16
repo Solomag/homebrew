@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspcolem.png"
   },
+  "description": "ColecoVision emulator for PSP. Port of ColEm.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/369-PSPColem-A-ColecoVision-Emulator-for-PSP-v1.3.1-irda-joy.html"
 }

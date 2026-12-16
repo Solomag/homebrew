@@ -1,7 +1,7 @@
 {
   "name": "Pegs",
   "id": "pegs",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of Pegs, a game originally written for TI calculators.",
   "author": "Judas",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pegs.-7z/PEGS00399_00000.jpg"
     ],
     "icon": "icons/pegs.png"
-  }
+  },
+  "description": "Clone of Pegs, a game originally written for TI calculators."
 }

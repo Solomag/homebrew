@@ -1,7 +1,7 @@
 {
   "name": "PSP Air Hockey",
   "id": "psp_air_hockey",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Air hockey game for PSP, written in Lua.",
   "author": "Carlos Aldana (indianajonesilm)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/hockey.7z/PSP_01488_00000.png"
     ],
     "icon": "icons/psp_air_hockey.png"
-  }
+  },
+  "description": "Air hockey game for PSP, written in Lua."
 }

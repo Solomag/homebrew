@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspdragon.png"
   },
+  "description": "Dragon 32/64 and Tandy CoCo emulator for PSP. Port of XRoar.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/304-PSPDragon-A-Dragon-Tandy-Coco-Emulator-for-PSP-v1.0.3.html"
 }

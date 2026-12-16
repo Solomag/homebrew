@@ -22,5 +22,6 @@
       "https://archive.org/download/easychoice.7z/EBOO00649_00000 - Kopie.jpg"
     ],
     "icon": "icons/easychoice.png"
-  }
+  },
+  "description": "Homebrew launcher and organizer for PSP with a graphical menu. Similar to Choice but with fewer functions."
 }

@@ -25,5 +25,6 @@
       "https://archive.org/download/shellv-0.73.1.7z/NEWS01049_00000.jpg"
     ],
     "icon": "icons/shell.png"
-  }
+  },
+  "description": "Shell replacement for PSP. It is highly customizable and lets developers build plugins and load apps from within it."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Bubble Trouble",
   "id": "bubble_trouble",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Modified version of the Pang clone Pang v0.2 for PSP, with changed graphics and gameplay.",
   "author": "PSPHax0r9",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/bbtr.7z/BBTR00426_00000.png"
     ],
     "icon": "icons/bubble_trouble.png"
-  }
+  },
+  "description": "Modified version of the Pang clone Pang v0.2 for PSP, with changed graphics and gameplay."
 }

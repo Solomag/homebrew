@@ -23,5 +23,6 @@
     ],
     "icon": "icons/bapsp_[\u3073\u30fc\u3068\u3042\u3089\u307e\u304d].png"
   },
+  "description": "BMS rhythm game player for PSP, written in Lua.",
   "website": "https://web.archive.org/web/20060303061047/http://sou1w.s1224.com:80/pukiwiki.php?bapsp"
 }

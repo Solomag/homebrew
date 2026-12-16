@@ -23,5 +23,6 @@
     ],
     "icon": "icons/pspmo5.png"
   },
+  "description": "Thomson MO5 emulator for PSP. Port of DCMO5.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/354-PSPMO5-A-Thomson-MO5-Emulator-for-PSP-v1.2.0.html"
 }

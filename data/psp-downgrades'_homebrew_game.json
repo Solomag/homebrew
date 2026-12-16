@@ -22,5 +22,6 @@
       "https://archive.org/download/pspdowngrades.-7z/PSPD00993_00000.jpg"
     ],
     "icon": "icons/psp-downgrades'_homebrew_game.png"
-  }
+  },
+  "description": "Game collection made for the PSP-Downgrades site, with a smiley shooting mode, a chase game where you try to avoid bricks, and a platformer demo."
 }

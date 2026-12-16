@@ -1,7 +1,7 @@
 {
   "name": "Midsummer Day Resonance",
   "id": "midsummer_day_resonance",
-  "summary": "A delicate tale of coming-of-age, with cell phones, and friends in far-off places, and the first blush of unrequited love ... [From insani ]",
+  "summary": "Coming-of-age visual novel for PSP.",
   "author": "Saitou Kagura",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/midsummer_day_resonance.png"
   },
+  "description": "A delicate tale of coming-of-age, with cell phones, and friends in far-off places, and the first blush of unrequited love ... [From insani ]",
   "website": "http://www.insani.org/resonance.html"
 }

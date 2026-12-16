@@ -23,5 +23,6 @@
     ],
     "icon": "icons/njemu_cps2.png"
   },
+  "description": "Capcom Play System 2 arcade emulator for PSP. You supply your own ROMs and need cache files.",
   "website": "https://fjtrujy.github.io/NJEMU/"
 }

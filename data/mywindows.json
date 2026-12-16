@@ -24,5 +24,6 @@
       "https://archive.org/download/my-windows-v-1.01.2.7z/20210603184017.png"
     ],
     "icon": "icons/mywindows.png"
-  }
+  },
+  "description": "Multi-window shell for PSP written in Lua. It is meant to make simple application development easy, in the manner of the Qt toolkit."
 }

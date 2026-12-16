@@ -22,5 +22,6 @@
       "https://archive.org/download/robots-enginev-0.1-beta.-7z/snap.png"
     ],
     "icon": "icons/robotsengine.png"
-  }
+  },
+  "description": "Engine for PSP, written in Lua, for Robots-style games based on GnoBots. It loads custom artwork, text and sounds as packs, and ships with a default game called drac-o-bots."
 }

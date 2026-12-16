@@ -23,5 +23,6 @@
     ],
     "icon": "icons/x-moto-psp.png"
   },
+  "description": "Port of the open-source motorbike physics game X-Moto for PSP, based on version 0.4.2. Source code is included.",
   "website": "http://royale.zerezo.com/psp/"
 }

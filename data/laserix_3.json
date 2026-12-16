@@ -1,7 +1,7 @@
 {
   "name": "Laserix 3",
   "id": "laserix_3",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP based on the flash game Laserix by Jason Storhed.",
   "author": "Sunny",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/laserix-3.7z/LASE00811_00001.jpg"
     ],
     "icon": "icons/laserix_3.png"
-  }
+  },
+  "description": "Puzzle game for PSP based on the flash game Laserix by Jason Storhed."
 }

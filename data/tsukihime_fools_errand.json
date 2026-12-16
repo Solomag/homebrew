@@ -1,7 +1,7 @@
 {
   "name": "Tsukihime Fools Errand",
   "id": "tsukihime_fools_errand",
-  "summary": "First officially released as Tsukihime 2 on April 1st (;-)). Plot description: A few months after the end of Tsukihime, life at the Tohno mansion has more or less returned to normal. Akiha is busy with school and managing the Tohno estate, Ciel gives Shiki regular after-school lessons to help him catch up on everything he missed, Hisui is ever happy to await Shiki-sama at the front door, Kohaku is as cheerful and crazy as ever and Arcueid has finally gotten firmly in touch with her feline side. Surely, this can't go on like this for long... [From Mirror-moon]",
+  "summary": "Tsukihime fan-disc visual novel for PSP.",
   "author": "Mirror Moon",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/tsukihime_fools_errand.png"
   },
+  "description": "First officially released as Tsukihime 2 on April 1st (;-)). Plot description: A few months after the end of Tsukihime, life at the Tohno mansion has more or less returned to normal. Akiha is busy with school and managing the Tohno estate, Ciel gives Shiki regular after-school lessons to help him catch up on everything he missed, Hisui is ever happy to await Shiki-sama at the front door, Kohaku is as cheerful and crazy as ever and Arcueid has finally gotten firmly in touch with her feline side. Surely, this can't go on like this for long... [From Mirror-moon]",
   "website": "http://mirrormoon.org/projects/complete/tsukihime/tsukihime-fools-errand/"
 }

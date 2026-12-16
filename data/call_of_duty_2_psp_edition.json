@@ -1,7 +1,7 @@
 {
   "name": "Call of Duty 2 PSP Edition",
   "id": "call_of_duty_2_psp_edition",
-  "summary": "Homebrew first-person shooter created for a PSP coding competition. It features basic shooting mechanics and allows players to easily add custom enemy placements, though it is known to have minor graphical and timing bugs.",
+  "summary": "Basic first-person shooter made for a coding competition for PSP.",
   "author": "Jordan Rehn (SG57)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/co-d-2-pspedition.-7z/COD201300_00000.jpg"
     ],
     "icon": "icons/call_of_duty_2_psp_edition.png"
-  }
+  },
+  "description": "Homebrew first-person shooter created for a PSP coding competition. It features basic shooting mechanics and allows players to easily add custom enemy placements, though it is known to have minor graphical and timing bugs."
 }

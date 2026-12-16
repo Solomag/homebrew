@@ -1,7 +1,7 @@
 {
   "name": "RPG-Action",
   "id": "rpg-action",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Action RPG project for PSP built with OSLib, aiming for a style like Secret of Mana or Shining Force.",
   "author": "Casaproduction",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/rpg-action.png"
   },
+  "description": "Action RPG project for PSP built with OSLib, aiming for a style like Secret of Mana or Shining Force. It is an early work in progress.",
   "website": "http://casaproduction.free.fr/projetecole.html"
 }

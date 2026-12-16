@@ -23,5 +23,6 @@
     ],
     "icon": "icons/luacave.png"
   },
+  "description": "SFCave clone for PSP, written in Lua and partly based on YASFCave. Hold a button to climb and release to fall. It can also play tracker module music from the Memory Stick, and needs LuaPlayer 0.7b7 or newer.",
   "website": "https://web.archive.org/web/20050810020928/http://haggar.pocketheaven.com:80/"
 }

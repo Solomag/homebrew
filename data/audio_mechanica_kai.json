@@ -23,5 +23,6 @@
     ],
     "icon": "icons/audio_mechanica_kai.png"
   },
+  "description": "Voice recorder for PSP, based on Audio Mechanica v8d. It adds Circle and Cross button swapping and lets you set a default microphone and recording mode.",
   "website": "https://web.archive.org/web/20090617060320/http://psp.me.land.to:80/am.html"
 }

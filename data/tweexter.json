@@ -23,5 +23,6 @@
     ],
     "icon": "icons/tweexter.png"
   },
+  "description": "Clone of the word game TextTwist for PSP. You arrange a given seven-letter word into valid words to advance.",
   "website": "https://reizencroft.wordpress.com/projects/tweexter/"
 }

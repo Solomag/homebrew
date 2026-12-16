@@ -25,5 +25,6 @@
     ],
     "icon": "icons/my_snake_pet.png"
   },
+  "description": "Tamagotchi-style virtual pet game for PSP in which you look after Solid Snake from Metal Gear Solid. It is also available for PC.",
   "website": "https://web.archive.org/web/20210227162251/http://darkzero.altervista.org/wordpress/hombrews-per-psp-e-pc-my-snake-pet/"
 }

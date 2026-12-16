@@ -1,7 +1,7 @@
 {
   "name": "RocketMan PSP",
   "id": "rocketman_psp",
-  "summary": "Play as renowned singer Elton John and fight against the North Korean military while trying not to blow yourself up in the process!",
+  "summary": "Humorous shooter starring Elton John for PSP.",
   "author": "Francis Williams",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,5 +23,6 @@
     ],
     "icon": "icons/rocketman_psp.png"
   },
+  "description": "Play as renowned singer Elton John and fight against the North Korean military while trying not to blow yourself up in the process!",
   "source": "https://github.com/JamaicaNater/RocketManPSP"
 }

@@ -23,5 +23,6 @@
     ],
     "icon": "icons/freeze_owata+1_[\u30d5\u30ea\u30fc\u30ba\u30aa\u30ef\u30bf].png"
   },
+  "description": "Browser for the Japanese forum 2ch for PSP, based on Freeze Owata and 347's Owata browser.",
   "website": "https://web.archive.org/web/20160827204241/http://stear.c.ooco.jp:80/psp/indx.htm"
 }

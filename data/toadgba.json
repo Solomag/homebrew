@@ -23,5 +23,6 @@
     ],
     "icon": "icons/toadgba.png"
   },
+  "description": "Game Boy Advance emulator for PSP, a fork of FrogGBA. It adds GPU-based sharpening and LCD grid filters, extra color modes and image controls. It requires custom firmware.",
   "source": "https://github.com/AlfonsoVM/ToadGBA"
 }

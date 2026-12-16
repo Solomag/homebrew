@@ -22,5 +22,6 @@
       "https://archive.org/download/pspblackjack-0.2b-4/PSPB01455_00000.png"
     ],
     "icon": "icons/pspblackjack.png"
-  }
+  },
+  "description": "Blackjack card game for PSP, built from the Casino Addict source code."
 }

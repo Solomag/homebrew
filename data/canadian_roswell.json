@@ -22,5 +22,6 @@
       "https://archive.org/download/cana-02406-00000/snap.png"
     ],
     "icon": "icons/canadian_roswell.png"
-  }
+  },
+  "description": "Shooter for PSP written in C as a first coding project, with single and fast bullet modes. Development was abandoned."
 }

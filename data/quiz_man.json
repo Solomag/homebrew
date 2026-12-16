@@ -23,5 +23,6 @@
     ],
     "icon": "icons/quiz_man.png"
   },
+  "description": "Quiz game for PSP that lets you make your own quizzes.",
   "website": "https://web.archive.org/web/20080705113651if_/http://www.chilt.co.nr:80/"
 }

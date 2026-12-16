@@ -1,7 +1,7 @@
 {
   "name": "Laser Kombat Revised",
   "id": "laser_kombat_revised",
-  "summary": "Re-implementation of Laser Kombat with 100 levels. Destroy tanks using lasers, mirrors, bombs, and movable blocks while avoiding enemy fire.",
+  "summary": "Re-implementation of Laser Kombat, a tank puzzle game for PSP.",
   "author": "Wouter Wijsman (sharkwouter)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -23,6 +23,7 @@
     ],
     "icon": "icons/laser_kombat_revised.png"
   },
+  "description": "Re-implementation of Laser Kombat with 100 levels. Destroy tanks using lasers, mirrors, bombs, and movable blocks while avoiding enemy fire.",
   "source": "https://github.com/sharkwouter/laserkombat",
   "license": "GPL-3.0"
 }

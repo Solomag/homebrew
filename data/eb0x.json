@@ -23,5 +23,6 @@
     ],
     "icon": "icons/eb0x.png"
   },
+  "description": "EBOOT.PBP extractor for PSP. It can pull out the icon, background picture, PARAM.SFO and DATA.PSP files, but not sound or video.",
   "website": "https://web.archive.org/web/20080714071218/http://bumuckl.com/"
 }

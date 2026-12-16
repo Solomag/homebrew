@@ -22,5 +22,6 @@
       "https://archive.org/download/dzd-psp/DZD_00692_00000.png"
     ],
     "icon": "icons/englishto.png"
-  }
+  },
+  "description": "English learning application for PSP, with a Chinese readme. It supports on-screen word lookup and downloading free courseware from the author's website."
 }

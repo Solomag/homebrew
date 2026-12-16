@@ -22,5 +22,6 @@
       "https://archive.org/download/santa-quest.-7z/SANT01033_00000.png"
     ],
     "icon": "icons/santa's_present_quest.png"
-  }
+  },
+  "description": "Christmas arcade game for PSP where you drop presents and try to land them in the chimney."
 }

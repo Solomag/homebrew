@@ -1,7 +1,7 @@
 {
   "name": "ONTGEM",
   "id": "ontgem",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Email client for PSP that sends email over a WLAN connection, using an on-screen keyboard.",
   "author": "Mooser",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/ontgem.-7z/ONTG00458_00000.jpg"
     ],
     "icon": "icons/ontgem.png"
-  }
+  },
+  "description": "Email client for PSP that sends email over a WLAN connection, using an on-screen keyboard. A later version can also send SMS."
 }

@@ -1,7 +1,7 @@
 {
   "name": "iPlay Roche Papier Ciseaux",
   "id": "iplay_roche_papier_ciseaux",
-  "summary": "Rock Paper Scissors game for the PSP. It supports matches against the CPU, local multiplayer on a single console, and ad-hoc multiplayer.",
+  "summary": "Rock Paper Scissors game with CPU and local multiplayer for PSP.",
   "author": "J3r3mie, NetM@n",
   "ai_used": false,
   "requires_additional_files": false,
@@ -25,5 +25,6 @@
     ],
     "icon": "icons/iplay_roche_papier_ciseaux.png"
   },
+  "description": "Rock Paper Scissors game for the PSP. It supports matches against the CPU, local multiplayer on a single console, and ad-hoc multiplayer.",
   "website": "https://web.archive.org/web/20081219041824/http://j3r3miedev.e3b.org:80/"
 }

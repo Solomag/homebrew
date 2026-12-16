@@ -23,5 +23,6 @@
     ],
     "icon": "icons/antimass_viewer.png"
   },
+  "description": "3D world client demo for PSP. You control a paladin with blended walk and run animations, alongside two animated NPCs.",
   "website": "https://web.archive.org/web/20080523193319/http://www.antimass.com/zilt/"
 }

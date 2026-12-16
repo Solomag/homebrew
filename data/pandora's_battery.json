@@ -1,7 +1,7 @@
 {
   "name": "Pandora's Battery",
   "id": "pandora's_battery",
-  "summary": "The original PSP unbricker/downgrader. Outdated, retained here for historical interest. Credits: Adrahil (VoidPointer) Booster Cswindle (Caretaker) Dark_AleX (Malyot) Ditlew Fanjita (FullerMonty) Joek2100 (CosmicOverSoul) Jim Mathieulh (WiseFellow) Nem (h1ckeyph0rce) Psp250 Skylark TyRaNiD (bockscar)",
+  "summary": "Original PSP unbricker and downgrader for PSP.",
   "author": "Team C+D",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pandoras-battery/PAND01599_00000.png"
     ],
     "icon": "icons/pandora's_battery.png"
-  }
+  },
+  "description": "The original PSP unbricker/downgrader. Outdated, retained here for historical interest. Credits: Adrahil (VoidPointer) Booster Cswindle (Caretaker) Dark_AleX (Malyot) Ditlew Fanjita (FullerMonty) Joek2100 (CosmicOverSoul) Jim Mathieulh (WiseFellow) Nem (h1ckeyph0rce) Psp250 Skylark TyRaNiD (bockscar)"
 }

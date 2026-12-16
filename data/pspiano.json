@@ -22,5 +22,6 @@
       "https://archive.org/download/pspiano.-7z/PSPI00666_00000.jpg"
     ],
     "icon": "icons/pspiano.png"
-  }
+  },
+  "description": "Piano app for PSP, run through LuaPlayer. Works on firmware 2.0 and later."
 }

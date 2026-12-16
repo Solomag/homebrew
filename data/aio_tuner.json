@@ -24,5 +24,6 @@
       "https://archive.org/download/aio-tuner.-7z/AIO%2000775_00000.jpg"
     ],
     "icon": "icons/aio_tuner.png"
-  }
+  },
+  "description": "Instrument tuner for PSP, for violin, guitar and bass. You pick an instrument and a string, then match the reference tone by ear."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/pendulum-v1.0/PEND01180_00000.png"
     ],
     "icon": "icons/pendulum.png"
-  }
+  },
+  "description": "Puzzle game for PSP with five levels. You move a board and start or stop a pendulum to get it through each level."
 }

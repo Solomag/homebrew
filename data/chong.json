@@ -22,5 +22,6 @@
       "https://archive.org/download/chong.-7z/LUAP01126_00001.jpg"
     ],
     "icon": "icons/chong.png"
-  }
+  },
+  "description": "Pong clone for PSP running in LuaPlayer, with 35 sound effects and a one-player mode against an AI. The first to five points wins."
 }

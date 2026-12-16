@@ -1,7 +1,7 @@
 {
   "name": "PSPXLoader",
   "id": "pspxloader",
-  "summary": "Homebrew app for PSP.",
+  "summary": "Loader for PSP firmware 1.5 that patches the kernel so modules can be loaded from the Memory Stick.",
   "author": "FPL CREW, SCE_KERNEL",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/PSPXLoader/PSPX00770_00000.png"
     ],
     "icon": "icons/pspxloader.png"
-  }
+  },
+  "description": "Loader for PSP firmware 1.5 that patches the kernel so modules can be loaded from the Memory Stick."
 }

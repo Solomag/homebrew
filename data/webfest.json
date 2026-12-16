@@ -1,7 +1,7 @@
 {
   "name": "WebFest",
   "id": "webfest",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Tempest-style shooter for PSP with 20 levels.",
   "author": "James Higgs (Jum)",
   "ai_used": false,
   "requires_additional_files": false,
@@ -24,5 +24,6 @@
       "https://archive.org/download/webfest-gbax-2007-entry.-7z/20210802015020.png"
     ],
     "icon": "icons/webfest.png"
-  }
+  },
+  "description": "Tempest-style shooter for PSP with 20 levels. Each level has a web of a different shape with enemies to destroy, and it was written as an example for the E3D 3D library."
 }

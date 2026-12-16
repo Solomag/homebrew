@@ -1,7 +1,7 @@
 {
   "name": "2Pacman",
   "id": "2pacman",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Two-player tag game for PSP, a Lua mod of the Poxman Pac-Man-style game featuring Tupac and Biggie chasing each other in heaven.",
   "author": "Train2335",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/2-pacman.-7z/LUAP01292_00001.jpg"
     ],
     "icon": "icons/2pacman.png"
-  }
+  },
+  "description": "Two-player tag game for PSP, a Lua mod of the Poxman Pac-Man-style game featuring Tupac and Biggie chasing each other in heaven. It also has a single-player mode."
 }

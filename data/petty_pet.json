@@ -22,5 +22,6 @@
       "https://archive.org/download/petty.-7z/PETT00534_00000.jpg"
     ],
     "icon": "icons/petty_pet.png"
-  }
+  },
+  "description": "Virtual pet game for PSP. You look after the pet with a food and water minigame, let it sleep, and can save and load your progress."
 }

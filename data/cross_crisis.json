@@ -24,5 +24,6 @@
       "https://archive.org/download/cross-crisis.v-1.0.0.7z/20210723014050.png"
     ],
     "icon": "icons/cross_crisis.png"
-  }
+  },
+  "description": "Fast 2D shooter for PSP played in short 60-second rounds, with a retro-style soundtrack."
 }

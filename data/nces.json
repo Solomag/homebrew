@@ -22,5 +22,6 @@
       "https://archive.org/download/nces.-7z/NCES01288_00000.jpg"
     ],
     "icon": "icons/nces.png"
-  }
+  },
+  "description": "Port of the browser game Nic Cage Eats Stuff for PSP and PS Vita."
 }

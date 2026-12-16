@@ -1,7 +1,7 @@
 {
   "name": "SuperCobra",
   "id": "supercobra",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Side-scrolling plane shooter for PSP in the style of SuperCobra, written in Lua.",
   "author": "Spirax",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/super-cobra-v-07.7z/HEL 01226_00000.jpg"
     ],
     "icon": "icons/supercobra.png"
-  }
+  },
+  "description": "Side-scrolling plane shooter for PSP in the style of SuperCobra, written in Lua."
 }

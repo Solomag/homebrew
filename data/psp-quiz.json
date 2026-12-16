@@ -22,5 +22,6 @@
       "https://archive.org/download/psp-quiz-v-0.1-by-malliet.-7z/PSP-01969_00000.jpg"
     ],
     "icon": "icons/psp-quiz.png"
-  }
+  },
+  "description": "Quiz game for PSP written in C++, with five questions about the PSP and custom firmware."
 }

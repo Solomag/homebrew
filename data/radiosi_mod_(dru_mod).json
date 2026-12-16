@@ -22,5 +22,6 @@
       "https://archive.org/download/dungeons.-7z/DUNG00835_00000.jpg"
     ],
     "icon": "icons/radiosi_mod_(dru_mod).png"
-  }
+  },
+  "description": "Single-level mod for PSP Dungeons 3D with custom textures, weapon and audio. Its background art was made with radiosity lighting. It replaces the Dungeons 3D eboot, so remove the original install first."
 }

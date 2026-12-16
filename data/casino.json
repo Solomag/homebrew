@@ -22,5 +22,6 @@
       "https://archive.org/download/casino.7z/CASI00637_00000.png"
     ],
     "icon": "icons/casino.png"
-  }
+  },
+  "description": "Slot machine simulator for PSP, written in Lua. Two matching images score 5 points and three score 20."
 }

@@ -22,5 +22,6 @@
       "https://archive.org/download/mix-the-cube.-7z/MIXT00974_00000.jpg"
     ],
     "icon": "icons/mix_the_cube.png"
-  }
+  },
+  "description": "Rubik's cube game for PSP, built from an earlier contest entry. It can optionally use the PSP camera."
 }

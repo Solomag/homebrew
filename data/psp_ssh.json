@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp_ssh.png"
   },
+  "description": "SSH2 client for PSP, ported from Dropbear. Its VT100 terminal emulation is based on Danzel's Telnet client.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/archives/351-PSPSSH-SSH2-Client-for-PSP-v1.2.0.html"
 }

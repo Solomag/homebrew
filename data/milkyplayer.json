@@ -22,5 +22,6 @@
       "https://archive.org/download/milky-player-v-1.1.7z/TITA02346_00000.jpg"
     ],
     "icon": "icons/milkyplayer.png"
-  }
+  },
+  "description": "Tracker module music player for PSP, supporting PC and Amiga formats such as MOD, 669, AMF and DBM."
 }

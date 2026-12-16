@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp7800.png"
   },
+  "description": "Atari 7800 emulator for PSP, based on the ProSystem emulator.",
   "website": "http://zx81.zx81.free.fr/serendipity/index.php?/categories/26-Atari-7800"
 }

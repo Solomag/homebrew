@@ -1,7 +1,7 @@
 {
   "name": "PSPictogrid",
   "id": "pspictogrid",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Puzzle game for PSP, port of a Flash game, written in Lua.",
   "author": "xerpi",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/pspictogrid.-7z/PSPI01096_00000.jpg"
     ],
     "icon": "icons/pspictogrid.png"
-  }
+  },
+  "description": "Puzzle game for PSP, port of a Flash game, written in Lua."
 }

@@ -1,7 +1,7 @@
 {
   "name": "Super Mario Power Coins",
   "id": "super_mario_power_coins",
-  "summary": "Homebrew game for PSP.",
+  "summary": "Clone of the Spanish Flash game Super Mario Power Coins for PSP.",
   "author": "Xandu",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/smpc-psp.-7z/snap000.bmp.png"
     ],
     "icon": "icons/super_mario_power_coins.png"
-  }
+  },
+  "description": "Clone of the Spanish Flash game Super Mario Power Coins for PSP."
 }

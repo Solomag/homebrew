@@ -1,7 +1,7 @@
 {
   "name": "Chase that Pyramid 3D",
   "id": "chase_that_pyramid_3d",
-  "summary": "Homebrew game for PSP.",
+  "summary": "3D chase game for PSP in which you hunt a pyramid that appears at random on a map.",
   "author": "TacticalPenguin",
   "ai_used": false,
   "requires_additional_files": false,
@@ -22,5 +22,6 @@
       "https://archive.org/download/ctp-3-dwe.-7z/CTP300506_00000.jpg"
     ],
     "icon": "icons/chase_that_pyramid_3d.png"
-  }
+  },
+  "description": "3D chase game for PSP in which you hunt a pyramid that appears at random on a map. Each catch adds time and a point, and the pyramid then jumps to a new spot."
 }

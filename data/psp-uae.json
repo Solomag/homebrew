@@ -23,5 +23,6 @@
     ],
     "icon": "icons/psp-uae.png"
   },
+  "description": "Amiga emulator for PSP, a port of UAE. It sets the PSP CPU to 333MHz.",
   "website": "https://web.archive.org/web/20051103015008/http://www.kaillera.com:80/pspuae/"
 }

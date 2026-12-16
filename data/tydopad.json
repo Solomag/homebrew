@@ -24,5 +24,6 @@
       "https://archive.org/download/tydopad_v0.01.7z/__SC01260_00000.jpg"
     ],
     "icon": "icons/tydopad.png"
-  }
+  },
+  "description": "Note-taking app for PSP that saves short notes as text files on the Memory Stick. Input is through an infrared keyboard, and only the 5-row Palm Universal Wireless Keyboard is supported."
 }
