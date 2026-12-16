@@ -4,7 +4,7 @@
   "summary": "Adaptation of the OutRun arcade game.",
   "author": "Wa59",
   "ai_used": false,
-  "requires_additional_files": false,
+  "requires_additional_files": true,
   "category": "game",
   "releases": [
     {
